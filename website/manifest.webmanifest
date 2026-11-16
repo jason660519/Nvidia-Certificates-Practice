@@ -1,0 +1,14 @@
+{
+  "name": "NVIDIA Certification Practice & Review",
+  "short_name": "NCP Practice",
+  "description": "NCP-AII / NCP-ARI / NCP-GENL vocabulary flashcards, unit quizzes and review",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "en",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

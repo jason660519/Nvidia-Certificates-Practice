@@ -1,0 +1,240 @@
+{
+ "generatedAt": "2026-11-17T09:06:19+11:00",
+ "totalQuestions": 3547,
+ "tracks": [
+  {
+   "id": "AII",
+   "name": "NCP-AII",
+   "full": "AI Infrastructure",
+   "fullZh": "AI 基礎設施",
+   "questionCount": 1699,
+   "uniqueQuestionCount": 1684,
+   "termCount": 60,
+   "sections": [
+    "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+    "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+    "3.0 系統與高速網路架構 (Systems and Networks)",
+    "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+    "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)"
+   ],
+   "groups": [
+    {
+     "track": "AII",
+     "group": "core",
+     "label": "精選版",
+     "sets": [
+      {
+       "id": "AII-core-1",
+       "label": "Test 1",
+       "file": "AII-core-1.json",
+       "count": 50,
+       "uniqueCount": 50
+      },
+      {
+       "id": "AII-core-2",
+       "label": "Test 2",
+       "file": "AII-core-2.json",
+       "count": 50,
+       "uniqueCount": 50
+      },
+      {
+       "id": "AII-core-3",
+       "label": "Test 3",
+       "file": "AII-core-3.json",
+       "count": 50,
+       "uniqueCount": 50
+      },
+      {
+       "id": "AII-core-4",
+       "label": "Test 4",
+       "file": "AII-core-4.json",
+       "count": 50,
+       "uniqueCount": 50
+      }
+     ]
+    },
+    {
+     "track": "AII",
+     "group": "bulk",
+     "label": "大量版",
+     "sets": [
+      {
+       "id": "AII-bulk-1",
+       "label": "Test 1",
+       "file": "AII-bulk-1.json",
+       "count": 250,
+       "uniqueCount": 248
+      },
+      {
+       "id": "AII-bulk-2",
+       "label": "Test 2",
+       "file": "AII-bulk-2.json",
+       "count": 250,
+       "uniqueCount": 250
+      },
+      {
+       "id": "AII-bulk-3",
+       "label": "Test 3",
+       "file": "AII-bulk-3.json",
+       "count": 250,
+       "uniqueCount": 248
+      },
+      {
+       "id": "AII-bulk-4",
+       "label": "Test 4",
+       "file": "AII-bulk-4.json",
+       "count": 250,
+       "uniqueCount": 249
+      },
+      {
+       "id": "AII-bulk-5",
+       "label": "Test 5",
+       "file": "AII-bulk-5.json",
+       "count": 250,
+       "uniqueCount": 243
+      },
+      {
+       "id": "AII-bulk-6",
+       "label": "Test 6",
+       "file": "AII-bulk-6.json",
+       "count": 249,
+       "uniqueCount": 246
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ARI",
+   "name": "NCP-ARI",
+   "full": "AI Rack and Interconnect",
+   "fullZh": "AI 機櫃與互連",
+   "questionCount": 349,
+   "uniqueQuestionCount": 321,
+   "termCount": 91,
+   "sections": [
+    "1.0 資料中心 AI 基礎設施基礎 (AI Infrastructure Basics for Data Centers)",
+    "2.0 AI 資料中心部署前規劃與場勘評估 (Pre-Deployment Planning and Site Assessment)",
+    "3.0 AI 平台機櫃基礎設施準備 (Rack Infrastructure Preparation for AI Platforms)",
+    "4.0 AI 叢集高密度佈線安裝 (High-Density Cabling Installation for AI Clusters)",
+    "5.0 線纜支撐系統與重量管理 (Cable Support Systems and Weight Management)",
+    "6.0 AI 佈線測試、驗證與文件紀錄 (Testing, Verification, and Documentation for AI Cabling)",
+    "7.0 資料中心 AI 基礎設施基礎 (AI Infrastructure Basics for Data Centers)",
+    "7.0 資料中心安全、標準與合規性 (Safety, Standards, and Compliance for Data Centers)"
+   ],
+   "groups": [
+    {
+     "track": "ARI",
+     "group": "core",
+     "label": "標準版",
+     "sets": [
+      {
+       "id": "ARI-core-1",
+       "label": "Test 1",
+       "file": "ARI-core-1.json",
+       "count": 70,
+       "uniqueCount": 70
+      },
+      {
+       "id": "ARI-core-2",
+       "label": "Test 2",
+       "file": "ARI-core-2.json",
+       "count": 70,
+       "uniqueCount": 63
+      },
+      {
+       "id": "ARI-core-3",
+       "label": "Test 3",
+       "file": "ARI-core-3.json",
+       "count": 70,
+       "uniqueCount": 63
+      },
+      {
+       "id": "ARI-core-4",
+       "label": "Test 4",
+       "file": "ARI-core-4.json",
+       "count": 69,
+       "uniqueCount": 63
+      },
+      {
+       "id": "ARI-core-5",
+       "label": "Test 5",
+       "file": "ARI-core-5.json",
+       "count": 70,
+       "uniqueCount": 62
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GENL",
+   "name": "NCP-GENL",
+   "full": "Generative AI LLMs",
+   "fullZh": "生成式 AI 與大型語言模型",
+   "questionCount": 1499,
+   "uniqueQuestionCount": 1499,
+   "termCount": 97,
+   "sections": [
+    "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+    "2.0 資料工程、語料清理與檢索增強生成 (Data Curation, Preprocessing & RAG Systems)",
+    "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+    "4.0 模型微調、參數高效微調與人類偏好對齊 (Model Fine-Tuning, PEFT & Alignment)",
+    "5.0 模型量化、壓縮與硬體加速優化 (Model Quantization, Compression & Hardware Acceleration)",
+    "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+    "7.0 模型評估、安全護欄與負責任 AI (Model Evaluation, Guardrails & Trustworthy AI)"
+   ],
+   "groups": [
+    {
+     "track": "GENL",
+     "group": "core",
+     "label": "標準版",
+     "sets": [
+      {
+       "id": "GENL-core-1",
+       "label": "Test 1",
+       "file": "GENL-core-1.json",
+       "count": 250,
+       "uniqueCount": 250
+      },
+      {
+       "id": "GENL-core-2",
+       "label": "Test 2",
+       "file": "GENL-core-2.json",
+       "count": 250,
+       "uniqueCount": 250
+      },
+      {
+       "id": "GENL-core-3",
+       "label": "Test 3",
+       "file": "GENL-core-3.json",
+       "count": 250,
+       "uniqueCount": 250
+      },
+      {
+       "id": "GENL-core-4",
+       "label": "Test 4",
+       "file": "GENL-core-4.json",
+       "count": 250,
+       "uniqueCount": 250
+      },
+      {
+       "id": "GENL-core-5",
+       "label": "Test 5",
+       "file": "GENL-core-5.json",
+       "count": 250,
+       "uniqueCount": 250
+      },
+      {
+       "id": "GENL-core-6",
+       "label": "Test 6",
+       "file": "GENL-core-6.json",
+       "count": 249,
+       "uniqueCount": 249
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

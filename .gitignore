@@ -1,0 +1,10 @@
+# Google Drive 捷徑檔（內含文件 ID，非原始資料）
+*.gdoc
+*.gsheet
+
+# 本機工具產物
+.claude/
+.screenshots/
+.trae-html-share-packages/
+.DS_Store
+__pycache__/
