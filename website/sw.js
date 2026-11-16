@@ -1,5 +1,6 @@
-// 簡易 Service Worker：殼層快取優先，資料檔網路優先（避免資料過期）
-const CACHE = 'ncp-v3';
+// Service Worker：一律網路優先，離線時才回退快取。
+// 殼層若用快取優先，部署新版後舊 CSS / app.js 會和新模組混用，造成版面錯亂。
+const CACHE = 'ncp-v4';
 const SHELL = [
   './',
   './index.html',
@@ -27,19 +28,14 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  const isData = url.pathname.includes('/data/');
-  if (isData) {
-    // 網路優先，離線時回退快取
-    e.respondWith(
-      fetch(req).then((res) => {
+  e.respondWith(
+    // no-cache：每次向伺服器確認（未變更時只回 304），避免瀏覽器 HTTP 快取給舊檔
+    fetch(req, { cache: 'no-cache' }).then((res) => {
+      if (res.ok) {
         const copy = res.clone();
         caches.open(CACHE).then((c) => c.put(req, copy));
-        return res;
-      }).catch(() => caches.match(req))
-    );
-    return;
-  }
-
-  // 殼層：快取優先
-  e.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
+      }
+      return res;
+    }).catch(() => caches.match(req, { ignoreSearch: true }))
+  );
 });

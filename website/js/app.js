@@ -154,6 +154,14 @@ function init() {
   }
   // 註冊 Service Worker（PWA）
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    // 新版 SW 接手時，目前頁面可能是舊 SW 從快取給的舊檔，重新整理一次換成新版
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || reloaded) return;
+      reloaded = true;
+      location.reload();
+    });
     navigator.serviceWorker.register('sw.js').catch(() => { /* 忽略 */ });
   }
 }
