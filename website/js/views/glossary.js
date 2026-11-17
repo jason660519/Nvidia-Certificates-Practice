@@ -1,8 +1,15 @@
-// 專業詞彙庫：可搜尋、可依單元篩選；每個詞有固定網址 #/glossary?term=<id>
+// 專業詞彙庫：可搜尋、可依單元篩選、依字母分組；每列點擊展開，每個詞有固定網址 #/glossary?term=<id>
 import { Data } from '../data.js';
 import { I18N, t } from '../i18n.js';
 import { Glossary, linkify, termLinks, termWhere, glossaryHref, docsSearchUrl, MissingTerms } from '../glossary.js';
 import { esc, qs, qsa, toast } from '../ui.js';
+
+// 首字母 A–Z；數字、符號開頭的詞歸入 #
+const letterOf = (term) => {
+  const c = term.charAt(0).toUpperCase();
+  return /[A-Z]/.test(c) ? c : '#';
+};
+const groupSlug = (key) => (key === '#' ? 'sym' : key);
 
 export async function renderGlossary(root, params) {
   const idx = await Data.loadIndex();
@@ -10,6 +17,8 @@ export async function renderGlossary(root, params) {
   const items = Glossary.all().slice().sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
   const focusId = params.term && Glossary.get(params.term) ? params.term : '';
   const state = { q: params.q || '', filter: 'ALL' };
+  // 使用者展開過的列要在搜尋、切換單元時保留展開狀態
+  const openIds = new Set(focusId ? [focusId] : []);
 
   const filters = [
     ['ALL', t('gl_all'), items.length],
@@ -25,6 +34,7 @@ export async function renderGlossary(root, params) {
         ${filters.map(([v, l, n]) => `<button type="button" data-v="${v}">${esc(l)} <span class="n">${n}</span></button>`).join('')}
       </div>
     </div>
+    <nav class="gl-az" id="gl-az" aria-label="A–Z"></nav>
     <div class="gl-list" id="gl-list"></div>
     <section class="card gl-missing" id="gl-missing" hidden></section>
   `;
@@ -33,33 +43,36 @@ export async function renderGlossary(root, params) {
   input.value = state.q;
   const missingEl = qs('#gl-missing', root);
   const list = qs('#gl-list', root);
+  const azEl = qs('#gl-az', root);
   const seg = qs('#gl-filter', root);
 
   const haystack = new Map(items.map((x) => [x.id, [
     x.term, x.termEn, x.meaningEn, ...(x.aliases || []), showZh ? x.keywordZh : '', showZh ? x.meaningZh : '',
   ].join(' ').toLowerCase()]));
 
-  function cardHtml(tm) {
+  function rowHtml(tm) {
     const ctx = { track: tm.track, seen: new Set(), exclude: tm.id };
     const sub = tm.termEn && tm.termEn !== tm.term ? tm.termEn : '';
+    const zh = showZh && tm.keywordZh ? tm.keywordZh : '';
     return `
-      <article class="card gl-card ${tm.id === focusId ? 'focus' : ''}" id="gl-${esc(tm.id)}">
-        <header class="gl-card-head">
-          <div>
-            <h3><a href="${glossaryHref(tm.id)}">${esc(tm.term)}</a></h3>
-            ${sub ? `<div class="gl-term-en">${esc(sub)}</div>` : ''}
-            ${showZh && tm.keywordZh ? `<div class="gl-term-zh">${esc(tm.keywordZh)}</div>` : ''}
-          </div>
-          <button type="button" class="btn ghost sm" data-copy="${esc(tm.id)}">${esc(t('gl_copy'))}</button>
-        </header>
-        ${tm.meaningEn ? `<p class="gl-mean">${linkify(tm.meaningEn, ctx)}</p>` : ''}
-        ${showZh && tm.meaningZh ? `<p class="gl-mean-zh">${linkify(tm.meaningZh, ctx)}</p>` : ''}
-        ${showZh && tm.note ? `<p class="gl-note">${esc(tm.note)}</p>` : ''}
-        <footer class="gl-card-foot">
-          <span class="gl-where">${esc(termWhere(tm))}</span>
-          ${termLinks(tm, { inGlossary: true })}
-        </footer>
-      </article>`;
+      <details class="gl-row${tm.id === focusId ? ' focus' : ''}" id="gl-${esc(tm.id)}" data-id="${esc(tm.id)}"${openIds.has(tm.id) ? ' open' : ''}>
+        <summary class="gl-sum">
+          <span class="gl-sum-name">${esc(tm.term)}</span>
+          <span class="gl-sum-sub">${sub ? `<span class="gl-term-en">${esc(sub)}</span>` : ''}${zh ? `<span class="gl-term-zh">${esc(zh)}</span>` : ''}</span>
+        </summary>
+        <div class="gl-body">
+          ${tm.meaningEn ? `<p class="gl-mean">${linkify(tm.meaningEn, ctx)}</p>` : ''}
+          ${showZh && tm.meaningZh ? `<p class="gl-mean-zh">${linkify(tm.meaningZh, ctx)}</p>` : ''}
+          ${showZh && tm.note ? `<p class="gl-note">${esc(tm.note)}</p>` : ''}
+          <footer class="gl-row-foot">
+            <span class="gl-where">${esc(termWhere(tm))}</span>
+            <div class="gl-actions">
+              ${termLinks(tm, { inGlossary: true })}
+              <button type="button" class="btn ghost sm" data-copy="${esc(tm.id)}">${esc(t('gl_copy'))}</button>
+            </div>
+          </footer>
+        </div>
+      </details>`;
   }
 
   function render() {
@@ -75,7 +88,28 @@ export async function renderGlossary(root, params) {
       shown.sort((a, b) => rank(a) - rank(b));
     }
     qs('#gl-count', root).textContent = t('gl_count', { n: shown.length });
-    list.innerHTML = shown.length ? shown.map(cardHtml).join('') : `<div class="card empty">${esc(t('gl_none'))}</div>`;
+
+    if (!shown.length) {
+      azEl.innerHTML = '';
+      list.innerHTML = `<div class="card empty">${esc(t('gl_none'))}</div>`;
+      return;
+    }
+
+    // 搜尋時結果已改為命中排序，不再是字母序，所以分組後要重新排 key
+    const groups = new Map();
+    for (const x of shown) {
+      const k = letterOf(x.term);
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(x);
+    }
+    const keys = [...groups.keys()].sort((a, b) => (a === '#' ? -1 : b === '#' ? 1 : a.localeCompare(b)));
+
+    azEl.innerHTML = keys.map((k) => `<button type="button" data-g="${groupSlug(k)}">${k}</button>`).join('');
+    list.innerHTML = keys.map((k) => `
+      <section class="gl-group" id="gl-group-${groupSlug(k)}">
+        <h2>${k}</h2>
+        ${groups.get(k).map(rowHtml).join('')}
+      </section>`).join('');
   }
 
   function renderMissing() {
@@ -112,7 +146,7 @@ export async function renderGlossary(root, params) {
     if (e.key !== 'Enter') return;
     state.q = input.value;
     render();
-    if (state.q.trim().length >= 2 && !list.querySelector('.gl-card')) {
+    if (state.q.trim().length >= 2 && !list.querySelector('.gl-row')) {
       MissingTerms.add(state.q.trim());
       renderMissing();
     }
@@ -134,6 +168,12 @@ export async function renderGlossary(root, params) {
     syncSeg();
     render();
   });
+  // toggle 事件不冒泡，需在捕獲階段監聽
+  list.addEventListener('toggle', (e) => {
+    const d = e.target;
+    if (!d.classList || !d.classList.contains('gl-row')) return;
+    if (d.open) openIds.add(d.dataset.id); else openIds.delete(d.dataset.id);
+  }, true);
   list.addEventListener('click', async (e) => {
     const b = e.target.closest('[data-copy]');
     if (!b) return;
@@ -144,6 +184,11 @@ export async function renderGlossary(root, params) {
     } catch (_) {
       toast(url);
     }
+  });
+  azEl.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-g]');
+    if (!b) return;
+    document.getElementById(`gl-group-${b.dataset.g}`)?.scrollIntoView({ block: 'start' });
   });
 
   syncSeg();

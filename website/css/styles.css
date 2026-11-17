@@ -269,19 +269,50 @@ kbd {
 .gl-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 4px 0 10px; font-size: .86rem; font-weight: 600; }
 
 /* ---------- 詞彙庫頁 ---------- */
-.gl-list { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); align-items: start; }
-@media (max-width: 400px) { .gl-list { grid-template-columns: minmax(0, 1fr); } }
-.gl-card { margin: 0; scroll-margin-top: calc(var(--header-h) + 16px); }
-.gl-card.focus { border-color: var(--nv-green); box-shadow: 0 0 0 1px var(--nv-green), 0 0 24px rgba(118,185,0,.15); }
-.gl-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
-.gl-card-head > div { min-width: 0; overflow-wrap: anywhere; }
-.gl-card-head .btn { flex: none; }
-.gl-card { min-width: 0; overflow-wrap: anywhere; }
-.gl-card-head h3 { margin: 0; font-size: 1.1rem; }
-.gl-card-head h3 a { color: var(--text); }
-.gl-card-foot { display: flex; flex-direction: column; gap: 2px; }
-.gl-card-foot .gl-where { border-top: 1px solid var(--border); padding-top: 8px; order: 2; }
-.gl-card-foot .gl-links { margin: 0 0 8px; }
+.gl-az {
+  position: sticky; top: var(--header-h); z-index: 9;
+  display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none;
+  margin: 12px 0 0; padding: 8px 0; background: rgba(13,17,23,.94); backdrop-filter: blur(6px);
+}
+.gl-az:empty { display: none; }
+.gl-az button {
+  flex: none; min-width: 32px; padding: 5px 6px; border: 0; border-radius: 6px; background: none;
+  font: inherit; font-size: .86rem; font-weight: 700; color: var(--nv-green); cursor: pointer;
+}
+.gl-az button:hover, .gl-az button:focus-visible { background: var(--bg-3); outline: none; }
+.gl-group { scroll-margin-top: calc(var(--header-h) + 52px); }
+.gl-group h2 {
+  margin: 18px 0 0; padding-bottom: 4px; border-bottom: 1px solid var(--border);
+  font-size: .95rem; color: var(--nv-green);
+}
+.gl-row { border-bottom: 1px solid var(--border); scroll-margin-top: calc(var(--header-h) + 60px); min-width: 0; }
+.gl-row[open] { background: var(--bg-2); }
+.gl-row.focus { box-shadow: inset 3px 0 0 var(--nv-green); }
+.gl-sum {
+  list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 10px;
+  padding: 10px 8px; min-width: 0;
+}
+.gl-sum::-webkit-details-marker { display: none; }
+.gl-sum::before { content: '▸'; flex: none; width: 12px; color: var(--text-faint); }
+.gl-row[open] > .gl-sum::before { content: '▾'; }
+.gl-sum:hover .gl-sum-name { color: var(--nv-green); }
+.gl-sum-name { flex: 1 1 auto; min-width: 0; font-weight: 700; overflow-wrap: anywhere; }
+.gl-sum-sub {
+  display: flex; flex-direction: column; align-items: flex-end; text-align: right;
+  max-width: 46%; min-width: 0; font-size: .86rem; overflow-wrap: anywhere;
+}
+.gl-sum-sub .gl-term-en, .gl-sum-sub .gl-term-zh { font-size: .86rem; }
+.gl-body { padding: 0 8px 12px 30px; min-width: 0; }
+.gl-body .gl-mean { margin-top: 2px; }
+.gl-row-foot { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.gl-row-foot .gl-where { border-top: 1px solid var(--border); padding-top: 8px; }
+.gl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.gl-actions .gl-links { margin: 0; }
+@media (max-width: 600px) {
+  .gl-sum { flex-wrap: wrap; row-gap: 2px; }
+  .gl-sum-sub { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 8px; text-align: left; max-width: none; width: calc(100% - 22px); }
+  .gl-body { padding-left: 22px; }
+}
 .gl-missing { margin-top: 16px; }
 .gl-missing h3 { margin: 0; }
 .gl-missing-list { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
