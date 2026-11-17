@@ -1,7 +1,9 @@
 /**
  * Google Sheet 詞彙 ID 自動補號（Apps Script）
  *
- * 安裝：在 Sheet 選「擴充功能 › Apps Script」，把本檔內容整份貼上後存檔；重新開啟 Sheet 即生效。
+ * 安裝：在 Sheet 選「擴充功能 › Apps Script」，新增一個檔案貼上本檔內容，
+ *       並在既有的 onOpen() 最後加一行 addAutoIdMenu(ui);（沒有 onOpen 的話就新建一個呼叫它）。
+ *       若專案裡已有別的 onEdit，請把本檔 onEdit 的內容併進去，不要留兩個。
  *
  * 行為：
  *  - 在 Terminology / Glossary 輸入新詞（或 Terminology 填好 CT1）時，ID 欄空白就自動填入下一個號碼。
@@ -22,8 +24,10 @@ var SHEETS = {
   Glossary: { term: /^\s*(term|abbv)/i },
 };
 
-function onOpen() {
-  SpreadsheetApp.getUi().createMenu('詞彙工具').addItem('補齊空白 ID', 'fillAllIds').addToUi();
+// 同一個 Apps Script 專案的所有 .gs 檔共用一個命名空間，只能有一個 onOpen；
+// 所以這裡不定義 onOpen，請在既有的 onOpen 最後加一行：addAutoIdMenu(ui);
+function addAutoIdMenu(ui) {
+  (ui || SpreadsheetApp.getUi()).createMenu('詞彙工具').addItem('補齊空白 ID', 'fillAllIds').addToUi();
 }
 
 function onEdit(e) {
