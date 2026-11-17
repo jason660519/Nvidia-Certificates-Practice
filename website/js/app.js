@@ -4,11 +4,12 @@ import { Store } from './store.js';
 import { Sync } from './sync.js';
 import { I18N, t, userLabel } from './i18n.js';
 import { esc, qs, toast } from './ui.js';
-import { Glossary, initGlossaryPopover } from './glossary.js';
+import { Glossary, initGlossaryPopover, initSelectionLookup, refreshLookupLabel } from './glossary.js';
 
 import { renderLogin } from './views/login.js';
 import { renderHome } from './views/home.js';
 import { renderFlashcards } from './views/flashcards.js';
+import { renderGlossary } from './views/glossary.js';
 import { renderQuiz } from './views/quiz.js';
 import { renderReview } from './views/review.js';
 import { renderDashboard } from './views/dashboard.js';
@@ -17,6 +18,7 @@ const ROUTES = {
   '': renderHome,
   '/': renderHome,
   '/flashcards': renderFlashcards,
+  '/glossary': renderGlossary,
   '/quiz': renderQuiz,
   '/review': renderReview,
   '/dashboard': renderDashboard,
@@ -25,6 +27,7 @@ const ROUTES = {
 const NAV = [
   { href: '#/', key: 'nav_home' },
   { href: '#/flashcards', key: 'nav_flashcards' },
+  { href: '#/glossary', key: 'nav_glossary' },
   { href: '#/quiz', key: 'nav_quiz' },
   { href: '#/review', key: 'nav_review' },
   { href: '#/dashboard', key: 'nav_dashboard' },
@@ -63,7 +66,7 @@ function renderShell() {
       <div class="header-inner">
         <div class="brand"><span class="dot"></span><span class="brand-text">${esc(t('app_short'))}</span></div>
         <nav class="nav">
-          ${NAV.map((n) => `<a href="${n.href}" class="${location.hash === n.href || (n.href === '#/' && (path === '/' || path === '')) ? 'active' : ''}">${esc(t(n.key))}</a>`).join('')}
+          ${NAV.map((n) => `<a href="${n.href}" class="${`#${path}` === n.href || (n.href === '#/' && (path === '/' || path === '')) ? 'active' : ''}">${esc(t(n.key))}</a>`).join('')}
         </nav>
         <div class="userbox">
           <select class="input" id="mode-sel" aria-label="Language">
@@ -107,6 +110,7 @@ async function render() {
   view.innerHTML = `<div class="loading"><div class="spinner"></div>${esc(t('loading'))}</div>`;
   try {
     await Glossary.load();
+    refreshLookupLabel();
     await fn(view, params);
   } catch (e) {
     console.error(e);
@@ -146,6 +150,7 @@ function onSyncStatus(st) {
 function init() {
   const enabled = Sync.init(onSyncStatus);
   initGlossaryPopover();
+  initSelectionLookup();
   Store.restoreSession();
   window.addEventListener('hashchange', render);
   render();

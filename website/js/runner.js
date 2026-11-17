@@ -10,6 +10,10 @@ import { esc, qs, qsa, toast } from './ui.js';
 const KEYS = ['A', 'B', 'C', 'D', 'E', 'F'];
 const SEGMENT_LIMIT = 60; // 題數超過時改用單一進度條
 
+// 每個段落（題幹、各選項、各段解析）各自標示第一次出現的詞，
+// 避免「選項標過、解析就沒底線」讓使用者以為不能點
+const block = (ctx) => ({ track: ctx.track, seen: new Set() });
+
 function sameSet(a, b) {
   if (a.length !== b.length) return false;
   const x = a.slice().sort();
@@ -87,15 +91,15 @@ export function runQuiz(area, items, label, meta, hooks = {}) {
       const raw = q.rationales[o.k];
       const en = enRationale(raw);
       const zh = showZh ? splitEN(raw).zh : '';
-      why = `<div class="opt-why">${en ? `<p>${linkify(en, ctx)}</p>` : ''}${zh ? `<p class="zh">${linkify(zh, ctx)}</p>` : ''}</div>`;
+      why = `<div class="opt-why">${en ? `<p>${linkify(en, block(ctx))}</p>` : ''}${zh ? `<p class="zh">${linkify(zh, block(ctx))}</p>` : ''}</div>`;
     }
     return `
       <div class="opt ${state}" data-k="${o.k}" role="${multi ? 'checkbox' : 'radio'}"
            aria-checked="${isSel}" aria-disabled="${!!ans}" tabindex="${ans ? -1 : 0}">
         <span class="key">${o.k}</span>
         <div class="opt-body">
-          <div class="opt-en">${linkify(o.en || o.zh, ctx)}</div>
-          ${showZh && o.zh && o.en ? `<div class="opt-zh">${linkify(o.zh, ctx)}</div>` : ''}
+          <div class="opt-en">${linkify(o.en || o.zh, block(ctx))}</div>
+          ${showZh && o.zh && o.en ? `<div class="opt-zh">${linkify(o.zh, block(ctx))}</div>` : ''}
           ${why}
         </div>
         ${mark ? `<span class="opt-mark" aria-hidden="true">${mark}</span>` : ''}
@@ -105,7 +109,7 @@ export function runQuiz(area, items, label, meta, hooks = {}) {
   function zhSection(text, ctx) {
     const blocks = zhBlocks(text);
     if (!blocks.length) return '';
-    return blocks.map((b) => `<p>${b.label ? `<b>${esc(b.label)}</b> ` : ''}${linkify(b.body.replace(/\s*•\s*/g, '\n• '), ctx)}</p>`).join('');
+    return blocks.map((b) => `<p>${b.label ? `<b>${esc(b.label)}</b> ` : ''}${linkify(b.body.replace(/\s*•\s*/g, '\n• '), block(ctx))}</p>`).join('');
   }
 
   function explainHtml(q, ans, ctx) {
@@ -119,20 +123,20 @@ export function runQuiz(area, items, label, meta, hooks = {}) {
     // 精選題組的佐證原文常與解析相同，重複時不再顯示
     ev.quotes = ev.quotes.filter((x) => x !== expl);
 
-    if (expl) parts.push(`<section><h4>${esc(t('q_explanation'))}</h4><p class="pre">${linkify(expl, ctx)}</p></section>`);
+    if (expl) parts.push(`<section><h4>${esc(t('q_explanation'))}</h4><p class="pre">${linkify(expl, block(ctx))}</p></section>`);
 
     if (br.key || br.distractors.length) {
       parts.push(`<section><h4>${esc(t('q_key_insight'))}</h4>
-        ${br.key ? `<p><span class="lbl">${esc(t('q_key_phrase'))}</span> ${linkify(br.key, ctx)}</p>` : ''}
+        ${br.key ? `<p><span class="lbl">${esc(t('q_key_phrase'))}</span> ${linkify(br.key, block(ctx))}</p>` : ''}
         ${br.distractors.length ? `<ul class="distractors">${br.distractors.map((d) =>
-          `<li><b>${d.k}</b> <span class="muted">${linkify(optText(d.k), ctx)}</span><br>${d.onlyWhen ? esc(t('q_only_when')) : ''}${linkify(d.text, ctx)}</li>`).join('')}</ul>` : ''}
+          `<li><b>${d.k}</b> <span class="muted">${linkify(optText(d.k), block(ctx))}</span><br>${d.onlyWhen ? esc(t('q_only_when')) : ''}${linkify(d.text, block(ctx))}</li>`).join('')}</ul>` : ''}
       </section>`);
     }
 
     if (ev.quotes.length || ev.text) {
       parts.push(`<section><h4>${esc(t('q_evidence'))}</h4>
-        ${ev.quotes.map((x) => `<blockquote>${linkify(x, ctx)}</blockquote>`).join('')}
-        ${ev.text ? `<p class="pre">${linkify(ev.text, ctx)}</p>` : ''}
+        ${ev.quotes.map((x) => `<blockquote>${linkify(x, block(ctx))}</blockquote>`).join('')}
+        ${ev.text ? `<p class="pre">${linkify(ev.text, block(ctx))}</p>` : ''}
       </section>`);
     }
 
@@ -186,8 +190,8 @@ export function runQuiz(area, items, label, meta, hooks = {}) {
             <span class="chip ${multi ? 'warn' : ''}">${esc(multi ? t('q_select_n', { n: q.answer.length }) : t('q_select_one'))}</span>
             ${domain ? `<span class="chip domain" title="${esc([L(q.sub), L(q.topic)].filter(Boolean).join(' › '))}">${esc(domain)}</span>` : ''}
           </div>
-          <h2 class="qstem">${linkify(q.qEn || q.qZh, ctx)}</h2>
-          ${showZh && q.qZh && q.qEn ? `<p class="qstem-zh">${linkify(q.qZh, ctx)}</p>` : ''}
+          <h2 class="qstem">${linkify(q.qEn || q.qZh, block(ctx))}</h2>
+          ${showZh && q.qZh && q.qEn ? `<p class="qstem-zh">${linkify(q.qZh, block(ctx))}</p>` : ''}
           ${ans ? verdictHtml(q, ans) : ''}
           <div class="opts" role="${multi ? 'group' : 'radiogroup'}">
             ${q.options.map((o) => optionHtml(q, o, ctx, ans)).join('')}
@@ -205,7 +209,11 @@ export function runQuiz(area, items, label, meta, hooks = {}) {
         </article>
       </div>`;
 
-    qsa('.opt', area).forEach((el) => el.addEventListener('click', () => pick(el.dataset.k)));
+    qsa('.opt', area).forEach((el) => el.addEventListener('click', () => {
+      // 反白選項文字查詞時不要順便選取答案
+      if (String(window.getSelection()).trim()) return;
+      pick(el.dataset.k);
+    }));
     const submitBtn = qs('#q-submit', area);
     if (submitBtn) submitBtn.addEventListener('click', submit);
     const nextBtn = qs('#q-next', area);

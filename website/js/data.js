@@ -21,14 +21,15 @@ export const Data = {
     return this.index;
   },
 
-  async loadTerms() {
+  // 全部詞彙：考試詞彙（kind: exam，進詞卡）＋補充詞彙（kind: extra，只用於點選解釋與詞彙庫）
+  async loadAllTerms() {
     if (!this.terms) this.terms = await getJSON('terminology.json');
     return this.terms.items;
   },
 
-  // 補充詞彙（不在 Sheet 內的專業詞彙與別名）；檔案不存在時視為空
-  async loadGlossaryExtra() {
-    try { return await getJSON('glossary-extra.json'); } catch (_) { return { aliases: {}, items: [] }; }
+  // 詞卡用：只取考試詞彙
+  async loadTerms() {
+    return (await this.loadAllTerms()).filter((x) => x.kind !== 'extra');
   },
 
   // 依 set file 名稱載入題組（如 'ARI-core-1.json'）

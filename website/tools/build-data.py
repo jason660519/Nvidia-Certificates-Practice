@@ -15,7 +15,8 @@ NVIDIA 認證練習網站 — 資料轉檔腳本（ETL）
   4. 輸出 JSON 至 ../data/
 
 需求：rclone（已設定 gdrive remote）、python3 + openpyxl
-用法：python3 build-data.py
+用法：uv run --with openpyxl python3 tools/build-data.py
+      （--skip-export：沿用上次匯出的 xlsx，不重新從 Google Drive 下載）
 """
 
 import json
@@ -29,7 +30,7 @@ from datetime import datetime, timezone
 try:
     import openpyxl
 except ImportError:
-    sys.exit('缺少 openpyxl，請先安裝：pip3 install openpyxl')
+    sys.exit('缺少 openpyxl，請改用：uv run --with openpyxl python3 tools/build-data.py')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.normpath(os.path.join(HERE, '..', 'data'))
@@ -136,6 +137,9 @@ def clean_bits(*texts):
 
 def export_xlsx():
     tmp = os.path.join(tempfile.gettempdir(), 'Nvidia_Certificates.xlsx')
+    # rclone 對 Google 文件匯出無法比對大小，目的檔存在時可能直接略過下載，導致讀到舊資料
+    if os.path.exists(tmp):
+        os.remove(tmp)
     print('→ rclone 匯出 Google Sheet ...')
     r = subprocess.run(
         ['rclone', 'copyto', f'{RCLONE_REMOTE}:{GSHEET_PATH}', tmp,
@@ -242,18 +246,47 @@ def build_questions(wb):
     return sets_meta, files, dup_count, leak_count
 
 
-def build_terminology(wb):
+def header_index(ws, pattern):
+    """依表頭名稱找欄位（選填欄位可能被加在任何位置）。"""
+    for row in ws.iter_rows(min_row=1, max_row=1, values_only=True):
+        for i, v in enumerate(row):
+            if v and re.search(pattern, str(v), re.I):
+                return i
+    return None
+
+
+def split_aliases(raw):
+    return [x.strip() for x in re.split(r'[,，;；\n]', raw or '') if x.strip()]
+
+
+def slug(text):
+    s = re.sub(r'\([^)]*\)', ' ', text or '')
+    s = re.sub(r'[^A-Za-z0-9]+', '-', s).strip('-').lower()
+    return s[:40] or 'term'
+
+
+def build_terminology(wb, report):
+    """考試詞彙（Terminology 工作表）：會出現在詞卡，也會出現在點選解釋與詞彙庫。"""
     ws = wb['Terminology']
+    id_col = header_index(ws, r'^\s*id\s*$')
+    alias_col = header_index(ws, r'alias|別名')
+    url_col = header_index(ws, r'official\s*url|官方(網址|連結)')
     terms = []
-    for row in ws.iter_rows(min_row=2, values_only=True):
+    for rno, row in enumerate(ws.iter_rows(min_row=2, values_only=True), start=2):
         term = cell(row, T_COL['term'])
         if not term:
             continue
         track = CT1_MAP.get(cell(row, T_COL['ct1']), '')
         if not track:
+            report.warn(f'Terminology 第 {rno} 列「{term}」：CT1 無法對應單元，已略過')
             continue
-        terms.append({
-            'id': f"{track}-T{len(terms) + 1:03d}",
+        tid = cell(row, id_col) if id_col is not None else ''
+        if not tid:
+            tid = f'{track}-{slug(term)}'
+            report.new_id('Terminology', rno, term, tid)
+        item = {
+            'id': tid,
+            'kind': 'exam',
             'track': track,
             'section': cell(row, T_COL['ct2']),
             'topic': cell(row, T_COL['ct3']),
@@ -263,10 +296,124 @@ def build_terminology(wb):
             'meaningEn': cell(row, T_COL['mean_en']),
             'meaningZh': cell(row, T_COL['mean_zh']),
             'note': cell(row, T_COL['note']),
-            'others': cell(row, T_COL['others']),
             'licence': cell(row, T_COL['licence']),
-        })
+            'aliases': split_aliases(cell(row, alias_col)) if alias_col is not None else [],
+            '_where': f'Terminology 第 {rno} 列',
+        }
+        url = cell(row, url_col) if url_col is not None else ''
+        if url.startswith('http'):
+            item['officialUrl'] = url
+        terms.append(item)
     return terms
+
+
+# 補充詞彙工作表的欄位（依表頭名稱對應，欄位順序可自由調整）
+GLOSSARY_HEADERS = {
+    'id': r'^\s*id\s*$',
+    'term': r'^\s*(term|abbv)',
+    'term_en': r'en\s*key\s*word|english\s*name',
+    'mean_en': r'en\s*meaning',
+    'kw_zh': r'ch\s*key\s*word',
+    'mean_zh': r'ch\s*meaning',
+    'track': r'^\s*(track|單元)',
+    'aliases': r'alias|別名',
+    'url': r'official\s*url|官方(網址|連結)',
+    'note': r'^\s*note',
+}
+
+
+def build_glossary(wb, report):
+    """補充詞彙（Glossary 工作表，選用）：只用於點選解釋與詞彙庫，不進詞卡。"""
+    if 'Glossary' not in wb.sheetnames:
+        return []
+    ws = wb['Glossary']
+    col = {k: header_index(ws, pat) for k, pat in GLOSSARY_HEADERS.items()}
+    get = lambda row, k: cell(row, col[k]) if col[k] is not None else ''
+    items = []
+    for rno, row in enumerate(ws.iter_rows(min_row=2, values_only=True), start=2):
+        term = get(row, 'term')
+        if not term:
+            continue
+        track = get(row, 'track').upper().replace('NCP-', '')
+        if track and track not in TRACK_INFO:
+            report.warn(f'Glossary 第 {rno} 列「{term}」：Track「{track}」不是 ARI / AII / GENL，視為通用')
+            track = ''
+        tid = get(row, 'id')
+        if not tid:
+            tid = f'G-{slug(term)}'
+            report.new_id('Glossary', rno, term, tid)
+        item = {
+            'id': tid,
+            'kind': 'extra',
+            'track': track,
+            'term': term,
+            'termEn': get(row, 'term_en'),
+            'keywordZh': get(row, 'kw_zh'),
+            'meaningEn': get(row, 'mean_en'),
+            'meaningZh': get(row, 'mean_zh'),
+            'note': get(row, 'note'),
+            'aliases': split_aliases(get(row, 'aliases')),
+            '_where': f'Glossary 第 {rno} 列',
+        }
+        url = get(row, 'url')
+        if url.startswith('http'):
+            item['officialUrl'] = url
+        items.append(item)
+    return items
+
+
+class Report:
+    def __init__(self):
+        self.errors, self.warnings, self.new_ids = [], [], []
+
+    def error(self, msg): self.errors.append(msg)
+    def warn(self, msg): self.warnings.append(msg)
+    def new_id(self, sheet, rno, term, tid): self.new_ids.append((sheet, rno, term, tid))
+
+    def print(self):
+        if self.new_ids:
+            print('\n[提示] 以下詞彙的 ID 欄空白，已自動產生；建議把 ID 貼回 Sheet 固定下來，')
+            print('       否則日後修改詞彙名稱時 ID 會跟著變，學習進度會對不上：')
+            for sheet, rno, term, tid in self.new_ids:
+                print(f'  {sheet} 第 {rno} 列「{term}」→ {tid}')
+        for w in self.warnings:
+            print('[警告]', w)
+        for e in self.errors:
+            print('[錯誤]', e)
+
+
+def validate_glossary(items, report):
+    """必填欄位、ID 重複、別名衝突。"""
+    seen_ids = {}
+    for it in items:
+        if it['id'] in seen_ids:
+            report.error(f'ID「{it["id"]}」重複：{seen_ids[it["id"]]} 與 {it["_where"]}')
+        seen_ids.setdefault(it['id'], it['_where'])
+        if not it['meaningEn']:
+            report.warn(f'{it["_where"]}「{it["term"]}」沒有英文解釋（英文模式會顯示空白）')
+    owner = {}
+    for it in items:
+        names = {it['term'].lower()} | {a.lower() for a in it['aliases']}
+        for a in it['aliases']:
+            key = a.lower()
+            prev = owner.get(key)
+            if prev and prev[0] != it['id']:
+                report.error(f'別名「{a}」同時屬於 {prev[1]} 與 {it["_where"]}「{it["term"]}」')
+        for n in names:
+            owner.setdefault(n, (it['id'], f'{it["_where"]}「{it["term"]}」'))
+
+
+def run_coverage_report():
+    """以網站實際使用的比對程式（website/js/glossary.js）檢查題庫覆蓋率，並列出建議補充的詞。"""
+    script = os.path.join(HERE, 'glossary-report.mjs')
+    try:
+        r = subprocess.run(['node', script], capture_output=True, text=True, timeout=180)
+    except FileNotFoundError:
+        print('\n[略過] 找不到 node，未產生詞彙覆蓋率報告')
+        return
+    print(r.stdout.rstrip())
+    if r.returncode != 0:
+        print('[略過] 覆蓋率報告執行失敗：', (r.stderr or '').strip()[:500])
 
 
 def main():
@@ -276,11 +423,19 @@ def main():
 
     wb = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)
 
+    report = Report()
+    terms = build_terminology(wb, report)
+    extras = build_glossary(wb, report)
+    validate_glossary(terms + extras, report)
+    report.print()
+    if report.errors:
+        sys.exit(f'\n發現 {len(report.errors)} 個錯誤，未輸出任何檔案。請修正 Sheet 後重新執行。')
+
     sets_meta, files, dup_count, leak_count = build_questions(wb)
-    terms = build_terminology(wb)
 
     with open(os.path.join(OUT_DIR, 'terminology.json'), 'w', encoding='utf-8') as fh:
-        json.dump({'items': terms}, fh, ensure_ascii=False)
+        clean = [{k: v for k, v in t.items() if not k.startswith('_')} for t in terms + extras]
+        json.dump({'items': clean}, fh, ensure_ascii=False)
 
     # 組裝 index.json
     tracks = []
@@ -318,8 +473,10 @@ def main():
     print('題目總數：', index['totalQuestions'])
     print('偵測重複題（冗餘）：', dup_count)
     print('移除洩題字樣的選項：', leak_count)
-    print('詞彙數：', len(terms))
+    print('考試詞彙：', len(terms), '｜補充詞彙：', len(extras))
     print('輸出目錄：', OUT_DIR)
+
+    run_coverage_report()
 
 
 if __name__ == '__main__':

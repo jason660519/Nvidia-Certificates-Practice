@@ -139,6 +139,8 @@ export async function renderFlashcards(root, params) {
       : `<span class="mastery" title="${esc(t('fc_mastery', { n: st.box }))}">${dots(st.box)}<span class="sr">${esc(t('fc_mastery', { n: st.box }))}</span></span>`;
     const star = `<button type="button" class="fc-star ${starred ? 'on' : ''}" aria-pressed="${starred}" title="${esc(t(starred ? 'fc_starred' : 'fc_star'))} (S)">${starred ? '★' : '☆'}</button>`;
     const ctx = { track: tm.track, seen: new Set(), exclude: tm.id };
+    // 正面另用一組 seen：正反面各自標示，點詞只開小卡、不會翻卡
+    const frontCtx = { track: tm.track, seen: new Set(), exclude: tm.id };
     const showTermBelow = tm.termEn && tm.termEn !== tm.term;
 
     area.innerHTML = `
@@ -156,9 +158,9 @@ export async function renderFlashcards(root, params) {
               ${star}
             </header>
             <div class="fc-main">
-              <div class="fc-term">${esc(tm.term)}</div>
-              ${showTermBelow ? `<div class="fc-term-en">${esc(tm.termEn)}</div>` : ''}
-              ${showZh && tm.keywordZh ? `<div class="fc-term-zh">${esc(tm.keywordZh)}</div>` : ''}
+              <div class="fc-term">${linkify(tm.term, frontCtx)}</div>
+              ${showTermBelow ? `<div class="fc-term-en">${linkify(tm.termEn, frontCtx)}</div>` : ''}
+              ${showZh && tm.keywordZh ? `<div class="fc-term-zh">${linkify(tm.keywordZh, frontCtx)}</div>` : ''}
             </div>
             <footer class="fc-foot">${status}<span class="fc-hint">${esc(t('fc_tap'))}</span></footer>
           </section>
@@ -168,8 +170,8 @@ export async function renderFlashcards(root, params) {
               ${star}
             </header>
             <div class="fc-back-body">
-              ${tm.meaningEn ? `<p class="fc-mean">${linkify(tm.meaningEn, ctx)}</p>` : ''}
-              ${showZh && tm.meaningZh ? `<div class="fc-zh"><div class="lbl">${esc(t('fc_meaning_zh'))}</div><p>${linkify(tm.meaningZh, ctx)}</p></div>` : ''}
+              ${tm.meaningEn ? `<p class="fc-mean">${linkify(tm.meaningEn, { ...ctx, seen: new Set() })}</p>` : ''}
+              ${showZh && tm.meaningZh ? `<div class="fc-zh"><div class="lbl">${esc(t('fc_meaning_zh'))}</div><p>${linkify(tm.meaningZh, { ...ctx, seen: new Set() })}</p></div>` : ''}
               ${!tm.meaningEn && !(showZh && tm.meaningZh) ? `<p class="muted">${esc(t('fc_no_meaning'))}</p>` : ''}
               ${showZh && tm.note ? `<div class="fc-note"><span class="lbl">${esc(t('fc_note_label'))}</span>${esc(tm.note)}</div>` : ''}
             </div>
@@ -189,6 +191,8 @@ export async function renderFlashcards(root, params) {
     const card = qs('#fc-card', area);
     card.addEventListener('click', (e) => {
       if (e.target.closest('.fc-star')) return;
+      // 使用者在反白文字（準備查詞）時不翻卡
+      if (String(window.getSelection()).trim()) return;
       flip();
     });
     qsa('.fc-star', area).forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); toggleStar(); }));

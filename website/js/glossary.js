@@ -1,5 +1,5 @@
 // 專業詞彙：在題目、選項、解析中標出字典內的詞，點選即顯示解釋。
-// 字典 = Sheet 的 Terminology（terminology.json）+ 補充詞彙（glossary-extra.json）。
+// 字典來源：terminology.json（由 Google Sheet 的 Terminology 與 Glossary 工作表轉檔產生）。
 import { Data } from './data.js';
 import { I18N, t, sectionLabel } from './i18n.js';
 import { esc } from './ui.js';
@@ -7,7 +7,7 @@ import { esc } from './ui.js';
 // 由複合詞名拆出的單字若是一般英文字，連結會誤判，直接排除
 const STOP = new Set([
   'active', 'armed', 'init', 'sorting', 'final qa', 'gating router', 'calibration',
-  'levels 1', 'alpha', 'rank r', 'nfd', 'ppe', 'loto', 'pre-ln', 'sdg', 'dora',
+  'levels 1', 'alpha', 'rank r', 'nfd', 'pre-ln', 'sdg', 'dora',
   'design docs', 'staging area', 'link testing', 'slack management', 'weight bearing',
   'facility capacity', 'readiness verification', 'abandoned cables', 'equipment accessibility',
   'tension control', 'snug straps', 'tray support', 'intermediate wraps', 'cosine similarity',
@@ -71,7 +71,8 @@ function namesOf(term) {
 function build(items) {
   entries = new Map();
   const byLower = new Map();
-  for (const it of items) {
+  for (const raw of items) {
+    const it = { ...raw, extra: raw.extra || raw.kind === 'extra' };
     entries.set(it.id, it);
     for (const name of namesOf(it)) {
       const acronym = /^[A-Z0-9][A-Z0-9-]{1,6}$/.test(name) && /[A-Z].*[A-Z]|[A-Z]\d|\d[A-Z]/.test(name);
@@ -93,12 +94,24 @@ function build(items) {
     }
   }
   for (const list of byLower.values()) list.sort((a, b) => a.weight - b.weight);
-  const names = [...byLower.keys()].sort((a, b) => b.length - a.length);
-  const alt = names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
-  matcher = {
-    re: new RegExp(`(?<![A-Za-z0-9_])(${alt})(s?)(?![A-Za-z0-9_])`, 'gi'),
-    byLower,
-  };
+  matcher = { re: buildRegex([...byLower.keys()]), byLower, byExclude: new Map() };
+}
+
+function buildRegex(names) {
+  const alt = names.slice().sort((a, b) => b.length - a.length)
+    .map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  return new RegExp(`(?<![A-Za-z0-9_])(${alt})(s?)(?![A-Za-z0-9_])`, 'gi');
+}
+
+// 排除某詞條時，連它的名稱也要從比對中拿掉；否則「PDU Capacity Check」會整段吃掉，
+// 裡面的「PDU」就無法另外標示
+function regexFor(exclude) {
+  if (!exclude) return matcher.re;
+  if (!matcher.byExclude.has(exclude)) {
+    const names = [...matcher.byLower].filter(([, list]) => list.some((r) => r.id !== exclude)).map(([k]) => k);
+    matcher.byExclude.set(exclude, buildRegex(names));
+  }
+  return matcher.byExclude.get(exclude);
 }
 
 export const Glossary = {
@@ -107,17 +120,16 @@ export const Glossary = {
   load() {
     if (!this._loading) {
       this._loading = (async () => {
-        const [terms, extra] = await Promise.all([Data.loadTerms(), Data.loadGlossaryExtra()]);
-        const aliasMap = extra.aliases || {};
-        const sheet = terms.map((x) => ({ ...x, aliases: aliasMap[x.term] || [] }));
-        const extras = (extra.items || []).map((x) => ({ ...x, extra: true }));
-        build(sheet.concat(extras));
+        const items = await Data.loadAllTerms();
+        build(items);
       })();
     }
     return this._loading;
   },
 
   get(id) { return entries ? entries.get(id) : null; },
+
+  all() { return entries ? [...entries.values()] : []; },
 
   // 測試與工具用：直接以陣列建立字典
   _buildForTest(items) { build(items); },
@@ -145,7 +157,7 @@ export function linkify(text, ctx = {}) {
   if (!matcher) return esc(text);
   let out = '';
   let last = 0;
-  for (const m of text.matchAll(matcher.re)) {
+  for (const m of text.matchAll(regexFor(ctx.exclude))) {
     const rec = resolve(m[1], ctx);
     if (!rec || (ctx.seen && ctx.seen.has(rec.id))) continue;
     if (ctx.seen) ctx.seen.add(rec.id);
@@ -187,6 +199,30 @@ function place(el) {
   pop.style.top = `${Math.max(12, top)}px`;
 }
 
+// 詞條出處：Sheet 詞彙顯示單元與章節，補充詞彙另外標示
+export function termWhere(tm) {
+  return tm.extra ? t('gl_supplement') : [tm.track && `NCP-${tm.track}`, sectionLabel(tm.topic)].filter(Boolean).join(' · ');
+}
+
+// 資料沒有逐詞的官方網址時，改用 Google 限定 docs.nvidia.com 搜尋，避免猜測深層網址
+export function docsSearchUrl(tm) {
+  const name = (tm.term || '').replace(/\s*\([^()]*\)\s*/g, ' ').trim() || tm.termEn;
+  return `https://www.google.com/search?q=${encodeURIComponent(`site:docs.nvidia.com ${name}`)}`;
+}
+
+export const glossaryHref = (id) => `#/glossary?term=${encodeURIComponent(id)}`;
+
+// 小卡與詞彙庫共用的連結列
+export function termLinks(tm, { inGlossary = false } = {}) {
+  const links = [];
+  if (tm.officialUrl) {
+    links.push(`<a href="${esc(tm.officialUrl)}" target="_blank" rel="noopener">${esc(t('gl_official'))} ↗</a>`);
+  }
+  links.push(`<a href="${esc(docsSearchUrl(tm))}" target="_blank" rel="noopener">${esc(t('gl_search_docs'))} ↗</a>`);
+  if (!inGlossary) links.push(`<a href="${glossaryHref(tm.id)}">${esc(t('gl_open'))} →</a>`);
+  return `<div class="gl-links">${links.join('')}</div>`;
+}
+
 function open(id, el) {
   const tm = Glossary.get(id);
   if (!tm) return;
@@ -195,7 +231,7 @@ function open(id, el) {
   const ctx = { track: tm.track, seen };
   const title = tm.term;
   const sub = tm.termEn && tm.termEn !== tm.term ? tm.termEn : '';
-  const where = tm.extra ? t('gl_supplement') : [tm.track && `NCP-${tm.track}`, sectionLabel(tm.topic)].filter(Boolean).join(' · ');
+  const where = termWhere(tm);
 
   pop.innerHTML = `
     <div class="gl-head">
@@ -209,6 +245,7 @@ function open(id, el) {
     ${tm.meaningEn ? `<p class="gl-mean">${linkify(tm.meaningEn, ctx)}</p>` : ''}
     ${showZh && tm.meaningZh ? `<p class="gl-mean-zh">${linkify(tm.meaningZh, ctx)}</p>` : ''}
     ${showZh && tm.note ? `<p class="gl-note">${esc(tm.note)}</p>` : ''}
+    ${termLinks(tm)}
     ${where ? `<div class="gl-where">${esc(where)}</div>` : ''}`;
   pop.hidden = false;
   if (anchor) anchor.classList.remove('open');
@@ -261,3 +298,110 @@ export function initGlossaryPopover() {
 }
 
 export function glossaryIsOpen() { return !!pop && !pop.hidden; }
+
+// ---------- 查不到的詞（只存在這台瀏覽器，供補充詞彙時參考） ----------
+
+const MISSING_KEY = 'ncp_missing_terms';
+
+export const MissingTerms = {
+  all() {
+    try { return JSON.parse(localStorage.getItem(MISSING_KEY) || '{}'); } catch (_) { return {}; }
+  },
+  add(term) {
+    const t2 = (term || '').trim();
+    if (t2.length < 2) return;
+    const data = this.all();
+    const cur = data[t2] || { n: 0, at: 0 };
+    data[t2] = { n: cur.n + 1, at: Date.now() };
+    try { localStorage.setItem(MISSING_KEY, JSON.stringify(data)); } catch (_) { /* 忽略 */ }
+  },
+  remove(term) {
+    const data = this.all();
+    delete data[term];
+    try { localStorage.setItem(MISSING_KEY, JSON.stringify(data)); } catch (_) { /* 忽略 */ }
+  },
+};
+
+// 依名稱或別名找詞條（選字查詢用）；找不到回傳 null
+export function findTerm(text) {
+  if (!matcher) return null;
+  const word = (text || '').trim().replace(/^[\s"'“”(（\[]+|[\s"'“”)）\].,;:!?。，；：]+$/g, '');
+  if (!word) return null;
+  const tryWord = (w) => {
+    const list = matcher.byLower.get(w.toLowerCase());
+    return list && list.length ? list[0].id : null;
+  };
+  return tryWord(word) || (/s$/i.test(word) ? tryWord(word.slice(0, -1)) : null);
+}
+
+// ---------- 選字查詢：反白任何文字 → 「查詢」按鈕 ----------
+
+let lookupBtn = null;
+let lookupText = '';
+
+function hideLookup() {
+  if (lookupBtn) lookupBtn.hidden = true;
+}
+
+function selectionInfo() {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed || !sel.rangeCount) return null;
+  const text = String(sel).replace(/\s+/g, ' ').trim();
+  if (text.length < 2 || text.length > 60) return null;
+  const view = document.getElementById('view');
+  const node = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
+  if (!view || !node || !view.contains(node)) return null;
+  if (node.closest('input, textarea, select, .gl-pop')) return null;
+  const rect = sel.getRangeAt(0).getBoundingClientRect();
+  if (!rect.width && !rect.height) return null;
+  return { text, rect };
+}
+
+function showLookup() {
+  const info = selectionInfo();
+  if (!info) { hideLookup(); return; }
+  lookupText = info.text;
+  lookupBtn.hidden = false;
+  const w = lookupBtn.offsetWidth;
+  const left = Math.min(Math.max(8, info.rect.left + info.rect.width / 2 - w / 2), window.innerWidth - w - 8);
+  // 放在選取範圍下方，避開手機原生的複製選單（通常在上方）
+  let top = info.rect.bottom + 8;
+  if (top + 40 > window.innerHeight) top = info.rect.top - 44;
+  lookupBtn.style.left = `${left}px`;
+  lookupBtn.style.top = `${top}px`;
+}
+
+export function initSelectionLookup() {
+  if (lookupBtn) return;
+  lookupBtn = document.createElement('button');
+  lookupBtn.type = 'button';
+  lookupBtn.className = 'lookup-btn';
+  lookupBtn.hidden = true;
+  document.body.appendChild(lookupBtn);
+
+  let timer = null;
+  document.addEventListener('selectionchange', () => {
+    clearTimeout(timer);
+    timer = setTimeout(showLookup, 220);
+  });
+  // 按下按鈕時不要讓瀏覽器清掉選取範圍
+  lookupBtn.addEventListener('pointerdown', (e) => e.preventDefault());
+  lookupBtn.addEventListener('click', () => {
+    const text = lookupText;
+    const id = findTerm(text);
+    if (id) {
+      open(id, lookupBtn);
+    } else {
+      MissingTerms.add(text);
+      location.hash = `#/glossary?q=${encodeURIComponent(text)}`;
+    }
+    window.getSelection().removeAllRanges();
+    hideLookup();
+  });
+  window.addEventListener('scroll', hideLookup, { passive: true });
+  window.addEventListener('hashchange', hideLookup);
+}
+
+export function refreshLookupLabel() {
+  if (lookupBtn) lookupBtn.textContent = t('gl_lookup');
+}

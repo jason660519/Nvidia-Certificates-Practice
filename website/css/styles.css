@@ -59,7 +59,8 @@ p { margin: 0 0 .8em; }
 .brand .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--nv-green); box-shadow: 0 0 10px var(--nv-green); }
 .brand-text { font-size: 1.02rem; letter-spacing: .2px; }
 
-.nav { display: flex; gap: 4px; flex: 1; overflow-x: auto; }
+.nav { display: flex; gap: 4px; flex: 1; overflow-x: auto; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
 .nav a {
   color: var(--text-dim); padding: 7px 12px; border-radius: var(--radius-sm);
   font-size: .93rem; white-space: nowrap;
@@ -73,15 +74,14 @@ p { margin: 0 0 .8em; }
 .userbox select.input { width: auto; padding: 5px 8px; font-size: .84rem; }
 
 /* 手機／窄平板：品牌與帳號一列，導覽獨立一列並可左右滑動 */
-@media (max-width: 760px) {
+@media (max-width: 1080px) {
   :root { --header-h: 88px; }
   .header-inner { height: auto; flex-wrap: wrap; gap: 0 10px; padding-top: 8px; }
   .brand { flex: 1; min-width: 0; }
   .nav {
     order: 3; flex: 0 0 calc(100% + 32px); margin: 6px -16px 0; padding: 0 12px 6px;
-    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    -webkit-overflow-scrolling: touch;
   }
-  .nav::-webkit-scrollbar { display: none; }
   .nav { gap: 2px; }
   .nav a { padding: 7px 8px; font-size: .9rem; }
   .userbox { gap: 8px; }
@@ -266,6 +266,36 @@ kbd {
 .gl-mean-zh { margin: 0 0 8px; font-size: .92rem; color: var(--text-dim); }
 .gl-note { margin: 0 0 8px; font-size: .85rem; color: var(--text-faint); }
 .gl-where { font-size: .76rem; color: var(--text-faint); border-top: 1px solid var(--border); padding-top: 8px; }
+.gl-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 4px 0 10px; font-size: .86rem; font-weight: 600; }
+
+/* ---------- 詞彙庫頁 ---------- */
+.gl-list { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); align-items: start; }
+@media (max-width: 400px) { .gl-list { grid-template-columns: minmax(0, 1fr); } }
+.gl-card { margin: 0; scroll-margin-top: calc(var(--header-h) + 16px); }
+.gl-card.focus { border-color: var(--nv-green); box-shadow: 0 0 0 1px var(--nv-green), 0 0 24px rgba(118,185,0,.15); }
+.gl-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
+.gl-card-head > div { min-width: 0; overflow-wrap: anywhere; }
+.gl-card-head .btn { flex: none; }
+.gl-card { min-width: 0; overflow-wrap: anywhere; }
+.gl-card-head h3 { margin: 0; font-size: 1.1rem; }
+.gl-card-head h3 a { color: var(--text); }
+.gl-card-foot { display: flex; flex-direction: column; gap: 2px; }
+.gl-card-foot .gl-where { border-top: 1px solid var(--border); padding-top: 8px; order: 2; }
+.gl-card-foot .gl-links { margin: 0 0 8px; }
+.gl-missing { margin-top: 16px; }
+.gl-missing h3 { margin: 0; }
+.gl-missing-list { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
+.gl-missing-list li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: .92rem; }
+.gl-missing-list li a { font-size: .84rem; font-weight: 600; }
+
+/* 選字查詢按鈕 */
+.lookup-btn {
+  position: fixed; z-index: 290; appearance: none; cursor: pointer;
+  font: inherit; font-size: .84rem; font-weight: 700; color: #0d1117;
+  background: var(--nv-green); border: 0; border-radius: 999px; padding: 6px 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.45);
+}
+.lookup-btn:hover { background: var(--nv-green-dark); }
 
 /* ---------- Flashcard ---------- */
 .fc-progress { display: flex; align-items: center; gap: 12px; margin: 6px 2px 14px; }
