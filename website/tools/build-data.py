@@ -259,10 +259,19 @@ def split_aliases(raw):
     return [x.strip() for x in re.split(r'[,，;；\n]', raw or '') if x.strip()]
 
 
-def slug(text):
-    s = re.sub(r'\([^)]*\)', ' ', text or '')
-    s = re.sub(r'[^A-Za-z0-9]+', '-', s).strip('-').lower()
-    return s[:40] or 'term'
+# ID 一經發出就永不更改、永不重用：網址、詞卡進度、收藏都以 ID 為 key。
+# 已發出過的 ID 記在 id-registry.json（隨 repo 版控），刪掉的列其號碼也不會再被建議。
+REGISTRY_PATH = os.path.join(HERE, 'id-registry.json')
+ID_SAFE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_-]*$')
+STATUS_RETIRED = re.compile(r'^\s*(retired|deprecated|停用|退役)\s*$', re.I)
+
+
+def id_prefix(kind, track):
+    return f'{track}-T' if kind == 'exam' else 'X-'
+
+
+def is_retired(raw):
+    return bool(STATUS_RETIRED.match(raw or ''))
 
 
 def build_terminology(wb, report):
@@ -271,6 +280,7 @@ def build_terminology(wb, report):
     id_col = header_index(ws, r'^\s*id\s*$')
     alias_col = header_index(ws, r'alias|別名')
     url_col = header_index(ws, r'official\s*url|官方(網址|連結)')
+    status_col = header_index(ws, r'^\s*(status|狀態)')
     terms = []
     for rno, row in enumerate(ws.iter_rows(min_row=2, values_only=True), start=2):
         term = cell(row, T_COL['term'])
@@ -282,8 +292,11 @@ def build_terminology(wb, report):
             continue
         tid = cell(row, id_col) if id_col is not None else ''
         if not tid:
-            tid = f'{track}-{slug(term)}'
-            report.new_id('Terminology', rno, term, tid)
+            report.missing_id('Terminology', rno, term, id_prefix('exam', track))
+            continue
+        report.seen_id(tid, f'Terminology 第 {rno} 列「{term}」', term)
+        if status_col is not None and is_retired(cell(row, status_col)):
+            continue
         item = {
             'id': tid,
             'kind': 'exam',
@@ -319,6 +332,7 @@ GLOSSARY_HEADERS = {
     'aliases': r'alias|別名',
     'url': r'official\s*url|官方(網址|連結)',
     'note': r'^\s*note',
+    'status': r'^\s*(status|狀態)',
 }
 
 
@@ -340,8 +354,11 @@ def build_glossary(wb, report):
             track = ''
         tid = get(row, 'id')
         if not tid:
-            tid = f'G-{slug(term)}'
-            report.new_id('Glossary', rno, term, tid)
+            report.missing_id('Glossary', rno, term, id_prefix('extra', track))
+            continue
+        report.seen_id(tid, f'Glossary 第 {rno} 列「{term}」', term)
+        if is_retired(get(row, 'status')):
+            continue
         item = {
             'id': tid,
             'kind': 'extra',
@@ -364,31 +381,73 @@ def build_glossary(wb, report):
 
 class Report:
     def __init__(self):
-        self.errors, self.warnings, self.new_ids = [], [], []
+        self.errors, self.warnings = [], []
+        self.ids = {}          # 本次 Sheet 中出現的 ID（含 retired）→ 位置
+        self.terms_by_id = {}  # ID → 詞名，寫入 registry 用
+        self.missing = []      # (sheet, rno, term, prefix)
 
     def error(self, msg): self.errors.append(msg)
     def warn(self, msg): self.warnings.append(msg)
-    def new_id(self, sheet, rno, term, tid): self.new_ids.append((sheet, rno, term, tid))
+    def missing_id(self, sheet, rno, term, prefix): self.missing.append((sheet, rno, term, prefix))
+
+    def seen_id(self, tid, where, term):
+        if not ID_SAFE.match(tid):
+            self.error(f'{where}：ID「{tid}」含有空白或特殊字元，只能用英數字、- 與 _')
+        if tid in self.ids:
+            self.error(f'ID「{tid}」重複：{self.ids[tid]} 與 {where}')
+            return
+        self.ids[tid] = where
+        self.terms_by_id[tid] = term
 
     def print(self):
-        if self.new_ids:
-            print('\n[提示] 以下詞彙的 ID 欄空白，已自動產生；建議把 ID 貼回 Sheet 固定下來，')
-            print('       否則日後修改詞彙名稱時 ID 會跟著變，學習進度會對不上：')
-            for sheet, rno, term, tid in self.new_ids:
-                print(f'  {sheet} 第 {rno} 列「{term}」→ {tid}')
         for w in self.warnings:
             print('[警告]', w)
         for e in self.errors:
             print('[錯誤]', e)
 
 
+def load_registry():
+    try:
+        with open(REGISTRY_PATH, encoding='utf-8') as fh:
+            return json.load(fh)
+    except FileNotFoundError:
+        return {}
+
+
+def check_ids(report, registry, previous_ids):
+    """空白 ID 報錯並給建議號碼；比對上一版輸出，列出消失的 ID。"""
+    issued = set(registry) | set(report.ids) | set(previous_ids)
+
+    def next_id(prefix):
+        pat = re.compile(rf'^{re.escape(prefix)}(\d+)$')
+        nums = [int(m.group(1)) for i in issued if (m := pat.match(i))]
+        width = max([len(pat.match(i).group(1)) for i in issued if pat.match(i)] or [3])
+        nid = f'{prefix}{str(max(nums or [0]) + 1).zfill(width)}'
+        issued.add(nid)
+        return nid
+
+    for sheet, rno, term, prefix in report.missing:
+        report.error(f'{sheet} 第 {rno} 列「{term}」沒有 ID，請在 ID 欄填入 {next_id(prefix)}'
+                     '（裝了 Sheet 自動補號腳本的話，選單「詞彙工具 › 補齊空白 ID」可一次補完）')
+
+    gone = sorted(set(previous_ids) - set(report.ids))
+    if gone:
+        report.warn(f'上一版有、這次 Sheet 找不到的 ID：{", ".join(gone)}。'
+                    '若是改了 ID 或刪了整列，舊網址與使用者的學習進度會對不上；'
+                    '不要的詞請在 Status 欄填 retired 並保留該列，ID 改回原值')
+
+
+def save_registry(registry, report):
+    for tid, term in report.terms_by_id.items():
+        registry.setdefault(tid, term)
+    with open(REGISTRY_PATH, 'w', encoding='utf-8') as fh:
+        json.dump(dict(sorted(registry.items())), fh, ensure_ascii=False, indent=1)
+        fh.write('\n')
+
+
 def validate_glossary(items, report):
-    """必填欄位、ID 重複、別名衝突。"""
-    seen_ids = {}
+    """必填欄位、別名衝突（ID 重複在讀取時由 Report.seen_id 檢查）。"""
     for it in items:
-        if it['id'] in seen_ids:
-            report.error(f'ID「{it["id"]}」重複：{seen_ids[it["id"]]} 與 {it["_where"]}')
-        seen_ids.setdefault(it['id'], it['_where'])
         if not it['meaningEn']:
             report.warn(f'{it["_where"]}「{it["term"]}」沒有英文解釋（英文模式會顯示空白）')
     owner = {}
@@ -423,13 +482,23 @@ def main():
 
     wb = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)
 
+    term_path = os.path.join(OUT_DIR, 'terminology.json')
+    try:
+        with open(term_path, encoding='utf-8') as fh:
+            previous_ids = [x['id'] for x in json.load(fh)['items']]
+    except FileNotFoundError:
+        previous_ids = []
+    registry = load_registry()
+
     report = Report()
     terms = build_terminology(wb, report)
     extras = build_glossary(wb, report)
     validate_glossary(terms + extras, report)
+    check_ids(report, registry, previous_ids)
     report.print()
     if report.errors:
         sys.exit(f'\n發現 {len(report.errors)} 個錯誤，未輸出任何檔案。請修正 Sheet 後重新執行。')
+    save_registry(registry, report)
 
     sets_meta, files, dup_count, leak_count = build_questions(wb)
 
