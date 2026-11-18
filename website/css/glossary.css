@@ -330,14 +330,15 @@
 .gl-mobile-toc a { font-size: 13px; color: var(--gl-green-dark); }
 
 /* 圖片（由 glossary-content.js 產生） */
-.article-figure { margin: 0 0 35px; background: #f3f5ef; border: 1px solid #e2e7db; }
-.figure-button { position: relative; display: block; width: 100%; padding: 0; cursor: zoom-in; }
-.figure-button img { width: 100%; height: auto; }
+.article-figure { margin: 0 0 35px; background: #fff; border: 1px solid #e2e7db; }
+.figure-button { position: relative; display: block; width: 100%; padding: 16px; cursor: zoom-in; background: #fff; }
+.figure-button img { max-width: 100%; width: auto; height: auto; margin: 0 auto; }
+.figure-button img[src$=".svg"] { width: 100%; margin: -16px; max-width: calc(100% + 32px); }
 .zoom-label {
   position: absolute; right: 12px; bottom: 12px; padding: 7px 10px;
   background: #fff; border: 1px solid #d9dfd0; font-size: 10px; color: #455835;
 }
-.article-figure figcaption { padding: 14px 18px; background: #fff; font-size: 11px; line-height: 1.9; color: #6b745e; }
+.article-figure figcaption { padding: 14px 18px; background: #f8faf5; border-top: 1px solid #e2e7db; font-size: 11px; line-height: 1.9; color: #6b745e; }
 .article-figure figcaption a { color: #3e610d; text-underline-offset: 3px; }
 
 /* 表格（由 glossary-content.js 產生） */

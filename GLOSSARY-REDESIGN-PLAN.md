@@ -148,10 +148,10 @@
 
 官方詞彙庫（`https://www.nvidia.com/en-au/glossary/`）為 JS 渲染，靜態 HTML 抓不到清單，實際資料來自公開 GraphQL API（`POST https://api-prod.nvidia.com/services/content-hub/graphql`，`GetCatalogs`，`catalogType=glossary`）。同步原則如下：
 
-- **產生工具**：`tools/fetch-official-glossary.py` 呼叫官方 API，輸出獨立檔 `website/data/official-glossary.json`（含 `fetchedAt`、`source`、`topics` 與 60 筆 `items`）。重跑腳本即完成同步。
-- **只寫自己的檔**：工具只覆寫 `official-glossary.json`；`terminology.json`、`glossary-meta.json`、`Nvidia_Terminology/*` 一律唯讀，**不會刪除或覆寫任何自建詞**。
+- **產生工具**：`tools/fetch-official-glossary.py` 呼叫官方 API 與各詞條官方內頁，輸出獨立檔 `website/data/official-glossary.json`（含 `fetchedAt`、`source`、`topics` 與 60 筆 `items` 的 `bodyMd` 完整內文）並將內頁配圖下載至 `website/assets/official-glossary/<slug>/`。重跑腳本即完成同步。
+- **只寫自己的檔**：工具只覆寫 `official-glossary.json` 與 `website/assets/official-glossary/*`；`terminology.json`、`glossary-meta.json`、`Nvidia_Terminology/*` 一律唯讀，**不會刪除或覆寫任何自建詞**。
 - **穩定 ID**：官方詞使用 `NVG-<slug>`（slug 取自官方英文標題），與自建詞永久 ID 互不衝突，可長期安全引用。
-- **同步範圍＝定義＋分類＋連結**：每筆官方詞顯示官方一句定義、官方 Topics 分類與連到官方頁的連結；不逐年手寫官方詞的圖文詞條，維持同步可維護。
+- **同步範圍＝完整內文＋配圖＋分類＋連結**：每筆官方詞同步官方內頁完整章節、段落、清單、表格與本機配圖（排除官方頁首導覽、行銷橫幅與頁尾），搭配官方 Topics 分類與連到官方頁的連結。
 - **雙軌顯示**：索引頁以「內容來源類別」分面區分 `official`（官方）與 `exam／extra／extension`（自建）；官方 Topics 以「官方主題分類」分面呈現。
 - **交叉連結**：工具以名稱比對標記與自建詞重疊者（`localMatch`）；官方詞條與自建詞條雙向互連，兩邊都保留、互不覆寫。
 - **中文補充（選填）**：官方無中文；可在 `glossary-meta.json` 以 `NVG-<slug>` 為鍵補充 `shortZh`／`related`，不影響自動同步。

@@ -6,7 +6,7 @@
 import { Glossary } from '../glossary.js';
 import { Data } from '../data.js';
 import { Meta } from '../glossary-meta.js';
-import { Content } from '../glossary-content.js';
+import { Content, renderMarkdown } from '../glossary-content.js';
 import { I18N, t } from '../i18n.js';
 import { esc, qs } from '../ui.js';
 
@@ -195,6 +195,8 @@ function buildTerms(officialItems) {
       localMatch: o.localMatch || '',
       officialRef: '',
       updatedAt: o.updatedAt || '',
+      bodyMd: o.bodyMd || '',
+      images: Array.isArray(o.images) ? o.images : [],
     };
     x.dims = {
       exams: x.exams,
@@ -564,11 +566,12 @@ async function renderDetail(root, params) {
     return;
   }
 
-  // 同一詞條依語言載入資料夾中的 article.zh-TW.md（繁中）或 article.en.md（英文）。
+  // 同一詞條依語言載入資料夾中的 article.zh-TW.md（繁中）或 article.en.md（英文）；
+  // 官方同步詞條（kind=official）若無本機覆寫長文，直接渲染同步自 NVIDIA 內頁的完整 Markdown 與配圖。
   const hasArticle = !!x.article;
   const article = hasArticle
     ? await Content.article(x.slug ? `${x.slug}-${x.id}` : x.id, isEn() ? 'en' : 'zh')
-    : null;
+    : (isOfficial(x) && x.bodyMd ? renderMarkdown(x.bodyMd) : null);
   const tags = tagPairs(x);
   const zhLine = showZh() ? x.keywordZh : (x.termEn && x.termEn !== x.term && !hasCjk(x.termEn) ? x.termEn : '');
   const relatedBody = relatedHtml(x);
@@ -580,7 +583,7 @@ async function renderDetail(root, params) {
     body = article.html;
     toc.push(...article.toc);
   } else if (isOfficial(x)) {
-    // 官方詞條：只顯示官方一句定義（不逐年手寫圖文，維持同步可維護）
+    // 官方詞條若無內頁長文時的回退：顯示官方一句定義
     toc.push({ id: 'sec-1', title: t('gl_official_definition') });
     body = `<section id="sec-1" aria-labelledby="heading-sec-1"><h2 id="heading-sec-1">${esc(t('gl_official_definition'))}</h2><p class="gl-callout">${esc(shortMeaning(x))}</p></section>`;
   } else {
@@ -594,10 +597,15 @@ async function renderDetail(root, params) {
   const tocNav = toc.map((item) => `<a href="#${item.id}" data-section="${item.id}">${esc(item.title)}</a>`).join('');
   const noticeParts = [eyebrow];
   if (x.scope) noticeParts.push(pick(x.scope));
-  // 官方詞條：明示來源與同步關係；自建詞與官方詞重疊時顯示交叉連結
+  // 官方詞條：單一提示框明示來源與同步關係（避免重複兩層提示框）；自建詞與官方詞重疊時顯示雙向交叉連結
+  const noticeHtml = isOfficial(x) && !x.scope
+    ? ''
+    : `<div class="gl-notice">${esc(noticeParts.join(' · '))}</div>`;
   const crossHtml = x.officialRef
     ? `<p class="gl-crosslink">${esc(t('gl_official_note'))} <a href="${esc(hashFor(state, x.officialRef))}">${esc(t('gl_official_related'))} ↗</a></p>`
-    : (isOfficial(x) ? `<p class="gl-crosslink">${esc(t('gl_official_note'))}</p>` : '');
+    : (isOfficial(x)
+      ? `<p class="gl-crosslink">${esc(t('gl_official_note'))}${x.localMatch ? ` <a href="${esc(hashFor(state, x.localMatch))}">${esc(t('gl_local_related'))} ↗</a>` : ''}</p>`
+      : '');
   const enSummary = showZh() && x.meaningEn && !isOfficial(x)
     ? `<details class="gl-summary-toggle"><summary>${esc(t('gl_english_summary'))}</summary><p lang="en">${esc(x.shortEn || x.meaningEn)}</p></details>`
     : '';
@@ -622,7 +630,7 @@ async function renderDetail(root, params) {
       <div class="gl-wrap gl-article-layout">
         <aside class="gl-toc" aria-label="${esc(t('gl_on_this_page'))}"><p>${esc(t('gl_on_this_page'))}</p><nav>${tocNav}</nav><a class="gl-toc-back" href="${esc(back)}">${esc(t('gl_back'))}</a></aside>
         <article class="gl-article">
-          <div class="gl-notice">${esc(noticeParts.join(' · '))}</div>
+          ${noticeHtml}
           ${crossHtml}
           <details class="gl-mobile-toc"><summary>${esc(t('gl_on_this_page'))}</summary><nav>${tocNav}</nav></details>
           ${enSummary}
@@ -643,7 +651,7 @@ async function renderDetail(root, params) {
       const target = document.getElementById(anchor.dataset.section);
       if (target) {
         target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-        const heading = target.querySelector('h2');
+        const heading = target.querySelector('h2') || target;
         if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
       }
       return;

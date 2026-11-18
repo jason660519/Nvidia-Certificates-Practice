@@ -11,9 +11,10 @@ const SAFE_PROTOCOL = /^(https?:|mailto:)/i;
 function safeUrl(raw) {
   const value = String(raw || '').replace(/&amp;/g, '&').trim();
   if (!value) return '';
-  if (/^[./]/.test(value) || value.startsWith('#')) return value; // 站內相對路徑
+  if (/^[./]/.test(value) || value.startsWith('#') || /^(Nvidia_Terminology|assets)\//.test(value)) return value; // 站內相對路徑
   try {
-    const url = new URL(value, location.href);
+    const base = typeof location !== 'undefined' && location.href ? location.href : 'http://localhost/';
+    const url = new URL(value, base);
     return SAFE_PROTOCOL.test(url.protocol) ? url.href : '';
   } catch (_) {
     return '';
@@ -65,7 +66,7 @@ function table(rows) {
 }
 
 // 將 Markdown 轉為 HTML，並回傳章節目錄
-export function renderMarkdown(md) {
+export function renderMarkdown(md, isInner = false) {
   const lines = String(md || '').replace(/\r\n?/g, '\n').split('\n');
   const html = [];
   const toc = [];
@@ -86,6 +87,11 @@ export function renderMarkdown(md) {
       const level = heading[1].length;
       const text = heading[2].trim();
       if (level === 2) {
+        if (!isInner && section === 0 && html.length) {
+          const lead = html.splice(0, html.length).join('\n');
+          toc.push({ id: 'sec-overview', title: t('gl_overview') });
+          html.push(`<section id="sec-overview" aria-label="${esc(t('gl_overview'))}">${lead}</section>`);
+        }
         section += 1;
         const id = `sec-${section}`;
         toc.push({ id, title: plain(text) });
@@ -94,7 +100,7 @@ export function renderMarkdown(md) {
         const inner = [];
         i++;
         while (i < lines.length && !/^##\s/.test(lines[i].trim())) { inner.push(lines[i]); i++; }
-        html.push(renderMarkdown(inner.join('\n')).html);
+        html.push(renderMarkdown(inner.join('\n'), true).html);
         html.push('</section>');
         continue;
       }
@@ -104,9 +110,18 @@ export function renderMarkdown(md) {
     }
 
     if (BULLET_RE.test(trimmed)) {
-      const items = [];
-      while (i < lines.length && BULLET_RE.test(lines[i].trim())) { items.push(lines[i].trim().match(BULLET_RE)[1]); i++; }
-      html.push(`<ul>${items.map((t) => `<li>${inline(t)}</li>`).join('')}</ul>`);
+      const groups = [];
+      while (i < lines.length && BULLET_RE.test(lines[i].trim())) {
+        const rawLine = lines[i];
+        const text = rawLine.trim().match(BULLET_RE)[1];
+        if (/^\s{2,}[-*]\s+/.test(rawLine) && groups.length) {
+          groups[groups.length - 1].subs.push(text);
+        } else {
+          groups.push({ text, subs: [] });
+        }
+        i++;
+      }
+      html.push(`<ul>${groups.map((g) => `<li>${inline(g.text)}${g.subs.length ? `<ul>${g.subs.map((s) => `<li>${inline(s)}</li>`).join('')}</ul>` : ''}</li>`).join('')}</ul>`);
       continue;
     }
 
@@ -140,6 +155,12 @@ export function renderMarkdown(md) {
       i++;
     }
     if (para.length) html.push(`<p>${inline(para.join(' '))}</p>`);
+  }
+
+  if (!isInner && section === 0 && html.length) {
+    const lead = html.splice(0, html.length).join('\n');
+    toc.push({ id: 'sec-overview', title: t('gl_overview') });
+    html.push(`<section id="sec-overview" aria-label="${esc(t('gl_overview'))}">${lead}</section>`);
   }
 
   return { html: html.join('\n'), toc };

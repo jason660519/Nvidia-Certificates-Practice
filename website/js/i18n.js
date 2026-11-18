@@ -230,12 +230,13 @@ const DICT = {
   gl_dim_otopics: ['Official topics', '官方主題分類'],
   gl_official_glossary: ['NVIDIA official glossary', 'NVIDIA 官方詞彙'],
   gl_official_definition: ['Official definition', '官方定義'],
+  gl_overview: ['Overview', '概覽'],
   gl_view_official: ['View on NVIDIA', '前往 NVIDIA 官方'],
   gl_official_related: ['Official entry', '官方對應詞條'],
   gl_local_related: ['Local term', '自建詞條'],
   gl_official_note: [
-    'Synced from the NVIDIA glossary. Shown with the official definition, topics and a link; local articles are unaffected.',
-    '由 NVIDIA 官方詞彙庫同步，提供官方定義、主題分類與連結；不影響本站自建詞條。',
+    'Synced from the NVIDIA glossary with the official article, diagrams, topics and source link; local articles are unaffected.',
+    '由 NVIDIA 官方詞彙庫同步完整內文、圖解、主題分類與來源連結；不影響本站自建詞條。',
   ],
   gl_official_short: ['Official', '官方'],
 
