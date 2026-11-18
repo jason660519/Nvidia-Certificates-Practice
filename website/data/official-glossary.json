@@ -1,0 +1,921 @@
+{
+  "_note": "由 tools/fetch-official-glossary.py 自動產生，請勿手動編輯；重跑腳本即同步。此檔僅覆寫自身，不會動到自建詞（terminology.json、glossary-meta.json、Nvidia_Terminology/）。",
+  "source": "https://www.nvidia.com/en-au/glossary/",
+  "sourceName": "NVIDIA Glossary",
+  "locale": "en-au",
+  "fetchedAt": "2026-11-18T00:16:21+00:00",
+  "count": 60,
+  "topics": {
+    "simulation-modeling-design": "Simulation / Modeling / Design",
+    "physical-ai-robotics": "Physical AI / Robotics",
+    "computer-vision-video-analytics": "Computer Vision / Video Analytics",
+    "generative-ai": "Generative AI",
+    "data-science": "Data Science",
+    "models-libraries-frameworks": "Models / Libraries / Frameworks",
+    "development-optimization": "Development & Optimization",
+    "conversational-ai": "Conversational AI",
+    "ai-platforms-deployment": "AI Platforms / Deployment",
+    "edge-computing": "Edge Computing",
+    "other": "Other",
+    "mlops": "MLOps",
+    "content-creation-rendering": "Content Creation / Rendering",
+    "data-center-cloud": "Data Center / Cloud",
+    "networking-communications": "Networking / Communications"
+  },
+  "items": [
+    {
+      "id": "NVG-3d-reconstruction",
+      "slug": "3d-reconstruction",
+      "title": "3D Reconstruction",
+      "summary": "3D reconstruction builds three-dimensional models from visual or sensor data.",
+      "topics": [
+        "Physical AI / Robotics",
+        "Simulation / Modeling / Design",
+        "Content Creation / Rendering"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/3d-reconstruction/",
+      "updatedAt": "2026-04-24T09:09:20",
+      "publishedAt": "2026-04-24T09:08:54",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-ai-agents",
+      "slug": "ai-agents",
+      "title": "AI Agents",
+      "summary": "AI agents autonomously perceive, plan, and act to achieve goals.",
+      "topics": [
+        "Conversational AI",
+        "Models / Libraries / Frameworks",
+        "Physical AI / Robotics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/ai-agents/",
+      "updatedAt": "2026-04-23T10:28:57",
+      "publishedAt": "2026-04-23T10:28:43",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-ai-factory",
+      "slug": "ai-factory",
+      "title": "AI Factory",
+      "summary": "An AI factory is an end-to-end platform for creating and deploying AI solutions.",
+      "topics": [
+        "AI Platforms / Deployment",
+        "MLOps",
+        "Data Center / Cloud"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/ai-factory/",
+      "updatedAt": "2026-04-24T09:08:07",
+      "publishedAt": "2026-04-24T09:07:40",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-ai-grid",
+      "slug": "ai-grid",
+      "title": "AI Grid",
+      "summary": "An AI grid is a set of geographically distributed and interconnected AI Infrastructure that works as a unified intelligence platform.",
+      "topics": [
+        "Edge Computing",
+        "Networking / Communications"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/ai-grid/",
+      "updatedAt": "2026-04-24T09:06:50",
+      "publishedAt": "2026-04-24T09:06:25",
+      "localMatch": "X-126"
+    },
+    {
+      "id": "NVG-ai-inference",
+      "slug": "ai-inference",
+      "title": "AI Inference",
+      "summary": "AI inference is using a trained model to predict new data outcomes.",
+      "topics": [
+        "AI Platforms / Deployment",
+        "Development & Optimization",
+        "Data Center / Cloud"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/ai-inference/",
+      "updatedAt": "2026-04-24T09:05:39",
+      "publishedAt": "2026-04-24T09:05:13",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-ai-infrastructure",
+      "slug": "ai-infrastructure",
+      "title": "AI Infrastructure",
+      "summary": "AI infrastructure refers to the systems supporting development and deployment of AI.",
+      "topics": [
+        "Data Center / Cloud",
+        "AI Platforms / Deployment",
+        "Development & Optimization"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/ai-infrastructure/",
+      "updatedAt": "2026-04-24T09:04:16",
+      "publishedAt": "2026-04-24T09:03:51",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-apache-mxnet",
+      "slug": "apache-mxnet",
+      "title": "Apache MXNet",
+      "summary": "MXNet is a flexible deep learning framework supporting multiple languages.",
+      "topics": [
+        "Development & Optimization",
+        "AI Platforms / Deployment",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/mxnet/",
+      "updatedAt": "2026-04-23T09:44:48",
+      "publishedAt": "2026-04-23T09:44:35",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-apache-spark",
+      "slug": "apache-spark",
+      "title": "Apache Spark",
+      "summary": "Apache Spark is a unified analytics engine for big data processing.",
+      "topics": [
+        "Data Science",
+        "Other",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/apache-spark/",
+      "updatedAt": "2026-04-23T10:26:35",
+      "publishedAt": "2026-04-23T10:25:32",
+      "localMatch": "X-215"
+    },
+    {
+      "id": "NVG-automatic-speech-recognition-asr-or-speech-to-text",
+      "slug": "automatic-speech-recognition-asr-or-speech-to-text",
+      "title": "Automatic Speech Recognition (ASR), or Speech-to-Text",
+      "summary": "ASR converts spoken language into written text.",
+      "topics": [
+        "Generative AI",
+        "Models / Libraries / Frameworks",
+        "Conversational AI"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/speech-to-text/",
+      "updatedAt": "2026-04-23T09:03:20",
+      "publishedAt": "2026-04-23T09:02:56",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-autonomous-vehicles",
+      "slug": "autonomous-vehicles",
+      "title": "Autonomous Vehicles",
+      "summary": "Autonomous vehicles use AI to drive with little or no human intervention.",
+      "topics": [
+        "Edge Computing",
+        "Computer Vision / Video Analytics",
+        "Physical AI / Robotics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/autonomous-vehicles/",
+      "updatedAt": "2026-04-24T09:03:04",
+      "publishedAt": "2026-04-24T09:02:38",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-bert",
+      "slug": "bert",
+      "title": "BERT",
+      "summary": "BERT is a Transformer-based model for natural language processing tasks.",
+      "topics": [
+        "Conversational AI",
+        "Models / Libraries / Frameworks",
+        "Generative AI"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/bert/",
+      "updatedAt": "2026-04-23T10:24:07",
+      "publishedAt": "2026-04-23T10:23:54",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-cluster-analysis-clustering",
+      "slug": "cluster-analysis-clustering",
+      "title": "Cluster Analysis / Clustering",
+      "summary": "Cluster analysis groups data points based on similarity or distance metrics.",
+      "topics": [
+        "Development & Optimization",
+        "Data Science",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/clustering/",
+      "updatedAt": "2026-04-23T10:22:02",
+      "publishedAt": "2026-04-23T10:21:48",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-computer-vision",
+      "slug": "computer-vision",
+      "title": "Computer Vision",
+      "summary": "Computer vision enables computers to interpret and process visual information.",
+      "topics": [
+        "Simulation / Modeling / Design",
+        "Physical AI / Robotics",
+        "Computer Vision / Video Analytics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/computer-vision/",
+      "updatedAt": "2026-04-23T10:20:16",
+      "publishedAt": "2026-04-23T10:20:02",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-convolutional-neural-network",
+      "slug": "convolutional-neural-network",
+      "title": "Convolutional Neural Network",
+      "summary": "CNNs are deep learning models used for image and vision-based tasks.",
+      "topics": [
+        "Data Science",
+        "Computer Vision / Video Analytics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/convolutional-neural-network/",
+      "updatedAt": "2026-04-23T10:16:21",
+      "publishedAt": "2026-04-23T10:16:09",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-dask",
+      "slug": "dask",
+      "title": "Dask",
+      "summary": "Dask is a parallel computing library that scales analytics in Python.",
+      "topics": [
+        "AI Platforms / Deployment",
+        "Data Science",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/dask/",
+      "updatedAt": "2026-04-23T10:14:23",
+      "publishedAt": "2026-04-23T10:13:50",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-data-flywheel",
+      "slug": "data-flywheel",
+      "title": "Data Flywheel",
+      "summary": "A data flywheel describes a process where AI improves as more data is collected.",
+      "topics": [
+        "Data Science",
+        "MLOps",
+        "AI Platforms / Deployment"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/data-flywheel/",
+      "updatedAt": "2026-04-24T09:01:28",
+      "publishedAt": "2026-04-24T09:01:10",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-deep-learning",
+      "slug": "deep-learning",
+      "title": "Deep Learning",
+      "summary": "Deep learning uses neural networks with many layers to extract data patterns.",
+      "topics": [
+        "Models / Libraries / Frameworks",
+        "Data Science",
+        "Development & Optimization"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/deep-learning/",
+      "updatedAt": "2026-04-23T10:11:54",
+      "publishedAt": "2026-04-23T10:11:38",
+      "localMatch": "X-151"
+    },
+    {
+      "id": "NVG-digital-twin",
+      "slug": "digital-twin",
+      "title": "Digital Twin",
+      "summary": "A digital twin is a virtual model replicating a physical object or process.",
+      "topics": [
+        "Simulation / Modeling / Design",
+        "Data Science",
+        "Physical AI / Robotics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/digital-twin/",
+      "updatedAt": "2026-04-23T10:09:11",
+      "publishedAt": "2026-04-23T10:08:59",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-embodied-ai",
+      "slug": "embodied-ai",
+      "title": "Embodied AI",
+      "summary": "Embodied AI refers to the integration of artificial intelligence into physical systems.",
+      "topics": [
+        "Simulation / Modeling / Design",
+        "Models / Libraries / Frameworks",
+        "Physical AI / Robotics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/embodied-ai/",
+      "updatedAt": "2026-04-24T09:00:09",
+      "publishedAt": "2026-04-24T08:59:41",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-energy-efficiency",
+      "slug": "energy-efficiency",
+      "title": "Energy Efficiency",
+      "summary": "Energy efficiency means using less energy to accomplish a given computing task.",
+      "topics": [
+        "Generative AI",
+        "Data Center / Cloud",
+        "Development & Optimization"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/energy-efficiency/",
+      "updatedAt": "2026-04-23T10:07:21",
+      "publishedAt": "2026-04-23T10:07:08",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-generative-ai",
+      "slug": "generative-ai",
+      "title": "Generative AI",
+      "summary": "Generative AI produces new content—text, images, audio—based on patterns in data.",
+      "topics": [
+        "Content Creation / Rendering",
+        "Generative AI",
+        "Other"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/generative-ai/",
+      "updatedAt": "2026-04-23T10:04",
+      "publishedAt": "2026-04-23T10:03:46",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-graph-analytics",
+      "slug": "graph-analytics",
+      "title": "Graph Analytics",
+      "summary": "Graph analytics analyzes relationships and patterns within networked data.",
+      "topics": [
+        "Development & Optimization",
+        "Other",
+        "Data Science"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/graph-analytics/",
+      "updatedAt": "2026-04-23T10:05:35",
+      "publishedAt": "2026-04-23T10:05:19",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-high-performance-computing",
+      "slug": "high-performance-computing",
+      "title": "High-Performance Computing",
+      "summary": "High-performance computing refers to powerful systems for complex calculations.",
+      "topics": [
+        "Simulation / Modeling / Design",
+        "Data Center / Cloud",
+        "Development & Optimization"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/high-performance-computing/",
+      "updatedAt": "2026-04-23T09:55:59",
+      "publishedAt": "2026-04-23T09:55:45",
+      "localMatch": "X-037"
+    },
+    {
+      "id": "NVG-humanoid-robot",
+      "slug": "humanoid-robot",
+      "title": "Humanoid Robot",
+      "summary": "Humanoids are general-purpose, bipedal robots modeled after the human form factor.",
+      "topics": [
+        "Edge Computing",
+        "Physical AI / Robotics",
+        "Simulation / Modeling / Design"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/humanoid-robot/",
+      "updatedAt": "2026-04-23T09:53:28",
+      "publishedAt": "2026-04-23T09:53:10",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-industrial-ai",
+      "slug": "industrial-ai",
+      "title": "Industrial AI",
+      "summary": "Industrial AI refers to applying AI methods to industrial automation and IoT.",
+      "topics": [
+        "Physical AI / Robotics",
+        "AI Platforms / Deployment",
+        "Edge Computing"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/industrial-ai/",
+      "updatedAt": "2026-04-24T08:58:23",
+      "publishedAt": "2026-04-24T08:57:52",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-k-means-clustering-algorithm",
+      "slug": "k-means-clustering-algorithm",
+      "title": "K-Means Clustering Algorithm",
+      "summary": "K-means clustering partitions data into groups based on closest mean values.",
+      "topics": [
+        "Data Science",
+        "Other",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/k-means/",
+      "updatedAt": "2026-04-23T09:51:56",
+      "publishedAt": "2026-04-23T09:51:42",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-kubernetes",
+      "slug": "kubernetes",
+      "title": "Kubernetes",
+      "summary": "Kubernetes is an open-source platform for managing containers at scale.",
+      "topics": [
+        "Data Center / Cloud",
+        "MLOps",
+        "AI Platforms / Deployment"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/kubernetes/",
+      "updatedAt": "2026-04-23T09:50:26",
+      "publishedAt": "2026-04-23T09:50:14",
+      "localMatch": "X-030"
+    },
+    {
+      "id": "NVG-large-language-models",
+      "slug": "large-language-models",
+      "title": "Large Language Models",
+      "summary": "Large language models are neural networks trained on extensive text data.",
+      "topics": [
+        "Generative AI",
+        "Models / Libraries / Frameworks",
+        "Other"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/large-language-models/",
+      "updatedAt": "2026-04-23T09:48:36",
+      "publishedAt": "2026-04-23T09:48:22",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-machine-learning",
+      "slug": "machine-learning",
+      "title": "Machine Learning",
+      "summary": "Machine learning lets computers learn from data without explicit programming.",
+      "topics": [
+        "Models / Libraries / Frameworks",
+        "Development & Optimization",
+        "Data Science"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/machine-learning/",
+      "updatedAt": "2026-04-23T09:46:37",
+      "publishedAt": "2026-04-23T09:46:22",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-mixed-integer-programming",
+      "slug": "mixed-integer-programming",
+      "title": "Mixed Integer Programming",
+      "summary": "Mixed integer programming solves optimization problems with integer constraints.",
+      "topics": [
+        "Data Science",
+        "Simulation / Modeling / Design",
+        "Development & Optimization"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/mixed-integer-programming/",
+      "updatedAt": "2026-04-24T08:56:59",
+      "publishedAt": "2026-04-24T08:56:31",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-multi-agent-systems",
+      "slug": "multi-agent-systems",
+      "title": "Multi-Agent Systems",
+      "summary": "Multi-agent systems consist of multiple AI entities interacting or collaborating.",
+      "topics": [
+        "Simulation / Modeling / Design",
+        "Models / Libraries / Frameworks",
+        "Physical AI / Robotics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/multi-agent-systems/",
+      "updatedAt": "2026-04-24T08:55:26",
+      "publishedAt": "2026-04-24T08:54:51",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-natural-language-processing",
+      "slug": "natural-language-processing",
+      "title": "Natural Language Processing",
+      "summary": "NLP allows computers to understand, interpret, and produce human language.",
+      "topics": [
+        "Conversational AI",
+        "Data Science"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/natural-language-processing/",
+      "updatedAt": "2026-04-23T09:43:12",
+      "publishedAt": "2026-04-23T09:42:59",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-networkx",
+      "slug": "networkx",
+      "title": "NetworkX",
+      "summary": "NetworkX is a Python library for the analysis of networks and graphs.",
+      "topics": [
+        "Other",
+        "Data Science",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/networkx/",
+      "updatedAt": "2026-04-23T09:41:51",
+      "publishedAt": "2026-04-23T09:41:36",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-numba",
+      "slug": "numba",
+      "title": "Numba",
+      "summary": "Numba accelerates Python code by compiling functions to optimized machine code.",
+      "topics": [
+        "Data Science",
+        "Models / Libraries / Frameworks",
+        "Other"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/numba/",
+      "updatedAt": "2026-04-23T09:38:30",
+      "publishedAt": "2026-04-23T09:38:13",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-numpy",
+      "slug": "numpy",
+      "title": "NumPy",
+      "summary": "NumPy is a fundamental package for numerical computation in Python.",
+      "topics": [
+        "Data Science",
+        "Other",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/numpy/",
+      "updatedAt": "2026-04-23T09:37:03",
+      "publishedAt": "2026-04-23T09:36:41",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-pandas",
+      "slug": "pandas",
+      "title": "pandas",
+      "summary": "pandas is a Python library for structured data manipulation and analysis.",
+      "topics": [
+        "Other",
+        "Data Science",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/pandas-python/",
+      "updatedAt": "2026-04-23T09:34:42",
+      "publishedAt": "2026-04-23T09:34:29",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-physical-ai",
+      "slug": "physical-ai",
+      "title": "Physical AI",
+      "summary": "Physical AI lets autonomous systems perceive, understand, and perform complex actions in the real world.",
+      "topics": [
+        "Physical AI / Robotics",
+        "Models / Libraries / Frameworks",
+        "Simulation / Modeling / Design"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/generative-physical-ai/",
+      "updatedAt": "2026-04-23T09:31:11",
+      "publishedAt": "2026-04-23T09:30:48",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-power-efficiency",
+      "slug": "power-efficiency",
+      "title": "Power Efficiency",
+      "summary": "Power efficiency measures how effectively power is converted into useful output.",
+      "topics": [
+        "Models / Libraries / Frameworks",
+        "Development & Optimization",
+        "Data Center / Cloud"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/power-efficiency/",
+      "updatedAt": "2026-04-23T09:28:40",
+      "publishedAt": "2026-04-23T09:28:28",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-product-configurator",
+      "slug": "product-configurator",
+      "title": "Product Configurator",
+      "summary": "A product configurator uses AI to customize products based on user needs.",
+      "topics": [
+        "Data Center / Cloud",
+        "Edge Computing",
+        "Simulation / Modeling / Design"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/product-configurator/",
+      "updatedAt": "2026-04-23T09:27:05",
+      "publishedAt": "2026-04-23T09:26:48",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-pytorch",
+      "slug": "pytorch",
+      "title": "PyTorch",
+      "summary": "PyTorch is a popular open-source deep learning framework.",
+      "topics": [
+        "AI Platforms / Deployment",
+        "Content Creation / Rendering",
+        "Data Science"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/pytorch/",
+      "updatedAt": "2026-04-23T09:24:51",
+      "publishedAt": "2026-04-23T09:24:16",
+      "localMatch": "X-026"
+    },
+    {
+      "id": "NVG-quantum-computing",
+      "slug": "quantum-computing",
+      "title": "Quantum Computing",
+      "summary": "Quantum computing leverages quantum mechanics to solve complex computation problems.",
+      "topics": [
+        "Models / Libraries / Frameworks",
+        "AI Platforms / Deployment",
+        "Development & Optimization"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/quantum-computing/",
+      "updatedAt": "2026-04-24T08:54",
+      "publishedAt": "2026-04-24T08:53:34",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-random-forest",
+      "slug": "random-forest",
+      "title": "Random Forest",
+      "summary": "Random forest is an ensemble model combining multiple decision trees.",
+      "topics": [
+        "Data Science",
+        "Development & Optimization",
+        "Simulation / Modeling / Design"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/random-forest/",
+      "updatedAt": "2026-04-23T09:23",
+      "publishedAt": "2026-04-23T09:22:46",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-reasoning-vision-language-action",
+      "slug": "reasoning-vision-language-action",
+      "title": "Reasoning Vision language Action",
+      "summary": "Reasoning VLAs are unified AI models that combine vision, language, and action with step-by-step reasoning.",
+      "topics": [
+        "AI Platforms / Deployment",
+        "Computer Vision / Video Analytics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/reasoning-vision-language-action/",
+      "updatedAt": "2026-04-24T08:52:39",
+      "publishedAt": "2026-04-24T08:52:15",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-recommendation-system",
+      "slug": "recommendation-system",
+      "title": "Recommendation System",
+      "summary": "Recommendation systems suggest items to users based on their data and preferences.",
+      "topics": [
+        "Models / Libraries / Frameworks",
+        "Data Science",
+        "Development & Optimization"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/recommendation-system/",
+      "updatedAt": "2026-04-23T09:20:53",
+      "publishedAt": "2026-04-23T09:20:39",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-regression",
+      "slug": "regression",
+      "title": "Regression",
+      "summary": "Regression analyzes relationships between variables to make predictions.",
+      "topics": [
+        "AI Platforms / Deployment",
+        "Data Science",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/linear-regression-logistic-regression/",
+      "updatedAt": "2026-04-23T09:18:53",
+      "publishedAt": "2026-04-23T09:18:16",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-retrieval-augmented-generation-rag",
+      "slug": "retrieval-augmented-generation-rag",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "summary": "RAG augments generative AI with document retrieval for enhanced responses.",
+      "topics": [
+        "Conversational AI",
+        "Generative AI",
+        "Development & Optimization"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/retrieval-augmented-generation/",
+      "updatedAt": "2026-04-23T09:15:37",
+      "publishedAt": "2026-04-23T09:14:47",
+      "localMatch": "GENL-T124"
+    },
+    {
+      "id": "NVG-robot-learning",
+      "slug": "robot-learning",
+      "title": "Robot Learning",
+      "summary": "Robot learning uses AI for robots to acquire and improve skill in simulated or real-world environments.",
+      "topics": [
+        "Models / Libraries / Frameworks",
+        "AI Platforms / Deployment",
+        "Physical AI / Robotics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/robot-learning/",
+      "updatedAt": "2026-04-23T09:13:40",
+      "publishedAt": "2026-04-23T09:13:27",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-scikit-learn",
+      "slug": "scikit-learn",
+      "title": "Scikit-learn",
+      "summary": "Scikit-learn is a Python library for simple and efficient machine learning tools.",
+      "topics": [
+        "Other",
+        "Data Science",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/scikit-learn/",
+      "updatedAt": "2026-04-23T09:11:58",
+      "publishedAt": "2026-04-23T09:11:42",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-sensor-simulation",
+      "slug": "sensor-simulation",
+      "title": "Sensor Simulation",
+      "summary": "Sensor simulation digitally mimics real-world sensors for testing and validation.",
+      "topics": [
+        "Physical AI / Robotics",
+        "Computer Vision / Video Analytics",
+        "Simulation / Modeling / Design"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/sensor-simulation/",
+      "updatedAt": "2026-04-24T08:51:29",
+      "publishedAt": "2026-04-24T08:50:53",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-sentiment-analysis",
+      "slug": "sentiment-analysis",
+      "title": "Sentiment Analysis",
+      "summary": "Sentiment analysis detects emotions or opinions in text using AI techniques.",
+      "topics": [
+        "Development & Optimization",
+        "Models / Libraries / Frameworks",
+        "Data Science"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/sentiment-analysis/",
+      "updatedAt": "2026-04-23T09:08:22",
+      "publishedAt": "2026-04-23T09:07:46",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-spatial-computing",
+      "slug": "spatial-computing",
+      "title": "Spatial Computing",
+      "summary": "Spatial computing merges digital and physical environments for interactive 3D experiences.",
+      "topics": [
+        "Conversational AI",
+        "Models / Libraries / Frameworks",
+        "Data Science"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/spatial-computing/",
+      "updatedAt": "2026-04-23T09:05:38",
+      "publishedAt": "2026-04-23T09:05:22",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-specialized-ai",
+      "slug": "specialized-ai",
+      "title": "Specialized AI",
+      "summary": "Specialized AI is a system built and trained to perform one well-defined task or operate within a specific domain, trading breadth for depth.",
+      "topics": [
+        "Generative AI"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/specialized-ai/",
+      "updatedAt": "2026-04-24T08:49:45",
+      "publishedAt": "2026-04-24T08:49:38",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-stream-processing",
+      "slug": "stream-processing",
+      "title": "Stream Processing",
+      "summary": "Stream processing analyzes continuous data in real time for rapid insights.",
+      "topics": [
+        "AI Platforms / Deployment",
+        "Models / Libraries / Frameworks",
+        "Conversational AI"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/stream-processing/",
+      "updatedAt": "2026-04-23T08:59:36",
+      "publishedAt": "2026-04-23T08:58:46",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-synthetic-data",
+      "slug": "synthetic-data",
+      "title": "Synthetic Data",
+      "summary": "Synthetic data is artificially generated to accelerate AI model training.",
+      "topics": [
+        "Generative AI",
+        "Simulation / Modeling / Design",
+        "Physical AI / Robotics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/synthetic-data-generation/",
+      "updatedAt": "2026-04-23T08:57:47",
+      "publishedAt": "2026-04-23T08:57:26",
+      "localMatch": "GENL-T117"
+    },
+    {
+      "id": "NVG-tensorflow",
+      "slug": "tensorflow",
+      "title": "TensorFlow",
+      "summary": "TensorFlow is an end-to-end open-source platform for machine learning.",
+      "topics": [
+        "Generative AI",
+        "Simulation / Modeling / Design",
+        "Data Science"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/tensorflow/",
+      "updatedAt": "2026-04-23T08:55:48",
+      "publishedAt": "2026-04-23T08:55:10",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-text-to-speech",
+      "slug": "text-to-speech",
+      "title": "Text-to-speech",
+      "summary": "Text-to-speech systems transform text into natural-sounding spoken audio.",
+      "topics": [
+        "Conversational AI",
+        "Models / Libraries / Frameworks",
+        "Other"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/text-to-speech/",
+      "updatedAt": "2026-04-23T08:54:02",
+      "publishedAt": "2026-04-23T08:53:31",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-vector-database",
+      "slug": "vector-database",
+      "title": "Vector Database",
+      "summary": "A vector database stores and searches high-dimensional data efficiently.",
+      "topics": [
+        "Data Science",
+        "Development & Optimization",
+        "Other"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/vector-database/",
+      "updatedAt": "2026-04-23T08:52:09",
+      "publishedAt": "2026-04-23T08:51:27",
+      "localMatch": "X-058"
+    },
+    {
+      "id": "NVG-vision-language-models",
+      "slug": "vision-language-models",
+      "title": "Vision Language Models",
+      "summary": "Vision language models combine visual and language data for richer AI understanding.",
+      "topics": [
+        "Computer Vision / Video Analytics",
+        "Physical AI / Robotics",
+        "Models / Libraries / Frameworks"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/vision-language-models/",
+      "updatedAt": "2026-04-23T07:53:05",
+      "publishedAt": "2026-04-23T07:52:26",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-world-foundation-models",
+      "slug": "world-foundation-models",
+      "title": "World Foundation Models",
+      "summary": "Foundation models are large AI systems pre-trained on broad data for adaptability.",
+      "topics": [
+        "Models / Libraries / Frameworks",
+        "Generative AI",
+        "Physical AI / Robotics"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/world-models/",
+      "updatedAt": "2026-04-23T07:51:29",
+      "publishedAt": "2026-04-23T07:50:51",
+      "localMatch": ""
+    },
+    {
+      "id": "NVG-xgboost",
+      "slug": "xgboost",
+      "title": "XGBoost",
+      "summary": "XGBoost is an optimized machine learning library for gradient boosting.",
+      "topics": [
+        "Other",
+        "Models / Libraries / Frameworks",
+        "Data Science"
+      ],
+      "url": "https://www.nvidia.com/en-au/glossary/xgboost/",
+      "updatedAt": "2026-04-23T07:49:45",
+      "publishedAt": "2026-04-23T07:49:03",
+      "localMatch": "X-217"
+    }
+  ]
+}

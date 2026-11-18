@@ -1,0 +1,509 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "M-batch-m03",
+ "items": [
+  {
+   "id": "AII-bulk-test4_053",
+   "sheetId": "test4_053",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "感知量化訓練與 FP8 矩陣分配 (Quantization-Aware Training with FP8)",
+   "qEn": "Which method fine-tunes a model with simulated low-precision arithmetic so that accuracy is kept when it is later quantized, for example to FP8?",
+   "qZh": "哪一種方法在微調時模擬低精度運算，讓模型之後量化（例如量化為 FP8）時仍能維持準確度？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Flushing the host cache before every run",
+     "zh": "每次執行前清空主機快取"
+    },
+    {
+     "k": "B",
+     "en": "Recompiling the baseline model with no changes",
+     "zh": "不做任何改變，重新編譯基準模型"
+    },
+    {
+     "k": "C",
+     "en": "Quantization-aware training (QAT)",
+     "zh": "量化感知訓練（QAT）"
+    },
+    {
+     "k": "D",
+     "en": "Compressing the model files with a zip tool",
+     "zh": "用壓縮軟體壓縮模型檔"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】QAT 在訓練或微調期間加入模擬量化的運算，讓權重適應低精度，量化後的準確度損失較小。[EN] QAT inserts simulated quantization during training or fine-tuning so the weights adapt to low precision, giving a smaller accuracy loss after quantization.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】QAT 在訓練或微調期間加入模擬量化的運算，讓權重適應低精度，量化後的準確度損失較小。[EN] QAT inserts simulated quantization during training or fine-tuning so the weights adapt to low precision, giving a smaller accuracy loss after quantization.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/tensorrt-model-optimizer/",
+   "sourceUrl": "https://docs.nvidia.com/tensorrt-model-optimizer/",
+   "rewriteOf": "AII-bulk-test4_053",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_060",
+   "sheetId": "test4_060",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.2 NCCL 集合通訊測試、HPL 燃機驗證與跨節點頻寬調優 (nccl-tests, HPL Validation & PCIe/NUMA Affinity Tuning)",
+   "topic": "NCCL 除錯環境變數配置 (NCCL Debug Environment Variables)",
+   "qEn": "Which environment variable makes NCCL print detailed logs, useful when a multi-node job stalls?",
+   "qZh": "哪一個環境變數可讓 NCCL 輸出詳細日誌，在多節點工作停滯時很有用？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NCCL_ALGO=RING, which only restricts the algorithm",
+     "zh": "NCCL_ALGO=RING，只會限制演算法"
+    },
+    {
+     "k": "B",
+     "en": "NCCL_IB_DISABLE=1, which only disables the InfiniBand transport",
+     "zh": "NCCL_IB_DISABLE=1，只會停用 InfiniBand 傳輸"
+    },
+    {
+     "k": "C",
+     "en": "NCCL_P2P_DISABLE=1, which only disables peer-to-peer transfers",
+     "zh": "NCCL_P2P_DISABLE=1，只會停用點對點傳輸"
+    },
+    {
+     "k": "D",
+     "en": "NCCL_DEBUG=INFO, optionally with NCCL_DEBUG_SUBSYS to choose subsystems",
+     "zh": "NCCL_DEBUG=INFO，可搭配 NCCL_DEBUG_SUBSYS 選擇子系統"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NCCL_DEBUG（VERSION、WARN、INFO、TRACE）控制日誌詳細程度，NCCL_DEBUG_SUBSYS 可選擇要記錄的子系統（如 INIT、NET）。[EN] NCCL_DEBUG (VERSION, WARN, INFO, TRACE) sets the log verbosity and NCCL_DEBUG_SUBSYS chooses subsystems to log, such as INIT or NET.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NCCL_DEBUG（VERSION、WARN、INFO、TRACE）控制日誌詳細程度，NCCL_DEBUG_SUBSYS 可選擇要記錄的子系統（如 INIT、NET）。[EN] NCCL_DEBUG (VERSION, WARN, INFO, TRACE) sets the log verbosity and NCCL_DEBUG_SUBSYS chooses subsystems to log, such as INIT or NET."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html",
+   "rewriteOf": "AII-bulk-test4_060",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_100",
+   "sheetId": "test4_100",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "TensorRT 推論最佳化與量化編譯器 (NVIDIA TensorRT Inference Optimizer & Quantization)",
+   "qEn": "Which NVIDIA SDK optimizes trained networks for inference through layer fusion, kernel auto-tuning and reduced precision?",
+   "qZh": "哪一套 NVIDIA SDK 透過層融合、kernel 自動調校與降低精度，來最佳化已訓練網路的推論？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA NeMo, which trains and customizes generative models",
+     "zh": "NVIDIA NeMo，訓練與客製化生成式模型"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA TensorRT",
+     "zh": "NVIDIA TensorRT"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Triton, which serves models but does not compile them",
+     "zh": "NVIDIA Triton，提供模型服務，但不負責編譯模型"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA DeepStream, which analyzes video streams",
+     "zh": "NVIDIA DeepStream，分析影像串流"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】TensorRT 是推論最佳化編譯器與執行環境，以層融合、kernel 自動調校與 FP16／INT8／FP8 等降低精度提高吞吐量。[EN] TensorRT is an inference optimizer and runtime that raises throughput with layer fusion, kernel auto-tuning and reduced precision such as FP16, INT8 and FP8.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】TensorRT 是推論最佳化編譯器與執行環境，以層融合、kernel 自動調校與 FP16／INT8／FP8 等降低精度提高吞吐量。[EN] TensorRT is an inference optimizer and runtime that raises throughput with layer fusion, kernel auto-tuning and reduced precision such as FP16, INT8 and FP8.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/tensorrt/",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/tensorrt/",
+   "rewriteOf": "AII-bulk-test4_100",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_128",
+   "sheetId": "test4_128",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "NVIDIA 驅動程式核心參數路徑 (/proc/driver/nvidia/)",
+   "qEn": "Which path on a Linux node exposes runtime information about the NVIDIA driver, such as its version and per-GPU data?",
+   "qZh": "Linux 節點上的哪個路徑會提供 NVIDIA 驅動的執行期資訊，例如版本與各 GPU 資料？",
+   "options": [
+    {
+     "k": "A",
+     "en": "/var/log/audit/, which holds audit logs",
+     "zh": "/var/log/audit/，存放稽核日誌"
+    },
+    {
+     "k": "B",
+     "en": "/proc/driver/nvidia/",
+     "zh": "/proc/driver/nvidia/"
+    },
+    {
+     "k": "C",
+     "en": "/usr/local/cuda/include/, which holds CUDA headers",
+     "zh": "/usr/local/cuda/include/，存放 CUDA 標頭檔"
+    },
+    {
+     "k": "D",
+     "en": "/etc/ansible/, which holds playbooks",
+     "zh": "/etc/ansible/，存放 playbook"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】/proc/driver/nvidia/ 由驅動建立，內含 version 與 gpus/ 等執行期資訊，例如驅動版本與各 GPU 的資料。[EN] /proc/driver/nvidia/ is created by the driver and holds runtime information such as version and gpus/ with per-GPU data.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】/proc/driver/nvidia/ 由驅動建立，內含 version 與 gpus/ 等執行期資訊，例如驅動版本與各 GPU 的資料。[EN] /proc/driver/nvidia/ is created by the driver and holds runtime information such as version and gpus/ with per-GPU data.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/driver-persistence/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/driver-persistence/index.html",
+   "rewriteOf": "AII-bulk-test4_128",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_133",
+   "sheetId": "test4_133",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "GPU 未隔離多工環境的上下文切換開銷 (GPU Context-Switching Overhead Without MIG)",
+   "qEn": "What causes latency penalties when several unisolated processes share one GPU by time-slicing, without spatial partitioning?",
+   "qZh": "在沒有空間分割的情況下，多個未隔離的程序以時間切片共用同一顆 GPU，延遲損失的原因是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A stalled inline data reduction engine",
+     "zh": "內嵌資料縮減引擎停滯"
+    },
+    {
+     "k": "B",
+     "en": "A failed cache memory component",
+     "zh": "快取記憶體元件故障"
+    },
+    {
+     "k": "C",
+     "en": "Parity calculations of backend drives",
+     "zh": "後端磁碟的同位計算"
+    },
+    {
+     "k": "D",
+     "en": "Software context-switching overhead and queue contention between the processes",
+     "zh": "程序之間的軟體 context 切換開銷與佇列競爭"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】時間切片讓各程序輪流使用整顆 GPU，會有 context 切換開銷與排隊延遲；MIG 則提供空間分割以避免互相干擾。[EN] Time-slicing lets processes take turns on the whole GPU, which adds context-switch overhead and queueing delay; MIG provides spatial partitioning to avoid this interference.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】時間切片讓各程序輪流使用整顆 GPU，會有 context 切換開銷與排隊延遲；MIG 則提供空間分割以避免互相干擾。[EN] Time-slicing lets processes take turns on the whole GPU, which adds context-switch overhead and queueing delay; MIG provides spatial partitioning to avoid this interference."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/mig-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/",
+   "rewriteOf": "AII-bulk-test4_133",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_134",
+   "sheetId": "test4_134",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "MIG 執行個體建立指令 (nvidia-smi mig -cgi)",
+   "qEn": "Which command creates a new MIG GPU instance on an H100 after MIG mode is enabled?",
+   "qZh": "在 H100 啟用 MIG 模式後，哪一個指令可建立新的 MIG GPU 實例？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvcc -V, which prints the compiler version",
+     "zh": "nvcc -V，列出編譯器版本"
+    },
+    {
+     "k": "B",
+     "en": "docker run --gpus all, which starts a container with all GPUs",
+     "zh": "docker run --gpus all，啟動可使用所有 GPU 的容器"
+    },
+    {
+     "k": "C",
+     "en": "nvidia-smi mig -cgi <profile>, which creates a GPU instance",
+     "zh": "nvidia-smi mig -cgi <profile>，建立 GPU 實例"
+    },
+    {
+     "k": "D",
+     "en": "systemctl restart multi-user.target, which restarts the system target",
+     "zh": "systemctl restart multi-user.target，重新啟動系統 target"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】nvidia-smi mig -cgi（create GPU instance）依指定 profile 建立 GPU 實例，之後可再以 -cci 建立 compute instance。[EN] nvidia-smi mig -cgi (create GPU instance) creates a GPU instance from a profile, and -cci can then create compute instances.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】nvidia-smi mig -cgi（create GPU instance）依指定 profile 建立 GPU 實例，之後可再以 -cci 建立 compute instance。[EN] nvidia-smi mig -cgi (create GPU instance) creates a GPU instance from a profile, and -cci can then create compute instances.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html",
+   "rewriteOf": "AII-bulk-test4_134",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_180",
+   "sheetId": "test4_180",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "GPUDirect Storage 設定檔 (cufile.json)",
+   "qEn": "Which file configures GPUDirect Storage (GDS) behavior such as the I/O paths and file system support used by the cuFile library?",
+   "qZh": "哪一個檔案可設定 GPUDirect Storage（GDS）的行為，例如 cuFile 函式庫使用的 I/O 路徑與檔案系統支援？",
+   "options": [
+    {
+     "k": "A",
+     "en": "/dev/null, which discards data",
+     "zh": "/dev/null，會丟棄資料"
+    },
+    {
+     "k": "B",
+     "en": "/etc/fstab, which only lists mounts",
+     "zh": "/etc/fstab，只列出掛載"
+    },
+    {
+     "k": "C",
+     "en": "The Windows registry, which does not exist on Linux",
+     "zh": "Windows 登錄檔，Linux 上並不存在"
+    },
+    {
+     "k": "D",
+     "en": "cufile.json",
+     "zh": "cufile.json"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】cuFile 的設定檔 cufile.json（預設位於 /etc/cufile.json）控制 GDS 的行為，例如是否允許相容模式與各檔案系統設定。[EN] The cuFile configuration file cufile.json (by default /etc/cufile.json) controls GDS behavior, such as whether compatibility mode is allowed and per-file-system settings.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】cuFile 的設定檔 cufile.json（預設位於 /etc/cufile.json）控制 GDS 的行為，例如是否允許相容模式與各檔案系統設定。[EN] The cuFile configuration file cufile.json (by default /etc/cufile.json) controls GDS behavior, such as whether compatibility mode is allowed and per-file-system settings."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/configuration-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/configuration-guide/index.html",
+   "rewriteOf": "AII-bulk-test4_180",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_186",
+   "sheetId": "test4_186",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存 I/O 瓶頸與 GPU 飢餓 (Storage I/O Bottlenecks & GPU Starvation)",
+   "qEn": "What is it called when slow storage or data loading keeps GPUs waiting and idle during training?",
+   "qZh": "當儲存或資料載入太慢，使 GPU 在訓練期間閒置等待，這種情況稱為什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Dynamic compression engine stall",
+     "zh": "動態壓縮引擎停滯"
+    },
+    {
+     "k": "B",
+     "en": "Drive head contention on legacy devices",
+     "zh": "舊式裝置的磁頭競爭"
+    },
+    {
+     "k": "C",
+     "en": "An I/O (storage) bottleneck that starves the GPUs",
+     "zh": "讓 GPU 吃不到資料的 I/O（儲存）瓶頸"
+    },
+    {
+     "k": "D",
+     "en": "Cache table overflow in local memory",
+     "zh": "本機記憶體中快取表溢位"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】儲存或資料管線跟不上 GPU 的消耗速度時，GPU 會閒置等待資料（GPU starvation），需提升儲存吞吐量或使用 GDS、預取等方式。[EN] When storage or the data pipeline cannot keep up with the GPUs, they idle waiting for data (GPU starvation), which calls for more storage throughput, GDS or prefetching.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】儲存或資料管線跟不上 GPU 的消耗速度時，GPU 會閒置等待資料（GPU starvation），需提升儲存吞吐量或使用 GDS、預取等方式。[EN] When storage or the data pipeline cannot keep up with the GPUs, they idle waiting for data (GPU starvation), which calls for more storage throughput, GDS or prefetching.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test4_186",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_187",
+   "sheetId": "test4_187",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand 交換器互連中斷影響 (InfiniBand Fabric Partitioning & Job Stall)",
+   "qEn": "What happens to a distributed training job when InfiniBand inter-switch links suddenly fail?",
+   "qZh": "當 InfiniBand 交換器之間的連線突然中斷，分散式訓練工作會發生什麼事？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The storage array formats the remote devices",
+     "zh": "儲存陣列格式化遠端裝置"
+    },
+    {
+     "k": "B",
+     "en": "The host converts volumes into snapshots",
+     "zh": "主機把磁碟區轉成快照"
+    },
+    {
+     "k": "C",
+     "en": "The primary array ends all host write paths",
+     "zh": "主要陣列終止所有主機寫入路徑"
+    },
+    {
+     "k": "D",
+     "en": "Collective communication stalls and the job hangs or fails until the fabric recovers or reroutes",
+     "zh": "集合通訊停滯，工作會卡住或失敗，直到網路恢復或重新繞送"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】集合通訊（all-reduce 等）需要所有節點可達；連線失效時通訊停滯，工作會卡住或逾時，直到 Subnet Manager 重新繞送或連線恢復。[EN] Collectives such as all-reduce need every node reachable; when links fail, communication stalls and the job hangs or times out until the Subnet Manager reroutes or the link recovers.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】集合通訊（all-reduce 等）需要所有節點可達；連線失效時通訊停滯，工作會卡住或逾時，直到 Subnet Manager 重新繞送或連線恢復。[EN] Collectives such as all-reduce need every node reachable; when links fail, communication stalls and the job hangs or times out until the Subnet Manager reroutes or the link recovers."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test4_187",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test5_094",
+   "sheetId": "test5_094",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "CUDA 多程序服務資源分配 (CUDA MPS Resource Allocation)",
+   "qEn": "Which environment variable limits the share of a GPU's SMs that a CUDA MPS client can use?",
+   "qZh": "哪一個環境變數可限制 CUDA MPS 客戶端可使用的 GPU SM 比例？",
+   "options": [
+    {
+     "k": "A",
+     "en": "CUDA_MPS_ACTIVE_THREAD_PERCENTAGE",
+     "zh": "CUDA_MPS_ACTIVE_THREAD_PERCENTAGE"
+    },
+    {
+     "k": "B",
+     "en": "CUDA_VISIBLE_DEVICES, which selects which GPUs are visible",
+     "zh": "CUDA_VISIBLE_DEVICES，選擇哪些 GPU 可見"
+    },
+    {
+     "k": "C",
+     "en": "CUDA_LAUNCH_BLOCKING, which makes kernel launches synchronous",
+     "zh": "CUDA_LAUNCH_BLOCKING，讓 kernel 啟動變成同步"
+    },
+    {
+     "k": "D",
+     "en": "NCCL_DEBUG, which sets NCCL log verbosity",
+     "zh": "NCCL_DEBUG，設定 NCCL 日誌詳細程度"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】CUDA_MPS_ACTIVE_THREAD_PERCENTAGE 限制 MPS 客戶端可使用的可用執行緒（SM）比例，用於資源分配。[EN] CUDA_MPS_ACTIVE_THREAD_PERCENTAGE limits the share of available threads (SMs) an MPS client may use, for resource allocation.",
+   "rationales": {
+    "A": "【正確 (A)】CUDA_MPS_ACTIVE_THREAD_PERCENTAGE 限制 MPS 客戶端可使用的可用執行緒（SM）比例，用於資源分配。[EN] CUDA_MPS_ACTIVE_THREAD_PERCENTAGE limits the share of available threads (SMs) an MPS client may use, for resource allocation.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/mps/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/mps/index.html",
+   "rewriteOf": "AII-bulk-test5_094",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  }
+ ]
+}

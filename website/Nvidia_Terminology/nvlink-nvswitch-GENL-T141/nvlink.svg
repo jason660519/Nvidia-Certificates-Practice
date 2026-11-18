@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="#ecf1e5"/><g font-family="Arial,sans-serif"><text x="35" y="39" font-size="11" font-weight="700" letter-spacing="2" fill="#5f704d">HIGH-BANDWIDTH GPU COMMUNICATION</text>
+<g fill="none" stroke="#76b900" stroke-width="4"><path d="M183 131h71v68h49M537 131h-71v68h-49M183 283h71v-68h49M537 283h-71v-68h-49"/></g>
+<g fill="#27371d" stroke="#769458"><rect x="89" y="89" width="96" height="84"/><rect x="535" y="89" width="96" height="84"/><rect x="89" y="241" width="96" height="84"/><rect x="535" y="241" width="96" height="84"/></g>
+<g fill="#d5ecb8" font-size="16" text-anchor="middle"><text x="137" y="137">GPU 0</text><text x="583" y="137">GPU 1</text><text x="137" y="289">GPU 2</text><text x="583" y="289">GPU 3</text></g>
+<rect x="300" y="166" width="120" height="80" fill="#76b900"/><g fill="#162505" text-anchor="middle"><text x="360" y="200" font-size="18" font-weight="700">NVSwitch</text><text x="360" y="223" font-size="12">fabric</text></g><text x="268" y="117" fill="#4e702e" font-size="11">NVLink</text><text x="403" y="298" fill="#4e702e" font-size="11">NVLink</text>
+<text x="35" y="372" font-size="10" letter-spacing="1" fill="#748264">CONCEPTUAL FABRIC · LINK COUNTS NOT REPRESENTED</text></g></svg>

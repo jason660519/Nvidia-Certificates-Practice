@@ -1,0 +1,109 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-09",
+ "items": [
+  {
+   "id": "AII-bulk-test4_176",
+   "sheetId": "test4_176",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "SuperPOD 高可用管理叢集架構 (SuperPOD HA Management Clusters)",
+   "qEn": "Which design element keeps cluster management available when one management node fails in a DGX SuperPOD?",
+   "qZh": "在 DGX SuperPOD 中，哪一種設計可在其中一個管理節點失效時，仍維持叢集管理功能可用？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A lower hardware purchase budget",
+     "zh": "較低的硬體採購預算"
+    },
+    {
+     "k": "B",
+     "en": "A smaller shipping weight for the racks",
+     "zh": "縮小機架的出貨重量"
+    },
+    {
+     "k": "C",
+     "en": "A high-availability pair of head or management nodes with synchronized configuration",
+     "zh": "高可用的 head／管理節點成對配置，且設定同步"
+    },
+    {
+     "k": "D",
+     "en": "Removing the need for any facility backup power",
+     "zh": "取消對機房備援電力的需求"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】SuperPOD 的管理平面（例如 Base Command Manager head node）以高可用成對或多節點配置，並同步設定，單一管理節點失效時仍可繼續管理叢集。[EN] The SuperPOD management plane (for example Base Command Manager head nodes) runs as an HA pair or multiple nodes with synchronized configuration, so management continues when one node fails.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】SuperPOD 的管理平面（例如 Base Command Manager head node）以高可用成對或多節點配置，並同步設定，單一管理節點失效時仍可繼續管理叢集。[EN] The SuperPOD management plane (for example Base Command Manager head nodes) runs as an HA pair or multiple nodes with synchronized configuration, so management continues when one node fails.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test4_176",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test4_220",
+   "sheetId": "test4_220",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.2 Kubernetes、NVIDIA GPU Operator 與 Network Operator 部署 (Kubernetes, GPU Operator & Network Operator)",
+   "topic": "K8s GPU 裝置外掛程式日誌排錯 (kubectl logs nvidia-device-plugin)",
+   "qEn": "Which kubectl command shows the logs of the NVIDIA device plugin DaemonSet deployed by the GPU Operator?",
+   "qZh": "哪一個 kubectl 指令可顯示 GPU Operator 所部署的 NVIDIA device plugin DaemonSet 的日誌？",
+   "options": [
+    {
+     "k": "A",
+     "en": "kubectl get nodes, which only lists the nodes",
+     "zh": "kubectl get nodes，只列出節點"
+    },
+    {
+     "k": "B",
+     "en": "kubectl logs -n gpu-operator daemonset/nvidia-device-plugin-daemonset",
+     "zh": "kubectl logs -n gpu-operator daemonset/nvidia-device-plugin-daemonset"
+    },
+    {
+     "k": "C",
+     "en": "kubectl config view, which only prints the kubeconfig",
+     "zh": "kubectl config view，只列出 kubeconfig"
+    },
+    {
+     "k": "D",
+     "en": "kubectl version, which only prints client and server versions",
+     "zh": "kubectl version，只列出用戶端與伺服器版本"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】GPU Operator 預設把 device plugin 以 nvidia-device-plugin-daemonset 部署在 gpu-operator namespace，可用 kubectl logs 查看其日誌。[EN] The GPU Operator deploys the device plugin by default as nvidia-device-plugin-daemonset in the gpu-operator namespace, and kubectl logs shows its output.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】GPU Operator 預設把 device plugin 以 nvidia-device-plugin-daemonset 部署在 gpu-operator namespace，可用 kubectl logs 查看其日誌。[EN] The GPU Operator deploys the device plugin by default as nvidia-device-plugin-daemonset in the gpu-operator namespace, and kubectl logs shows its output.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/troubleshooting.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/troubleshooting.html",
+   "rewriteOf": "AII-bulk-test4_220",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

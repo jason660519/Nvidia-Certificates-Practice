@@ -39,6 +39,7 @@ export async function renderReview(root) {
   async function renderBody() {
     body.innerHTML = `<div class="loading"><div class="spinner"></div>${esc(t('loading'))}</div>`;
     const items = await loadItems(tab);
+    const practiceItems = items.filter((q) => q.status === 'verified');
 
     if (!items.length) {
       body.innerHTML = `<div class="card center muted">
@@ -51,6 +52,7 @@ export async function renderReview(root) {
       <div class="list-item">
         <div class="row-between">
           <span class="badge">${esc(q.track)}${q.dupOf ? ` · ${esc(t('rv_duplicate'))}` : ''}</span>
+          <span class="badge">${esc(t(`status_${q.status || 'pending'}`))}</span>
           ${tab === 'wrong' ? `<span class="badge bad">${esc(t('rv_missed_n', { n: Store.state.wrong[q.id]?.count || 0 }))}</span>` : ''}
         </div>
         <div class="lq" style="margin-top:6px">${esc(q.qEn || '')}</div>
@@ -64,7 +66,7 @@ export async function renderReview(root) {
     body.innerHTML = `
       <div class="card">
         <div class="row">
-          <button class="btn primary" id="rev-practice">${esc(t('rv_start', { n: items.length }))}</button>
+          <button class="btn primary" id="rev-practice" ${practiceItems.length ? '' : 'disabled'}>${esc(t('rv_start', { n: practiceItems.length }))}</button>
           <span class="spacer"></span>
           <button class="btn danger sm" id="rev-clear">${esc(t('rv_clear_all'))}</button>
         </div>
@@ -78,7 +80,7 @@ export async function renderReview(root) {
 
     qs('#rev-practice', body).addEventListener('click', () => {
       const label = tab === 'wrong' ? t('rv_label_wrong_review') : t('rv_label_fav_practice');
-      runQuiz(qs('#rev-run', body), items, label, { track: '' }, {
+      runQuiz(qs('#rev-run', body), practiceItems, label, { track: '' }, {
         onRetry: () => renderBody(),
       });
       qs('#rev-run', body).scrollIntoView({ behavior: 'smooth', block: 'start' });

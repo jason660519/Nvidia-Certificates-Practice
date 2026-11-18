@@ -1,0 +1,383 @@
+{
+  "_note": "專業詞彙庫的本機示範檔（這一輪不寫入 Google Sheet）。dimensions 定義分面分類的標籤與顯示名；terms 只放示範詞的 tags、相關詞、文章與圖解設定。日後若 Sheet 新增 Exams/Types/Topics 欄位，改以 Sheet 為準，本檔再逐步退役。",
+  "dimensions": {
+    "exams": {
+      "title": { "zh": "考試科目", "en": "Exam" },
+      "values": {
+        "NCP-AII": { "zh": "NCP-AII", "en": "NCP-AII" },
+        "NCP-ARI": { "zh": "NCP-ARI", "en": "NCP-ARI" },
+        "NCP-GENL": { "zh": "NCP-GENL", "en": "NCP-GENL" }
+      }
+    },
+    "types": {
+      "title": { "zh": "內容類型", "en": "Type" },
+      "values": {
+        "hardware": { "zh": "硬體", "en": "Hardware" },
+        "software": { "zh": "軟體", "en": "Software" },
+        "concept": { "zh": "概念／方法", "en": "Concept" },
+        "protocol": { "zh": "協定／標準", "en": "Protocol" },
+        "tool": { "zh": "指令／工具", "en": "Tool" },
+        "operations": { "zh": "部署／維運", "en": "Operations" }
+      }
+    },
+    "topics": {
+      "title": { "zh": "技術主題", "en": "Topic" },
+      "values": {
+        "gpu": { "zh": "GPU 架構", "en": "GPU architecture" },
+        "memory": { "zh": "記憶體", "en": "Memory" },
+        "networking": { "zh": "網路互連", "en": "Networking" },
+        "storage": { "zh": "儲存", "en": "Storage" },
+        "power": { "zh": "電力", "en": "Power" },
+        "cooling": { "zh": "散熱", "en": "Cooling" },
+        "cluster": { "zh": "叢集管理", "en": "Cluster management" },
+        "training": { "zh": "模型訓練", "en": "Training" },
+        "finetuning": { "zh": "微調", "en": "Fine-tuning" },
+        "inference": { "zh": "推論", "en": "Inference" },
+        "rag": { "zh": "檢索生成", "en": "RAG" }
+      }
+    },
+    "products": {
+      "title": { "zh": "產品／架構", "en": "Product" },
+      "advanced": true,
+      "values": {
+        "blackwell": { "zh": "Blackwell Ultra", "en": "Blackwell Ultra" },
+        "gb300": { "zh": "GB300 NVL72", "en": "GB300 NVL72" },
+        "connectx": { "zh": "ConnectX", "en": "ConnectX" },
+        "tensorrt": { "zh": "TensorRT", "en": "TensorRT" }
+      }
+    }
+  },
+  "terms": {
+    "X-222": {
+      "types": ["hardware"],
+      "topics": ["gpu", "networking", "cooling"],
+      "products": ["blackwell", "gb300"],
+      "related": ["GENL-T141", "X-224", "X-088"],
+      "article": true,
+      "slug": "gb300-nvl72",
+      "figure": "Nvidia_Terminology/gb300-nvl72-X-222/gb300.svg",
+      "figureLabel": { "zh": "系統圖解", "en": "System diagram" },
+      "scope": { "zh": "GB300 NVL72 · NVIDIA Enterprise Reference Architecture", "en": "GB300 NVL72 · NVIDIA Enterprise Reference Architecture" },
+      "shortZh": "以 Blackwell Ultra GPU 與 Grace CPU 組成的液冷機櫃級系統，透過 NVLink 連結多顆 GPU。",
+      "shortEn": "A liquid-cooled, rack-scale system combining Blackwell Ultra GPUs, Grace CPUs and NVLink.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://www.nvidia.com/en-us/data-center/gb300-nvl72/", "NVIDIA GB300 NVL72 · 產品概覽"],
+        ["https://docs.nvidia.com/enterprise-reference-architectures/nvl72-ai-factory/latest/components.html", "NVIDIA Enterprise Reference Architecture · System Hardware & Components"]
+      ]
+    },
+    "GENL-T141": {
+      "exams": ["NCP-GENL"],
+      "types": ["hardware", "protocol"],
+      "topics": ["networking", "gpu"],
+      "related": ["X-222", "X-001", "X-018"],
+      "article": true,
+      "slug": "nvlink-nvswitch",
+      "figure": "Nvidia_Terminology/nvlink-nvswitch-GENL-T141/nvlink.svg",
+      "figureLabel": { "zh": "互連圖解", "en": "Interconnect diagram" },
+      "scope": { "zh": "NVLink 與 NVSwitch · 概念示意，不指定實體拓撲", "en": "NVLink and NVSwitch · conceptual, no specific physical topology" },
+      "shortZh": "NVLink 提供高速 GPU 互連；NVSwitch 交換晶片讓多顆 GPU 在同一 fabric 中互通。",
+      "shortEn": "NVLink connects GPUs at high bandwidth. NVSwitch connects multiple NVLinks into a GPU communication fabric.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://www.nvidia.com/en-us/data-center/nvlink/", "NVIDIA NVLink and NVLink Switch · 概念與世代規格"],
+        ["https://docs.nvidia.com/enterprise-reference-architectures/nvl72-ai-factory/latest/components.html", "GB300 NVL72 · 平台適用範圍"]
+      ]
+    },
+    "GENL-T099": {
+      "types": ["concept"],
+      "topics": ["memory", "inference"],
+      "related": ["GENL-T168", "X-018", "X-055"],
+      "article": true,
+      "slug": "kv-cache",
+      "figure": "Nvidia_Terminology/kv-cache-GENL-T099/kv-cache.svg",
+      "figureLabel": { "zh": "流程圖解", "en": "Flow diagram" },
+      "scope": { "zh": "自迴歸 LLM 推論 · KV Cache 概念", "en": "Autoregressive LLM inference · KV Cache concept" },
+      "shortZh": "保存先前 token 的 Key 與 Value，讓模型生成後續文字時重用已算過的狀態，減少重複運算。",
+      "shortEn": "Stores previous tokens' keys and values so later decoding steps can reuse them instead of recomputing them.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/", "NVIDIA Technical Blog · Mastering LLM Techniques: Inference Optimization"]
+      ]
+    },
+    "X-001": {
+      "types": ["protocol"],
+      "topics": ["networking"],
+      "related": ["X-006", "X-224", "AII-T238"],
+      "article": true,
+      "slug": "infiniband",
+      "figure": "Nvidia_Terminology/infiniband-X-001/infiniband.svg",
+      "figureLabel": { "zh": "拓撲圖解", "en": "Topology diagram" },
+      "scope": { "zh": "AI 叢集運算網路 · InfiniBand fabric 概念，不指定交換器型號", "en": "AI cluster compute fabric · InfiniBand concept, no specific switch model" },
+      "shortZh": "AI 叢集常用的 GPU 運算網路，具備無損、低延遲、高頻寬特性，原生支援 RDMA 與網內運算（SHARP）。",
+      "shortEn": "A lossless, low-latency, high-bandwidth interconnect used as the GPU compute fabric in AI clusters, with native RDMA and SHARP.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/networking/display/ufmenterpriseum", "NVIDIA · UFM Enterprise User Manual"]
+      ]
+    },
+    "X-006": {
+      "types": ["concept", "protocol"],
+      "topics": ["networking"],
+      "related": ["X-001", "X-224", "X-222"],
+      "article": true,
+      "slug": "rdma",
+      "figure": "Nvidia_Terminology/rdma-X-006/rdma.svg",
+      "figureLabel": { "zh": "資料路徑圖解", "en": "Data path diagram" },
+      "scope": { "zh": "RDMA 與核心繞過 · 概念示意", "en": "RDMA and kernel bypass · conceptual" },
+      "shortZh": "讓一台機器透過網卡直接讀寫另一台機器的記憶體，繞過遠端 CPU 與作業系統核心，延遲極低。",
+      "shortEn": "Lets a machine read or write another machine's memory directly through the NIC, bypassing the remote CPU and kernel.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/networking/display/ufmenterpriseum", "NVIDIA · UFM Enterprise User Manual"]
+      ]
+    },
+    "X-014": {
+      "types": ["hardware"],
+      "topics": ["gpu", "memory"],
+      "related": ["X-222", "X-018", "GENL-T141"],
+      "article": true,
+      "slug": "h100",
+      "figure": "Nvidia_Terminology/h100-X-014/h100.svg",
+      "figureLabel": { "zh": "重點區塊圖解", "en": "Key blocks diagram" },
+      "scope": { "zh": "Hopper 世代 · H100 重點規格概念", "en": "Hopper generation · H100 key specs concept" },
+      "shortZh": "Hopper 架構資料中心 GPU，具第四代 Tensor Core、支援 FP8 的 Transformer Engine、80 GB HBM3 與第四代 NVLink。",
+      "shortEn": "Hopper-architecture data-center GPU with 4th-gen Tensor Cores, an FP8 Transformer Engine, 80 GB HBM3 and 4th-gen NVLink.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html", "NVIDIA · DGX H100 User Guide"]
+      ]
+    },
+    "X-018": {
+      "types": ["hardware"],
+      "topics": ["memory"],
+      "related": ["GENL-T099", "X-222", "X-014"],
+      "article": true,
+      "slug": "hbm",
+      "figure": "Nvidia_Terminology/hbm-X-018/hbm.svg",
+      "figureLabel": { "zh": "結構圖解", "en": "Structure diagram" },
+      "scope": { "zh": "GPU 記憶體 · HBM 堆疊概念，不指定世代容量", "en": "GPU memory · HBM stacking concept, no generation-specific capacity" },
+      "shortZh": "與 GPU 晶片封裝在一起的堆疊式 DRAM，頻寬可達每秒數 TB，存放模型權重、激活值與 KV Cache。",
+      "shortEn": "Stacked DRAM packaged with the GPU die, providing several TB/s of bandwidth for weights, activations and the KV cache.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html", "NVIDIA · DGX H100 User Guide"]
+      ]
+    },
+    "X-021": {
+      "types": ["software"],
+      "topics": ["gpu"],
+      "related": ["X-024", "X-014", "GENL-T181"],
+      "article": true,
+      "slug": "cuda",
+      "figure": "Nvidia_Terminology/cuda-X-021/cuda.svg",
+      "figureLabel": { "zh": "軟體堆疊圖解", "en": "Software stack diagram" },
+      "scope": { "zh": "CUDA 平台 · 驅動與 Toolkit 分層概念", "en": "CUDA platform · driver and toolkit layering concept" },
+      "shortZh": "NVIDIA 的 GPU 平行運算平台與程式模型；應用程式的 Toolkit 版本必須被已安裝的驅動程式支援。",
+      "shortEn": "NVIDIA's parallel computing platform and programming model for GPUs; an app's Toolkit version must be supported by the installed driver.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/cuda/", "NVIDIA · CUDA Toolkit Documentation"]
+      ]
+    },
+    "X-024": {
+      "types": ["software", "tool"],
+      "topics": ["inference"],
+      "products": ["tensorrt"],
+      "related": ["GENL-T099", "GENL-T168", "X-021"],
+      "article": true,
+      "slug": "tensorrt",
+      "figure": "Nvidia_Terminology/tensorrt-X-024/tensorrt.svg",
+      "figureLabel": { "zh": "流程圖解", "en": "Flow diagram" },
+      "scope": { "zh": "TensorRT · 模型編譯與推論引擎概念", "en": "TensorRT · build and inference engine concept" },
+      "shortZh": "將訓練好的模型編譯為最佳化推論引擎的 SDK，運用層融合、kernel 調校與低精度減少延遲。",
+      "shortEn": "An SDK that compiles trained models into optimized inference engines using layer fusion, kernel auto-tuning and reduced precision.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://nvidia.github.io/TensorRT-LLM/", "NVIDIA · TensorRT-LLM"]
+      ]
+    },
+    "X-055": {
+      "types": ["concept"],
+      "topics": ["training", "inference"],
+      "related": ["GENL-T099", "X-024", "GENL-T168"],
+      "article": true,
+      "slug": "transformer",
+      "figure": "Nvidia_Terminology/transformer-X-055/transformer.svg",
+      "figureLabel": { "zh": "區塊圖解", "en": "Block diagram" },
+      "scope": { "zh": "Transformer 架構 · 單層區塊與 decoder-only 概念", "en": "Transformer architecture · single block and decoder-only concept" },
+      "shortZh": "大型語言模型背後的神經網路架構，由自注意力與前饋區塊堆疊而成，decoder-only 變體逐個 token 生成文字。",
+      "shortEn": "The neural network architecture behind LLMs: stacked self-attention and feed-forward blocks; decoder-only variants generate text token by token.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/rag/index.html", "NVIDIA · RAG Documentation"]
+      ]
+    },
+    "X-088": {
+      "types": ["hardware", "operations"],
+      "topics": ["cooling"],
+      "related": ["X-222", "ARI-T001", "X-178"],
+      "article": true,
+      "slug": "liquid-cooling",
+      "figure": "Nvidia_Terminology/liquid-cooling-X-088/liquid-cooling.svg",
+      "figureLabel": { "zh": "迴路圖解", "en": "Loop diagram" },
+      "scope": { "zh": "直接液冷 · 冷板、manifold 與 CDU 迴路概念", "en": "Direct liquid cooling · cold plate, manifold and CDU loop concept" },
+      "shortZh": "以冷卻液流經 GPU 與 CPU 的冷板帶走熱量，並由 CDU 分配冷卻液；高密度機櫃必須採用。",
+      "shortEn": "Removes heat with coolant pumped through cold plates on GPUs and CPUs, distributed by a CDU; required for very dense racks.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/dgx-superpod/design-guides/dgx-superpod-data-center-design-h100/latest/cooling.html", "NVIDIA · DGX SuperPOD Data Center Design · Cooling"]
+      ]
+    },
+    "X-224": {
+      "types": ["hardware"],
+      "topics": ["networking"],
+      "products": ["connectx", "gb300"],
+      "related": ["X-222", "X-001", "X-006"],
+      "article": true,
+      "slug": "connectx-8",
+      "figure": "Nvidia_Terminology/connectx-8-X-224/connectx-8.svg",
+      "figureLabel": { "zh": "連接圖解", "en": "Connection diagram" },
+      "scope": { "zh": "ConnectX-8 SuperNIC · GB300 NVL72 每 GPU 800 Gb/s", "en": "ConnectX-8 SuperNIC · 800 Gb/s per GPU in GB300 NVL72" },
+      "shortZh": "第八代 ConnectX SuperNIC，在 GB300 NVL72 中為每顆 GPU 提供 800 Gb/s，支援 InfiniBand 與乙太網路並具 RDMA。",
+      "shortEn": "Eighth-generation ConnectX SuperNIC providing 800 Gb/s per GPU in GB300 NVL72, for InfiniBand and Ethernet with RDMA.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/enterprise-reference-architectures/nvl72-ai-factory/latest/overview.html", "NVIDIA · GB300 NVL72 AI Factory"]
+      ]
+    },
+    "AII-T238": {
+      "types": ["protocol", "concept"],
+      "topics": ["networking"],
+      "related": ["X-001", "X-006", "X-002"],
+      "article": true,
+      "slug": "adaptive-routing-sharp",
+      "figure": "Nvidia_Terminology/adaptive-routing-sharp-AII-T238/adaptive-routing-sharp.svg",
+      "figureLabel": { "zh": "機制圖解", "en": "Mechanism diagram" },
+      "scope": { "zh": "Quantum InfiniBand · AR 與 SHARP 交換器加速", "en": "Quantum InfiniBand · AR and SHARP switch accelerations" },
+      "shortZh": "Quantum InfiniBand 交換器加速：AR 依負載即時改道避開壅塞；SHARP 把 All-Reduce 加總卸載到交換器晶片內執行。",
+      "shortEn": "Quantum InfiniBand switch accelerations: AR reroutes packets away from congested links in real time; SHARP offloads collective reduction into the switch.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/networking/display/ufmenterpriseum", "NVIDIA · UFM Enterprise User Manual"]
+      ]
+    },
+    "GENL-T181": {
+      "types": ["software", "concept"],
+      "topics": ["gpu", "cluster"],
+      "related": ["X-021", "GENL-T179", "GENL-T180"],
+      "article": true,
+      "slug": "mig-vs-mps",
+      "figure": "Nvidia_Terminology/mig-vs-mps-GENL-T181/mig-vs-mps.svg",
+      "figureLabel": { "zh": "對比圖解", "en": "Comparison diagram" },
+      "scope": { "zh": "GPU 共享 · MIG 硬體切分與 MPS 邏輯共享對比", "en": "GPU sharing · MIG hardware partitioning vs MPS logical sharing" },
+      "shortZh": "MIG 從硬體切分 GPU 為最多 7 個隔離實例；MPS 讓多個 CUDA 程序邏輯共享運算引擎，但無硬體記憶體邊界。",
+      "shortEn": "MIG physically partitions a GPU into up to 7 isolated instances; MPS logically shares compute engines across processes without hard memory partitioning.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html", "NVIDIA · MIG User Guide"]
+      ]
+    },
+    "X-223": {
+      "types": ["hardware"],
+      "topics": ["gpu", "memory"],
+      "products": ["blackwell"],
+      "related": ["X-222", "X-014", "X-018"],
+      "article": true,
+      "slug": "blackwell-ultra",
+      "figure": "Nvidia_Terminology/blackwell-ultra-X-223/blackwell-ultra.svg",
+      "figureLabel": { "zh": "結構圖解", "en": "Structure diagram" },
+      "scope": { "zh": "Blackwell Ultra · B300／GB300 雙晶粒與 HBM3e 概念", "en": "Blackwell Ultra · dual-die B300/GB300 and HBM3e concept" },
+      "shortZh": "Blackwell 世代的加強版（B300、GB300），每顆 GPU 約 288 GB HBM3e，稠密 FP4 運算量高於 B200。",
+      "shortEn": "A Blackwell-generation refresh (B300/GB300) with about 288 GB HBM3e per GPU and higher dense FP4 throughput than B200.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/enterprise-reference-architectures/nvl72-ai-factory/latest/overview.html", "NVIDIA · GB300 NVL72 AI Factory"]
+      ]
+    },
+    "X-002": {
+      "types": ["protocol"],
+      "topics": ["networking"],
+      "related": ["X-042", "X-001", "AII-T238"],
+      "article": true,
+      "slug": "ndr",
+      "figure": "Nvidia_Terminology/ndr-X-002/ndr.svg",
+      "figureLabel": { "zh": "世代圖解", "en": "Generation diagram" },
+      "scope": { "zh": "InfiniBand 速度世代 · HDR／NDR／XDR 每埠頻寬", "en": "InfiniBand speed generations · HDR/NDR/XDR per-port bandwidth" },
+      "shortZh": "InfiniBand 的速度世代，每埠 400 Gb/s（HDR 為 200、XDR 為 800 Gb/s），常見於 Quantum-2 交換器與 ConnectX-7 網卡。",
+      "shortEn": "An InfiniBand speed generation at 400 Gb/s per port (HDR 200, XDR 800), found on Quantum-2 switches and ConnectX-7 adapters.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/networking/display/ufmenterpriseum", "NVIDIA · UFM Enterprise User Manual"]
+      ]
+    },
+    "X-042": {
+      "types": ["hardware"],
+      "topics": ["networking"],
+      "related": ["X-002", "X-001", "AII-T238"],
+      "article": true,
+      "slug": "quantum-2",
+      "figure": "Nvidia_Terminology/quantum-2-X-042/quantum-2.svg",
+      "figureLabel": { "zh": "面板圖解", "en": "Switch diagram" },
+      "scope": { "zh": "Quantum-2 QM9700 · NDR 400 Gb/s 交換器概念", "en": "Quantum-2 QM9700 · NDR 400 Gb/s switch concept" },
+      "shortZh": "NVIDIA 的 NDR 400 Gb/s InfiniBand 交換器系列（如 QM9700，32 個 OSFP 插槽提供 64 埠），支援 SHARPv3 網內運算。",
+      "shortEn": "NVIDIA's NDR 400 Gb/s InfiniBand switch family (e.g. QM9700 with 64 ports over 32 OSFP cages), supporting SHARPv3.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/networking/display/ufmenterpriseum", "NVIDIA · UFM Enterprise User Manual"]
+      ]
+    },
+    "AII-T212": {
+      "exams": ["NCP-AII"],
+      "types": ["hardware", "software"],
+      "topics": ["networking", "storage", "cluster"],
+      "related": ["X-006", "X-224", "X-001"],
+      "article": true,
+      "slug": "bluefield-dpu-doca",
+      "figure": "Nvidia_Terminology/bluefield-dpu-doca-AII-T212/bluefield-dpu-doca.svg",
+      "figureLabel": { "zh": "方塊圖解", "en": "Block diagram" },
+      "scope": { "zh": "BlueField DPU · ConnectX／Arm／加速器與 DOCA 服務概念", "en": "BlueField DPU · ConnectX, Arm, accelerators and DOCA services concept" },
+      "shortZh": "結合高速 ConnectX 網卡、獨立 Arm 核心與硬體加速引擎的資料中心晶片，透過 DOCA 將網路、儲存與安全從主機 CPU 卸載。",
+      "shortEn": "A data-center chip combining ConnectX networking, Arm cores and hardware accelerators; DOCA offloads network, storage and security from the host CPU.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/doca/sdk/index.html", "NVIDIA · DOCA SDK"]
+      ]
+    },
+    "X-091": {
+      "exams": ["NCP-AII"],
+      "types": ["tool"],
+      "topics": ["cluster"],
+      "related": ["GENL-T181", "X-014", "X-222"],
+      "article": true,
+      "slug": "nvidia-smi",
+      "figure": "Nvidia_Terminology/nvidia-smi-X-091/nvidia-smi.svg",
+      "figureLabel": { "zh": "輸出圖解", "en": "Output diagram" },
+      "scope": { "zh": "nvidia-smi · GPU 狀態查詢與拓撲檢視", "en": "nvidia-smi · GPU status queries and topology view" },
+      "shortZh": "隨 NVIDIA 驅動安裝的命令列工具，用於查詢與管理 GPU：使用率、記憶體、溫度、功耗、ECC、時脈、MIG 與拓撲。",
+      "shortEn": "The CLI installed with the NVIDIA driver for querying and managing GPUs: utilization, memory, temperature, power, ECC, clocks, MIG and topology.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html", "NVIDIA · DGX H100 User Guide"]
+      ]
+    },
+    "GENL-T168": {
+      "exams": ["NCP-GENL"],
+      "types": ["concept"],
+      "topics": ["memory", "inference"],
+      "related": ["GENL-T099", "X-024", "GENL-T181"],
+      "article": true,
+      "slug": "prefix-caching",
+      "figure": "Nvidia_Terminology/prefix-caching-GENL-T168/prefix-caching.svg",
+      "figureLabel": { "zh": "機制圖解", "en": "Mechanism diagram" },
+      "scope": { "zh": "TensorRT-LLM · 前綴 KV Cache 重用概念", "en": "TensorRT-LLM · shared-prefix KV cache reuse concept" },
+      "shortZh": "將多個請求共用的 System Prompt 或長文檔前綴之 KV Cache 分頁區塊雜湊保留並跨請求重用，跳過重複 Prefill、縮短 TTFT。",
+      "shortEn": "Hashes and reuses KV cache blocks of shared system prompts or long document prefixes across requests, skipping redundant prefill and cutting TTFT.",
+      "verifiedAt": "2026-11-18",
+      "sources": [
+        ["https://nvidia.github.io/TensorRT-LLM/", "NVIDIA · TensorRT-LLM"]
+      ]
+    },
+    "ARI-T001": { "types": ["hardware"], "topics": ["power"] }
+  }
+}

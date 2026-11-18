@@ -1,0 +1,459 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "M-batch-m01",
+ "items": [
+  {
+   "id": "AII-bulk-test1_005",
+   "sheetId": "test1_005",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "多執行個體 GPU 模式啟用 (Multi-Instance GPU / MIG Configuration)",
+   "qEn": "Which command enables MIG mode on GPU 0?",
+   "qZh": "哪一個指令可在 GPU 0 上啟用 MIG 模式？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-smi -i 0 -mig 1",
+     "zh": "nvidia-smi -i 0 -mig 1"
+    },
+    {
+     "k": "B",
+     "en": "docker run --gpus all, which only starts a container with all GPUs",
+     "zh": "docker run --gpus all，只是啟動可使用所有 GPU 的容器"
+    },
+    {
+     "k": "C",
+     "en": "nvcc -V, which prints the compiler version",
+     "zh": "nvcc -V，列出編譯器版本"
+    },
+    {
+     "k": "D",
+     "en": "systemctl restart multi-user.target, which restarts the system target",
+     "zh": "systemctl restart multi-user.target，重新啟動系統 target"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】nvidia-smi -i <GPU 編號> -mig 1 啟用該 GPU 的 MIG 模式；變更可能需要重設 GPU 才會生效，之後再建立 GPU 與 compute instance。[EN] nvidia-smi -i <GPU index> -mig 1 enables MIG mode on that GPU; the change may need a GPU reset to take effect, after which GPU and compute instances are created.",
+   "rationales": {
+    "A": "【正確 (A)】nvidia-smi -i <GPU 編號> -mig 1 啟用該 GPU 的 MIG 模式；變更可能需要重設 GPU 才會生效，之後再建立 GPU 與 compute instance。[EN] nvidia-smi -i <GPU index> -mig 1 enables MIG mode on that GPU; the change may need a GPU reset to take effect, after which GPU and compute instances are created.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html",
+   "rewriteOf": "AII-bulk-test1_005",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test1_072",
+   "sheetId": "test1_072",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "雙活都會區儲存複寫與見證機制 (SRDF/Metro with Witness)",
+   "qEn": "Which SRDF configuration lets two sites present the same devices as read/write at the same time, with a witness to arbitrate failures?",
+   "qZh": "哪一種 SRDF 配置可讓兩個站點同時以讀寫方式提供相同裝置，並以 witness 在故障時仲裁？",
+   "options": [
+    {
+     "k": "A",
+     "en": "SRDF/Star multi-hop async, which protects three sites",
+     "zh": "SRDF/Star 多跳非同步，保護三個站點"
+    },
+    {
+     "k": "B",
+     "en": "SRDF/DM, which is meant for data migration",
+     "zh": "SRDF/DM，用於資料遷移"
+    },
+    {
+     "k": "C",
+     "en": "SRDF/Metro with a witness",
+     "zh": "搭配 witness 的 SRDF/Metro"
+    },
+    {
+     "k": "D",
+     "en": "SRDF/A cascaded, which replicates asynchronously in a chain",
+     "zh": "SRDF/A 串接，以串聯方式非同步複寫"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】SRDF/Metro 讓兩端裝置同時可讀寫（雙活），搭配 witness 在站點或連結失效時判斷哪一端繼續提供服務。[EN] SRDF/Metro makes both sides read/write at once (active-active), and a witness decides which side keeps serving when a site or link fails.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】SRDF/Metro 讓兩端裝置同時可讀寫（雙活），搭配 witness 在站點或連結失效時判斷哪一端繼續提供服務。[EN] SRDF/Metro makes both sides read/write at once (active-active), and a witness decides which side keeps serving when a site or link fails.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/srdf/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/srdf/docs",
+   "rewriteOf": "AII-bulk-test1_072",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test1_083",
+   "sheetId": "test1_083",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "SXM5 與 NVLink 互連架構 (SXM5 & NVLink Interconnect Architecture)",
+   "qEn": "Why choose DGX H100 systems over commodity PCIe GPU servers for large training jobs?",
+   "qZh": "為什麼大型訓練工作會選擇 DGX H100，而不是一般的 PCIe GPU 伺服器？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Because they use magnetic tape for storage",
+     "zh": "因為使用磁帶儲存"
+    },
+    {
+     "k": "B",
+     "en": "Because of the high GPU-to-GPU bandwidth of SXM5 GPUs connected through NVLink and NVSwitch",
+     "zh": "因為 SXM5 GPU 透過 NVLink 與 NVSwitch 互連，GPU 之間頻寬很高"
+    },
+    {
+     "k": "C",
+     "en": "Because they run only on 110 V wall outlets",
+     "zh": "因為只能使用 110 V 牆壁插座"
+    },
+    {
+     "k": "D",
+     "en": "Because they need no network connection at all",
+     "zh": "因為完全不需要網路連線"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】DGX H100 使用 SXM5 GPU，以 NVLink／NVSwitch 提供極高的 GPU 間頻寬，適合通訊量大的大型模型訓練；一般 PCIe 伺服器的 GPU 間頻寬低得多。[EN] DGX H100 uses SXM5 GPUs connected through NVLink/NVSwitch for very high GPU-to-GPU bandwidth, which suits communication-heavy training; typical PCIe servers have far lower GPU-to-GPU bandwidth.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】DGX H100 使用 SXM5 GPU，以 NVLink／NVSwitch 提供極高的 GPU 間頻寬，適合通訊量大的大型模型訓練；一般 PCIe 伺服器的 GPU 間頻寬低得多。[EN] DGX H100 uses SXM5 GPUs connected through NVLink/NVSwitch for very high GPU-to-GPU bandwidth, which suits communication-heavy training; typical PCIe servers have far lower GPU-to-GPU bandwidth.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "rewriteOf": "AII-bulk-test1_083",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test1_161",
+   "sheetId": "test1_161",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "每秒輸入輸出操作次數 (Input/Output Operations Per Second - IOPS)",
+   "qEn": "What does the IOPS metric of a storage array measure?",
+   "qZh": "儲存陣列的 IOPS 指標衡量什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The number of I/O operations completed per second",
+     "zh": "每秒完成的 I/O 操作數"
+    },
+    {
+     "k": "B",
+     "en": "The data reduction ratio",
+     "zh": "資料縮減比"
+    },
+    {
+     "k": "C",
+     "en": "The total capacity in gigabytes per hour",
+     "zh": "每小時的總容量（GB）"
+    },
+    {
+     "k": "D",
+     "en": "The rotation speed of the disk motor",
+     "zh": "磁碟馬達的轉速"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】IOPS（Input/Output Operations Per Second）是每秒完成的 I/O 操作數，用於衡量工作負載強度與陣列效能。[EN] IOPS (Input/Output Operations Per Second) counts the I/O operations completed per second and measures workload intensity and array performance.",
+   "rationales": {
+    "A": "【正確 (A)】IOPS（Input/Output Operations Per Second）是每秒完成的 I/O 操作數，用於衡量工作負載強度與陣列效能。[EN] IOPS (Input/Output Operations Per Second) counts the I/O operations completed per second and measures workload intensity and array performance.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_161",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test1_164",
+   "sheetId": "test1_164",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.2 RoCEv2 無損乙太網路、PFC/ECN 壅塞控制與 Cumulus/NVUE 配置 (RoCEv2, PFC/ECN, BGP/EVPN & Cumulus Linux)",
+   "topic": "雙埠網卡主動-主動鏈路聚合備援 (Dual-Port Active-Active NIC Bonding)",
+   "qEn": "Which configuration keeps a node's data feed running if one network port or link fails?",
+   "qZh": "哪一種設定可在其中一個網路連接埠或連線失效時，讓節點的資料傳輸持續運作？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A dual-port NIC with both ports active in a bonded or aggregated link, ideally to two switches",
+     "zh": "雙埠網卡且兩個埠皆啟用，組成綁定或聚合的連線，最好接到兩台交換器"
+    },
+    {
+     "k": "B",
+     "en": "Increasing the spindle speed of local drives",
+     "zh": "提高本機磁碟的轉速"
+    },
+    {
+     "k": "C",
+     "en": "Converting block data into object data",
+     "zh": "把區塊資料轉換成物件資料"
+    },
+    {
+     "k": "D",
+     "en": "Reducing host CPU time to zero",
+     "zh": "把主機 CPU 時間降為零"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】雙埠網卡以 active-active 方式綁定或聚合，並接到不同交換器，可在單一連接埠或連線失效時繼續傳輸。[EN] A dual-port NIC bonded or aggregated in active-active mode and cabled to two switches keeps traffic flowing when a single port or link fails.",
+   "rationales": {
+    "A": "【正確 (A)】雙埠網卡以 active-active 方式綁定或聚合，並接到不同交換器，可在單一連接埠或連線失效時繼續傳輸。[EN] A dual-port NIC bonded or aggregated in active-active mode and cabled to two switches keeps traffic flowing when a single port or link fails.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test1_164",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test1_176",
+   "sheetId": "test1_176",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.2 RoCEv2 無損乙太網路、PFC/ECN 壅塞控制與 Cumulus/NVUE 配置 (RoCEv2, PFC/ECN, BGP/EVPN & Cumulus Linux)",
+   "topic": "乙太網路頻寬管理與 RoCE 壅塞控制 (ETS & RoCE Congestion Control)",
+   "qEn": "Which mechanisms give each tenant a guaranteed share of bandwidth and keep RoCE traffic lossless on a Spectrum Ethernet fabric?",
+   "qZh": "哪些機制可在 Spectrum 乙太網路上，為各租戶保證頻寬份額，並讓 RoCE 流量維持無損？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Static route tagging only",
+     "zh": "只使用靜態路由標記"
+    },
+    {
+     "k": "B",
+     "en": "A host multipathing driver",
+     "zh": "主機多路徑驅動程式"
+    },
+    {
+     "k": "C",
+     "en": "InfiniBand subnet manager parsing",
+     "zh": "InfiniBand subnet manager 解析"
+    },
+    {
+     "k": "D",
+     "en": "Enhanced Transmission Selection (ETS) together with PFC and ECN congestion control",
+     "zh": "Enhanced Transmission Selection（ETS），搭配 PFC 與 ECN 壅塞控制"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】ETS 依流量類別分配頻寬，PFC 與 ECN 控制壅塞並避免封包丟失，是 RoCE 無損乙太網路的基本組合。[EN] ETS assigns bandwidth per traffic class, while PFC and ECN control congestion and avoid packet loss, the basic combination for lossless RoCE Ethernet.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】ETS 依流量類別分配頻寬，PFC 與 ECN 控制壅塞並避免封包丟失，是 RoCE 無損乙太網路的基本組合。[EN] ETS assigns bandwidth per traffic class, while PFC and ECN control congestion and avoid packet loss, the basic combination for lossless RoCE Ethernet."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test1_176",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_057",
+   "sheetId": "test2_057",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand RDMA 效能驗證工具 (perftest: ib_write_bw / ib_read_lat)",
+   "qEn": "Which tools from the perftest package measure RDMA bandwidth and latency between two InfiniBand nodes?",
+   "qZh": "perftest 套件中的哪些工具可量測兩個 InfiniBand 節點之間的 RDMA 頻寬與延遲？",
+   "options": [
+    {
+     "k": "A",
+     "en": "ping localhost, which tests only the loopback interface",
+     "zh": "ping localhost，只測試 loopback 介面"
+    },
+    {
+     "k": "B",
+     "en": "tail -f /var/log/nginx/access.log, which follows a web server log",
+     "zh": "tail -f /var/log/nginx/access.log，追蹤網頁伺服器日誌"
+    },
+    {
+     "k": "C",
+     "en": "wireshark, which captures packets on Ethernet",
+     "zh": "wireshark，在乙太網路上擷取封包"
+    },
+    {
+     "k": "D",
+     "en": "ib_write_bw and ib_read_lat",
+     "zh": "ib_write_bw 與 ib_read_lat"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】perftest 的 ib_write_bw 量測 RDMA 寫入頻寬、ib_read_lat 量測 RDMA 讀取延遲，需在兩個節點上分別執行（一端為 server、另一端為 client）。[EN] In perftest, ib_write_bw measures RDMA write bandwidth and ib_read_lat measures RDMA read latency; run it on two nodes, one as server and one as client.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】perftest 的 ib_write_bw 量測 RDMA 寫入頻寬、ib_read_lat 量測 RDMA 讀取延遲，需在兩個節點上分別執行（一端為 server、另一端為 client）。[EN] In perftest, ib_write_bw measures RDMA write bandwidth and ib_read_lat measures RDMA read latency; run it on two nodes, one as server and one as client."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/linux-rdma/perftest",
+   "sourceUrl": "https://github.com/linux-rdma/perftest",
+   "rewriteOf": "AII-bulk-test2_057",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_106",
+   "sheetId": "test2_106",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.3 BlueField DPU、GPUDirect RDMA 與多網路平面拓撲 (BlueField DPU, GPUDirect RDMA & Multi-Rail Fabrics)",
+   "topic": "BlueField DPU 硬體加速與隔離 (BlueField DPU Hardware Acceleration & Isolation)",
+   "qEn": "What do NVIDIA BlueField DPUs offload and isolate from the host in a data center?",
+   "qZh": "NVIDIA BlueField DPU 在資料中心裡，把哪些工作從主機卸載並加以隔離？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Only the resizing of block sizes",
+     "zh": "只負責調整區塊大小"
+    },
+    {
+     "k": "B",
+     "en": "Network virtualization, NVMe-oF storage and security services, isolated from the host CPU",
+     "zh": "網路虛擬化、NVMe-oF 儲存與安全服務，並與主機 CPU 隔離"
+    },
+    {
+     "k": "C",
+     "en": "Only the serialization of data tracks into a single thread",
+     "zh": "只負責把資料 track 序列化為單一執行緒"
+    },
+    {
+     "k": "D",
+     "en": "Only the encryption of backend SAS media",
+     "zh": "只負責後端 SAS 媒體的加密"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】BlueField DPU 把網路虛擬化、NVMe-oF 儲存與安全等基礎架構服務卸載到 DPU 上，並與主機分離，釋放主機 CPU 並強化隔離。[EN] BlueField DPUs offload infrastructure services such as network virtualization, NVMe-oF storage and security onto the DPU, separate from the host, freeing host CPU and strengthening isolation.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】BlueField DPU 把網路虛擬化、NVMe-oF 儲存與安全等基礎架構服務卸載到 DPU 上，並與主機分離，釋放主機 CPU 並強化隔離。[EN] BlueField DPUs offload infrastructure services such as network virtualization, NVMe-oF storage and security onto the DPU, separate from the host, freeing host CPU and strengthening isolation.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/doca/sdk/index.html",
+   "sourceUrl": "https://docs.nvidia.com/doca/sdk/index.html",
+   "rewriteOf": "AII-bulk-test2_106",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_112",
+   "sheetId": "test2_112",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "外部 NVSwitch 跨節點擴展架構 (External NVSwitch Scale-Out Architecture)",
+   "qEn": "What limit does an NVLink Switch System remove when scaling beyond a single DGX node?",
+   "qZh": "NVLink Switch System 在擴展到單一 DGX 節點以外時，解除了什麼限制？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Building power fluctuations",
+     "zh": "建築物電力波動"
+    },
+    {
+     "k": "B",
+     "en": "The limit on rack weight",
+     "zh": "機架重量上限"
+    },
+    {
+     "k": "C",
+     "en": "The limit of NVLink connectivity to the GPUs inside one node, by extending the NVLink domain across nodes",
+     "zh": "NVLink 連線僅限於單一節點內部 GPU 的限制，把 NVLink 網域延伸到多個節點"
+    },
+    {
+     "k": "D",
+     "en": "The need to back up files to tape",
+     "zh": "需要把檔案備份到磁帶"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】NVLink Switch System 以外部 NVLink 交換器，把 NVLink 互連從單一節點內部延伸到多個節點，讓更多 GPU 在同一個高頻寬網域中。[EN] The NVLink Switch System uses external NVLink switches to extend the NVLink interconnect from inside one node to several nodes, so more GPUs share one high-bandwidth domain.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】NVLink Switch System 以外部 NVLink 交換器，把 NVLink 互連從單一節點內部延伸到多個節點，讓更多 GPU 在同一個高頻寬網域中。[EN] The NVLink Switch System uses external NVLink switches to extend the NVLink interconnect from inside one node to several nodes, so more GPUs share one high-bandwidth domain.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.nvidia.com/en-us/data-center/nvlink/",
+   "sourceUrl": "https://www.nvidia.com/en-us/data-center/nvlink/",
+   "rewriteOf": "AII-bulk-test2_112",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  }
+ ]
+}

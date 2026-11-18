@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111411">
+  <title>專業詞彙庫 · NCP Learning</title>
+  <meta name="description" content="NCP 專業詞彙庫改版預覽：依考試、技術主題與內容類型探索 AI 與加速運算。">
+  <link rel="icon" href="../../icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../../#/" class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>NCP <strong>Learning</strong></span></a>
+      <nav aria-label="主要導覽">
+        <a href="../../#/">首頁</a><a href="../../#/flashcards">詞彙卡</a><a href="#/" aria-current="page">詞彙庫</a><a href="../../#/quiz">單元測驗</a><a href="../../#/review">複習中心</a><a href="../../#/dashboard">進度</a>
+      </nav>
+      <div class="header-actions"><span class="preview-label">設計預覽</span><button class="text-button mapping-open" type="button">分類與欄位規劃 <span aria-hidden="true">↗</span></button></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="index-page">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-inner">
+          <div class="hero-copy"><p class="eyebrow">AI & ACCELERATED COMPUTING</p><h1 id="page-title">專業詞彙庫</h1><p class="hero-subtitle">從一個詞，理解整個技術世界。</p><p class="hero-description">探索 AI、GPU 與資料中心的核心概念，<br class="desktop-break">用圖解建立理解，串起你的認證學習。</p><a class="hero-link" href="#explore">探索詞彙 <span aria-hidden="true">↓</span></a></div>
+          <img class="hero-art" src="assets/hero.svg" width="680" height="360" alt="" fetchpriority="high">
+        </div>
+      </section>
+      <div class="explorer wrap" id="explore">
+        <aside class="sidebar" aria-label="詞彙篩選">
+          <div class="sidebar-heading"><h2>篩選詞彙</h2><button class="text-button reset-all" type="button">重設</button></div>
+          <label class="search-label" for="search">搜尋</label><div class="search-wrap"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="search" type="search" autocomplete="off" placeholder="搜尋詞彙、縮寫或中文…" aria-controls="results"></div>
+          <div id="desktop-facets"></div>
+          <div class="sidebar-note">分類預覽以部分詞彙示範。<br>原有詞彙與審核狀態保留。<button class="mapping-open text-button" type="button">查看分類規劃 ↗</button></div>
+        </aside>
+        <section class="results-section" aria-label="詞彙結果">
+          <div class="results-title"><div><p class="eyebrow light">EXPLORE THE GLOSSARY</p><h2>探索專業詞彙 <span id="total-count"></span></h2></div><label class="language-label">顯示語言<select id="language"><option value="both">中英對照</option><option value="en">English</option></select></label></div>
+          <div class="mobile-search"><label class="sr-only" for="mobile-search">搜尋詞彙</label><div class="search-wrap"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="mobile-search" type="search" placeholder="搜尋詞彙、縮寫或中文…" autocomplete="off" aria-controls="results"></div></div>
+          <div class="toolbar"><div class="toolbar-leading"><button id="open-filters" class="outline-button" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M6 12h12M9 18h6"/></svg>篩選 <span id="filter-count"></span></button><p id="result-count" role="status" aria-live="polite"></p></div><div class="toolbar-controls"><label><span class="sr-only">排序方式</span><select id="sort"><option value="featured">精選圖解優先</option><option value="az">詞名 A–Z</option><option value="updated">最近更新</option></select></label><div class="view-toggle" role="group" aria-label="顯示方式"><button type="button" data-view="grid" aria-label="卡片檢視" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button><button type="button" data-view="list" aria-label="列表檢視" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h3v3H3zM10 6h11M3 11h3v3H3zM10 12h11M3 17h3v3H3zM10 18h11"/></svg></button></div></div></div>
+          <div id="selected-filters" class="selected-filters"></div>
+          <p class="preview-note">版型審閱版：收錄現有詞彙；新增 tags 與三篇圖文內容為示範，尚未寫入正式資料。</p>
+          <div id="results" class="term-grid"></div>
+          <div id="pagination" class="pagination"></div>
+        </section>
+      </div>
+    </section>
+    <section id="detail-page" hidden></section>
+    <div id="load-error" class="wrap load-error" role="alert" hidden></div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><div><strong>NCP Learning</strong><p>理解概念，連結知識。</p></div><div><a href="https://www.nvidia.com/en-au/glossary/" target="_blank" rel="noopener noreferrer">NVIDIA 官方詞彙庫 ↗</a><span>個人認證學習專案 · 設計預覽</span></div></div></footer>
+  <dialog id="filter-dialog" aria-labelledby="filter-dialog-title"><div class="dialog-heading"><h2 id="filter-dialog-title">篩選詞彙</h2><button class="icon-button" type="button" data-close="filter-dialog" aria-label="關閉篩選">×</button></div><div id="mobile-facets"></div><div class="filter-dialog-footer"><button class="text-button reset-all" type="button">重設條件</button><button class="primary-button" type="button" data-close="filter-dialog" id="apply-filters">顯示詞彙</button></div></dialog>
+  <dialog id="image-dialog" class="image-dialog" aria-labelledby="image-title"><div class="dialog-heading"><h2 id="image-title">圖解</h2><button class="icon-button" data-close="image-dialog" type="button" aria-label="關閉圖片">×</button></div><img id="enlarged-image" alt=""><p id="image-caption"></p></dialog>
+  <dialog id="mapping-dialog" class="mapping-dialog" aria-labelledby="mapping-title"><div class="dialog-heading"><div><p class="eyebrow light">CONTENT MODEL · 階段 A</p><h2 id="mapping-title">一個詞彙，多個探索入口</h2></div><button class="icon-button" data-close="mapping-dialog" type="button" aria-label="關閉欄位規劃">×</button></div><p class="mapping-intro">考試、類型與主題各自分類。Sheet 統一管理 metadata，Markdown 專注圖文詳解；以既有 ID 串接，避免重複維護。</p><div class="facet-example"><span>NVLink & NVSwitch</span><div><b>考試</b><span>NCP-GENL</span><span>NCP-AII（提案）</span></div><div><b>類型</b><span>硬體</span><span>協定／標準</span></div><div><b>主題</b><span>網路互連</span><span>GPU 架構</span></div></div><p class="mapping-note">示範規則：同一分類內多選為「或」，不同分類之間為「且」。新增考試關聯為設計提案，待逐詞核對。</p><div class="mapping-table-wrap"><table><caption>核准畫面後的欄位變更範圍</caption><thead><tr><th scope="col">資料</th><th scope="col">維護位置</th><th scope="col">對應方式</th></tr></thead><tbody><tr><th scope="row">ID、名稱、別名、中英短定義</th><td>Terminology · 保留</td><td>沿用現有欄位與永久 ID</td></tr><tr><th scope="row">Exams</th><td>Terminology · 新增</td><td>多科目 key 陣列；未填才沿用 Track</td></tr><tr><th scope="row">Types／Topics／Products</th><td>Terminology · 新增</td><td>受控 tags key 陣列</td></tr><tr><th scope="row">RelatedTermIDs</th><td>Terminology · 新增</td><td>永久 ID 陣列，建置時驗證</td></tr><tr><th scope="row">AppliesTo／VerifiedAt</th><td>Terminology · 新增</td><td>適用版本與實際核對日期</td></tr><tr><th scope="row">標籤中英名稱、定義、狀態</th><td>Tags · 新增分頁</td><td>key、維度、顯示名、定義、啟用狀態</td></tr><tr><th scope="row">科目對應章節</th><td>TermExamMappings · 按需新增</td><td>termId＋examKey＋section＋topic</td></tr><tr><th scope="row">長文、圖說、逐段來源</th><td>一詞一份 Markdown</td><td>依檔名 ID 合併，不重複編輯 tags</td></tr><tr><th scope="row">圖解與照片</th><td>對應 ID 的素材目錄</td><td>來源、alt、型號／版本與圖說</td></tr></tbody></table></div><p class="mapping-note">Track 保持單一主科相容欄位；Kind、Status、詞卡資格及既有學習進度維持原規則。此預覽沒有修改 Sheet 或正式資料。</p><a class="source-link" href="../../../GLOSSARY-REDESIGN-PLAN.md" id="plan-link" hidden>完整計劃書</a></dialog>
+  <script type="module" src="preview.js"></script>
+</body>
+</html>

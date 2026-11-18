@@ -23,6 +23,11 @@ export async function renderQuiz(root, params) {
   const showZh = I18N.showZh();
   const L = (s) => (showZh ? s : enLabel(s));
 
+  if (!idx.tracks.length) {
+    root.innerHTML = `<h1>${esc(t('quiz_title'))}</h1><div class="card">${esc(t('quiz_pending'))}</div>`;
+    return;
+  }
+
   const prefs = Object.assign({ track: idx.tracks[0].id, group: '', set: 'ALL', count: '20', domain: 'ALL' }, loadPrefs());
   if (params.track && idx.tracks.some((x) => x.id === params.track)) {
     if (prefs.track !== params.track) Object.assign(prefs, { group: '', set: 'ALL', domain: 'ALL' });
@@ -92,10 +97,15 @@ export async function renderQuiz(root, params) {
 
   function renderGroups() {
     const tr = track();
+    if (!tr.groups.length) {
+      prefs.group = '';
+      groupsEl.innerHTML = `<p class="muted">${esc(t('quiz_pending'))}</p>`;
+      return;
+    }
     if (!tr.groups.some((g) => g.group === prefs.group)) prefs.group = tr.groups[0].group;
     groupsEl.innerHTML = tr.groups.map((g) => `
       <button type="button" class="choice ${g.group === prefs.group ? 'active' : ''}" data-v="${g.group}" aria-pressed="${g.group === prefs.group}">
-        <span class="choice-title">${esc(groupLabel(g.label))}</span>
+        <span class="choice-title">${esc(groupLabel(g.label, g.labelEn))}</span>
         <span class="choice-sub">${esc(t(GROUP_DESC[g.label] || 'quiz_grp_std'))} · ${esc(t('quiz_n_tests', { n: g.sets.length }))}</span>
         <span class="choice-n">${esc(t('home_n_questions', { n: fmt(groupCount(g)) }))}</span>
       </button>`).join('');
@@ -103,6 +113,7 @@ export async function renderQuiz(root, params) {
 
   function renderSets() {
     const g = group();
+    if (!g) { setsEl.innerHTML = ''; return; }
     if (prefs.set !== 'ALL' && !g.sets.some((x) => x.id === prefs.set)) prefs.set = 'ALL';
     setsEl.innerHTML = `
       <button type="button" class="pick ${prefs.set === 'ALL' ? 'active' : ''}" data-v="ALL" aria-pressed="${prefs.set === 'ALL'}">
@@ -125,7 +136,7 @@ export async function renderQuiz(root, params) {
     const token = ++poolToken;
     startBtn.disabled = true;
     qs('#q-sum-n', root).textContent = t('loading');
-    const raw = await Data.poolFor(prefs.track, group().group, prefs.set === 'ALL' ? null : prefs.set);
+    const raw = group() ? await Data.poolFor(prefs.track, group().group, prefs.set === 'ALL' ? null : prefs.set) : [];
     if (token !== poolToken) return;
     const uniq = raw.filter((x) => !x.dupOf);
     const domains = Array.from(new Set(uniq.map((x) => x.domain).filter(Boolean))).sort();
@@ -140,11 +151,12 @@ export async function renderQuiz(root, params) {
   function scopeLabel() {
     const tr = track();
     const g = group();
+    if (!g) return `${tr.name} · ${t('quiz_pending')}`;
     const setLbl = prefs.set === 'ALL'
       ? t('quiz_random_desc')
       : (g.sets.find((x) => x.id === prefs.set) || {}).label;
     const parts = [tr.name];
-    if (tr.groups.length > 1) parts.push(groupLabel(g.label));
+    if (tr.groups.length > 1) parts.push(groupLabel(g.label, g.labelEn));
     parts.push(setLbl);
     if (prefs.domain !== 'ALL') parts.push(L(prefs.domain));
     return parts.join(' · ');

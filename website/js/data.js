@@ -15,6 +15,7 @@ async function getJSON(path) {
 export const Data = {
   index: null,
   terms: null,
+  official: null,
 
   async loadIndex() {
     if (!this.index) this.index = await getJSON('index.json');
@@ -24,12 +25,25 @@ export const Data = {
   // 全部詞彙：考試詞彙（kind: exam，進詞卡）＋補充詞彙（kind: extra，只用於點選解釋與詞彙庫）
   async loadAllTerms() {
     if (!this.terms) this.terms = await getJSON('terminology.json');
-    return this.terms.items;
+    return this.terms.items.filter((x) => x.status !== 'retired' && x.subjectEnabled !== false);
+  },
+
+  // 官方 Glossary 詞條（由 tools/fetch-official-glossary.py 產生；與自建詞雙軌並存，不影響其內容）
+  // 檔案不存在（尚未同步過）時回傳空清單，網站仍可正常運作。
+  async loadOfficialGlossary() {
+    if (!this.official) {
+      try {
+        this.official = await getJSON('official-glossary.json');
+      } catch (_) {
+        this.official = { items: [] };
+      }
+    }
+    return this.official.items || [];
   },
 
   // 詞卡用：只取考試詞彙
   async loadTerms() {
-    return (await this.loadAllTerms()).filter((x) => x.kind !== 'extra');
+    return (await this.loadAllTerms()).filter((x) => x.kind === 'exam' && x.status === 'verified');
   },
 
   // 依 set file 名稱載入題組（如 'ARI-core-1.json'）
@@ -46,7 +60,7 @@ export const Data = {
     for (const g of track.groups) {
       for (const s of g.sets) {
         const set = await this.loadSet(s.file);
-        for (const it of set.items) all.push(it);
+        for (const it of set.items) if (it.status === 'verified') all.push(it);
       }
     }
     return all;
@@ -54,13 +68,10 @@ export const Data = {
 
   // 依題目 id（如 ARI-core-test1_001）找出題目
   async findQuestion(id) {
-    const parts = id.split('-');           // [track, group, qid...]
-    if (parts.length < 3) return null;
-    const track = parts[0], group = parts[1];
-    const qid = parts.slice(2).join('-');
-    const m = /^test(\d+)/.exec(qid);
-    if (!m) return null;
-    const set = await this.loadSet(`${track}-${group}-${m[1]}.json`);
+    const idx = await this.loadIndex();
+    const file = idx.questionLocations?.[id];
+    if (!file) return null;
+    const set = await this.loadSet(file);
     return set.items.find((x) => x.id === id) || null;
   },
 
@@ -75,7 +86,7 @@ export const Data = {
       for (const s of g.sets) {
         if (testId != null && s.id !== testId) continue;
         const set = await this.loadSet(s.file);
-        pools.push(...set.items);
+        pools.push(...set.items.filter((x) => x.status === 'verified'));
       }
     }
     return pools;

@@ -1,0 +1,459 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "B-fixes-01",
+ "items": [
+  {
+   "id": "AII-bulk-test3_182",
+   "sheetId": "test3_182",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "SRDF 遠端複製關係終止指令 (symrdf terminate)",
+   "qEn": "Which symrdf action deletes a dynamic SRDF device pair relationship?",
+   "qZh": "哪一個 symrdf 動作會刪除動態 SRDF 裝置配對關係？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symrdf suspend, which suspends I/O traffic on the SRDF links",
+     "zh": "symrdf suspend，暫停 SRDF 連結上的 I/O 流量"
+    },
+    {
+     "k": "B",
+     "en": "symrdf deletepair, which deletes the dynamic SRDF pairing in the group",
+     "zh": "symrdf deletepair，刪除群組中的動態 SRDF 配對"
+    },
+    {
+     "k": "C",
+     "en": "symrdf split, which stops mirroring but keeps the pairing in place",
+     "zh": "symrdf split，停止鏡像但保留配對"
+    },
+    {
+     "k": "D",
+     "en": "symrdf swap, which swaps the R1 and R2 roles of the pair",
+     "zh": "symrdf swap，交換配對的 R1 與 R2 角色"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】symrdf 沒有 terminate 動作；刪除動態配對使用 deletepair（symsnapvx 才有 terminate）。[EN] symrdf has no terminate action; deletepair removes dynamic pairs (terminate belongs to symsnapvx).",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "B": "【正確 (B)】symrdf 沒有 terminate 動作；刪除動態配對使用 deletepair（symsnapvx 才有 terminate）。[EN] symrdf has no terminate action; deletepair removes dynamic pairs (terminate belongs to symsnapvx).",
+    "C": "【錯誤 (C)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "D": "【錯誤 (D)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool."
+   },
+   "evidence": "【官方文件核對】https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "rewriteOf": "AII-bulk-test3_182",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test3_211",
+   "sheetId": "test3_211",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存複寫工作階段終止 (Storage Replication Session Termination - symrdf terminate)",
+   "qEn": "Which symrdf action deletes only one half of a dynamic SRDF pair?",
+   "qZh": "哪一個 symrdf 動作只刪除動態 SRDF 配對的其中一半？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symrdf half_deletepair, which removes one side of the dynamic pair",
+     "zh": "symrdf half_deletepair，移除動態配對的其中一側"
+    },
+    {
+     "k": "B",
+     "en": "symrdf deletepair, which removes the whole dynamic pairing",
+     "zh": "symrdf deletepair，移除整個動態配對"
+    },
+    {
+     "k": "C",
+     "en": "symrdf half_swap, which swaps the roles on one side only",
+     "zh": "symrdf half_swap，只在其中一側交換角色"
+    },
+    {
+     "k": "D",
+     "en": "symrdf half_movepair, which moves one side to another SRDF group",
+     "zh": "symrdf half_movepair，把其中一側移到另一個 SRDF 群組"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】half_deletepair 只刪除配對的一側；deletepair 則刪除整個動態配對。[EN] half_deletepair removes one side of the pair, while deletepair removes the whole pairing.",
+   "rationales": {
+    "A": "【正確 (A)】half_deletepair 只刪除配對的一側；deletepair 則刪除整個動態配對。[EN] half_deletepair removes one side of the pair, while deletepair removes the whole pairing.",
+    "B": "【錯誤 (B)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "C": "【錯誤 (C)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "D": "【錯誤 (D)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool."
+   },
+   "evidence": "【官方文件核對】https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "rewriteOf": "AII-bulk-test3_211",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test5_148",
+   "sheetId": "test5_148",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "終止遠端複寫關係指令 (symrdf terminate)",
+   "qEn": "Which symrdf action creates a new dynamic SRDF device pair?",
+   "qZh": "哪一個 symrdf 動作會建立新的動態 SRDF 裝置配對？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symrdf establish, which starts a data copy on an existing pair",
+     "zh": "symrdf establish，在既有配對上開始資料複製"
+    },
+    {
+     "k": "B",
+     "en": "symrdf update, which updates R1 after a failover",
+     "zh": "symrdf update，容錯移轉後更新 R1"
+    },
+    {
+     "k": "C",
+     "en": "symrdf createpair, which creates dynamic SRDF device pairs",
+     "zh": "symrdf createpair，建立動態 SRDF 裝置配對"
+    },
+    {
+     "k": "D",
+     "en": "symrdf movepair, which moves pairs to a different SRDF group",
+     "zh": "symrdf movepair，把配對移到不同的 SRDF 群組"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】createpair 用來建立動態 SRDF 配對，可搭配 -type、-rdfg 與 -establish 等選項。[EN] createpair creates dynamic SRDF pairs and takes options such as -type, -rdfg and -establish.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "B": "【錯誤 (B)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "C": "【正確 (C)】createpair 用來建立動態 SRDF 配對，可搭配 -type、-rdfg 與 -establish 等選項。[EN] createpair creates dynamic SRDF pairs and takes options such as -type, -rdfg and -establish.",
+    "D": "【錯誤 (D)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool."
+   },
+   "evidence": "【官方文件核對】https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "rewriteOf": "AII-bulk-test5_148",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test5_190",
+   "sheetId": "test5_190",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "SRDF 遠端複寫終止指令 (symrdf terminate)",
+   "qEn": "Which symrdf action swaps the R1 and R2 roles of a device pair?",
+   "qZh": "哪一個 symrdf 動作會交換裝置配對的 R1 與 R2 角色？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symrdf failback, which returns data processing to the R1 side",
+     "zh": "symrdf failback，把資料處理切回 R1 端"
+    },
+    {
+     "k": "B",
+     "en": "symrdf split, which stops mirroring between R1 and R2",
+     "zh": "symrdf split，停止 R1 與 R2 之間的鏡像"
+    },
+    {
+     "k": "C",
+     "en": "symrdf restore, which copies data from R2 back to R1",
+     "zh": "symrdf restore，把資料從 R2 複製回 R1"
+    },
+    {
+     "k": "D",
+     "en": "symrdf swap, which swaps the R1 and R2 roles of the pair",
+     "zh": "symrdf swap，交換配對的 R1 與 R2 角色"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】swap 互換 R1 與 R2 角色；failback、split、restore 的作用各不相同。[EN] swap exchanges the R1 and R2 roles; failback, split and restore do different things.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "B": "【錯誤 (B)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "C": "【錯誤 (C)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "D": "【正確 (D)】swap 互換 R1 與 R2 角色；failback、split、restore 的作用各不相同。[EN] swap exchanges the R1 and R2 roles; failback, split and restore do different things."
+   },
+   "evidence": "【官方文件核對】https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "rewriteOf": "AII-bulk-test5_190",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test5_198",
+   "sheetId": "test5_198",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "指標式時間點快照建立 (symsnapvx create)",
+   "qEn": "Which symsnapvx establish option creates a snapshot that cannot be terminated until it expires?",
+   "qZh": "哪一個 symsnapvx establish 選項會建立在到期前無法被終止的快照？",
+   "options": [
+    {
+     "k": "A",
+     "en": "-secure, which creates a secure snapshot with an expiration time",
+     "zh": "-secure，建立具到期時間的安全快照"
+    },
+    {
+     "k": "B",
+     "en": "-delta, which only sets how long until the snapshot expires",
+     "zh": "-delta，只設定快照多久後到期"
+    },
+    {
+     "k": "C",
+     "en": "-name, which only gives the snapshot a name",
+     "zh": "-name，只為快照命名"
+    },
+    {
+     "k": "D",
+     "en": "-v, which only increases the detail of the command output",
+     "zh": "-v，只增加指令輸出的詳細程度"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】-secure 建立安全快照，到期前不能被終止；-delta 只決定到期時間（例如 -delta 1:12）。[EN] -secure makes the snapshot secure; -delta only sets the expiry time (for example -delta 1:12).",
+   "rationales": {
+    "A": "【正確 (A)】-secure 建立安全快照，到期前不能被終止；-delta 只決定到期時間（例如 -delta 1:12）。[EN] -secure makes the snapshot secure; -delta only sets the expiry time (for example -delta 1:12).",
+    "B": "【錯誤 (B)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "C": "【錯誤 (C)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "D": "【錯誤 (D)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool."
+   },
+   "evidence": "【官方文件核對】https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symsnapvx.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symsnapvx.md",
+   "rewriteOf": "AII-bulk-test5_198",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test2_110",
+   "sheetId": "test2_110",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "HGX NVSwitch 韌體微碼版本查詢 (HGX NVSwitch Firmware Verification via nvidia-smi)",
+   "qEn": "Which command shows the firmware versions currently installed on an HGX or DGX H100 system, including NVSwitch components, through the BMC?",
+   "qZh": "哪一個指令可透過 BMC 顯示 HGX 或 DGX H100 系統目前安裝的韌體版本，包含 NVSwitch 元件？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-smi topo -m, which prints the GPU and NIC topology matrix",
+     "zh": "nvidia-smi topo -m，列印 GPU 與網卡的拓撲矩陣"
+    },
+    {
+     "k": "B",
+     "en": "ibnetdiscover -v, which lists InfiniBand switches and nodes",
+     "zh": "ibnetdiscover -v，列出 InfiniBand 交換器與節點"
+    },
+    {
+     "k": "C",
+     "en": "dcgmi diag -r 1, which runs a quick GPU diagnostic",
+     "zh": "dcgmi diag -r 1，執行快速 GPU 診斷"
+    },
+    {
+     "k": "D",
+     "en": "nvfwupd show_version, which lists the installed firmware versions",
+     "zh": "nvfwupd show_version，列出已安裝的韌體版本"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】nvfwupd show_version 會顯示已安裝的韌體版本；nvidia-smi 沒有 nvswitch 子指令可用於此用途。[EN] nvfwupd show_version lists installed firmware versions; nvidia-smi has no nvswitch subcommand for this.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "B": "【錯誤 (B)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "C": "【錯誤 (C)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "D": "【正確 (D)】nvfwupd show_version 會顯示已安裝的韌體版本；nvidia-smi 沒有 nvswitch 子指令可用於此用途。[EN] nvfwupd show_version lists installed firmware versions; nvidia-smi has no nvswitch subcommand for this."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/dgx/dgxh100-fw-update-guide/view-fw-components-packages.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-fw-update-guide/view-fw-components-packages.html",
+   "rewriteOf": "AII-bulk-test2_110",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test6_202",
+   "sheetId": "test6_202",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.1 BMC / Redfish 帶外管理、BIOS 與韌體更新 (BMC / IPMI / Redfish, BIOS & Firmware Updates)",
+   "topic": "NVSwitch 韌體微碼版本查詢 (NVSwitch Firmware Microcode Verification)",
+   "qEn": "Which NVIDIA utility is used to query and update GPU tray firmware, such as VBIOS and NVSwitch, on a DGX H100 through the BMC?",
+   "qZh": "哪一個 NVIDIA 工具可透過 BMC 查詢並更新 DGX H100 的 GPU 托盤韌體，例如 VBIOS 與 NVSwitch？",
+   "options": [
+    {
+     "k": "A",
+     "en": "mlxconfig, which sets ConnectX NIC firmware parameters",
+     "zh": "mlxconfig，設定 ConnectX 網卡韌體參數"
+    },
+    {
+     "k": "B",
+     "en": "nvidia-ctk, which configures the container runtime",
+     "zh": "nvidia-ctk，設定容器執行環境"
+    },
+    {
+     "k": "C",
+     "en": "ibstat, which shows the state of local InfiniBand ports",
+     "zh": "ibstat，顯示本機 InfiniBand 埠狀態"
+    },
+    {
+     "k": "D",
+     "en": "nvfwupd, the NVIDIA firmware update utility",
+     "zh": "nvfwupd，NVIDIA 韌體更新工具"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】nvfwupd 透過 BMC 查詢與更新 GPU 托盤韌體，包含 VBIOS 與 NVSwitch。[EN] nvfwupd queries and updates GPU tray firmware, including VBIOS and NVSwitch, through the BMC.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "B": "【錯誤 (B)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "C": "【錯誤 (C)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "D": "【正確 (D)】nvfwupd 透過 BMC 查詢與更新 GPU 托盤韌體，包含 VBIOS 與 NVSwitch。[EN] nvfwupd queries and updates GPU tray firmware, including VBIOS and NVSwitch, through the BMC."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/dgx/dgxh100-fw-update-guide/view-fw-components-packages.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-fw-update-guide/view-fw-components-packages.html",
+   "rewriteOf": "AII-bulk-test6_202",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test2_008",
+   "sheetId": "test2_008",
+   "track": "GENL",
+   "group": "core",
+   "test": 2,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "TensorRT-LLM KV 快顯重用與前綴快取 (--enable_kv_cache_reuse / Prefix Caching)",
+   "qEn": "How does TensorRT-LLM reuse KV cache blocks across requests that share the same prompt prefix?",
+   "qZh": "TensorRT-LLM 如何在具有相同提示前綴的請求之間重複使用 KV cache 區塊？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It copies the KV cache to host memory and reloads it for every request",
+     "zh": "它把 KV cache 複製到主機記憶體，並在每個請求重新載入"
+    },
+    {
+     "k": "B",
+     "en": "It fixes one random seed so that identical answers repeat",
+     "zh": "它固定一個亂數種子，使相同答案重複出現"
+    },
+    {
+     "k": "C",
+     "en": "The engine uses paged context FMHA and KV cache block reuse is turned on at runtime",
+     "zh": "引擎使用 paged context FMHA，並在執行期啟用 KV cache 區塊重用"
+    },
+    {
+     "k": "D",
+     "en": "It stores the full prompts in a vector database and retrieves answers",
+     "zh": "它把完整提示存入向量資料庫並檢索答案"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】KV cache 重用需要以 paged context FMHA 建置的引擎，並在執行期啟用區塊重用（enable_kv_cache_reuse 等為執行期設定，不是 trtllm-build 選項）。[EN] KV cache reuse needs an engine built with paged context FMHA and block reuse enabled at runtime; enable_kv_cache_reuse is a runtime setting, not a trtllm-build option.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "B": "【錯誤 (B)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "C": "【正確 (C)】KV cache 重用需要以 paged context FMHA 建置的引擎，並在執行期啟用區塊重用（enable_kv_cache_reuse 等為執行期設定，不是 trtllm-build 選項）。[EN] KV cache reuse needs an engine built with paged context FMHA and block reuse enabled at runtime; enable_kv_cache_reuse is a runtime setting, not a trtllm-build option.",
+    "D": "【錯誤 (D)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool."
+   },
+   "evidence": "【官方文件核對】https://nvidia.github.io/TensorRT-LLM/advanced/kv-cache-reuse.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/advanced/kv-cache-reuse.html",
+   "rewriteOf": "GENL-core-test2_008",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test5_116",
+   "sheetId": "test5_116",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "NVLink 狀態與輸送量診斷 (NVLink Status & Throughput Diagnostics)",
+   "qEn": "Which command shows the status and speed of the NVLink links on each GPU?",
+   "qZh": "哪一個指令可顯示每顆 GPU 上各 NVLink 連線的狀態與速率？",
+   "options": [
+    {
+     "k": "A",
+     "en": "docker inspect --gpus, which lists the GPU settings of a container",
+     "zh": "docker inspect --gpus，列出容器的 GPU 設定"
+    },
+    {
+     "k": "B",
+     "en": "nvidia-smi nvlink --status, which prints per-link state and speed",
+     "zh": "nvidia-smi nvlink --status，列印各連線的狀態與速率"
+    },
+    {
+     "k": "C",
+     "en": "nvcc --version, which prints the CUDA compiler version",
+     "zh": "nvcc --version，列印 CUDA 編譯器版本"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-container-cli info, which prints container library details",
+     "zh": "nvidia-container-cli info，列印容器函式庫資訊"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】nvidia-smi nvlink --status 顯示各 NVLink 連線的狀態與速率。[EN] nvidia-smi nvlink --status shows per-link state and speed.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "B": "【正確 (B)】nvidia-smi nvlink --status 顯示各 NVLink 連線的狀態與速率。[EN] nvidia-smi nvlink --status shows per-link state and speed.",
+    "C": "【錯誤 (C)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool.",
+    "D": "【錯誤 (D)】此選項描述的是另一個動作或工具。[EN] This option describes a different action or tool."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test5_116",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  }
+ ]
+}

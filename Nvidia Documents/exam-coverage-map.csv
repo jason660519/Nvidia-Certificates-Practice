@@ -1,0 +1,17 @@
+﻿Exam,Official domain / objective,Weight,Bank questions (keyword estimate),"Glossary hits (keyword estimate, website build data X-001..X-120)",Gap note
+NCP-AII,1 Systems and Server Bring-Up (1.1-1.11),31%,1.1 deploy/sequence 458; 1.2 topology 217; 1.3 BMC/OOB/TPM 167; 1.4 firmware/HGX 195; 1.5 power/cooling 420; 1.7 validation 382; 1.8 cables/transceivers 97; 1.11 storage 803,33/82/84/47/120/32/159/109,Bank topics are broad; 1.9 install physical GPUs has no explicit cover
+NCP-AII,2 Physical Layer Management (2.1-2.2),5%,2.1 BlueField 37; 2.2 MIG 121,39/32,Light coverage of BlueField 3 config
+NCP-AII,3 Control Plane Installation and Configuration (3.1-3.7),19%,3.1 BCM 194; 3.2 OS/PXE 478; 3.3 Slurm/Enroot/Pyxis 347; 3.4 drivers 265; 3.5 container toolkit 169; 3.7 NGC CLI 168,29/27/101/47/24/29,Balanced
+NCP-AII,4 Cluster Test and Verification (4.1-4.14),33%,4.1 single-node stress 22; 4.2 HPL 104; 4.3 NCCL/NVLink 279; 4.4 signal/BER 120; 4.6 switch FW/SW 346; 4.9 ClusterKit 11; 4.10 NCCL E/W 191; 4.13 NeMo burn-in 10; 4.14 storage test 60,8/21/110/37/91/3/48/40/4,"Largest weight but thin on ClusterKit (11), NeMo burn-in (10), single-node stress (22), storage test (60)"
+NCP-AII,5 Troubleshooting and Optimization (5.1-5.5),12%,5.1 HW faults 209; 5.3 replace/RMA 716; 5.4 AMD/Intel 111,73/114/20,Acceptable
+NCP-GENL,1 LLM Architecture,6%,659 (transformer/attention/embedding),194,Bank overweight vs weight
+NCP-GENL,2 Prompt Engineering,13%,145,29,Weight 13% but only 145 items; missing dedicated domain in bank taxonomy
+NCP-GENL,3 Data Preparation,9%,264,31,Glossary thin (tokenizer/BPE/WordPiece)
+NCP-GENL,4 Model Optimization,17%,564,149,Covered
+NCP-GENL,5 Fine-Tuning,13%,325,133,Covered
+NCP-GENL,6 Evaluation,7%,97,44,Light
+NCP-GENL,7 GPU Acceleration and Optimization,14%,431 (DDP/FSDP/pipeline/GEMM),80,Covered
+NCP-GENL,8 Model Deployment,9%,649 (Triton/NIM/serving),142,Bank overweight vs weight
+NCP-GENL,9 Production Monitoring and Reliability,7%,129,29,Covered lightly
+NCP-GENL,"10 Safety, Ethics and Compliance",5%,180,39,Covered
+NCP-ARI,7 domains (official page weights),20/11/10/30/7/12/10%,Bank domains match official topics; 321 items after removing 28 dupOf items,n/a (ARI glossary via Terminology tab),No official PDF found for ARI

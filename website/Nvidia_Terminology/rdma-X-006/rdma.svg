@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="#ecf1e5"/><g font-family="Arial,sans-serif"><text x="35" y="39" font-size="11" font-weight="700" letter-spacing="2" fill="#5f704d">DIRECT MEMORY ACCESS OVER THE NETWORK</text>
+<g fill="#fff" stroke="#c7d3b7"><rect x="52" y="76" width="222" height="252"/><rect x="446" y="76" width="222" height="252"/></g>
+<g fill="#5f714d" font-size="12" font-weight="700"><text x="72" y="100">Host A</text><text x="466" y="100">Host B</text></g>
+<g fill="#27371d"><rect x="74" y="118" width="178" height="50"/><rect x="468" y="118" width="178" height="50"/></g>
+<g fill="#d5ecb8" font-size="11" text-anchor="middle"><text x="163" y="148">GPU memory</text><text x="557" y="148">GPU memory</text></g>
+<g fill="#ececec" stroke="#b4b4b4" stroke-dasharray="4 3"><rect x="74" y="194" width="178" height="48"/><rect x="468" y="194" width="178" height="48"/></g>
+<g text-anchor="middle"><text x="163" y="215" font-size="11" fill="#8a8a8a">OS kernel / CPU</text><text x="163" y="232" font-size="10" fill="#b56a00">不經過</text><text x="557" y="215" font-size="11" fill="#8a8a8a">OS kernel / CPU</text><text x="557" y="232" font-size="10" fill="#b56a00">不經過</text></g>
+<g fill="#76b900" stroke="#4e7a00"><rect x="74" y="266" width="178" height="48"/><rect x="468" y="266" width="178" height="48"/></g>
+<g fill="#162505" font-size="11" text-anchor="middle"><text x="163" y="295">NIC / HCA</text><text x="557" y="295">NIC / HCA</text></g>
+<rect x="308" y="266" width="104" height="48" fill="#dfe8d2" stroke="#a7bd8b"/><text x="360" y="295" font-size="11" text-anchor="middle" fill="#4e702e">fabric</text>
+<g stroke="#4e7a00" stroke-width="3" fill="none"><path d="M252 290h56M412 290h56"/></g>
+<g stroke="#76b900" stroke-width="2" stroke-dasharray="5 4" fill="none"><path d="M62 143v147h12M658 143v147h-12"/></g>
+<text x="360" y="120" font-size="11" text-anchor="middle" fill="#436b00">網卡直接存取本機與遠端記憶體</text>
+<text x="35" y="366" font-size="10" letter-spacing="1" fill="#748264">CONCEPTUAL DATA PATH · KERNEL BYPASS</text>
+</g></svg>

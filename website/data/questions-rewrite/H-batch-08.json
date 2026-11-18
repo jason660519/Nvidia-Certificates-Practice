@@ -1,0 +1,559 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-08",
+ "items": [
+  {
+   "id": "AII-bulk-test3_220",
+   "sheetId": "test3_220",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.2 RoCEv2 無損乙太網路、PFC/ECN 壅塞控制與 Cumulus/NVUE 配置 (RoCEv2, PFC/ECN, BGP/EVPN & Cumulus Linux)",
+   "topic": "RoCEv2 與 GPUDirect 遠端記憶體直接存取 (RoCEv2 & GPUDirect RDMA)",
+   "qEn": "Which combination lets GPUs on different nodes exchange memory directly over an Ethernet fabric?",
+   "qZh": "哪一種組合可讓不同節點上的 GPU 透過乙太網路直接交換記憶體資料？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Fibre Channel SAN zoning",
+     "zh": "Fibre Channel SAN zoning"
+    },
+    {
+     "k": "B",
+     "en": "Internal PCIe extension cables",
+     "zh": "內部 PCIe 延伸線"
+    },
+    {
+     "k": "C",
+     "en": "RS-232 serial links",
+     "zh": "RS-232 序列連線"
+    },
+    {
+     "k": "D",
+     "en": "RoCE v2 with GPUDirect RDMA",
+     "zh": "RoCE v2 搭配 GPUDirect RDMA"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】RoCE v2 在乙太網路上提供 RDMA，搭配 GPUDirect RDMA 後，網卡可直接存取 GPU 記憶體，不經主機 CPU 緩衝。[EN] RoCE v2 provides RDMA over Ethernet, and with GPUDirect RDMA the NIC accesses GPU memory directly without CPU bounce buffers.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】RoCE v2 在乙太網路上提供 RDMA，搭配 GPUDirect RDMA 後，網卡可直接存取 GPU 記憶體，不經主機 CPU 緩衝。[EN] RoCE v2 provides RDMA over Ethernet, and with GPUDirect RDMA the NIC accesses GPU memory directly without CPU bounce buffers."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/cuda/gpudirect-rdma/",
+   "sourceUrl": "https://docs.nvidia.com/cuda/gpudirect-rdma/",
+   "rewriteOf": "AII-bulk-test3_220",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_221",
+   "sheetId": "test3_221",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA 容器工具包 (NVIDIA Container Toolkit)",
+   "qEn": "Which software lets Docker or containerd containers use NVIDIA GPUs by mounting the driver libraries and device nodes into the container?",
+   "qZh": "哪一套軟體可讓 Docker 或 containerd 容器使用 NVIDIA GPU，作法是把驅動函式庫與裝置節點掛載進容器？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A CPU load balancer",
+     "zh": "CPU 負載平衡器"
+    },
+    {
+     "k": "B",
+     "en": "A storage pool scheduler",
+     "zh": "儲存資源池排程器"
+    },
+    {
+     "k": "C",
+     "en": "A host multipathing driver",
+     "zh": "主機多路徑驅動程式"
+    },
+    {
+     "k": "D",
+     "en": "The NVIDIA Container Toolkit",
+     "zh": "NVIDIA Container Toolkit"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NVIDIA Container Toolkit 提供 container runtime hook，在容器啟動時掛載 GPU 裝置節點與驅動函式庫。[EN] The NVIDIA Container Toolkit provides a container runtime hook that mounts GPU device nodes and driver libraries when a container starts.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NVIDIA Container Toolkit 提供 container runtime hook，在容器啟動時掛載 GPU 裝置節點與驅動函式庫。[EN] The NVIDIA Container Toolkit provides a container runtime hook that mounts GPU device nodes and driver libraries when a container starts."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "rewriteOf": "AII-bulk-test3_221",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_224",
+   "sheetId": "test3_224",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 容器執行階段目錄 (Enroot Runtime Storage Path)",
+   "qEn": "Which Enroot setting controls where unpacked container root filesystems are stored?",
+   "qZh": "哪一個 Enroot 設定控制解開後的容器根檔案系統存放位置？",
+   "options": [
+    {
+     "k": "A",
+     "en": "ENROOT_CACHE_PATH, the path to the image layer cache",
+     "zh": "ENROOT_CACHE_PATH，映像層快取路徑"
+    },
+    {
+     "k": "B",
+     "en": "ENROOT_SYSCONF_PATH, the system configuration directory",
+     "zh": "ENROOT_SYSCONF_PATH，系統設定目錄"
+    },
+    {
+     "k": "C",
+     "en": "ENROOT_RUNTIME_PATH, the runtime working directory",
+     "zh": "ENROOT_RUNTIME_PATH，執行期工作目錄"
+    },
+    {
+     "k": "D",
+     "en": "ENROOT_DATA_PATH, the path to container storage",
+     "zh": "ENROOT_DATA_PATH，容器儲存路徑"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】ENROOT_DATA_PATH 指定容器儲存（解開的 rootfs）位置；CACHE 是映像層快取，RUNTIME 是執行期目錄，SYSCONF 是系統設定目錄。[EN] ENROOT_DATA_PATH sets container storage (unpacked rootfs); CACHE is the image layer cache, RUNTIME the runtime working directory and SYSCONF the system configuration directory.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】ENROOT_DATA_PATH 指定容器儲存（解開的 rootfs）位置；CACHE 是映像層快取，RUNTIME 是執行期目錄，SYSCONF 是系統設定目錄。[EN] ENROOT_DATA_PATH sets container storage (unpacked rootfs); CACHE is the image layer cache, RUNTIME the runtime working directory and SYSCONF the system configuration directory."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/enroot/blob/master/doc/configuration.md",
+   "sourceUrl": "https://github.com/NVIDIA/enroot/blob/master/doc/configuration.md",
+   "rewriteOf": "AII-bulk-test3_224",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_235",
+   "sheetId": "test3_235",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "Hopper Transformer Engine 與 FP8 精度加速 (Hopper Transformer Engine FP8)",
+   "qEn": "Which precision formats does the Hopper Transformer Engine use to speed up training with FP8?",
+   "qZh": "Hopper Transformer Engine 使用哪些精度格式，以 FP8 加速訓練？",
+   "options": [
+    {
+     "k": "A",
+     "en": "FP8 E4M3 and E5M2, with scaling managed by the Transformer Engine",
+     "zh": "FP8 E4M3 與 E5M2，由 Transformer Engine 管理縮放"
+    },
+    {
+     "k": "B",
+     "en": "FP64 and INT32 only",
+     "zh": "只有 FP64 與 INT32"
+    },
+    {
+     "k": "C",
+     "en": "Only the FP32 format",
+     "zh": "只有 FP32 格式"
+    },
+    {
+     "k": "D",
+     "en": "Only the FP4 format",
+     "zh": "只有 FP4 格式"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Transformer Engine 使用兩種 FP8 格式：E4M3（精度較高，常用於前向）與 E5M2（動態範圍較大，常用於梯度），並動態管理縮放。[EN] The Transformer Engine uses two FP8 formats: E4M3 (more precision, often forward) and E5M2 (wider range, often gradients), with dynamically managed scaling.",
+   "rationales": {
+    "A": "【正確 (A)】Transformer Engine 使用兩種 FP8 格式：E4M3（精度較高，常用於前向）與 E5M2（動態範圍較大，常用於梯度），並動態管理縮放。[EN] The Transformer Engine uses two FP8 formats: E4M3 (more precision, often forward) and E5M2 (wider range, often gradients), with dynamically managed scaling.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/transformer-engine/",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/transformer-engine/",
+   "rewriteOf": "AII-bulk-test3_235",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test4_021",
+   "sheetId": "test4_021",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand 實體層測試與鏈路診斷工具 (InfiniBand PHY Testing & Link Diagnostics / mlxlink, ibdiagnet)",
+   "qEn": "Which tool reports the state and bit error rate of an InfiniBand port at the physical layer on a ConnectX adapter?",
+   "qZh": "哪一個工具可在 ConnectX 網卡上回報 InfiniBand 連接埠的實體層狀態與位元錯誤率？",
+   "options": [
+    {
+     "k": "A",
+     "en": "lspci, which only lists PCI devices",
+     "zh": "lspci，只列出 PCI 裝置"
+    },
+    {
+     "k": "B",
+     "en": "df -h, which only shows disk space",
+     "zh": "df -h，只顯示磁碟空間"
+    },
+    {
+     "k": "C",
+     "en": "uname -r, which only prints the kernel version",
+     "zh": "uname -r，只列出核心版本"
+    },
+    {
+     "k": "D",
+     "en": "mlxlink",
+     "zh": "mlxlink"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】mlxlink 可查詢連接埠的連結狀態、速率與 PHY 層錯誤（含 BER）等資訊，用於診斷 InfiniBand 或乙太網路連結。[EN] mlxlink queries port link state, speed and PHY-level errors including BER, for diagnosing InfiniBand and Ethernet links.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】mlxlink 可查詢連接埠的連結狀態、速率與 PHY 層錯誤（含 BER）等資訊，用於診斷 InfiniBand 或乙太網路連結。[EN] mlxlink queries port link state, speed and PHY-level errors including BER, for diagnosing InfiniBand and Ethernet links."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test4_021",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test4_041",
+   "sheetId": "test4_041",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.2 Kubernetes、NVIDIA GPU Operator 與 Network Operator 部署 (Kubernetes, GPU Operator & Network Operator)",
+   "topic": "Kubernetes 命名空間資源配額與 GPU 限制 (Kubernetes Namespace ResourceQuotas & GPU Limits)",
+   "qEn": "How can an administrator limit the number of GPUs that a team can request in a shared Kubernetes cluster?",
+   "qZh": "管理員要如何限制共用 Kubernetes 叢集中，各團隊可申請的 GPU 數量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Map each team to a different front-end port",
+     "zh": "把每個團隊對應到不同的前端連接埠"
+    },
+    {
+     "k": "B",
+     "en": "Split the physical drives into spindle groups",
+     "zh": "把實體磁碟切成 spindle 群組"
+    },
+    {
+     "k": "C",
+     "en": "Create one namespace per team and set a ResourceQuota that limits requests.nvidia.com/gpu",
+     "zh": "為每個團隊建立一個 namespace，並設定限制 requests.nvidia.com/gpu 的 ResourceQuota"
+    },
+    {
+     "k": "D",
+     "en": "Put all teams in one namespace and rely on pod names",
+     "zh": "把所有團隊放在同一個 namespace，並靠 Pod 名稱區分"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】為各團隊建立 namespace，並以 ResourceQuota 限制 requests.nvidia.com/gpu，即可限制該團隊可申請的 GPU 總數。[EN] Create a namespace per team and use a ResourceQuota on requests.nvidia.com/gpu to cap the total GPUs the team can request.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】為各團隊建立 namespace，並以 ResourceQuota 限制 requests.nvidia.com/gpu，即可限制該團隊可申請的 GPU 總數。[EN] Create a namespace per team and use a ResourceQuota on requests.nvidia.com/gpu to cap the total GPUs the team can request.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+   "sourceUrl": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+   "rewriteOf": "AII-bulk-test4_041",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test4_070",
+   "sheetId": "test4_070",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "三站點 SRDF/Star 災難復原架構 (Three-Site SRDF/Star Architecture)",
+   "qEn": "Which SRDF configuration protects data across three sites with coordinated consistency, so that either remote site can take over?",
+   "qZh": "哪一種 SRDF 配置可在三個站點間提供協調一致的保護，使任一遠端站點都能接手？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A single-site local snapshot",
+     "zh": "單一站點的本機快照"
+    },
+    {
+     "k": "B",
+     "en": "Manual pause-and-resume scripts",
+     "zh": "手動暫停與恢復的腳本"
+    },
+    {
+     "k": "C",
+     "en": "Host volume manager mirroring with no array replication",
+     "zh": "只靠主機磁碟區管理員做鏡像，沒有陣列複寫"
+    },
+    {
+     "k": "D",
+     "en": "SRDF/Star, a three-site configuration",
+     "zh": "SRDF/Star，三站點配置"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】SRDF/Star 是三站點配置，可在站點之間維持一致性，並在失敗時讓任一遠端站點接手。[EN] SRDF/Star is a three-site configuration that keeps data consistent across sites and lets either remote site take over after a failure.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】SRDF/Star 是三站點配置，可在站點之間維持一致性，並在失敗時讓任一遠端站點接手。[EN] SRDF/Star is a three-site configuration that keeps data consistent across sites and lets either remote site take over after a failure."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/srdf/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/srdf/docs",
+   "rewriteOf": "AII-bulk-test4_070",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test4_116",
+   "sheetId": "test4_116",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.3 光纖與高速銅纜實體層佈線與收發器檢驗 (Optical/Copper Physical Cabling & Transceivers)",
+   "topic": "MPO/MTP 高密度光纖佈線架構 (High-Density MPO/MTP Optical Cabling)",
+   "qEn": "Which connector type is commonly used to terminate multi-fiber parallel optics in high-density InfiniBand and Ethernet links?",
+   "qZh": "高密度 InfiniBand 與乙太網路連線中，哪一種連接器常用來端接多芯平行光纖？",
+   "options": [
+    {
+     "k": "A",
+     "en": "SAS patch connectors",
+     "zh": "SAS 跳線連接器"
+    },
+    {
+     "k": "B",
+     "en": "MPO/MTP multi-fiber connectors",
+     "zh": "MPO/MTP 多芯光纖連接器"
+    },
+    {
+     "k": "C",
+     "en": "RJ-11 telephone connectors",
+     "zh": "RJ-11 電話連接器"
+    },
+    {
+     "k": "D",
+     "en": "BNC coaxial connectors",
+     "zh": "BNC 同軸連接器"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】MPO/MTP 是多芯光纖連接器，一個接頭可端接 8 或 12 芯以上光纖，常用於高密度平行光學連線。[EN] MPO/MTP are multi-fiber connectors that terminate 8, 12 or more fibers in one plug, commonly used for high-density parallel optics.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】MPO/MTP 是多芯光纖連接器，一個接頭可端接 8 或 12 芯以上光纖，常用於高密度平行光學連線。[EN] MPO/MTP are multi-fiber connectors that terminate 8, 12 or more fibers in one plug, commonly used for high-density parallel optics.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test4_116",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test4_119",
+   "sheetId": "test4_119",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand 埠重試與丟包計數診斷 (InfiniBand Port Retry and Drop Diagnostics)",
+   "qEn": "Which tool sweeps an InfiniBand fabric and reports ports with counter errors such as symbol errors or link downs?",
+   "qZh": "哪一個工具可掃描整個 InfiniBand 網路，並回報有計數器錯誤（如 symbol error 或 link down）的連接埠？",
+   "options": [
+    {
+     "k": "A",
+     "en": "uptime, which shows load averages",
+     "zh": "uptime，顯示負載平均"
+    },
+    {
+     "k": "B",
+     "en": "df -h, which shows disk space",
+     "zh": "df -h，顯示磁碟空間"
+    },
+    {
+     "k": "C",
+     "en": "crontab -l, which lists scheduled jobs",
+     "zh": "crontab -l，列出排程工作"
+    },
+    {
+     "k": "D",
+     "en": "ibdiagnet",
+     "zh": "ibdiagnet"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】ibdiagnet 會探索並檢查整個 InfiniBand 網路，包含連接埠計數器與錯誤，是常用的網路診斷工具。[EN] ibdiagnet discovers and checks the whole InfiniBand fabric, including port counters and errors, and is a common fabric diagnostic tool.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】ibdiagnet 會探索並檢查整個 InfiniBand 網路，包含連接埠計數器與錯誤，是常用的網路診斷工具。[EN] ibdiagnet discovers and checks the whole InfiniBand fabric, including port counters and errors, and is a common fabric diagnostic tool."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test4_119",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test4_147",
+   "sheetId": "test4_147",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "PCIe 匯流排吞吐量與頻寬監控 (PCIe Bus Rx/Tx Throughput Monitoring via nvidia-smi)",
+   "qEn": "Which nvidia-smi command shows PCIe receive and transmit throughput of each GPU over time?",
+   "qZh": "哪一個 nvidia-smi 指令可持續顯示每顆 GPU 的 PCIe 接收與傳送吞吐量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-smi topo -m, which prints the topology matrix",
+     "zh": "nvidia-smi topo -m，列出拓撲矩陣"
+    },
+    {
+     "k": "B",
+     "en": "nvidia-smi -r, which resets the GPU",
+     "zh": "nvidia-smi -r，重設 GPU"
+    },
+    {
+     "k": "C",
+     "en": "nvidia-smi dmon -s t, which prints PCIe Rx and Tx throughput",
+     "zh": "nvidia-smi dmon -s t，列出 PCIe Rx 與 Tx 吞吐量"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-smi -pm 1, which enables persistence mode",
+     "zh": "nvidia-smi -pm 1，啟用 persistence mode"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】nvidia-smi dmon 的 -s t 選項會持續列出 PCIe 接收與傳送吞吐量，可用來觀察主機與 GPU 之間的資料搬移壅塞。[EN] The -s t option of nvidia-smi dmon prints PCIe receive and transmit throughput continuously, which helps spot host-to-GPU transfer congestion.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】nvidia-smi dmon 的 -s t 選項會持續列出 PCIe 接收與傳送吞吐量，可用來觀察主機與 GPU 之間的資料搬移壅塞。[EN] The -s t option of nvidia-smi dmon prints PCIe receive and transmit throughput continuously, which helps spot host-to-GPU transfer congestion.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test4_147",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test4_152",
+   "sheetId": "test4_152",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "PCIe 連結狀態與頻寬診斷 (PCIe Link Status & Bandwidth Diagnostics)",
+   "qEn": "Which nvidia-smi query shows the current PCIe generation and link width of each GPU?",
+   "qZh": "哪一個 nvidia-smi 查詢可顯示每顆 GPU 目前的 PCIe 世代與連結寬度？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-smi --query-gpu=driver_version --format=csv",
+     "zh": "nvidia-smi --query-gpu=driver_version --format=csv"
+    },
+    {
+     "k": "B",
+     "en": "nvidia-smi --query-gpu=fan.speed --format=csv",
+     "zh": "nvidia-smi --query-gpu=fan.speed --format=csv"
+    },
+    {
+     "k": "C",
+     "en": "nvidia-smi --query-gpu=power.limit --format=csv",
+     "zh": "nvidia-smi --query-gpu=power.limit --format=csv"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-smi --query-gpu=pcie.link.gen.current,pcie.link.width.current --format=csv",
+     "zh": "nvidia-smi --query-gpu=pcie.link.gen.current,pcie.link.width.current --format=csv"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】pcie.link.gen.current 與 pcie.link.width.current 回報目前協商的 PCIe 世代與寬度；若低於預期，常代表插槽或連結問題。[EN] pcie.link.gen.current and pcie.link.width.current report the negotiated PCIe generation and width; values below expectation often point to a slot or link problem.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】pcie.link.gen.current 與 pcie.link.width.current 回報目前協商的 PCIe 世代與寬度；若低於預期，常代表插槽或連結問題。[EN] pcie.link.gen.current and pcie.link.width.current report the negotiated PCIe generation and width; values below expectation often point to a slot or link problem."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test4_152",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

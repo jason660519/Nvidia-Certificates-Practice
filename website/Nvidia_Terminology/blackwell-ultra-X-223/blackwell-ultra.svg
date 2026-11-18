@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="#ecf1e5"/><g font-family="Arial,sans-serif"><text x="35" y="39" font-size="11" font-weight="700" letter-spacing="2" fill="#5f704d">BLACKWELL ULTRA · DUAL-DIE GPU</text>
+<rect x="70" y="190" width="580" height="80" fill="#e5edd8" stroke="#b6c7a1"/>
+<g fill="#d9ecc0" stroke="#4e7a00"><rect x="140" y="150" width="40" height="120"/><rect x="196" y="150" width="40" height="120"/><rect x="252" y="150" width="40" height="120"/><rect x="452" y="150" width="40" height="120"/><rect x="508" y="150" width="40" height="120"/><rect x="564" y="150" width="40" height="120"/></g>
+<g stroke="#8fbc4e"><path d="M140 182h40M140 214h40M140 246h40M196 182h40M196 214h40M196 246h40M252 182h40M252 214h40M252 246h40M452 182h40M452 214h40M452 246h40M508 182h40M508 214h40M508 246h40M564 182h40M564 214h40M564 246h40"/></g>
+<g fill="#27371d"><rect x="300" y="146" width="66" height="124"/><rect x="378" y="146" width="66" height="124"/></g>
+<path d="M366 208h12" stroke="#9bd243" stroke-width="3"/>
+<g fill="#d5ecb8" font-size="11" text-anchor="middle"><text x="333" y="212">die 0</text><text x="411" y="212">die 1</text></g>
+<g fill="#4e702e" font-size="11" text-anchor="middle"><text x="196" y="140">HBM3e</text><text x="508" y="140">HBM3e</text></g>
+<text x="360" y="292" font-size="12" text-anchor="middle" fill="#436b00">約 288 GB HBM3e · 兩顆晶粒以高速互連</text>
+<text x="360" y="322" font-size="12" text-anchor="middle" fill="#436b00">稠密 FP4 運算量高於 B200</text>
+<text x="35" y="372" font-size="10" letter-spacing="1" fill="#748264">CONCEPTUAL PACKAGE · 非實際封裝尺寸</text>
+</g></svg>

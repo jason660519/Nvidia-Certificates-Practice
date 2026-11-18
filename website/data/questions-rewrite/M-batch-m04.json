@@ -1,0 +1,459 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "M-batch-m04",
+ "items": [
+  {
+   "id": "AII-bulk-test6_019",
+   "sheetId": "test6_019",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.2 Kubernetes、NVIDIA GPU Operator 與 Network Operator 部署 (Kubernetes, GPU Operator & Network Operator)",
+   "topic": "Kubernetes 容器自動重新排程與容錯機制 (Kubernetes Container Rescheduling & Fault Tolerance)",
+   "qEn": "What happens in Kubernetes when a worker node fails while it runs GPU pods managed by a Deployment?",
+   "qZh": "在 Kubernetes 中，當執行由 Deployment 管理的 GPU Pod 的工作節點失效時，會發生什麼事？",
+   "options": [
+    {
+     "k": "A",
+     "en": "All remaining cluster components shut down",
+     "zh": "其餘叢集元件全部關閉"
+    },
+    {
+     "k": "B",
+     "en": "Storage appliances convert all volumes into snapshots",
+     "zh": "儲存設備把所有磁碟區轉成快照"
+    },
+    {
+     "k": "C",
+     "en": "The control plane reschedules the pods onto other healthy nodes that have free GPUs",
+     "zh": "控制平面會把 Pod 重新排程到其他有空閒 GPU 的健康節點"
+    },
+    {
+     "k": "D",
+     "en": "The whole data center switch fabric crashes",
+     "zh": "整個資料中心交換網路當機"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Deployment 會維持期望的副本數；節點失效後，控制器在其他健康且有可用 GPU 的節點上重新建立並排程 Pod。[EN] A Deployment keeps the desired replica count, so after a node fails its controller recreates the pods and schedules them on other healthy nodes with free GPUs.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Deployment 會維持期望的副本數；節點失效後，控制器在其他健康且有可用 GPU 的節點上重新建立並排程 Pod。[EN] A Deployment keeps the desired replica count, so after a node fails its controller recreates the pods and schedules them on other healthy nodes with free GPUs.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+   "sourceUrl": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+   "rewriteOf": "AII-bulk-test6_019",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test6_098",
+   "sheetId": "test6_098",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "高頻寬記憶體架構 (High Bandwidth Memory / HBM)",
+   "qEn": "Which memory technology is stacked and placed in the same package as the GPU die in data center GPUs such as H100?",
+   "qZh": "H100 等資料中心 GPU 中，哪一種記憶體技術以堆疊方式與 GPU 晶粒放在同一封裝內？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Magnetic core memory",
+     "zh": "磁芯記憶體"
+    },
+    {
+     "k": "B",
+     "en": "An external memory appliance reached over a network",
+     "zh": "經由網路連接的外部記憶體設備"
+    },
+    {
+     "k": "C",
+     "en": "DDR5 DIMMs on the motherboard",
+     "zh": "主機板上的 DDR5 記憶體條"
+    },
+    {
+     "k": "D",
+     "en": "HBM (High Bandwidth Memory)",
+     "zh": "HBM（高頻寬記憶體）"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】HBM 以多層堆疊方式與 GPU 晶粒置於同一封裝，提供遠高於 DDR 的記憶體頻寬。[EN] HBM is stacked in several layers and placed in the same package as the GPU die, giving far more memory bandwidth than DDR.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】HBM 以多層堆疊方式與 GPU 晶粒置於同一封裝，提供遠高於 DDR 的記憶體頻寬。[EN] HBM is stacked in several layers and placed in the same package as the GPU die, giving far more memory bandwidth than DDR."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.nvidia.com/en-us/data-center/h100/",
+   "sourceUrl": "https://www.nvidia.com/en-us/data-center/h100/",
+   "rewriteOf": "AII-bulk-test6_098",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test1_019",
+   "sheetId": "test1_019",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "節點內 GPU 實例硬體標識與拓撲定址 (GPU Device UUID / PCI Bus Address)",
+   "qEn": "Which identifier uniquely identifies a specific GPU in a node so that jobs can be bound to the right device?",
+   "qZh": "哪一個識別碼可唯一識別節點中的特定 GPU，讓工作能綁定到正確的裝置？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The GPU UUID, shown by nvidia-smi -L",
+     "zh": "GPU UUID，可由 nvidia-smi -L 查看"
+    },
+    {
+     "k": "B",
+     "en": "The MAC address of a network interface",
+     "zh": "網路介面的 MAC 位址"
+    },
+    {
+     "k": "C",
+     "en": "The InfiniBand partition key",
+     "zh": "InfiniBand partition key"
+    },
+    {
+     "k": "D",
+     "en": "The hostname of the node",
+     "zh": "節點的主機名稱"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】GPU UUID（以及 PCI 匯流排位址）可唯一識別 GPU，CUDA_VISIBLE_DEVICES 也可使用 UUID 指定裝置。[EN] The GPU UUID (and PCI bus address) uniquely identifies a GPU, and CUDA_VISIBLE_DEVICES also accepts UUIDs to select devices.",
+   "rationales": {
+    "A": "【正確 (A)】GPU UUID（以及 PCI 匯流排位址）可唯一識別 GPU，CUDA_VISIBLE_DEVICES 也可使用 UUID 指定裝置。[EN] The GPU UUID (and PCI bus address) uniquely identifies a GPU, and CUDA_VISIBLE_DEVICES also accepts UUIDs to select devices.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "GENL-core-test1_019",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test1_038",
+   "sheetId": "test1_038",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "分頁注意力記憶體碎片化解決方案 (PagedAttention Memory Management)",
+   "qEn": "Which problem does PagedAttention address in LLM serving?",
+   "qZh": "PagedAttention 在 LLM 服務中解決什麼問題？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Loose optical cables lowering network speed",
+     "zh": "光纖連接鬆動導致網路速度下降"
+    },
+    {
+     "k": "B",
+     "en": "Fragmentation and inefficient allocation of GPU memory for the KV cache",
+     "zh": "KV cache 的 GPU 記憶體碎片化與配置效率低落"
+    },
+    {
+     "k": "C",
+     "en": "Timeouts while collecting dynamic batches",
+     "zh": "收集動態批次時發生逾時"
+    },
+    {
+     "k": "D",
+     "en": "Slow PXE network boot of bare-metal nodes",
+     "zh": "裸機節點的 PXE 網路開機緩慢"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】PagedAttention 以固定大小的區塊管理 KV cache，減少記憶體碎片與浪費，讓同一張 GPU 可同時服務更多請求。[EN] PagedAttention manages the KV cache in fixed-size blocks, reducing fragmentation and waste so a GPU can serve more requests at once.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】PagedAttention 以固定大小的區塊管理 KV cache，減少記憶體碎片與浪費，讓同一張 GPU 可同時服務更多請求。[EN] PagedAttention manages the KV cache in fixed-size blocks, reducing fragmentation and waste so a GPU can serve more requests at once.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.vllm.ai/en/latest/design/paged_attention.html",
+   "sourceUrl": "https://docs.vllm.ai/en/latest/design/paged_attention.html",
+   "rewriteOf": "GENL-core-test1_038",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test1_042",
+   "sheetId": "test1_042",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "TensorRT-LLM 獨立基準測試工具 (TensorRT-LLM Benchmarking Utilities / gptManagerBenchmark)",
+   "qEn": "Which TensorRT-LLM tool benchmarks throughput and latency of an engine without starting a full Triton server?",
+   "qZh": "哪一個 TensorRT-LLM 工具可在不啟動完整 Triton 伺服器的情況下，對引擎做吞吐量與延遲基準測試？",
+   "options": [
+    {
+     "k": "A",
+     "en": "inference_profiler_daemon, which does not exist",
+     "zh": "inference_profiler_daemon，並不存在"
+    },
+    {
+     "k": "B",
+     "en": "trtllm-build, which only compiles engines",
+     "zh": "trtllm-build，只負責編譯引擎"
+    },
+    {
+     "k": "C",
+     "en": "trtllm-bench",
+     "zh": "trtllm-bench"
+    },
+    {
+     "k": "D",
+     "en": "trtctl, which does not exist in the toolkit",
+     "zh": "trtctl，工具包中並不存在"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】trtllm-bench 是 TensorRT-LLM 提供的基準測試指令，可直接量測引擎的吞吐量與延遲；trtllm-build 只負責建置引擎。[EN] trtllm-bench is TensorRT-LLM's benchmarking command that measures engine throughput and latency directly, while trtllm-build only builds engines.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】trtllm-bench 是 TensorRT-LLM 提供的基準測試指令，可直接量測引擎的吞吐量與延遲；trtllm-build 只負責建置引擎。[EN] trtllm-bench is TensorRT-LLM's benchmarking command that measures engine throughput and latency directly, while trtllm-build only builds engines.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/performance/perf-benchmarking.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/performance/perf-benchmarking.html",
+   "rewriteOf": "GENL-core-test1_042",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test1_083",
+   "sheetId": "test1_083",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.1 注意力機制與位置編碼 (Attention Mechanisms & Positional Embeddings)",
+   "topic": "自注意力機制 Softmax 機率正規化 (Self-Attention Softmax Normalization)",
+   "qEn": "Which function normalizes the query-key scores into attention weights in a self-attention layer?",
+   "qZh": "在自注意力層中，哪一個函數把 query 與 key 的分數正規化成注意力權重？",
+   "options": [
+    {
+     "k": "A",
+     "en": "RMS normalization, which scales activations",
+     "zh": "RMS 正規化，縮放啟動值"
+    },
+    {
+     "k": "B",
+     "en": "Softmax over the sequence dimension",
+     "zh": "沿序列維度的 Softmax"
+    },
+    {
+     "k": "C",
+     "en": "Mean squared error, a loss function",
+     "zh": "均方誤差，一種損失函數"
+    },
+    {
+     "k": "D",
+     "en": "GELU, an activation function",
+     "zh": "GELU，一種啟動函數"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】縮放後的 QK 分數經 softmax 轉為機率分布（沿序列維度），再與 V 加權求和。[EN] The scaled QK scores pass through softmax (over the sequence dimension) to become a probability distribution, which then weights the sum of V.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】縮放後的 QK 分數經 softmax 轉為機率分布（沿序列維度），再與 V 加權求和。[EN] The scaled QK scores pass through softmax (over the sequence dimension) to become a probability distribution, which then weights the sum of V.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://arxiv.org/abs/1706.03762",
+   "sourceUrl": "https://arxiv.org/abs/1706.03762",
+   "rewriteOf": "GENL-core-test1_083",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test1_153",
+   "sheetId": "test1_153",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "GPU 功耗上限降頻查詢 (nvidia-smi clocks_throttle_reasons.power_cap)",
+   "qEn": "Which nvidia-smi query field reports how long the software power cap has been reducing the GPU clocks?",
+   "qZh": "哪一個 nvidia-smi 查詢欄位可回報軟體功耗上限降低 GPU 時脈的累計時間？",
+   "options": [
+    {
+     "k": "A",
+     "en": "dcgmProfilingMetricPowerSaturationPercentage, which does not exist",
+     "zh": "dcgmProfilingMetricPowerSaturationPercentage，並不存在"
+    },
+    {
+     "k": "B",
+     "en": "slurm.node_state_reason, which does not exist",
+     "zh": "slurm.node_state_reason，並不存在"
+    },
+    {
+     "k": "C",
+     "en": "syslog.power_alert, which does not exist",
+     "zh": "syslog.power_alert，並不存在"
+    },
+    {
+     "k": "D",
+     "en": "clocks_event_reasons_counters.sw_power_cap",
+     "zh": "clocks_event_reasons_counters.sw_power_cap"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】clocks_event_reasons_counters.sw_power_cap 以微秒計，表示軟體功耗縮放演算法因 GPU 耗電過高而降低時脈的累計時間。[EN] clocks_event_reasons_counters.sw_power_cap is in microseconds and gives the time the software power scaling algorithm has reduced clocks because the GPU drew too much power.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】clocks_event_reasons_counters.sw_power_cap 以微秒計，表示軟體功耗縮放演算法因 GPU 耗電過高而降低時脈的累計時間。[EN] clocks_event_reasons_counters.sw_power_cap is in microseconds and gives the time the software power scaling algorithm has reduced clocks because the GPU drew too much power."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "GENL-core-test1_153",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test1_213",
+   "sheetId": "test1_213",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "NCCL 通訊超時與分散式監控警報 (NCCL Timeout Errors & Torch Distributed Watchdog)",
+   "qEn": "What indicates that a rank in distributed training timed out while waiting for the other ranks in a collective?",
+   "qZh": "什麼現象顯示分散式訓練中的某個 rank，在等待集合通訊中的其他 rank 時逾時？",
+   "options": [
+    {
+     "k": "A",
+     "en": "PFC pause frame warnings on the console, which are a network symptom",
+     "zh": "控制台出現 PFC pause frame 警告，屬於網路現象"
+    },
+    {
+     "k": "B",
+     "en": "An ibstat output showing a link down, which is a different layer",
+     "zh": "ibstat 顯示 link down，屬於不同層次的現象"
+    },
+    {
+     "k": "C",
+     "en": "NCCL timeout errors or the PyTorch distributed watchdog reporting a timed-out collective",
+     "zh": "NCCL 逾時錯誤，或 PyTorch distributed watchdog 回報集合通訊逾時"
+    },
+    {
+     "k": "D",
+     "en": "An MST status showing a missing card, which is a hardware symptom",
+     "zh": "MST 狀態顯示找不到網卡，屬於硬體現象"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】集合通訊等不到其他 rank 時，NCCL 或 PyTorch 的 watchdog 會在逾時後報錯並結束，是這類停滯最直接的證據。[EN] When a collective waits for other ranks, NCCL or the PyTorch watchdog raises a timeout error after the limit, which is the most direct evidence of such a stall.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】集合通訊等不到其他 rank 時，NCCL 或 PyTorch 的 watchdog 會在逾時後報錯並結束，是這類停滯最直接的證據。[EN] When a collective waits for other ranks, NCCL or the PyTorch watchdog raises a timeout error after the limit, which is the most direct evidence of such a stall.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://pytorch.org/docs/stable/distributed.html",
+   "sourceUrl": "https://pytorch.org/docs/stable/distributed.html",
+   "rewriteOf": "GENL-core-test1_213",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test1_246",
+   "sheetId": "test1_246",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "分散式訓練 Rendezvous 服務 (PyTorch Distributed Rendezvous via TorchElastic/Slurm)",
+   "qEn": "Which mechanism lets the workers of a multi-node PyTorch job find each other and agree on the world layout at startup?",
+   "qZh": "哪一個機制讓多節點 PyTorch 工作的各個 worker 在啟動時互相發現並決定整體配置？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A rendezvous backend, for example the c10d backend used with torchrun",
+     "zh": "rendezvous 後端，例如 torchrun 使用的 c10d 後端"
+    },
+    {
+     "k": "B",
+     "en": "Triton model control managing endpoint sockets",
+     "zh": "Triton model control 管理端點 socket"
+    },
+    {
+     "k": "C",
+     "en": "OpenSM pushing LID configurations to nodes",
+     "zh": "OpenSM 把 LID 設定推送到各節點"
+    },
+    {
+     "k": "D",
+     "en": "A provisioning daemon tracking MAC addresses",
+     "zh": "追蹤 MAC 位址的佈建 daemon"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】PyTorch 分散式以 rendezvous（如 torchrun 的 c10d 後端）讓 worker 彼此發現、指派 rank 並建立 world。[EN] PyTorch distributed uses rendezvous, such as the c10d backend with torchrun, so workers discover each other, get ranks and form the world.",
+   "rationales": {
+    "A": "【正確 (A)】PyTorch 分散式以 rendezvous（如 torchrun 的 c10d 後端）讓 worker 彼此發現、指派 rank 並建立 world。[EN] PyTorch distributed uses rendezvous, such as the c10d backend with torchrun, so workers discover each other, get ranks and form the world.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://pytorch.org/docs/stable/elastic/rendezvous.html",
+   "sourceUrl": "https://pytorch.org/docs/stable/elastic/rendezvous.html",
+   "rewriteOf": "GENL-core-test1_246",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  }
+ ]
+}

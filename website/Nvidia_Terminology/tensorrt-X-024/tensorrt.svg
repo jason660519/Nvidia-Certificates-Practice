@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="#ecf1e5"/><g font-family="Arial,sans-serif"><text x="35" y="39" font-size="11" font-weight="700" letter-spacing="2" fill="#5f704d">FROM TRAINED MODEL TO INFERENCE ENGINE</text>
+<g fill="#fff" stroke="#c7d3b7"><rect x="52" y="150" width="126" height="86"/></g>
+<g fill="#334c23" text-anchor="middle"><text x="115" y="188" font-size="12">模型 Model</text><text x="115" y="208" font-size="10" fill="#6c785f">ONNX / PyTorch</text></g>
+<g fill="#76b900" stroke="#4e7a00"><rect x="214" y="132" width="150" height="122"/></g>
+<g fill="#162505" text-anchor="middle"><text x="289" y="166" font-size="12">TensorRT</text><text x="289" y="184" font-size="11">Builder</text><text x="289" y="210" font-size="9">層融合 · kernel 調校</text><text x="289" y="226" font-size="9">FP16 / INT8 / FP8</text></g>
+<g fill="#e5edd8" stroke="#a7bd8b"><rect x="400" y="150" width="132" height="86"/></g>
+<g text-anchor="middle"><text x="466" y="188" font-size="12" fill="#334c23">Engine</text><text x="466" y="208" font-size="10" fill="#6c785f">plan · 已最佳化</text></g>
+<g fill="#27371d"><rect x="568" y="150" width="104" height="86"/></g>
+<g text-anchor="middle"><text x="620" y="188" font-size="12" fill="#d5ecb8">Runtime</text><text x="620" y="208" font-size="10" fill="#9bd243">on GPU</text></g>
+<g stroke="#6d874c" stroke-width="2" fill="none"><path d="M178 193h30m-8-6 8 6-8 6M364 193h30m-8-6 8 6-8 6M532 193h30m-8-6 8 6-8 6"/></g>
+<text x="360" y="300" font-size="11" text-anchor="middle" fill="#436b00">部署前先編譯，推論時載入引擎執行</text>
+<text x="35" y="366" font-size="10" letter-spacing="1" fill="#748264">BUILD ONCE · RUN OPTIMIZED</text>
+</g></svg>

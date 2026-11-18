@@ -1,0 +1,659 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "M-batch-m02",
+ "items": [
+  {
+   "id": "AII-bulk-test2_132",
+   "sheetId": "test2_132",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand 子網路管理器高可用性 (InfiniBand Subnet Manager HA / Master-Standby SM)",
+   "qEn": "What problem does running a standby InfiniBand Subnet Manager next to the primary one avoid?",
+   "qZh": "在主要 InfiniBand Subnet Manager 旁邊再運行一個待命 Subnet Manager，可避免什麼問題？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Stale print jobs in the network printer",
+     "zh": "網路印表機中卡住的列印工作"
+    },
+    {
+     "k": "B",
+     "en": "A single point of failure in fabric management, because a standby can take over",
+     "zh": "網路管理的單點故障，因為待命者可以接手"
+    },
+    {
+     "k": "C",
+     "en": "Changes in room humidity near the racks",
+     "zh": "機架附近的濕度變化"
+    },
+    {
+     "k": "D",
+     "en": "Mismatched email translation directories",
+     "zh": "電子郵件翻譯目錄不一致"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】InfiniBand 子網路由 master 與 standby SM 組成；master 失效時 standby 會接手，避免 SM 成為單點故障。[EN] An InfiniBand subnet runs a master and standby SMs; when the master fails a standby takes over, so the SM is not a single point of failure.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】InfiniBand 子網路由 master 與 standby SM 組成；master 失效時 standby 會接手，避免 SM 成為單點故障。[EN] An InfiniBand subnet runs a master and standby SMs; when the master fails a standby takes over, so the SM is not a single point of failure.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test2_132",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_139",
+   "sheetId": "test2_139",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "模型資料壓縮與精簡技術 (Model Data Pruning, Quantization and Distillation)",
+   "qEn": "Which techniques reduce the size and serving cost of a trained model?",
+   "qZh": "哪些技術可降低已訓練模型的大小與服務成本？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Weight pruning, quantization and knowledge distillation",
+     "zh": "權重剪枝、量化與知識蒸餾"
+    },
+    {
+     "k": "B",
+     "en": "Routing data streams through a shared fiber patch panel",
+     "zh": "讓資料串流經過共用的光纖跳線面板"
+    },
+    {
+     "k": "C",
+     "en": "Moving blocks through slow serial legacy buses",
+     "zh": "讓區塊經過緩慢的舊式序列匯流排"
+    },
+    {
+     "k": "D",
+     "en": "Bridging storage through SAS controllers",
+     "zh": "透過 SAS 控制器橋接儲存"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】剪枝移除不重要的權重，量化降低數值精度，蒸餾把大模型的知識轉移到小模型，三者都能降低模型大小與推論成本。[EN] Pruning removes unimportant weights, quantization lowers numeric precision and distillation transfers a large model's knowledge to a small one; all three cut model size and inference cost.",
+   "rationales": {
+    "A": "【正確 (A)】剪枝移除不重要的權重，量化降低數值精度，蒸餾把大模型的知識轉移到小模型，三者都能降低模型大小與推論成本。[EN] Pruning removes unimportant weights, quantization lowers numeric precision and distillation transfers a large model's knowledge to a small one; all three cut model size and inference cost.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/tensorrt-model-optimizer/",
+   "sourceUrl": "https://docs.nvidia.com/tensorrt-model-optimizer/",
+   "rewriteOf": "AII-bulk-test2_139",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_177",
+   "sheetId": "test2_177",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.2 RoCEv2 無損乙太網路、PFC/ECN 壅塞控制與 Cumulus/NVUE 配置 (RoCEv2, PFC/ECN, BGP/EVPN & Cumulus Linux)",
+   "topic": "乙太網路多租戶隔離技術 (EVPN-VXLAN Network Overlays)",
+   "qEn": "Which technology provides multi-tenant network isolation across Spectrum Ethernet switches by tunneling tenant traffic over a shared fabric?",
+   "qZh": "哪一項技術可在 Spectrum 乙太網路交換器之間，以共用網路承載各租戶流量的隧道方式，提供多租戶網路隔離？",
+   "options": [
+    {
+     "k": "A",
+     "en": "EVPN-VXLAN overlays",
+     "zh": "EVPN-VXLAN 疊加網路"
+    },
+    {
+     "k": "B",
+     "en": "Static destination route lists",
+     "zh": "靜態目的路由清單"
+    },
+    {
+     "k": "C",
+     "en": "Physical MAC address cloning",
+     "zh": "實體 MAC 位址複製"
+    },
+    {
+     "k": "D",
+     "en": "InfiniBand credit-allocation zones",
+     "zh": "InfiniBand 信用分配區"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】EVPN-VXLAN 以 VXLAN 隧道承載各租戶的 L2/L3 網路，並以 EVPN（BGP）散布位址資訊，達成多租戶隔離。[EN] EVPN-VXLAN carries each tenant's L2/L3 network over VXLAN tunnels and distributes addresses with EVPN (BGP), giving multi-tenant isolation.",
+   "rationales": {
+    "A": "【正確 (A)】EVPN-VXLAN 以 VXLAN 隧道承載各租戶的 L2/L3 網路，並以 EVPN（BGP）散布位址資訊，達成多租戶隔離。[EN] EVPN-VXLAN carries each tenant's L2/L3 network over VXLAN tunnels and distributes addresses with EVPN (BGP), giving multi-tenant isolation.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test2_177",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_200",
+   "sheetId": "test2_200",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 容器映像匯入機制 (enroot import / SquashFS Bundle)",
+   "qEn": "What does enroot import do with a Docker registry image reference?",
+   "qZh": "enroot import 對 Docker registry 的映像參照會做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It copies the registry to magnetic tape",
+     "zh": "把 registry 複製到磁帶"
+    },
+    {
+     "k": "B",
+     "en": "It converts the image into a squashfs file that Enroot can run without privileges",
+     "zh": "把映像轉換為 squashfs 檔，供 Enroot 以無特權方式執行"
+    },
+    {
+     "k": "C",
+     "en": "It sets up long-haul synchronous replication",
+     "zh": "建立長距離同步複寫"
+    },
+    {
+     "k": "D",
+     "en": "It clones a physical drive sector by sector",
+     "zh": "逐磁區複製實體磁碟"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】enroot import docker://… 會下載映像並轉成 .sqsh（squashfs）檔，之後可用 enroot create 與 enroot start 執行。[EN] enroot import docker://… downloads the image and converts it to a .sqsh (squashfs) file, which can then be created and started with enroot create and enroot start.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】enroot import docker://… 會下載映像並轉成 .sqsh（squashfs）檔，之後可用 enroot create 與 enroot start 執行。[EN] enroot import docker://… downloads the image and converts it to a .sqsh (squashfs) file, which can then be created and started with enroot create and enroot start.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/enroot",
+   "sourceUrl": "https://github.com/NVIDIA/enroot",
+   "rewriteOf": "AII-bulk-test2_200",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_211",
+   "sheetId": "test2_211",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "動態電壓與頻率調整政策 (Dynamic Voltage and Frequency Scaling / DVFS)",
+   "qEn": "What is the main benefit of dynamic voltage and frequency scaling (DVFS) on NVIDIA GPUs?",
+   "qZh": "動態電壓與頻率調整（DVFS）對 NVIDIA GPU 的主要好處是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It isolates high-wear tracks into separate masking views",
+     "zh": "把高磨損 track 隔離到不同的 masking view"
+    },
+    {
+     "k": "B",
+     "en": "It compresses data on local storage pools",
+     "zh": "壓縮本機儲存池的資料"
+    },
+    {
+     "k": "C",
+     "en": "It converts volumes to slower mechanical drives",
+     "zh": "把磁碟區轉到較慢的機械式磁碟"
+    },
+    {
+     "k": "D",
+     "en": "It balances power draw and performance by adjusting voltage and clock frequency to the workload",
+     "zh": "依工作負載調整電壓與時脈，在功耗與效能之間取得平衡"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】DVFS 依負載與功耗／溫度限制調整電壓與時脈，在效能與能耗之間取得平衡。[EN] DVFS adjusts voltage and clocks to the load and to power and thermal limits, balancing performance and energy use.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】DVFS 依負載與功耗／溫度限制調整電壓與時脈，在效能與能耗之間取得平衡。[EN] DVFS adjusts voltage and clocks to the load and to power and thermal limits, balancing performance and energy use."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test2_211",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_213",
+   "sheetId": "test2_213",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "GPU 常駐守護程序 (nvidia-persistenced Daemon)",
+   "qEn": "What does the nvidia-persistenced daemon do on a GPU node?",
+   "qZh": "nvidia-persistenced 常駐程式在 GPU 節點上的作用是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It forces a single network path with no fallback",
+     "zh": "強制使用單一沒有備援的網路路徑"
+    },
+    {
+     "k": "B",
+     "en": "It deletes multipath profile settings",
+     "zh": "刪除多路徑設定檔"
+    },
+    {
+     "k": "C",
+     "en": "It routes traffic over Bluetooth",
+     "zh": "讓流量透過藍牙傳送"
+    },
+    {
+     "k": "D",
+     "en": "It keeps the NVIDIA driver loaded and GPU state initialized even when no client is using the GPU",
+     "zh": "即使沒有程式使用 GPU，也讓 NVIDIA 驅動保持載入並維持 GPU 初始化狀態"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】nvidia-persistenced 讓驅動在沒有使用者程式時仍保持載入，避免每次啟動 CUDA 程式都要重新初始化 GPU，也是取代舊版 persistence mode 的建議做法。[EN] nvidia-persistenced keeps the driver loaded when no client runs, avoiding GPU re-initialization on every CUDA start, and is the recommended replacement for legacy persistence mode.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】nvidia-persistenced 讓驅動在沒有使用者程式時仍保持載入，避免每次啟動 CUDA 程式都要重新初始化 GPU，也是取代舊版 persistence mode 的建議做法。[EN] nvidia-persistenced keeps the driver loaded when no client runs, avoiding GPU re-initialization on every CUDA start, and is the recommended replacement for legacy persistence mode."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/driver-persistence/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/driver-persistence/index.html",
+   "rewriteOf": "AII-bulk-test2_213",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test2_242",
+   "sheetId": "test2_242",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "GPU 散熱降頻與時脈抑制 (Thermal Throttling & Clock Drops)",
+   "qEn": "Where can an administrator see whether a GPU is lowering its clocks because of thermal limits?",
+   "qZh": "管理員可在哪裡看到 GPU 是否因溫度限制而降低時脈？",
+   "options": [
+    {
+     "k": "A",
+     "en": "In the list of temporary user folders",
+     "zh": "在使用者暫存資料夾清單中"
+    },
+    {
+     "k": "B",
+     "en": "In the font style of the console shell",
+     "zh": "在主控台 shell 的字型樣式中"
+    },
+    {
+     "k": "C",
+     "en": "In the clock event reasons, such as HW Thermal Slowdown, shown by nvidia-smi -q -d PERFORMANCE",
+     "zh": "在時脈事件原因中（例如 HW Thermal Slowdown），可用 nvidia-smi -q -d PERFORMANCE 查看"
+    },
+    {
+     "k": "D",
+     "en": "In the routing table of an InfiniBand switch",
+     "zh": "在 InfiniBand 交換器的路由表中"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】nvidia-smi -q -d PERFORMANCE 會顯示時脈事件原因，如 HW Thermal Slowdown 或 SW Thermal Slowdown，可判斷是否因溫度而降頻。[EN] nvidia-smi -q -d PERFORMANCE shows clock event reasons such as HW Thermal Slowdown or SW Thermal Slowdown, which reveal thermal downclocking.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】nvidia-smi -q -d PERFORMANCE 會顯示時脈事件原因，如 HW Thermal Slowdown 或 SW Thermal Slowdown，可判斷是否因溫度而降頻。[EN] nvidia-smi -q -d PERFORMANCE shows clock event reasons such as HW Thermal Slowdown or SW Thermal Slowdown, which reveal thermal downclocking.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test2_242",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test3_007",
+   "sheetId": "test3_007",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "GPU 硬體重設指令 (nvidia-smi --gpu-reset)",
+   "qEn": "What does nvidia-smi --gpu-reset do?",
+   "qZh": "nvidia-smi --gpu-reset 會做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It resets the GPU without rebooting the host, if supported and no process is using the GPU",
+     "zh": "在支援且沒有程序使用 GPU 的情況下，不必重開主機即可重設 GPU"
+    },
+    {
+     "k": "B",
+     "en": "It exports data to magnetic tape",
+     "zh": "把資料匯出到磁帶"
+    },
+    {
+     "k": "C",
+     "en": "It clones the drive sector by sector",
+     "zh": "逐磁區複製磁碟"
+    },
+    {
+     "k": "D",
+     "en": "It starts synchronous multi-site replication",
+     "zh": "啟動同步多站點複寫"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】--gpu-reset（-r）重設指定的 GPU，需要沒有程序使用它且需 root 權限，部分平台（如 NVSwitch 系統）有額外限制。[EN] --gpu-reset (-r) resets the selected GPU; it needs root and no process using the GPU, and some platforms such as NVSwitch systems have extra restrictions.",
+   "rationales": {
+    "A": "【正確 (A)】--gpu-reset（-r）重設指定的 GPU，需要沒有程序使用它且需 root 權限，部分平台（如 NVSwitch 系統）有額外限制。[EN] --gpu-reset (-r) resets the selected GPU; it needs root and no process using the GPU, and some platforms such as NVSwitch systems have extra restrictions.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test3_007",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test3_014",
+   "sheetId": "test3_014",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.3 光纖與高速銅纜實體層佈線與收發器檢驗 (Optical/Copper Physical Cabling & Transceivers)",
+   "topic": "光纖纜線更換與 ConnectX 連接埠狀態除錯 (ConnectX Cable Swap & Port Down Troubleshooting)",
+   "qEn": "What should be done when a ConnectX port shows Down after a cable swap?",
+   "qZh": "更換線材後，ConnectX 連接埠顯示 Down，應該怎麼處理？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Verify transceiver compatibility, clean the optical connectors and check the link with mlxlink",
+     "zh": "確認收發器相容性、清潔光纖接頭，並以 mlxlink 檢查連線"
+    },
+    {
+     "k": "B",
+     "en": "Route traffic over Bluetooth",
+     "zh": "改用藍牙傳送流量"
+    },
+    {
+     "k": "C",
+     "en": "Use a single network path with no fallback",
+     "zh": "改用單一沒有備援的網路路徑"
+    },
+    {
+     "k": "D",
+     "en": "Delete the whole multipath profile",
+     "zh": "刪除整個多路徑設定檔"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】線材更換後連結為 Down，先確認收發器／線材相容、清潔接頭，再用 mlxlink 檢查連結狀態與錯誤。[EN] After a cable swap with the link down, check transceiver or cable compatibility, clean the connectors, and use mlxlink to check link state and errors.",
+   "rationales": {
+    "A": "【正確 (A)】線材更換後連結為 Down，先確認收發器／線材相容、清潔接頭，再用 mlxlink 檢查連結狀態與錯誤。[EN] After a cable swap with the link down, check transceiver or cable compatibility, clean the connectors, and use mlxlink to check link state and errors.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test3_014",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test3_132",
+   "sheetId": "test3_132",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Slurm 節點清空排程狀態 (scontrol drain)",
+   "qEn": "What does scontrol update nodename=node01 state=drain reason=\"maintenance\" do in Slurm?",
+   "qZh": "在 Slurm 中執行 scontrol update nodename=node01 state=drain reason=\"maintenance\" 會有什麼效果？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It deletes all jobs on node01 immediately",
+     "zh": "立即刪除 node01 上的所有工作"
+    },
+    {
+     "k": "B",
+     "en": "It reboots node01 right away",
+     "zh": "立即重新啟動 node01"
+    },
+    {
+     "k": "C",
+     "en": "It marks node01 unavailable for new jobs while letting running jobs finish",
+     "zh": "讓 node01 不再接受新工作，但允許執行中的工作完成"
+    },
+    {
+     "k": "D",
+     "en": "It removes node01 from the cluster configuration permanently",
+     "zh": "把 node01 從叢集設定中永久移除"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】drain 狀態讓節點不再被分配新工作，現有工作可繼續執行至完成，常用於維護前清空節點。[EN] The drain state stops new jobs from being allocated to the node while running jobs continue to completion, often used to empty a node before maintenance.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】drain 狀態讓節點不再被分配新工作，現有工作可繼續執行至完成，常用於維護前清空節點。[EN] The drain state stops new jobs from being allocated to the node while running jobs continue to completion, often used to empty a node before maintenance.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://slurm.schedmd.com/scontrol.html",
+   "sourceUrl": "https://slurm.schedmd.com/scontrol.html",
+   "rewriteOf": "AII-bulk-test3_132",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test3_197",
+   "sheetId": "test3_197",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Slurm Pyxis 容器整合外掛程式機制 (Pyxis with Enroot Container Integration)",
+   "qEn": "What does Pyxis do when a job step is launched with --container-image?",
+   "qZh": "以 --container-image 啟動工作步驟時，Pyxis 會做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It starts long-haul synchronous replication",
+     "zh": "啟動長距離同步複寫"
+    },
+    {
+     "k": "B",
+     "en": "It exports the job data to magnetic tape",
+     "zh": "把工作資料匯出到磁帶"
+    },
+    {
+     "k": "C",
+     "en": "It pulls the image, imports it with Enroot, and runs the step inside the container",
+     "zh": "拉取映像、以 Enroot 匯入，並在容器內執行該步驟"
+    },
+    {
+     "k": "D",
+     "en": "It clones a physical drive sector by sector",
+     "zh": "逐磁區複製實體磁碟"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Pyxis 透過 Enroot 取得（必要時匯入）映像並建立容器，讓 srun 的工作步驟在容器內執行。[EN] Pyxis obtains (and if needed imports) the image through Enroot and creates the container so the srun step runs inside it.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Pyxis 透過 Enroot 取得（必要時匯入）映像並建立容器，讓 srun 的工作步驟在容器內執行。[EN] Pyxis obtains (and if needed imports) the image through Enroot and creates the container so the srun step runs inside it.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/pyxis",
+   "sourceUrl": "https://github.com/NVIDIA/pyxis",
+   "rewriteOf": "AII-bulk-test3_197",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test3_203",
+   "sheetId": "test3_203",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 容器執行個體移除指令 (enroot remove)",
+   "qEn": "What does enroot remove do?",
+   "qZh": "enroot remove 會做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It starts the container in a new namespace",
+     "zh": "在新的命名空間中啟動容器"
+    },
+    {
+     "k": "B",
+     "en": "It copies the container to a second host",
+     "zh": "把容器複製到第二台主機"
+    },
+    {
+     "k": "C",
+     "en": "It exports the container as a squashfs image",
+     "zh": "把容器匯出成 squashfs 映像"
+    },
+    {
+     "k": "D",
+     "en": "It deletes the unpacked container root filesystem from local storage",
+     "zh": "從本機儲存刪除解開後的容器根檔案系統"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】enroot remove 刪除已建立的容器（其解開後的 rootfs），以釋放本機儲存空間。[EN] enroot remove deletes a created container, that is its unpacked rootfs, to free local storage.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】enroot remove 刪除已建立的容器（其解開後的 rootfs），以釋放本機儲存空間。[EN] enroot remove deletes a created container, that is its unpacked rootfs, to free local storage."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/enroot",
+   "sourceUrl": "https://github.com/NVIDIA/enroot",
+   "rewriteOf": "AII-bulk-test3_203",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "AII-bulk-test4_023",
+   "sheetId": "test4_023",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "DCGM 溫度違規與熱節流監控 (DCGM Thermal Violation & Throttling Monitoring)",
+   "qEn": "Which DCGM field reports time spent in thermal violation, which shows that a GPU exceeded its temperature limit and reduced clocks?",
+   "qZh": "哪一個 DCGM 欄位回報熱違規時間，顯示 GPU 超過溫度限制並降低時脈？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_PCIE_REPLAY_TOTAL, which counts PCIe replays",
+     "zh": "DCGM_FI_DEV_PCIE_REPLAY_TOTAL，計算 PCIe 重送次數"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_ECC_DBE_VOL_TOTAL, which counts volatile double-bit errors",
+     "zh": "DCGM_FI_DEV_ECC_DBE_VOL_TOTAL，計算揮發性雙位元錯誤"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_THERMAL_VIOLATION, which is deprecated in favor of DCGM_FI_DEV_GPU_THERMAL_THROTTLE_SECONDS_TOTAL",
+     "zh": "DCGM_FI_DEV_THERMAL_VIOLATION，已標示為 deprecated，改用 DCGM_FI_DEV_GPU_THERMAL_THROTTLE_SECONDS_TOTAL"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_DEV_FAN_SPEED, which only reports the fan speed",
+     "zh": "DCGM_FI_DEV_FAN_SPEED，只回報風扇轉速"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】DCGM_FI_DEV_THERMAL_VIOLATION（欄位 241）記錄熱違規時間，現行文件標示為 deprecated，建議改用 GPU_THERMAL_THROTTLE_SECONDS_TOTAL（1618）。[EN] DCGM_FI_DEV_THERMAL_VIOLATION (field 241) records thermal violation time and is marked deprecated in favor of GPU_THERMAL_THROTTLE_SECONDS_TOTAL (1618).",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】DCGM_FI_DEV_THERMAL_VIOLATION（欄位 241）記錄熱違規時間，現行文件標示為 deprecated，建議改用 GPU_THERMAL_THROTTLE_SECONDS_TOTAL（1618）。[EN] DCGM_FI_DEV_THERMAL_VIOLATION (field 241) records thermal violation time and is marked deprecated in favor of GPU_THERMAL_THROTTLE_SECONDS_TOTAL (1618).",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "AII-bulk-test4_023",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  }
+ ]
+}

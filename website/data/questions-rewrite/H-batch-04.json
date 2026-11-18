@@ -1,0 +1,709 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-04",
+ "items": [
+  {
+   "id": "AII-bulk-test1_188",
+   "sheetId": "test1_188",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.2 Kubernetes、NVIDIA GPU Operator 與 Network Operator 部署 (Kubernetes, GPU Operator & Network Operator)",
+   "topic": "GPU Operator 節點健康監控與 Pod 自動調度 (NVIDIA GPU Operator Auto-Healing)",
+   "qEn": "Which Kubernetes operator automates the deployment of the GPU driver, container toolkit, device plugin and DCGM exporter on GPU nodes?",
+   "qZh": "哪一個 Kubernetes operator 可在 GPU 節點上自動部署 GPU 驅動、container toolkit、device plugin 與 DCGM exporter？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The Cluster Autoscaler, which only adds or removes nodes",
+     "zh": "Cluster Autoscaler，只負責新增或移除節點"
+    },
+    {
+     "k": "B",
+     "en": "The NVIDIA GPU Operator",
+     "zh": "NVIDIA GPU Operator"
+    },
+    {
+     "k": "C",
+     "en": "The Prometheus Operator, which only manages monitoring components",
+     "zh": "Prometheus Operator，只管理監控元件"
+    },
+    {
+     "k": "D",
+     "en": "The Ingress controller, which only routes external HTTP traffic",
+     "zh": "Ingress controller，只負責轉送外部 HTTP 流量"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】GPU Operator 以 Kubernetes operator 方式自動佈建並管理 GPU 節點所需的驅動、toolkit、device plugin 與 DCGM exporter。[EN] The GPU Operator uses the Kubernetes operator pattern to provision and manage the driver, toolkit, device plugin and DCGM exporter that GPU nodes need.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】GPU Operator 以 Kubernetes operator 方式自動佈建並管理 GPU 節點所需的驅動、toolkit、device plugin 與 DCGM exporter。[EN] The GPU Operator uses the Kubernetes operator pattern to provision and manage the driver, toolkit, device plugin and DCGM exporter that GPU nodes need.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html",
+   "rewriteOf": "AII-bulk-test1_188",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_190",
+   "sheetId": "test1_190",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "Quantum-2 InfiniBand 交換器硬體架構 (NVIDIA Quantum-2 InfiniBand Switch)",
+   "qEn": "Which form factor and port count describe the NVIDIA Quantum-2 QM9700 InfiniBand switch?",
+   "qZh": "哪一組外型與連接埠數量描述 NVIDIA Quantum-2 QM9700 InfiniBand 交換器？",
+   "options": [
+    {
+     "k": "A",
+     "en": "1U with 64 NDR 400 Gb/s ports in 32 OSFP cages",
+     "zh": "1U，64 個 NDR 400 Gb/s 連接埠，位於 32 個 OSFP cage"
+    },
+    {
+     "k": "B",
+     "en": "2U with 24 EDR 100 Gb/s ports",
+     "zh": "2U，24 個 EDR 100 Gb/s 連接埠"
+    },
+    {
+     "k": "C",
+     "en": "4U with 16 FDR 56 Gb/s ports",
+     "zh": "4U，16 個 FDR 56 Gb/s 連接埠"
+    },
+    {
+     "k": "D",
+     "en": "3U with 128 HDR 200 Gb/s ports",
+     "zh": "3U，128 個 HDR 200 Gb/s 連接埠"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】QM9700 是 1U 的 Quantum-2 交換器，提供 64 個 NDR 400 Gb/s 連接埠（32 個雙埠 OSFP cage）。[EN] The QM9700 is a 1U Quantum-2 switch providing 64 NDR 400 Gb/s ports in 32 twin-port OSFP cages.",
+   "rationales": {
+    "A": "【正確 (A)】QM9700 是 1U 的 Quantum-2 交換器，提供 64 個 NDR 400 Gb/s 連接埠（32 個雙埠 OSFP cage）。[EN] The QM9700 is a 1U Quantum-2 switch providing 64 NDR 400 Gb/s ports in 32 twin-port OSFP cages.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/qm97x0",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/qm97x0",
+   "rewriteOf": "AII-bulk-test1_190",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_194",
+   "sheetId": "test1_194",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "GPUDirect Storage 與 RDMA 零拷貝技術 (GPUDirect Storage & GPUDirect RDMA)",
+   "qEn": "Which kernel driver provides GPUDirect Storage (GDS) so that storage DMA can go directly to GPU memory?",
+   "qZh": "哪一個核心驅動程式提供 GPUDirect Storage（GDS），讓儲存 DMA 可直接寫入 GPU 記憶體？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-fs, the GPUDirect Storage kernel driver",
+     "zh": "nvidia-fs，GPUDirect Storage 核心驅動程式"
+    },
+    {
+     "k": "B",
+     "en": "nvidia-persistenced, which keeps the GPU driver state loaded",
+     "zh": "nvidia-persistenced，保持 GPU 驅動狀態常駐"
+    },
+    {
+     "k": "C",
+     "en": "nvidia-modeset, which handles display mode setting",
+     "zh": "nvidia-modeset，處理顯示模式設定"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-fabricmanager, which configures the NVSwitch fabric",
+     "zh": "nvidia-fabricmanager，設定 NVSwitch 互連"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】GDS 由 nvidia-fs 核心驅動與 cuFile 函式庫組成，讓儲存與 GPU 記憶體之間建立直接 DMA 路徑。[EN] GDS consists of the nvidia-fs kernel driver and the cuFile library, creating a direct DMA path between storage and GPU memory.",
+   "rationales": {
+    "A": "【正確 (A)】GDS 由 nvidia-fs 核心驅動與 cuFile 函式庫組成，讓儲存與 GPU 記憶體之間建立直接 DMA 路徑。[EN] GDS consists of the nvidia-fs kernel driver and the cuFile library, creating a direct DMA path between storage and GPU memory.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/",
+   "rewriteOf": "AII-bulk-test1_194",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_204",
+   "sheetId": "test1_204",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "高密度加速器機架三相電力分配 (Three-Phase Power Distribution for High-Density Racks)",
+   "qEn": "Which power distribution is normally required for racks of high-density GPU servers?",
+   "qZh": "高密度 GPU 伺服器機架通常需要哪一種電力配送？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Battery packs without any grid connection",
+     "zh": "沒有市電連接的電池組"
+    },
+    {
+     "k": "B",
+     "en": "High-amperage three-phase PDUs",
+     "zh": "高電流三相 PDU"
+    },
+    {
+     "k": "C",
+     "en": "Single-phase 110 V household outlets",
+     "zh": "單相 110 V 家用插座"
+    },
+    {
+     "k": "D",
+     "en": "Desktop power adapters on a shared strip",
+     "zh": "共用延長線上的桌上型電源轉接器"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】AI 機架耗電動輒數十 kW，需使用高電流的三相 PDU 供電。[EN] AI racks draw tens of kilowatts, so they need high-amperage three-phase PDUs.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】AI 機架耗電動輒數十 kW，需使用高電流的三相 PDU 供電。[EN] AI racks draw tens of kilowatts, so they need high-amperage three-phase PDUs.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test1_204",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_205",
+   "sheetId": "test1_205",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "DCGM Prometheus 指標匯出器 (NVIDIA DCGM Exporter for Prometheus)",
+   "qEn": "Which component exports GPU telemetry from DCGM to Prometheus?",
+   "qZh": "哪一個元件把 DCGM 的 GPU 遙測資料匯出給 Prometheus？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The DCGM Exporter (dcgm-exporter)",
+     "zh": "DCGM Exporter（dcgm-exporter）"
+    },
+    {
+     "k": "B",
+     "en": "A floppy disk controller",
+     "zh": "軟碟控制器"
+    },
+    {
+     "k": "C",
+     "en": "A Telnet server on port 23",
+     "zh": "連接埠 23 的 Telnet 伺服器"
+    },
+    {
+     "k": "D",
+     "en": "A serial RS-232 cable",
+     "zh": "序列 RS-232 線材"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】dcgm-exporter 讀取 DCGM 欄位並以 Prometheus 格式在 /metrics 提供，供 Grafana 等工具使用。[EN] dcgm-exporter reads DCGM fields and serves them in Prometheus format at /metrics for tools such as Grafana.",
+   "rationales": {
+    "A": "【正確 (A)】dcgm-exporter 讀取 DCGM 欄位並以 Prometheus 格式在 /metrics 提供，供 Grafana 等工具使用。[EN] dcgm-exporter reads DCGM fields and serves them in Prometheus format at /metrics for tools such as Grafana.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/gpu-telemetry/dcgm-exporter.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/gpu-telemetry/dcgm-exporter.html",
+   "rewriteOf": "AII-bulk-test1_205",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_211",
+   "sheetId": "test1_211",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "跨站點非同步複寫儲存網路架構 (Fibre Channel SAN & IP Replication Fabric)",
+   "qEn": "Which link types can carry SRDF replication traffic between two PowerMax arrays?",
+   "qZh": "哪些連線類型可在兩台 PowerMax 陣列之間承載 SRDF 複寫流量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "RS-232 serial cables",
+     "zh": "RS-232 序列線"
+    },
+    {
+     "k": "B",
+     "en": "Parallel ribbon cables",
+     "zh": "平行排線"
+    },
+    {
+     "k": "C",
+     "en": "Fibre Channel and Ethernet (IP) links",
+     "zh": "Fibre Channel 與乙太網路（IP）連線"
+    },
+    {
+     "k": "D",
+     "en": "USB 2.0 hubs",
+     "zh": "USB 2.0 集線器"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】SRDF 可透過 Fibre Channel 或 Ethernet（GbE）連結在陣列之間傳輸複寫資料。[EN] SRDF can carry replication data between arrays over Fibre Channel or Ethernet (GbE) links.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】SRDF 可透過 Fibre Channel 或 Ethernet（GbE）連結在陣列之間傳輸複寫資料。[EN] SRDF can carry replication data between arrays over Fibre Channel or Ethernet (GbE) links.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_211",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_213",
+   "sheetId": "test1_213",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "高效能平行儲存池與 NVMe-oF (High-Performance Parallel Datasets Pools & NVMe-oF)",
+   "qEn": "Which storage design best supports many training nodes reading the same large dataset in parallel at high throughput?",
+   "qZh": "哪一種儲存設計最適合讓許多訓練節點同時以高吞吐量讀取同一個大型資料集？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A tape library accessed one node at a time",
+     "zh": "一次只供一個節點存取的磁帶櫃"
+    },
+    {
+     "k": "B",
+     "en": "A single dedicated drive attached to one node",
+     "zh": "只接在單一節點的單顆專屬磁碟"
+    },
+    {
+     "k": "C",
+     "en": "A shared parallel file system or shared NVMe-oF storage pool reachable by all nodes",
+     "zh": "所有節點都能存取的共用平行檔案系統或共用 NVMe-oF 儲存池"
+    },
+    {
+     "k": "D",
+     "en": "Thick-provisioned LUNs split into fixed partitions",
+     "zh": "切成固定分割區的厚佈建 LUN"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】共用的平行檔案系統或 NVMe-oF 儲存池可讓多節點並行讀取，吞吐量隨儲存節點數擴展。[EN] A shared parallel file system or NVMe-oF pool lets many nodes read in parallel, and throughput scales with the number of storage nodes.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】共用的平行檔案系統或 NVMe-oF 儲存池可讓多節點並行讀取，吞吐量隨儲存節點數擴展。[EN] A shared parallel file system or NVMe-oF pool lets many nodes read in parallel, and throughput scales with the number of storage nodes.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test1_213",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_215",
+   "sheetId": "test1_215",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.2 Kubernetes、NVIDIA GPU Operator 與 Network Operator 部署 (Kubernetes, GPU Operator & Network Operator)",
+   "topic": "Kubernetes 服務端點與連接埠識別 (Kubernetes Service Endpoints & NodePort/LoadBalancer)",
+   "qEn": "Which Kubernetes Service types expose an application to clients outside the cluster?",
+   "qZh": "哪些 Kubernetes Service 類型可把應用程式開放給叢集外的用戶端存取？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A MAC address list, which identifies network cards",
+     "zh": "MAC 位址清單，用來識別網卡"
+    },
+    {
+     "k": "B",
+     "en": "NodePort and LoadBalancer",
+     "zh": "NodePort 與 LoadBalancer"
+    },
+    {
+     "k": "C",
+     "en": "ClusterIP only, which is reachable only inside the cluster",
+     "zh": "只有 ClusterIP，僅能在叢集內部存取"
+    },
+    {
+     "k": "D",
+     "en": "A WWNN identifier, which is a Fibre Channel node name",
+     "zh": "WWNN 識別碼，是 Fibre Channel 的節點名稱"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】NodePort 與 LoadBalancer 類型的 Service 可讓叢集外的用戶端存取應用程式；ClusterIP 僅限叢集內部。[EN] NodePort and LoadBalancer Services make an application reachable from outside the cluster, while ClusterIP is internal only.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】NodePort 與 LoadBalancer 類型的 Service 可讓叢集外的用戶端存取應用程式；ClusterIP 僅限叢集內部。[EN] NodePort and LoadBalancer Services make an application reachable from outside the cluster, while ClusterIP is internal only.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://kubernetes.io/docs/concepts/services-networking/service/",
+   "sourceUrl": "https://kubernetes.io/docs/concepts/services-networking/service/",
+   "rewriteOf": "AII-bulk-test1_215",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_217",
+   "sheetId": "test1_217",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "嵌入式儲存管理容器環境 (Embedded Management / eManagement)",
+   "qEn": "Which PowerMax management option runs Unisphere and Solutions Enabler in an embedded container on the array itself?",
+   "qZh": "哪一種 PowerMax 管理方式把 Unisphere 與 Solutions Enabler 執行在陣列本身的內嵌容器中？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A cloud-hosted virtual appliance",
+     "zh": "雲端代管的虛擬 appliance"
+    },
+    {
+     "k": "B",
+     "en": "A host bus adapter BIOS utility",
+     "zh": "主機匯流排卡的 BIOS 工具"
+    },
+    {
+     "k": "C",
+     "en": "A separate Windows management server",
+     "zh": "另一台獨立的 Windows 管理伺服器"
+    },
+    {
+     "k": "D",
+     "en": "Embedded Management (eManagement)",
+     "zh": "內嵌式管理（eManagement）"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】Embedded Management（eManagement）在陣列控制器上的容器中執行 Unisphere 與 Solutions Enabler，不需外部管理主機。[EN] Embedded Management (eManagement) runs Unisphere and Solutions Enabler in a container on the array controllers, so no external management host is needed.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】Embedded Management（eManagement）在陣列控制器上的容器中執行 Unisphere 與 Solutions Enabler，不需外部管理主機。[EN] Embedded Management (eManagement) runs Unisphere and Solutions Enabler in a container on the array controllers, so no external management host is needed."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_217",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_220",
+   "sheetId": "test1_220",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA Riva 對話式 AI 平台 (NVIDIA Riva Conversational AI Platform)",
+   "qEn": "Which NVIDIA platform provides GPU-accelerated speech AI, including automatic speech recognition and text-to-speech?",
+   "qZh": "哪一個 NVIDIA 平台提供 GPU 加速的語音 AI，包含自動語音辨識與文字轉語音？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA DeepStream, which analyzes video streams",
+     "zh": "NVIDIA DeepStream，分析影像串流"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA Riva",
+     "zh": "NVIDIA Riva"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Triton, which serves models for inference",
+     "zh": "NVIDIA Triton，提供模型推論服務"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA MONAI, which targets medical imaging",
+     "zh": "NVIDIA MONAI，針對醫療影像"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】NVIDIA Riva 提供 GPU 加速的語音 AI 服務，如 ASR 與 TTS；DeepStream 處理影像，MONAI 針對醫療影像。[EN] NVIDIA Riva provides GPU-accelerated speech AI such as ASR and TTS; DeepStream handles video and MONAI targets medical imaging.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】NVIDIA Riva 提供 GPU 加速的語音 AI 服務，如 ASR 與 TTS；DeepStream 處理影像，MONAI 針對醫療影像。[EN] NVIDIA Riva provides GPU-accelerated speech AI such as ASR and TTS; DeepStream handles video and MONAI targets medical imaging.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/riva/user-guide/docs/",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/riva/user-guide/docs/",
+   "rewriteOf": "AII-bulk-test1_220",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_225",
+   "sheetId": "test1_225",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.2 Kubernetes、NVIDIA GPU Operator 與 Network Operator 部署 (Kubernetes, GPU Operator & Network Operator)",
+   "topic": "Kubernetes CRD 與 NVIDIA GPU Operator (Kubernetes CRDs with NVIDIA GPU Operator)",
+   "qEn": "Which custom resource does the NVIDIA GPU Operator use to define its cluster-wide configuration?",
+   "qZh": "NVIDIA GPU Operator 使用哪一種自訂資源（CRD）來定義整個叢集的設定？",
+   "options": [
+    {
+     "k": "A",
+     "en": "ClusterPolicy",
+     "zh": "ClusterPolicy"
+    },
+    {
+     "k": "B",
+     "en": "A port group",
+     "zh": "port group"
+    },
+    {
+     "k": "C",
+     "en": "A storage group",
+     "zh": "storage group"
+    },
+    {
+     "k": "D",
+     "en": "A masking view",
+     "zh": "masking view"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】GPU Operator 以 ClusterPolicy 自訂資源描述驅動、toolkit、device plugin 等元件的叢集級設定。[EN] The GPU Operator uses the ClusterPolicy custom resource to describe cluster-wide settings of the driver, toolkit, device plugin and other components.",
+   "rationales": {
+    "A": "【正確 (A)】GPU Operator 以 ClusterPolicy 自訂資源描述驅動、toolkit、device plugin 等元件的叢集級設定。[EN] The GPU Operator uses the ClusterPolicy custom resource to describe cluster-wide settings of the driver, toolkit, device plugin and other components.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html",
+   "rewriteOf": "AII-bulk-test1_225",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_237",
+   "sheetId": "test1_237",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "SYMCLI 與 Solutions Enabler 儲存管理套件 (SYMCLI / Solutions Enabler Suite)",
+   "qEn": "Which software suite provides the SYMCLI command-line interface for managing Dell PowerMax and VMAX arrays?",
+   "qZh": "哪一套軟體提供用來管理 Dell PowerMax 與 VMAX 陣列的 SYMCLI 命令列介面？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Unisphere's web dashboard, which is graphical rather than CLI",
+     "zh": "Unisphere 的網頁儀表板，屬圖形介面而非 CLI"
+    },
+    {
+     "k": "B",
+     "en": "Solutions Enabler",
+     "zh": "Solutions Enabler"
+    },
+    {
+     "k": "C",
+     "en": "A host bus adapter BIOS utility",
+     "zh": "主機匯流排卡的 BIOS 工具"
+    },
+    {
+     "k": "D",
+     "en": "A hardware console panel",
+     "zh": "硬體主控台面板"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】Solutions Enabler 提供 SYMCLI 命令列（如 symcfg、symdev、symrdf、symsnapvx）來管理陣列。[EN] Solutions Enabler provides the SYMCLI command line (symcfg, symdev, symrdf, symsnapvx and others) to manage arrays.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】Solutions Enabler 提供 SYMCLI 命令列（如 symcfg、symdev、symrdf、symsnapvx）來管理陣列。[EN] Solutions Enabler provides the SYMCLI command line (symcfg, symdev, symrdf, symsnapvx and others) to manage arrays.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symcfg.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symcfg.md",
+   "rewriteOf": "AII-bulk-test1_237",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_239",
+   "sheetId": "test1_239",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "NGC 容器映象檔與 Slurm 作業調度流程 (NGC Container Image & Slurm Job Ingest Workflow)",
+   "qEn": "Which sequence launches a training job from an NGC container image under Slurm with Pyxis?",
+   "qZh": "哪一個流程可在 Slurm 搭配 Pyxis 的環境下，用 NGC 容器映像啟動訓練工作？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Map a port, assign a target ID, then run a format sweep",
+     "zh": "對應連接埠、指派 target ID，再執行格式化掃描"
+    },
+    {
+     "k": "B",
+     "en": "Create a drive pool, provision a LUN, then group the initiators",
+     "zh": "建立磁碟池、配置 LUN，再把 initiator 分組"
+    },
+    {
+     "k": "C",
+     "en": "Create a masking view, then connect the cables",
+     "zh": "建立 masking view，再連接線材"
+    },
+    {
+     "k": "D",
+     "en": "Authenticate to nvcr.io, then run srun with --container-image=nvcr.io#<image> and --container-mounts for the data",
+     "zh": "先向 nvcr.io 驗證，再以 --container-image=nvcr.io#<映像> 與 --container-mounts 掛載資料執行 srun"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】Pyxis 讓 srun 直接以 --container-image 啟動容器；從 NGC 拉取映像需先在 nvcr.io 驗證（API key），資料以 --container-mounts 掛載。[EN] Pyxis lets srun start containers with --container-image; pulling from NGC needs authentication to nvcr.io (API key), and data is mounted with --container-mounts.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】Pyxis 讓 srun 直接以 --container-image 啟動容器；從 NGC 拉取映像需先在 nvcr.io 驗證（API key），資料以 --container-mounts 掛載。[EN] Pyxis lets srun start containers with --container-image; pulling from NGC needs authentication to nvcr.io (API key), and data is mounted with --container-mounts."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/pyxis",
+   "sourceUrl": "https://github.com/NVIDIA/pyxis",
+   "rewriteOf": "AII-bulk-test1_239",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_240",
+   "sheetId": "test1_240",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA Clara BioNeMo 生物醫學模型架構 (NVIDIA Clara BioNeMo Framework)",
+   "qEn": "Which NVIDIA framework is used to train and deploy generative AI models for biomolecular data such as proteins and DNA?",
+   "qZh": "哪一個 NVIDIA 框架用於訓練與部署針對蛋白質、DNA 等生物分子資料的生成式 AI 模型？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA Riva, which targets speech AI",
+     "zh": "NVIDIA Riva，針對語音 AI"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA DeepStream, which targets video analytics",
+     "zh": "NVIDIA DeepStream，針對影像分析"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA BioNeMo",
+     "zh": "NVIDIA BioNeMo"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA Holoscan, which targets real-time sensor processing",
+     "zh": "NVIDIA Holoscan，針對即時感測器處理"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】BioNeMo 是 NVIDIA 用於蛋白質、DNA 等生物分子資料的生成式 AI 訓練與部署框架。[EN] BioNeMo is NVIDIA's framework for training and deploying generative AI on biomolecular data such as proteins and DNA.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】BioNeMo 是 NVIDIA 用於蛋白質、DNA 等生物分子資料的生成式 AI 訓練與部署框架。[EN] BioNeMo is NVIDIA's framework for training and deploying generative AI on biomolecular data such as proteins and DNA.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/bionemo-framework/",
+   "sourceUrl": "https://docs.nvidia.com/bionemo-framework/",
+   "rewriteOf": "AII-bulk-test1_240",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

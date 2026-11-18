@@ -1,0 +1,459 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "M-batch-m06",
+ "items": [
+  {
+   "id": "GENL-core-test3_106",
+   "sheetId": "test3_106",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "投機解碼與 Medusa 架構 (Speculative Decoding & Medusa Architecture)",
+   "qEn": "What is the role of speculative decoding, including Medusa-style heads, in LLM serving?",
+   "qZh": "推測解碼（speculative decoding，包含 Medusa 這類 head）在 LLM 服務中扮演什麼角色？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It runs model validation on CPU threads only",
+     "zh": "只在 CPU 執行緒上做模型驗證"
+    },
+    {
+     "k": "B",
+     "en": "A smaller draft model or extra parallel heads propose several tokens that the large model verifies in one pass",
+     "zh": "由較小的草稿模型或額外的平行 head 一次提出多個 token，再由大模型一次驗證"
+    },
+    {
+     "k": "C",
+     "en": "It encrypts user prompts against injection",
+     "zh": "加密使用者提示以防注入"
+    },
+    {
+     "k": "D",
+     "en": "It compresses vector database indexes into binary tables",
+     "zh": "把向量資料庫索引壓縮成二進位表"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】推測解碼用較便宜的方式一次猜出多個後續 token，再由大模型並行驗證並接受正確者，在輸出不變的前提下減少解碼步數。[EN] Speculative decoding cheaply guesses several next tokens and the large model verifies them in parallel and accepts the correct ones, cutting decoding steps without changing the output.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】推測解碼用較便宜的方式一次猜出多個後續 token，再由大模型並行驗證並接受正確者，在輸出不變的前提下減少解碼步數。[EN] Speculative decoding cheaply guesses several next tokens and the large model verifies them in parallel and accepts the correct ones, cutting decoding steps without changing the output.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html",
+   "rewriteOf": "GENL-core-test3_106",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test3_137",
+   "sheetId": "test3_137",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.2 Triton 推論伺服器、多適配器動態部署與 NIM 微服務 (Triton Inference Server, Multi-LoRA & NVIDIA NIM)",
+   "topic": "Triton 動態批次與佇列延遲限制 (Triton max_queue_delay and max_batch_size)",
+   "qEn": "Which Triton model configuration settings limit batch size and how long a request may wait in the queue when dynamic batching is used?",
+   "qZh": "使用動態批次處理時，Triton 模型設定中的哪些項目限制批次大小與請求在佇列中的等待時間？",
+   "options": [
+    {
+     "k": "A",
+     "en": "max_batch_size and max_queue_delay_microseconds in dynamic_batching",
+     "zh": "max_batch_size 與 dynamic_batching 中的 max_queue_delay_microseconds"
+    },
+    {
+     "k": "B",
+     "en": "the name of the model directory only",
+     "zh": "只有模型目錄名稱"
+    },
+    {
+     "k": "C",
+     "en": "model_repository and model_version path entries",
+     "zh": "model_repository 與 model_version 路徑項目"
+    },
+    {
+     "k": "D",
+     "en": "optimization rules that only set acceleration layers",
+     "zh": "只設定加速層的 optimization 規則"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】max_batch_size 限制批次上限，dynamic_batching 的 max_queue_delay_microseconds 限制請求為了湊批次而等待的時間，用來平衡延遲與吞吐量。[EN] max_batch_size caps the batch size and max_queue_delay_microseconds in dynamic_batching caps how long a request waits to form a batch, balancing latency and throughput.",
+   "rationales": {
+    "A": "【正確 (A)】max_batch_size 限制批次上限，dynamic_batching 的 max_queue_delay_microseconds 限制請求為了湊批次而等待的時間，用來平衡延遲與吞吐量。[EN] max_batch_size caps the batch size and max_queue_delay_microseconds in dynamic_batching caps how long a request waits to form a batch, balancing latency and throughput.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/batcher.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/batcher.html",
+   "rewriteOf": "GENL-core-test3_137",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test3_181",
+   "sheetId": "test3_181",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.3 斷詞機制、嵌入向量與解碼取樣策略 (Tokenization, Embeddings & Decoding Strategies)",
+   "topic": "嵌入查詢表座標向量轉換 (Embedding Lookup Table Transformation)",
+   "qEn": "What does the embedding lookup table of an LLM do?",
+   "qZh": "LLM 的 embedding 查找表（lookup table）負責什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It maps discrete token IDs to continuous embedding vectors",
+     "zh": "把離散的 token ID 對應成連續的 embedding 向量"
+    },
+    {
+     "k": "B",
+     "en": "It forwards packets between InfiniBand switches",
+     "zh": "在 InfiniBand 交換器之間轉送封包"
+    },
+    {
+     "k": "C",
+     "en": "It controls access priorities to shared NVMe storage",
+     "zh": "控制共用 NVMe 儲存的存取優先權"
+    },
+    {
+     "k": "D",
+     "en": "It manages package installations on stateless nodes",
+     "zh": "管理無狀態節點上的套件安裝"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】embedding 表是一個矩陣，每個 token ID 對應其中一列向量，作為模型的連續輸入表示。[EN] The embedding table is a matrix where each token ID selects one row vector, giving the model its continuous input representation.",
+   "rationales": {
+    "A": "【正確 (A)】embedding 表是一個矩陣，每個 token ID 對應其中一列向量，作為模型的連續輸入表示。[EN] The embedding table is a matrix where each token ID selects one row vector, giving the model its continuous input representation.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://arxiv.org/abs/1706.03762",
+   "sourceUrl": "https://arxiv.org/abs/1706.03762",
+   "rewriteOf": "GENL-core-test3_181",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test3_183",
+   "sheetId": "test3_183",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "NVLink 晶片間互連 CRC 錯誤診斷 (NVLink Interconnect CRC Error Diagnostics)",
+   "qEn": "Which signal shows that NVLink links are dropping data between GPUs?",
+   "qZh": "哪一個訊號顯示 GPU 之間的 NVLink 連線正在遺失資料？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Dropped frames on eth0",
+     "zh": "eth0 上的封包遺失"
+    },
+    {
+     "k": "B",
+     "en": "Growing NVLink CRC, replay or recovery error counters, shown by nvidia-smi nvlink -e",
+     "zh": "NVLink CRC、replay 或 recovery 錯誤計數持續增加，可用 nvidia-smi nvlink -e 查看"
+    },
+    {
+     "k": "C",
+     "en": "High memory use in etcd pods",
+     "zh": "etcd Pod 記憶體用量偏高"
+    },
+    {
+     "k": "D",
+     "en": "Slower boot storage lookups",
+     "zh": "開機儲存查詢變慢"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】NVLink 的 CRC、replay 與 recovery 錯誤計數增加，代表連線品質不佳或硬體問題，可用 nvidia-smi nvlink -e（--errorcounters）查看。[EN] Rising NVLink CRC, replay and recovery counters point to poor link quality or a hardware issue and can be read with nvidia-smi nvlink -e (--errorcounters).",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】NVLink 的 CRC、replay 與 recovery 錯誤計數增加，代表連線品質不佳或硬體問題，可用 nvidia-smi nvlink -e（--errorcounters）查看。[EN] Rising NVLink CRC, replay and recovery counters point to poor link quality or a hardware issue and can be read with nvidia-smi nvlink -e (--errorcounters).",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "GENL-core-test3_183",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test3_192",
+   "sheetId": "test3_192",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.2 模型結構、正規化與激活函數 (Model Layers, Normalization & Activations)",
+   "topic": "Transformer 殘差跳躍連接架構 (Residual Connections in Transformer Blocks)",
+   "qEn": "Which transformer feature lets gradients flow around layers and so prevents vanishing gradients in deep models?",
+   "qZh": "Transformer 中的哪一項結構讓梯度可以繞過各層傳遞，避免深層模型出現梯度消失？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Air flow guides in the chassis",
+     "zh": "機箱內的導風罩"
+    },
+    {
+     "k": "B",
+     "en": "Docker volume isolation directories",
+     "zh": "Docker 磁碟區隔離目錄"
+    },
+    {
+     "k": "C",
+     "en": "Residual (skip) connections",
+     "zh": "殘差（跳躍）連接"
+    },
+    {
+     "k": "D",
+     "en": "Batch job auto-termination scripts",
+     "zh": "批次工作自動終止腳本"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】殘差連接把輸入直接加到子層輸出，提供梯度的捷徑，使很深的網路也能穩定訓練。[EN] Residual connections add the input to the sublayer output, giving gradients a shortcut so very deep networks can train stably.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】殘差連接把輸入直接加到子層輸出，提供梯度的捷徑，使很深的網路也能穩定訓練。[EN] Residual connections add the input to the sublayer output, giving gradients a shortcut so very deep networks can train stably.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://arxiv.org/abs/1512.03385",
+   "sourceUrl": "https://arxiv.org/abs/1512.03385",
+   "rewriteOf": "GENL-core-test3_192",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test3_206",
+   "sheetId": "test3_206",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "2.0 資料工程、語料清理與檢索增強生成 (Data Curation, Preprocessing & RAG Systems)",
+   "sub": "2.3 檢索增強生成 (RAG) 管線設計與長文本處理 (RAG Pipeline Architecture & Context Management)",
+   "topic": "檢索時期角色存取控制與安全修剪 (Retrieval-Time RBAC & Security Trimming)",
+   "qEn": "Which guideline makes a RAG endpoint check a user's permissions before it returns documents from the vector database?",
+   "qZh": "哪一項準則讓 RAG 端點在回傳向量資料庫中的文件前，先檢查使用者的權限？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Retrieval-time RBAC with security trimming of results",
+     "zh": "檢索時的 RBAC 與結果的安全修剪（security trimming）"
+    },
+    {
+     "k": "B",
+     "en": "Priority flow control throttling",
+     "zh": "Priority flow control 頻寬節流"
+    },
+    {
+     "k": "C",
+     "en": "Out-of-band BMC blockades",
+     "zh": "頻外 BMC 封鎖"
+    },
+    {
+     "k": "D",
+     "en": "InfiniBand partition key masking",
+     "zh": "InfiniBand partition key 遮罩"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】在檢索時套用 RBAC，並依使用者權限修剪結果，才不會讓未授權的文件進入提示而外洩。[EN] Applying RBAC at retrieval time and trimming results to the user's permissions keeps unauthorized documents out of the prompt and prevents leaks.",
+   "rationales": {
+    "A": "【正確 (A)】在檢索時套用 RBAC，並依使用者權限修剪結果，才不會讓未授權的文件進入提示而外洩。[EN] Applying RBAC at retrieval time and trimming results to the user's permissions keeps unauthorized documents out of the prompt and prevents leaks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo/guardrails/",
+   "sourceUrl": "https://docs.nvidia.com/nemo/guardrails/",
+   "rewriteOf": "GENL-core-test3_206",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test3_230",
+   "sheetId": "test3_230",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "高速網路多租戶邏輯隔離機制 (Multi-Tenant Isolation via InfiniBand P_Keys & VLANs)",
+   "qEn": "Which mechanisms provide logical isolation between tenants on a shared high-speed fabric?",
+   "qZh": "哪些機制可在共用的高速網路上，為各租戶提供邏輯隔離？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Tuning device speeds",
+     "zh": "調整裝置速度"
+    },
+    {
+     "k": "B",
+     "en": "Dockerfile version tags",
+     "zh": "Dockerfile 版本標籤"
+    },
+    {
+     "k": "C",
+     "en": "InfiniBand partition keys (P_Keys) or Ethernet VLAN tags",
+     "zh": "InfiniBand partition key（P_Key）或乙太網路 VLAN 標籤"
+    },
+    {
+     "k": "D",
+     "en": "Hostname naming changes",
+     "zh": "主機名稱變更"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】InfiniBand 以 P_Key 分割網路，乙太網路以 VLAN（或 VXLAN）區隔流量，使各租戶只能與同一分割區內的節點通訊。[EN] InfiniBand partitions the fabric with P_Keys and Ethernet separates traffic with VLANs (or VXLAN), so tenants can talk only to nodes in the same partition.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】InfiniBand 以 P_Key 分割網路，乙太網路以 VLAN（或 VXLAN）區隔流量，使各租戶只能與同一分割區內的節點通訊。[EN] InfiniBand partitions the fabric with P_Keys and Ethernet separates traffic with VLANs (or VXLAN), so tenants can talk only to nodes in the same partition.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "GENL-core-test3_230",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test3_239",
+   "sheetId": "test3_239",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.2 模型結構、正規化與激活函數 (Model Layers, Normalization & Activations)",
+   "topic": "SwiGLU 非線性活化函數機制 (SwiGLU Non-Linear Activation Function in FFN)",
+   "qEn": "What is the purpose of a non-linear activation such as SwiGLU in a transformer feed-forward layer?",
+   "qZh": "SwiGLU 等非線性啟動函數在 Transformer 前饋層中的作用是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It resets fabric priority variables",
+     "zh": "重設網路的優先順序變數"
+    },
+    {
+     "k": "B",
+     "en": "It adds non-linearity so the network can learn complex patterns",
+     "zh": "加入非線性，使網路能學習複雜的模式"
+    },
+    {
+     "k": "C",
+     "en": "It filters network security rules",
+     "zh": "過濾網路安全規則"
+    },
+    {
+     "k": "D",
+     "en": "It cools the host memory modules",
+     "zh": "為主機記憶體模組散熱"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】沒有非線性，疊加多層仍等同單一線性變換；SwiGLU 等啟動函數加入非線性（並帶有門控），讓前饋層可表達更複雜的函數。[EN] Without non-linearity stacked layers collapse into one linear map; activations such as SwiGLU add non-linearity (with gating) so the feed-forward layer can express more complex functions.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】沒有非線性，疊加多層仍等同單一線性變換；SwiGLU 等啟動函數加入非線性（並帶有門控），讓前饋層可表達更複雜的函數。[EN] Without non-linearity stacked layers collapse into one linear map; activations such as SwiGLU add non-linearity (with gating) so the feed-forward layer can express more complex functions.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://arxiv.org/abs/2002.05202",
+   "sourceUrl": "https://arxiv.org/abs/2002.05202",
+   "rewriteOf": "GENL-core-test3_239",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  },
+  {
+   "id": "GENL-core-test4_011",
+   "sheetId": "test4_011",
+   "track": "GENL",
+   "group": "core",
+   "test": 4,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "推論引擎吞吐量指標 (Inference Engine Throughput Metrics - Tokens Per Second)",
+   "qEn": "Which value is the usual measure of an inference engine's overall throughput?",
+   "qZh": "哪一項數值通常用來衡量推論引擎的整體吞吐量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The bandwidth capacity of server interfaces",
+     "zh": "伺服器介面的頻寬容量"
+    },
+    {
+     "k": "B",
+     "en": "Tokens generated per second across all concurrent requests",
+     "zh": "所有並行請求每秒生成的 token 數"
+    },
+    {
+     "k": "C",
+     "en": "The symbol error rate of network transceivers",
+     "zh": "網路收發器的 symbol error rate"
+    },
+    {
+     "k": "D",
+     "en": "The remaining cluster memory shown on a dashboard",
+     "zh": "儀表板上顯示的剩餘叢集記憶體"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】吞吐量常以所有並行請求每秒生成的 token 數（tokens/s）表示，與單一請求的延遲（TTFT、ITL）不同。[EN] Throughput is usually expressed as tokens generated per second across all concurrent requests, which differs from per-request latency such as TTFT and ITL.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】吞吐量常以所有並行請求每秒生成的 token 數（tokens/s）表示，與單一請求的延遲（TTFT、ITL）不同。[EN] Throughput is usually expressed as tokens generated per second across all concurrent requests, which differs from per-request latency such as TTFT and ITL.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+   "sourceUrl": "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+   "rewriteOf": "GENL-core-test4_011",
+   "review": "rewritten-pending-source-check",
+   "tier": "M-moderate"
+  }
+ ]
+}

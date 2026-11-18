@@ -1,0 +1,14 @@
+{
+ "AII-bulk-test4_066": "duplicate of 6_096 stem; /etc/nvidia persistence template dir is not a documented location",
+ "AII-bulk-test2_086": "same as 4_066",
+ "GENL-core-test1_163": "ENABLE_TE_PLUGINS not found in any official doc",
+ "GENL-core-test3_056": "TRT_LLM_KV_CACHE_ALLOCATION_RATIO not found; answer hedged with \"or similar\"",
+ "GENL-core-test6_113": "TRITON_SERVER_NUMA_AWARE not found (Triton uses --host-policy)",
+ "AII-bulk-test6_189": "BCM_CLUSTER_SERVER_IP not found",
+ "AII-bulk-test4_183": "duplicate of 6_189",
+ "AII-bulk-test3_165": "health.conf path not found; answer hedged \"or equivalent\"",
+ "AII-bulk-test3_184": "BCM node file path not verifiable",
+ "AII-bulk-test3_250": "cm.db does not exist (BCM uses a MySQL database)",
+ "AII-bulk-test4_014": "cmd-pxe-config not verifiable; stem garbled",
+ "AII-bulk-test3_063": "provisioning.log path not verifiable; answer hedged"
+}

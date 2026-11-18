@@ -1,0 +1,359 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-11",
+ "items": [
+  {
+   "id": "AII-bulk-test5_193",
+   "sheetId": "test5_193",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.1 BMC / Redfish 帶外管理、BIOS 與韌體更新 (BMC / IPMI / Redfish, BIOS & Firmware Updates)",
+   "topic": "主機板管理控制器 (Baseboard Management Controller, BMC)",
+   "qEn": "Which component provides out-of-band management of a DGX node, such as remote power control, sensor monitoring and a remote console?",
+   "qZh": "哪個元件為 DGX 節點提供頻外（out-of-band）管理，例如遠端電源控制、感測器監控與遠端主控台？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The Baseboard Management Controller (BMC)",
+     "zh": "基板管理控制器（BMC）"
+    },
+    {
+     "k": "B",
+     "en": "A front-end SLIC controller",
+     "zh": "前端 SLIC 控制器"
+    },
+    {
+     "k": "C",
+     "en": "A CPU load balancer module",
+     "zh": "CPU 負載平衡模組"
+    },
+    {
+     "k": "D",
+     "en": "A host multipathing driver",
+     "zh": "主機多路徑驅動程式"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】BMC 是獨立於主機作業系統的管理控制器，提供遠端電源、感測器、日誌與主控台（如 Redfish、IPMI）。[EN] The BMC is a management controller independent of the host OS that provides remote power, sensors, logs and console (for example via Redfish or IPMI).",
+   "rationales": {
+    "A": "【正確 (A)】BMC 是獨立於主機作業系統的管理控制器，提供遠端電源、感測器、日誌與主控台（如 Redfish、IPMI）。[EN] The BMC is a management controller independent of the host OS that provides remote power, sensors, logs and console (for example via Redfish or IPMI).",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "rewriteOf": "AII-bulk-test5_193",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test5_194",
+   "sheetId": "test5_194",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "模型最佳化與量化剪枝 (NVIDIA TensorRT Model Optimizer)",
+   "qEn": "Which NVIDIA tool applies post-training quantization and pruning to compress models before deployment?",
+   "qZh": "哪一個 NVIDIA 工具可在部署前，以訓練後量化與剪枝壓縮模型？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA TensorRT Model Optimizer",
+     "zh": "NVIDIA TensorRT Model Optimizer"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA DCGM, which collects GPU health data",
+     "zh": "NVIDIA DCGM，收集 GPU 健康資料"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Fabric Manager, which configures NVSwitch",
+     "zh": "NVIDIA Fabric Manager，設定 NVSwitch"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA Base Command Manager, which manages cluster nodes",
+     "zh": "NVIDIA Base Command Manager，管理叢集節點"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】TensorRT Model Optimizer 提供量化（FP8、INT8、FP4 等）、剪枝與稀疏化等模型壓縮技術，用於加速推論。[EN] TensorRT Model Optimizer provides model compression such as quantization (FP8, INT8, FP4), pruning and sparsity to speed up inference.",
+   "rationales": {
+    "A": "【正確 (A)】TensorRT Model Optimizer 提供量化（FP8、INT8、FP4 等）、剪枝與稀疏化等模型壓縮技術，用於加速推論。[EN] TensorRT Model Optimizer provides model compression such as quantization (FP8, INT8, FP4), pruning and sparsity to speed up inference.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/tensorrt-model-optimizer/",
+   "sourceUrl": "https://docs.nvidia.com/tensorrt-model-optimizer/",
+   "rewriteOf": "AII-bulk-test5_194",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test5_197",
+   "sheetId": "test5_197",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "GPU 高速互連匯流排架構 (NVLink Interconnect Fabric)",
+   "qEn": "What is the total NVLink bandwidth per GPU of an H100 in a DGX H100 system?",
+   "qZh": "DGX H100 系統中，每顆 H100 GPU 的 NVLink 總頻寬是多少？",
+   "options": [
+    {
+     "k": "A",
+     "en": "128 GB/s",
+     "zh": "128 GB/s"
+    },
+    {
+     "k": "B",
+     "en": "32 GB/s",
+     "zh": "32 GB/s"
+    },
+    {
+     "k": "C",
+     "en": "600 GB/s",
+     "zh": "600 GB/s"
+    },
+    {
+     "k": "D",
+     "en": "900 GB/s",
+     "zh": "900 GB/s"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】H100 的第四代 NVLink 每顆 GPU 總頻寬為 900 GB/s（雙向合計）；A100 的第三代為 600 GB/s。[EN] The fourth-generation NVLink of the H100 provides 900 GB/s total bandwidth per GPU (both directions); the third generation of the A100 provides 600 GB/s.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】H100 的第四代 NVLink 每顆 GPU 總頻寬為 900 GB/s（雙向合計）；A100 的第三代為 600 GB/s。[EN] The fourth-generation NVLink of the H100 provides 900 GB/s total bandwidth per GPU (both directions); the third generation of the A100 provides 600 GB/s."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.nvidia.com/en-us/data-center/nvlink/",
+   "sourceUrl": "https://www.nvidia.com/en-us/data-center/nvlink/",
+   "rewriteOf": "AII-bulk-test5_197",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test5_214",
+   "sheetId": "test5_214",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Slurm 作業日誌與核心傾印 (Slurm stdout/stderr and Core Dump Directories)",
+   "qEn": "Where does Slurm write the standard output and error of a batch job by default?",
+   "qZh": "Slurm 預設把批次工作的標準輸出與標準錯誤寫到哪裡？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Into /dev/null, so nothing is kept",
+     "zh": "寫入 /dev/null，不保留任何內容"
+    },
+    {
+     "k": "B",
+     "en": "Into a file named slurm-<jobid>.out in the directory the job was submitted from",
+     "zh": "寫入工作提交目錄下名為 slurm-<jobid>.out 的檔案"
+    },
+    {
+     "k": "C",
+     "en": "Into the BIOS event log",
+     "zh": "寫入 BIOS 事件日誌"
+    },
+    {
+     "k": "D",
+     "en": "Into the storage array audit log",
+     "zh": "寫入儲存陣列稽核日誌"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】Slurm 預設把 sbatch 工作的 stdout 與 stderr 合併寫入 slurm-%j.out，位於提交工作時的目錄，可用 --output 與 --error 更改。[EN] By default sbatch writes stdout and stderr together into slurm-%j.out in the submission directory, which --output and --error can change.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】Slurm 預設把 sbatch 工作的 stdout 與 stderr 合併寫入 slurm-%j.out，位於提交工作時的目錄，可用 --output 與 --error 更改。[EN] By default sbatch writes stdout and stderr together into slurm-%j.out in the submission directory, which --output and --error can change.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://slurm.schedmd.com/sbatch.html",
+   "sourceUrl": "https://slurm.schedmd.com/sbatch.html",
+   "rewriteOf": "AII-bulk-test5_214",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test5_249",
+   "sheetId": "test5_249",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "GPUDirect 核心延伸模組 (nvidia-peermem Kernel Module)",
+   "qEn": "Which kernel module enables GPUDirect RDMA by letting RDMA devices access GPU memory through the peer memory interface?",
+   "qZh": "哪一個核心模組透過對等記憶體介面讓 RDMA 裝置存取 GPU 記憶體，以啟用 GPUDirect RDMA？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-modeset, which handles display mode setting",
+     "zh": "nvidia-modeset，處理顯示模式設定"
+    },
+    {
+     "k": "B",
+     "en": "nvidia-uvm, which provides unified memory support",
+     "zh": "nvidia-uvm，提供統一記憶體支援"
+    },
+    {
+     "k": "C",
+     "en": "nvidia-drm, which provides display DRM support",
+     "zh": "nvidia-drm，提供顯示 DRM 支援"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-peermem",
+     "zh": "nvidia-peermem"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】nvidia-peermem 向 InfiniBand 驅動註冊 GPU 記憶體，使網卡可直接存取，是 GPUDirect RDMA 所需的核心模組。[EN] nvidia-peermem registers GPU memory with the InfiniBand drivers so the NIC can access it directly, and is the kernel module GPUDirect RDMA needs.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】nvidia-peermem 向 InfiniBand 驅動註冊 GPU 記憶體，使網卡可直接存取，是 GPUDirect RDMA 所需的核心模組。[EN] nvidia-peermem registers GPU memory with the InfiniBand drivers so the NIC can access it directly, and is the kernel module GPUDirect RDMA needs."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/cuda/gpudirect-rdma/",
+   "sourceUrl": "https://docs.nvidia.com/cuda/gpudirect-rdma/",
+   "rewriteOf": "AII-bulk-test5_249",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test6_064",
+   "sheetId": "test6_064",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存快取讀取命中率 (Cache Read Hit Ratio)",
+   "qEn": "Which array metric shows the share of read operations that are served directly from cache?",
+   "qZh": "哪一項陣列指標顯示直接由快取處理的讀取操作所占的比例？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Front-end port IOPS, which counts operations per port",
+     "zh": "前端連接埠 IOPS，統計各埠的操作數"
+    },
+    {
+     "k": "B",
+     "en": "Director CPU busy, which measures controller CPU load",
+     "zh": "Director CPU 忙碌度，衡量控制器 CPU 負載"
+    },
+    {
+     "k": "C",
+     "en": "Read hit ratio, the percentage of reads served from cache",
+     "zh": "讀取命中率，由快取處理的讀取百分比"
+    },
+    {
+     "k": "D",
+     "en": "Cache miss latency, which measures the delay of backend fetches",
+     "zh": "快取未命中延遲，衡量後端讀取的延遲"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】讀取命中率是由快取直接處理的讀取所占百分比，越高代表越少需要存取後端媒體。[EN] The read hit ratio is the percentage of reads served from cache; the higher it is, the less often the backend media is accessed.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】讀取命中率是由快取直接處理的讀取所占百分比，越高代表越少需要存取後端媒體。[EN] The read hit ratio is the percentage of reads served from cache; the higher it is, the less often the backend media is accessed.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test6_064",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test6_181",
+   "sheetId": "test6_181",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA NIM 推論微服務容器 (NVIDIA NIM Inference Microservices)",
+   "qEn": "Which NVIDIA offering provides prebuilt containers that package optimized inference engines and standard APIs for fast model deployment?",
+   "qZh": "哪一項 NVIDIA 產品提供預先建置的容器，內含最佳化推論引擎與標準 API，可快速部署模型？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA Omniverse, which targets 3D collaboration",
+     "zh": "NVIDIA Omniverse，針對 3D 協作"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA DRIVE, which targets automotive platforms",
+     "zh": "NVIDIA DRIVE，針對車用平台"
+    },
+    {
+     "k": "C",
+     "en": "The CUDA Toolkit repository, which provides compilers and libraries",
+     "zh": "CUDA Toolkit 儲存庫，提供編譯器與函式庫"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA NIM (NVIDIA Inference Microservices)",
+     "zh": "NVIDIA NIM（NVIDIA Inference Microservices）"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NIM 是預先封裝的推論微服務容器，內含最佳化引擎（如 TensorRT-LLM）與標準 API（OpenAI 相容），可快速部署。[EN] NIM is a prepackaged inference microservice container with optimized engines (such as TensorRT-LLM) and standard APIs (OpenAI compatible) for fast deployment.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NIM 是預先封裝的推論微服務容器，內含最佳化引擎（如 TensorRT-LLM）與標準 API（OpenAI 相容），可快速部署。[EN] NIM is a prepackaged inference microservice container with optimized engines (such as TensorRT-LLM) and standard APIs (OpenAI compatible) for fast deployment."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nim/",
+   "sourceUrl": "https://docs.nvidia.com/nim/",
+   "rewriteOf": "AII-bulk-test6_181",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

@@ -1,0 +1,759 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-02",
+ "items": [
+  {
+   "id": "AII-bulk-test1_047",
+   "sheetId": "test1_047",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Prometheus 儀表板 Tensor Core 運算吞吐量監控 (Tensor Core FLOPS Monitoring via Prometheus)",
+   "qEn": "Which DCGM field, exposed through the DCGM exporter for Prometheus, shows how busy the Tensor Cores are?",
+   "qZh": "哪一個 DCGM 欄位（經由 DCGM exporter 提供給 Prometheus）可顯示 Tensor Core 的忙碌程度？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_PCIE_REPLAY_TOTAL, the PCIe replay counter",
+     "zh": "DCGM_FI_DEV_PCIE_REPLAY_TOTAL，PCIe 重送計數"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_MEMORY_TEMP_CELSIUS, the memory temperature in degrees C",
+     "zh": "DCGM_FI_DEV_MEMORY_TEMP_CELSIUS，記憶體溫度（攝氏）"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_FAN_SPEED, the fan speed as a percentage",
+     "zh": "DCGM_FI_DEV_FAN_SPEED，風扇轉速百分比"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_PROF_TENSOR_UTIL_RATIO, the share of cycles in which a tensor pipe is active",
+     "zh": "DCGM_FI_PROF_TENSOR_UTIL_RATIO，tensor pipe 活躍週期的比例"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】DCGM_FI_PROF_TENSOR_UTIL_RATIO（欄位 1004，舊稱 DCGM_FI_PROF_PIPE_TENSOR_ACTIVE）反映 Tensor Core 的活躍度，可在 Prometheus／Grafana 儀表板呈現。[EN] DCGM_FI_PROF_TENSOR_UTIL_RATIO (field 1004, formerly DCGM_FI_PROF_PIPE_TENSOR_ACTIVE) reflects Tensor Core activity and can be charted in Prometheus/Grafana dashboards.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】DCGM_FI_PROF_TENSOR_UTIL_RATIO（欄位 1004，舊稱 DCGM_FI_PROF_PIPE_TENSOR_ACTIVE）反映 Tensor Core 的活躍度，可在 Prometheus／Grafana 儀表板呈現。[EN] DCGM_FI_PROF_TENSOR_UTIL_RATIO (field 1004, formerly DCGM_FI_PROF_PIPE_TENSOR_ACTIVE) reflects Tensor Core activity and can be charted in Prometheus/Grafana dashboards."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "AII-bulk-test1_047",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_049",
+   "sheetId": "test1_049",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "伺服器冗餘電源供應器電容濾波防護 (Redundant PSUs with Backup Capacitors)",
+   "qEn": "Which server design lets a GPU system keep running when one power supply or one AC feed fails?",
+   "qZh": "哪一種伺服器設計可讓 GPU 系統在其中一個電源供應器或一路交流電失效時仍持續運作？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A larger cooling fan that slows down when power drops",
+     "zh": "較大的散熱風扇，在斷電時降低轉速"
+    },
+    {
+     "k": "B",
+     "en": "A single power supply that is wired to two outlets on the same circuit",
+     "zh": "單一電源供應器接到同一迴路上的兩個插座"
+    },
+    {
+     "k": "C",
+     "en": "Redundant hot-swappable power supplies, ideally fed from separate power feeds",
+     "zh": "備援的熱插拔電源供應器，最好連接到各自獨立的供電路徑"
+    },
+    {
+     "k": "D",
+     "en": "A single large power supply with a bigger output capacitor",
+     "zh": "單一大型電源供應器，搭配較大的輸出電容"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】備援（N+N 或 N+1）熱插拔電源供應器可在單一電源或單路供電失效時繼續運作，並可在不停機下更換。[EN] Redundant (N+N or N+1) hot-swappable power supplies keep the system running when one supply or feed fails and can be replaced without downtime.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】備援（N+N 或 N+1）熱插拔電源供應器可在單一電源或單路供電失效時繼續運作，並可在不停機下更換。[EN] Redundant (N+N or N+1) hot-swappable power supplies keep the system running when one supply or feed fails and can be replaced without downtime.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "rewriteOf": "AII-bulk-test1_049",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_050",
+   "sheetId": "test1_050",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 全域掛載設定 (enroot.conf Configuration Parameters)",
+   "qEn": "Which enroot start option mounts a path of a parallel file system from the host into the container?",
+   "qZh": "哪一個 enroot start 選項可把主機上平行檔案系統的路徑掛載進容器？",
+   "options": [
+    {
+     "k": "A",
+     "en": "-e, --env KEY=VAL, which only exports an environment variable",
+     "zh": "-e, --env KEY=VAL，只匯出環境變數"
+    },
+    {
+     "k": "B",
+     "en": "-m, --mount <host path>:<container path>, which mounts the host path in the container",
+     "zh": "-m, --mount <主機路徑>:<容器路徑>，把主機路徑掛載進容器"
+    },
+    {
+     "k": "C",
+     "en": "--root, which only remaps the user to root",
+     "zh": "--root，只把使用者重新映射為 root"
+    },
+    {
+     "k": "D",
+     "en": "-w, --rw, which only makes the root filesystem writable",
+     "zh": "-w, --rw，只讓根檔案系統可寫入"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】enroot start 的 -m/--mount 以冒號分隔的格式把主機路徑掛載進容器，常用來掛載 Lustre 等平行檔案系統。[EN] enroot start -m/--mount takes colon-separated paths and mounts a host path in the container, commonly used for parallel file systems such as Lustre.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】enroot start 的 -m/--mount 以冒號分隔的格式把主機路徑掛載進容器，常用來掛載 Lustre 等平行檔案系統。[EN] enroot start -m/--mount takes colon-separated paths and mounts a host path in the container, commonly used for parallel file systems such as Lustre.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/enroot",
+   "sourceUrl": "https://github.com/NVIDIA/enroot",
+   "rewriteOf": "AII-bulk-test1_050",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_059",
+   "sheetId": "test1_059",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "主機多路徑 I/O 與路徑容錯移轉 (Host Multi-Pathing I/O & Failover)",
+   "qEn": "Which host software layer handles path failover across redundant paths to a storage array?",
+   "qZh": "哪一個主機端軟體層負責在通往儲存陣列的多條備援路徑之間進行路徑容錯移轉？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The BIOS boot menu",
+     "zh": "BIOS 開機選單"
+    },
+    {
+     "k": "B",
+     "en": "The array's performance dashboard",
+     "zh": "陣列的效能儀表板"
+    },
+    {
+     "k": "C",
+     "en": "A multipathing driver, such as PowerPath or the native OS MPIO",
+     "zh": "多路徑驅動程式，例如 PowerPath 或作業系統原生的 MPIO"
+    },
+    {
+     "k": "D",
+     "en": "A GPU driver that manages NVLink lanes",
+     "zh": "管理 NVLink 通道的 GPU 驅動程式"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】多路徑軟體（PowerPath、MPIO、dm-multipath）把多條路徑視為一個裝置，並在路徑失效時自動切換。[EN] Multipathing software (PowerPath, MPIO, dm-multipath) presents several paths as one device and switches automatically when a path fails.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】多路徑軟體（PowerPath、MPIO、dm-multipath）把多條路徑視為一個裝置，並在路徑失效時自動切換。[EN] Multipathing software (PowerPath, MPIO, dm-multipath) presents several paths as one device and switches automatically when a path fails.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_059",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_063",
+   "sheetId": "test1_063",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "級聯儲存群組父子架構 (Cascaded Storage Groups Parent-Child Architecture)",
+   "qEn": "Which PowerMax construct lets an administrator group several application storage groups under one top-level storage group?",
+   "qZh": "哪一種 PowerMax 結構可讓管理員把多個應用程式的 storage group 歸入同一個上層 storage group？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A dedicated physical drive per application",
+     "zh": "每個應用程式各用一顆專屬實體磁碟"
+    },
+    {
+     "k": "B",
+     "en": "A cascaded storage group, with a parent group that contains child storage groups",
+     "zh": "階層式（cascaded）storage group，由父群組包含多個子群組"
+    },
+    {
+     "k": "C",
+     "en": "A port group, which groups front-end ports",
+     "zh": "port group，用來分組前端埠"
+    },
+    {
+     "k": "D",
+     "en": "A single flat storage device with no grouping",
+     "zh": "沒有分組的單一扁平儲存裝置"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】cascaded storage group 由一個父 storage group 包含多個子 storage group，方便以單一物件做 masking 與管理。[EN] A cascaded storage group has a parent storage group that contains child storage groups, so masking and management can use one object.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】cascaded storage group 由一個父 storage group 包含多個子 storage group，方便以單一物件做 masking 與管理。[EN] A cascaded storage group has a parent storage group that contains child storage groups, so masking and management can use one object.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_063",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_068",
+   "sheetId": "test1_068",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "安全開機硬體信任根 (Secure Boot Hardware Root of Trust)",
+   "qEn": "Which component verifies the earliest boot code of an NVIDIA GPU before anything else runs?",
+   "qZh": "哪一個元件會在其他程式執行前，先驗證 NVIDIA GPU 最早期的開機程式碼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The cooling fan controller",
+     "zh": "散熱風扇控制器"
+    },
+    {
+     "k": "B",
+     "en": "The operating system login screen",
+     "zh": "作業系統的登入畫面"
+    },
+    {
+     "k": "C",
+     "en": "A hardware root of trust built into the GPU, which verifies the boot firmware",
+     "zh": "內建於 GPU 的硬體信任根（hardware root of trust），驗證開機韌體"
+    },
+    {
+     "k": "D",
+     "en": "A software firewall on the host",
+     "zh": "主機上的軟體防火牆"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】GPU 內建硬體信任根，在安全開機流程中驗證韌體簽章，建立信任鏈的起點。[EN] The GPU has a built-in hardware root of trust that verifies firmware signatures in secure boot, forming the start of the chain of trust.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】GPU 內建硬體信任根，在安全開機流程中驗證韌體簽章，建立信任鏈的起點。[EN] The GPU has a built-in hardware root of trust that verifies firmware signatures in secure boot, forming the start of the chain of trust.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/confidential-computing/",
+   "sourceUrl": "https://docs.nvidia.com/confidential-computing/",
+   "rewriteOf": "AII-bulk-test1_068",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_069",
+   "sheetId": "test1_069",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.2 Kubernetes、NVIDIA GPU Operator 與 Network Operator 部署 (Kubernetes, GPU Operator & Network Operator)",
+   "topic": "Kubernetes 命名空間與資源隔離 (Kubernetes Namespaces & Resource Isolation)",
+   "qEn": "Which Kubernetes object partitions a cluster into logical groups so that resources and access can be isolated per team?",
+   "qZh": "哪一個 Kubernetes 物件可把叢集分成邏輯群組，讓各團隊的資源與存取彼此隔離？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A masking view, which links initiators to storage",
+     "zh": "masking view，把 initiator 與儲存連結"
+    },
+    {
+     "k": "B",
+     "en": "A LUN association table that tracks block structures",
+     "zh": "追蹤區塊結構的 LUN 關聯表"
+    },
+    {
+     "k": "C",
+     "en": "A Namespace, which scopes resources and works with RBAC and quotas",
+     "zh": "Namespace，界定資源範圍並搭配 RBAC 與配額"
+    },
+    {
+     "k": "D",
+     "en": "A port group, which groups front-end ports",
+     "zh": "port group，用來分組前端埠"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Namespace 把叢集資源分成邏輯區隔，可搭配 RBAC 與 ResourceQuota 做多租戶隔離。[EN] A Namespace divides cluster resources into logical partitions and works with RBAC and ResourceQuota for multi-tenant isolation.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Namespace 把叢集資源分成邏輯區隔，可搭配 RBAC 與 ResourceQuota 做多租戶隔離。[EN] A Namespace divides cluster resources into logical partitions and works with RBAC and ResourceQuota for multi-tenant isolation.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+   "sourceUrl": "https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+   "rewriteOf": "AII-bulk-test1_069",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_074",
+   "sheetId": "test1_074",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "精簡置備與儲存資源池 (Thin Provisioning & Storage Resource Pools)",
+   "qEn": "Which provisioning method allocates volume capacity on demand from a shared pool instead of reserving it all up front?",
+   "qZh": "哪一種佈建方式按需從共用資源池配置磁碟區容量，而不是一開始就全部預留？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Splitting a drive into fixed partitions",
+     "zh": "把磁碟分成固定大小的分割區"
+    },
+    {
+     "k": "B",
+     "en": "Thin provisioning from a shared pool such as an SRP",
+     "zh": "從 SRP 等共用資源池進行的精簡佈建（thin provisioning）"
+    },
+    {
+     "k": "C",
+     "en": "Dedicating one physical drive to each volume",
+     "zh": "每個磁碟區專用一顆實體磁碟"
+    },
+    {
+     "k": "D",
+     "en": "Thick provisioning, which reserves the full capacity immediately",
+     "zh": "厚佈建（thick provisioning），立即預留全部容量"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】精簡佈建只在資料實際寫入時才消耗池中容量，可提高利用率與配置彈性。[EN] Thin provisioning consumes pool capacity only as data is written, which improves utilization and flexibility.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】精簡佈建只在資料實際寫入時才消耗池中容量，可提高利用率與配置彈性。[EN] Thin provisioning consumes pool capacity only as data is written, which improves utilization and flexibility.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_074",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_084",
+   "sheetId": "test1_084",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存磁碟區線上容量擴展 (Storage Volume Expansion via symdev)",
+   "qEn": "Which Solutions Enabler command expands the capacity of an existing device without detaching the host?",
+   "qZh": "哪一個 Solutions Enabler 指令可在不中斷主機連線下，擴充既有裝置的容量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "sysctl storage.device.capacity=…, which does not exist",
+     "zh": "sysctl storage.device.capacity=…，並不存在"
+    },
+    {
+     "k": "B",
+     "en": "format LUN /expand, which does not exist",
+     "zh": "format LUN /expand，並不存在"
+    },
+    {
+     "k": "C",
+     "en": "symdev -sid <SID> modify <dev> -cap <size>, which grows the device capacity",
+     "zh": "symdev -sid <SID> modify <裝置> -cap <大小>，擴充裝置容量"
+    },
+    {
+     "k": "D",
+     "en": "diskpart extend, a Windows disk tool that does not run on the array",
+     "zh": "diskpart extend，Windows 磁碟工具，不是在陣列上執行"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】symdev 的 modify 動作搭配 -cap 可擴充既有裝置容量；實際可用性依陣列型號與是否有 SRDF 保護而定。[EN] The symdev modify action with -cap grows an existing device; availability depends on the array model and any SRDF protection.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】symdev 的 modify 動作搭配 -cap 可擴充既有裝置容量；實際可用性依陣列型號與是否有 SRDF 保護而定。[EN] The symdev modify action with -cap grows an existing device; availability depends on the array model and any SRDF protection.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symdev.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symdev.md",
+   "rewriteOf": "AII-bulk-test1_084",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_088",
+   "sheetId": "test1_088",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Triton 模型儲存庫目錄結構 (Triton Model Repository Path Structure)",
+   "qEn": "Which directory layout does Triton Inference Server expect inside a model repository?",
+   "qZh": "Triton Inference Server 預期在模型儲存庫中使用哪一種目錄結構？",
+   "options": [
+    {
+     "k": "A",
+     "en": "<repository>/<version_number>/<model_name>.zip with no configuration file",
+     "zh": "<儲存庫>/<版本號>/<模型名稱>.zip，沒有設定檔"
+    },
+    {
+     "k": "B",
+     "en": "<repository>/weights/<model_name>.txt, one text file per model",
+     "zh": "<儲存庫>/weights/<模型名稱>.txt，每個模型一個文字檔"
+    },
+    {
+     "k": "C",
+     "en": "<repository>/<model_name>/<version_number>/<model_file>, plus a config.pbtxt for the model",
+     "zh": "<儲存庫>/<模型名稱>/<版本號>/<模型檔>，並為模型提供 config.pbtxt"
+    },
+    {
+     "k": "D",
+     "en": "<repository>/<GPU_id>/<model_name>, one folder per GPU",
+     "zh": "<儲存庫>/<GPU 編號>/<模型名稱>，每顆 GPU 一個資料夾"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Triton 的模型儲存庫以「模型名稱／版本號／模型檔」分層，並以 config.pbtxt 描述模型設定。[EN] A Triton model repository is laid out as model name / version number / model file, with config.pbtxt describing the model.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Triton 的模型儲存庫以「模型名稱／版本號／模型檔」分層，並以 config.pbtxt 描述模型設定。[EN] A Triton model repository is laid out as model name / version number / model file, with config.pbtxt describing the model.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_repository.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_repository.html",
+   "rewriteOf": "AII-bulk-test1_088",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_091",
+   "sheetId": "test1_091",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "CUDA 編譯器版本驗證 (nvcc --version Validation)",
+   "qEn": "Which command prints the version of the CUDA compiler installed on a Linux node?",
+   "qZh": "哪一個指令可列出 Linux 節點上所安裝的 CUDA 編譯器版本？",
+   "options": [
+    {
+     "k": "A",
+     "en": "lspci, which lists the PCI devices",
+     "zh": "lspci，列出 PCI 裝置"
+    },
+    {
+     "k": "B",
+     "en": "nvcc --version, which prints the CUDA compiler release",
+     "zh": "nvcc --version，列出 CUDA 編譯器版本"
+    },
+    {
+     "k": "C",
+     "en": "nvidia-smi, which reports the driver version rather than the compiler version",
+     "zh": "nvidia-smi，回報的是驅動程式版本，而不是編譯器版本"
+    },
+    {
+     "k": "D",
+     "en": "uname -r, which prints the kernel release",
+     "zh": "uname -r，列出核心版本"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】nvcc --version 會列出 CUDA 編譯器（工具包）版本；nvidia-smi 顯示的是驅動程式版本與其支援的最高 CUDA 版本。[EN] nvcc --version prints the CUDA compiler (toolkit) release, while nvidia-smi shows the driver version and the highest CUDA version it supports.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】nvcc --version 會列出 CUDA 編譯器（工具包）版本；nvidia-smi 顯示的是驅動程式版本與其支援的最高 CUDA 版本。[EN] nvcc --version prints the CUDA compiler (toolkit) release, while nvidia-smi shows the driver version and the highest CUDA version it supports.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/",
+   "sourceUrl": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/",
+   "rewriteOf": "AII-bulk-test1_091",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_094",
+   "sheetId": "test1_094",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.3 光纖與高速銅纜實體層佈線與收發器檢驗 (Optical/Copper Physical Cabling & Transceivers)",
+   "topic": "LinkX 纜線與高速光纖互連 (LinkX DAC/AOC High-Speed Interconnects)",
+   "qEn": "Which NVIDIA networking cables connect GPU server adapters to leaf switch ports using either copper or optical links?",
+   "qZh": "哪一類 NVIDIA 網路線材可用銅纜或光纖，把 GPU 伺服器的網卡連接到葉交換器埠？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Coaxial TV cables",
+     "zh": "電視同軸電纜"
+    },
+    {
+     "k": "B",
+     "en": "Serial RS-232 cables",
+     "zh": "序列 RS-232 線材"
+    },
+    {
+     "k": "C",
+     "en": "LinkX DAC (copper) and AOC (optical) cables",
+     "zh": "LinkX DAC（銅纜）與 AOC（光纖）線材"
+    },
+    {
+     "k": "D",
+     "en": "SCSI ribbon cables",
+     "zh": "SCSI 排線"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】LinkX 產品線包含 DAC（銅纜，短距）與 AOC（主動式光纜，較長距離），用於 InfiniBand 與乙太網路互連。[EN] The LinkX line includes DAC (copper, short reach) and AOC (active optical, longer reach) cables for InfiniBand and Ethernet.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】LinkX 產品線包含 DAC（銅纜，短距）與 AOC（主動式光纜，較長距離），用於 InfiniBand 與乙太網路互連。[EN] The LinkX line includes DAC (copper, short reach) and AOC (active optical, longer reach) cables for InfiniBand and Ethernet.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test1_094",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_110",
+   "sheetId": "test1_110",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "Quantum-2 NDR 400 Gb/s 網路頻寬規格 (Quantum-2 NDR 400 Gb/s Fabric Throughput)",
+   "qEn": "What is the per-port data rate of an NVIDIA Quantum-2 NDR InfiniBand switch port?",
+   "qZh": "NVIDIA Quantum-2 NDR InfiniBand 交換器每個連接埠的資料速率是多少？",
+   "options": [
+    {
+     "k": "A",
+     "en": "200 Gb/s",
+     "zh": "200 Gb/s"
+    },
+    {
+     "k": "B",
+     "en": "100 Gb/s",
+     "zh": "100 Gb/s"
+    },
+    {
+     "k": "C",
+     "en": "400 Gb/s",
+     "zh": "400 Gb/s"
+    },
+    {
+     "k": "D",
+     "en": "56 Gb/s",
+     "zh": "56 Gb/s"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】NDR InfiniBand 每埠 400 Gb/s（4 條 100 Gb/s 通道）；HDR 為 200 Gb/s，EDR 為 100 Gb/s，FDR 為 56 Gb/s。[EN] NDR InfiniBand runs at 400 Gb/s per port (four 100 Gb/s lanes); HDR is 200 Gb/s, EDR is 100 Gb/s and FDR is 56 Gb/s.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】NDR InfiniBand 每埠 400 Gb/s（4 條 100 Gb/s 通道）；HDR 為 200 Gb/s，EDR 為 100 Gb/s，FDR 為 56 Gb/s。[EN] NDR InfiniBand runs at 400 Gb/s per port (four 100 Gb/s lanes); HDR is 200 Gb/s, EDR is 100 Gb/s and FDR is 56 Gb/s.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/qm97x0",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/qm97x0",
+   "rewriteOf": "AII-bulk-test1_110",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_113",
+   "sheetId": "test1_113",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "PowerMaxOS 儲存作業系統核心 (PowerMaxOS Operating System Core)",
+   "qEn": "Which operating system runs on the Dell PowerMax 2500 and 8500 arrays?",
+   "qZh": "Dell PowerMax 2500 與 8500 陣列執行哪一種作業系統？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Windows Server Core",
+     "zh": "Windows Server Core"
+    },
+    {
+     "k": "B",
+     "en": "PowerMaxOS 10",
+     "zh": "PowerMaxOS 10"
+    },
+    {
+     "k": "C",
+     "en": "Red Hat Enterprise Linux as the array OS",
+     "zh": "以 Red Hat Enterprise Linux 作為陣列作業系統"
+    },
+    {
+     "k": "D",
+     "en": "A BIOS ROM image",
+     "zh": "BIOS ROM 映像"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】PowerMax 2500 與 8500 執行 PowerMaxOS 10，是 Dell 專為 PowerMax 設計的儲存作業系統。[EN] PowerMax 2500 and 8500 run PowerMaxOS 10, Dell's storage operating system built for PowerMax.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】PowerMax 2500 與 8500 執行 PowerMaxOS 10，是 Dell 專為 PowerMax 設計的儲存作業系統。[EN] PowerMax 2500 and 8500 run PowerMaxOS 10, Dell's storage operating system built for PowerMax.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_113",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_118",
+   "sheetId": "test1_118",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "DGX 系統機架空間高度規格 (DGX System Rack Height Profile / 8U)",
+   "qEn": "How many rack units does a DGX H100 system occupy?",
+   "qZh": "一台 DGX H100 系統佔用多少個機架單位（RU）？",
+   "options": [
+    {
+     "k": "A",
+     "en": "8U",
+     "zh": "8U"
+    },
+    {
+     "k": "B",
+     "en": "2U",
+     "zh": "2U"
+    },
+    {
+     "k": "C",
+     "en": "4U",
+     "zh": "4U"
+    },
+    {
+     "k": "D",
+     "en": "1U",
+     "zh": "1U"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】DGX H100 是 8U 機架式系統。[EN] The DGX H100 is an 8U rack-mounted system.",
+   "rationales": {
+    "A": "【正確 (A)】DGX H100 是 8U 機架式系統。[EN] The DGX H100 is an 8U rack-mounted system.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "rewriteOf": "AII-bulk-test1_118",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

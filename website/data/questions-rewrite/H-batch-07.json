@@ -1,0 +1,659 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-07",
+ "items": [
+  {
+   "id": "AII-bulk-test3_126",
+   "sheetId": "test3_126",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "NVIDIA 多程序服務 (NVIDIA Multi-Process Service, MPS)",
+   "qEn": "Which NVIDIA feature lets several processes share a GPU without partitioning it into hardware-isolated slices?",
+   "qZh": "哪一項 NVIDIA 功能可讓多個程序共用 GPU，而不把 GPU 切成具硬體隔離的分區？",
+   "options": [
+    {
+     "k": "A",
+     "en": "MIG, which partitions the GPU into hardware-isolated instances",
+     "zh": "MIG，把 GPU 切成具硬體隔離的實例"
+    },
+    {
+     "k": "B",
+     "en": "NVLink, which connects GPUs to each other",
+     "zh": "NVLink，連接 GPU 之間"
+    },
+    {
+     "k": "C",
+     "en": "CUDA MPS, which shares the GPU among processes in software",
+     "zh": "CUDA MPS，在軟體層讓多個程序共用 GPU"
+    },
+    {
+     "k": "D",
+     "en": "GPUDirect Storage, which reads storage into GPU memory",
+     "zh": "GPUDirect Storage，把儲存資料直接讀入 GPU 記憶體"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】MPS 在軟體層讓多個程序共用同一個 GPU，沒有 MIG 那樣的硬體隔離與專屬記憶體切片。[EN] MPS shares one GPU among processes in software, without the hardware isolation and dedicated memory slices that MIG provides.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】MPS 在軟體層讓多個程序共用同一個 GPU，沒有 MIG 那樣的硬體隔離與專屬記憶體切片。[EN] MPS shares one GPU among processes in software, without the hardware isolation and dedicated memory slices that MIG provides.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/mps/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/mps/index.html",
+   "rewriteOf": "AII-bulk-test3_126",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_127",
+   "sheetId": "test3_127",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand 子網管理器 Up/Down 路由演算法 (Up/Down Routing Algorithm)",
+   "qEn": "Which OpenSM routing algorithm avoids deadlocks in an InfiniBand fabric by forbidding paths that go down and then up again?",
+   "qZh": "哪一種 OpenSM 路由演算法透過禁止「先下後上」的路徑，避免 InfiniBand 網路發生死結？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Up/Down routing",
+     "zh": "Up/Down 路由"
+    },
+    {
+     "k": "B",
+     "en": "Min-hop routing, which only picks shortest paths and gives no deadlock guarantee",
+     "zh": "Min-hop 路由，只選最短路徑，不保證無死結"
+    },
+    {
+     "k": "C",
+     "en": "Static path pinning on every port",
+     "zh": "在每個連接埠固定靜態路徑"
+    },
+    {
+     "k": "D",
+     "en": "Random path selection with no rules",
+     "zh": "沒有規則的隨機路徑選擇"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Up/Down 路由要求封包先往上走、再往下走，不允許先下後上，因此路徑依賴圖不會形成環，可避免死結。[EN] Up/Down routing makes packets go up first and then down, never down and up again, so the dependency graph has no cycles and deadlock is avoided.",
+   "rationales": {
+    "A": "【正確 (A)】Up/Down 路由要求封包先往上走、再往下走，不允許先下後上，因此路徑依賴圖不會形成環，可避免死結。[EN] Up/Down routing makes packets go up first and then down, never down and up again, so the dependency graph has no cycles and deadlock is avoided.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/mlnxofedv24/opensm",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/mlnxofedv24/opensm",
+   "rewriteOf": "AII-bulk-test3_127",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_133",
+   "sheetId": "test3_133",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA NeMo 檢索增強生成架構 (NVIDIA NeMo with RAG Blueprints)",
+   "qEn": "Which technique lets an LLM answer from a company's own documents without retraining the model?",
+   "qZh": "哪一種技術可讓 LLM 根據公司自己的文件回答問題，而不必重新訓練模型？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Active-passive site failover, which switches to a standby site",
+     "zh": "主動—被動站點容錯移轉，切換到備用站點"
+    },
+    {
+     "k": "B",
+     "en": "Split-mirror snapshots, which copy a volume locally",
+     "zh": "split-mirror 快照，在本機複製磁碟區"
+    },
+    {
+     "k": "C",
+     "en": "Synchronous replication, which mirrors writes to a second array",
+     "zh": "同步複寫，把寫入鏡射到第二台陣列"
+    },
+    {
+     "k": "D",
+     "en": "Retrieval-Augmented Generation (RAG), which retrieves relevant documents and adds them to the prompt",
+     "zh": "檢索增強生成（RAG），檢索相關文件並加入提示"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】RAG 在回答前先檢索相關文件並放入提示，讓模型使用最新的私有資料，不需微調。[EN] RAG retrieves relevant documents before answering and adds them to the prompt, so the model can use current private data without fine-tuning.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】RAG 在回答前先檢索相關文件並放入提示，讓模型使用最新的私有資料，不需微調。[EN] RAG retrieves relevant documents before answering and adds them to the prompt, so the model can use current private data without fine-tuning."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/",
+   "rewriteOf": "AII-bulk-test3_133",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_155",
+   "sheetId": "test3_155",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "BCM 節點映像檔存放目錄 (BCM Node Image Repository /cm/images/)",
+   "qEn": "Where does Base Command Manager store software images for compute nodes on the head node by default?",
+   "qZh": "Base Command Manager 預設把運算節點的軟體映像存放在 head node 的哪個目錄？",
+   "options": [
+    {
+     "k": "A",
+     "en": "/var/spool/mail/, the mail queue",
+     "zh": "/var/spool/mail/，郵件佇列"
+    },
+    {
+     "k": "B",
+     "en": "/cm/images/",
+     "zh": "/cm/images/"
+    },
+    {
+     "k": "C",
+     "en": "/etc/fstab, a file",
+     "zh": "/etc/fstab，是一個檔案"
+    },
+    {
+     "k": "D",
+     "en": "/dev/null, which discards data",
+     "zh": "/dev/null，會丟棄資料"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】BCM 預設把節點軟體映像放在 head node 的 /cm/images/ 之下，各節點類別對應一個映像。[EN] BCM keeps node software images under /cm/images/ on the head node by default, and each node category points to an image.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】BCM 預設把節點軟體映像放在 head node 的 /cm/images/ 之下，各節點類別對應一個映像。[EN] BCM keeps node software images under /cm/images/ on the head node by default, and each node category points to an image.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/base-command-manager/",
+   "sourceUrl": "https://docs.nvidia.com/base-command-manager/",
+   "rewriteOf": "AII-bulk-test3_155",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_157",
+   "sheetId": "test3_157",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.2 NCCL 集合通訊測試、HPL 燃機驗證與跨節點頻寬調優 (nccl-tests, HPL Validation & PCIe/NUMA Affinity Tuning)",
+   "topic": "模型量化與 FP8 權重最佳化 (Model Quantization / FP8 Precision Optimization)",
+   "qEn": "Which technique converts model weights from FP32 or FP16 to lower precision such as FP8 to speed up inference and save memory?",
+   "qZh": "哪一種技術把模型權重由 FP32 或 FP16 轉為 FP8 等較低精度，以加快推論並節省記憶體？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Quantization",
+     "zh": "量化（quantization）"
+    },
+    {
+     "k": "B",
+     "en": "Deduplication, which removes repeated storage blocks",
+     "zh": "去重，移除重複的儲存區塊"
+    },
+    {
+     "k": "C",
+     "en": "Zero stripping, which removes all-zero blocks from storage",
+     "zh": "零值剔除，移除儲存中全為零的區塊"
+    },
+    {
+     "k": "D",
+     "en": "Cache flushing, which empties a cache",
+     "zh": "快取清除，清空快取"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】量化把權重（與啟動值）降到較低精度，如 FP8 或 INT8，可降低記憶體用量並提高吞吐量，準確度損失通常很小。[EN] Quantization lowers weights (and activations) to a lower precision such as FP8 or INT8, cutting memory use and raising throughput with usually small accuracy loss.",
+   "rationales": {
+    "A": "【正確 (A)】量化把權重（與啟動值）降到較低精度，如 FP8 或 INT8，可降低記憶體用量並提高吞吐量，準確度損失通常很小。[EN] Quantization lowers weights (and activations) to a lower precision such as FP8 or INT8, cutting memory use and raising throughput with usually small accuracy loss.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/tensorrt-model-optimizer/",
+   "sourceUrl": "https://docs.nvidia.com/tensorrt-model-optimizer/",
+   "rewriteOf": "AII-bulk-test3_157",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_159",
+   "sheetId": "test3_159",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "GPU 硬體降頻與功率限制遙測 (GPU Clocks Throttle Reasons / hw_power_brake)",
+   "qEn": "In the nvidia-smi clock event reasons, what does an active HW Power Brake mean?",
+   "qZh": "在 nvidia-smi 的時脈事件原因中，HW Power Brake 處於啟動狀態代表什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The PCIe link is retraining",
+     "zh": "PCIe 連結正在重新訓練"
+    },
+    {
+     "k": "B",
+     "en": "The GPU was added to a sync boost group",
+     "zh": "GPU 已加入 sync boost 群組"
+    },
+    {
+     "k": "C",
+     "en": "The GPU memory is full",
+     "zh": "GPU 記憶體已滿"
+    },
+    {
+     "k": "D",
+     "en": "An external power brake was asserted, for example by the system power supply, and the clocks are reduced",
+     "zh": "外部 power brake 被觸發（例如由系統電源供應器），時脈因而降低"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】HW Power Brake 表示外部 power brake 被觸發（例如由系統電源供應器），GPU 時脈被降低一倍以上；可用 clocks_event_reasons_counters.hw_power_brake_slowdown 查詢計數。[EN] HW Power Brake means an external power brake was asserted, for example by the system power supply, reducing core clocks by a factor of 2 or more; clocks_event_reasons_counters.hw_power_brake_slowdown gives the counter.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】HW Power Brake 表示外部 power brake 被觸發（例如由系統電源供應器），GPU 時脈被降低一倍以上；可用 clocks_event_reasons_counters.hw_power_brake_slowdown 查詢計數。[EN] HW Power Brake means an external power brake was asserted, for example by the system power supply, reducing core clocks by a factor of 2 or more; clocks_event_reasons_counters.hw_power_brake_slowdown gives the counter."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test3_159",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_166",
+   "sheetId": "test3_166",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "OpenSM Fat-Tree 路由拓撲設定 (OpenSM Fat-Tree Routing / root_guid Configuration)",
+   "qEn": "Which OpenSM option points to a file listing the root switches (by GUID) for Up/Down or fat-tree routing?",
+   "qZh": "哪一個 OpenSM 選項可指向一個列出根交換器（以 GUID）的檔案，供 Up/Down 或 fat-tree 路由使用？",
+   "options": [
+    {
+     "k": "A",
+     "en": "/var/spool/mail, which is the mail queue",
+     "zh": "/var/spool/mail，是郵件佇列"
+    },
+    {
+     "k": "B",
+     "en": "/etc/fstab, which lists file system mounts",
+     "zh": "/etc/fstab，列出檔案系統掛載"
+    },
+    {
+     "k": "C",
+     "en": "The Windows registry, which does not exist on Linux",
+     "zh": "Windows 登錄檔，Linux 上並不存在"
+    },
+    {
+     "k": "D",
+     "en": "A root GUID file, set with the root_guid_file option (-a)",
+     "zh": "root GUID 檔案，以 root_guid_file 選項（-a）設定"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】OpenSM 的 root_guid_file（-a）指定 Up/Down 或 fat-tree 路由使用的根節點 GUID 清單。[EN] OpenSM's root_guid_file (-a) names the file with root node GUIDs used by Up/Down and fat-tree routing.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】OpenSM 的 root_guid_file（-a）指定 Up/Down 或 fat-tree 路由使用的根節點 GUID 清單。[EN] OpenSM's root_guid_file (-a) names the file with root node GUIDs used by Up/Down and fat-tree routing."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/mlnxofedv24/opensm",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/mlnxofedv24/opensm",
+   "rewriteOf": "AII-bulk-test3_166",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_177",
+   "sheetId": "test3_177",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Slurm 作業取消與終止指令 (scancel Job Termination)",
+   "qEn": "Which Slurm command cancels a pending or running job?",
+   "qZh": "哪一個 Slurm 指令可取消等待中或執行中的工作？",
+   "options": [
+    {
+     "k": "A",
+     "en": "scancel <jobid>",
+     "zh": "scancel <jobid>"
+    },
+    {
+     "k": "B",
+     "en": "symrdf terminate, which is not a Slurm command",
+     "zh": "symrdf terminate，不是 Slurm 指令"
+    },
+    {
+     "k": "C",
+     "en": "squeue, which only lists jobs",
+     "zh": "squeue，只列出工作"
+    },
+    {
+     "k": "D",
+     "en": "sinfo, which only shows node and partition state",
+     "zh": "sinfo，只顯示節點與分割區狀態"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】scancel 取消等待中或執行中的工作（或其中某些 step）；squeue 與 sinfo 只是查詢。[EN] scancel cancels pending or running jobs (or steps), while squeue and sinfo only query state.",
+   "rationales": {
+    "A": "【正確 (A)】scancel 取消等待中或執行中的工作（或其中某些 step）；squeue 與 sinfo 只是查詢。[EN] scancel cancels pending or running jobs (or steps), while squeue and sinfo only query state.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://slurm.schedmd.com/scancel.html",
+   "sourceUrl": "https://slurm.schedmd.com/scancel.html",
+   "rewriteOf": "AII-bulk-test3_177",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_185",
+   "sheetId": "test3_185",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "三站點災難復原架構 (SRDF/Metro with SRDF/A / SmartDR)",
+   "qEn": "Which Dell topology combines SRDF/Metro at two sites with an asynchronous SRDF/A copy at a third site?",
+   "qZh": "哪一種 Dell 拓撲在兩個站點使用 SRDF/Metro，並在第三個站點加上非同步 SRDF/A 複本？",
+   "options": [
+    {
+     "k": "A",
+     "en": "SmartDR, which combines SRDF/Metro with SRDF/A disaster recovery",
+     "zh": "SmartDR，結合 SRDF/Metro 與 SRDF/A 災難復原"
+    },
+    {
+     "k": "B",
+     "en": "A single-site RAID 6 group",
+     "zh": "單一站點的 RAID 6 群組"
+    },
+    {
+     "k": "C",
+     "en": "A split-mirror local snapshot",
+     "zh": "split-mirror 本機快照"
+    },
+    {
+     "k": "D",
+     "en": "An active-passive proxy cluster",
+     "zh": "主動—被動代理叢集"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】SmartDR 把 SRDF/Metro 的雙主動站點與第三站的 SRDF/A 非同步災難復原結合起來。[EN] SmartDR combines the active-active SRDF/Metro pair with an asynchronous SRDF/A disaster-recovery copy at a third site.",
+   "rationales": {
+    "A": "【正確 (A)】SmartDR 把 SRDF/Metro 的雙主動站點與第三站的 SRDF/A 非同步災難復原結合起來。[EN] SmartDR combines the active-active SRDF/Metro pair with an asynchronous SRDF/A disaster-recovery copy at a third site.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/srdf/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/srdf/docs",
+   "rewriteOf": "AII-bulk-test3_185",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_188",
+   "sheetId": "test3_188",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Base Command Manager 節點類別群組 (BCM Node Categories)",
+   "qEn": "Which Base Command Manager object groups nodes by hardware type or purpose so that they share an image and settings?",
+   "qZh": "哪一個 Base Command Manager 物件可依硬體類型或用途把節點分組，使其共用映像與設定？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A single flat storage device",
+     "zh": "單一扁平儲存裝置"
+    },
+    {
+     "k": "B",
+     "en": "A physical drive spindle group",
+     "zh": "實體磁碟 spindle 群組"
+    },
+    {
+     "k": "C",
+     "en": "A port mapping layout",
+     "zh": "連接埠對應配置"
+    },
+    {
+     "k": "D",
+     "en": "A node category",
+     "zh": "節點類別（node category）"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】BCM 的節點類別（category）把節點分組，並決定它們使用的軟體映像、核心與其他設定。[EN] A BCM node category groups nodes and determines the software image, kernel and other settings they use.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】BCM 的節點類別（category）把節點分組，並決定它們使用的軟體映像、核心與其他設定。[EN] A BCM node category groups nodes and determines the software image, kernel and other settings they use."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/base-command-manager/",
+   "sourceUrl": "https://docs.nvidia.com/base-command-manager/",
+   "rewriteOf": "AII-bulk-test3_188",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_190",
+   "sheetId": "test3_190",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "NVIDIA 核心效能剖析工具 (Nsight Compute Profiler)",
+   "qEn": "Which NVIDIA tool profiles individual CUDA kernels in detail, showing instruction throughput, memory behavior and bottlenecks?",
+   "qZh": "哪一個 NVIDIA 工具可詳細剖析單一 CUDA kernel，顯示指令吞吐量、記憶體行為與瓶頸？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA DCGM, which collects GPU health data",
+     "zh": "NVIDIA DCGM，收集 GPU 健康資料"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA Nsight Compute",
+     "zh": "NVIDIA Nsight Compute"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Base Command Manager, which manages cluster nodes",
+     "zh": "NVIDIA Base Command Manager，管理叢集節點"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA NGC catalog, which hosts containers",
+     "zh": "NVIDIA NGC 目錄，提供容器"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】Nsight Compute 是 CUDA kernel 層級的效能剖析工具；Nsight Systems 則提供系統層級時間軸。[EN] Nsight Compute profiles individual CUDA kernels, while Nsight Systems gives a system-wide timeline.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】Nsight Compute 是 CUDA kernel 層級的效能剖析工具；Nsight Systems 則提供系統層級時間軸。[EN] Nsight Compute profiles individual CUDA kernels, while Nsight Systems gives a system-wide timeline.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nsight-compute/",
+   "sourceUrl": "https://docs.nvidia.com/nsight-compute/",
+   "rewriteOf": "AII-bulk-test3_190",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_192",
+   "sheetId": "test3_192",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.3 BlueField DPU、GPUDirect RDMA 與多網路平面拓撲 (BlueField DPU, GPUDirect RDMA & Multi-Rail Fabrics)",
+   "topic": "DOCA 與 BlueField DPU 硬體卸載 (DOCA Runtime Framework & DPU Offloading)",
+   "qEn": "Which NVIDIA software framework lets developers offload networking, security and storage services onto BlueField DPUs?",
+   "qZh": "哪一套 NVIDIA 軟體框架可讓開發者把網路、安全與儲存服務卸載到 BlueField DPU 上？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Triton, which serves models for inference",
+     "zh": "Triton，提供模型推論服務"
+    },
+    {
+     "k": "B",
+     "en": "NCCL, which implements GPU collectives",
+     "zh": "NCCL，實作 GPU 集合通訊"
+    },
+    {
+     "k": "C",
+     "en": "DeepStream, which analyzes video streams",
+     "zh": "DeepStream，分析影像串流"
+    },
+    {
+     "k": "D",
+     "en": "DOCA",
+     "zh": "DOCA"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】DOCA 是 BlueField DPU 的軟體框架，用於開發並卸載網路、安全與儲存等基礎架構服務。[EN] DOCA is the software framework for BlueField DPUs, used to develop and offload infrastructure services such as networking, security and storage.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】DOCA 是 BlueField DPU 的軟體框架，用於開發並卸載網路、安全與儲存等基礎架構服務。[EN] DOCA is the software framework for BlueField DPUs, used to develop and offload infrastructure services such as networking, security and storage."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/doca/sdk/index.html",
+   "sourceUrl": "https://docs.nvidia.com/doca/sdk/index.html",
+   "rewriteOf": "AII-bulk-test3_192",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_200",
+   "sheetId": "test3_200",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA Container Runtime 除錯日誌配置 (nvidia-container-runtime Debug Logging)",
+   "qEn": "How can debug logging be enabled for the NVIDIA container runtime to troubleshoot container start failures?",
+   "qZh": "要如何為 NVIDIA container runtime 啟用除錯日誌，以排查容器啟動失敗？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Set a debug log file path in /etc/nvidia-container-runtime/config.toml, for example under [nvidia-container-runtime]",
+     "zh": "在 /etc/nvidia-container-runtime/config.toml 的 [nvidia-container-runtime] 區段設定除錯日誌檔路徑"
+    },
+    {
+     "k": "B",
+     "en": "Set debug = true in /etc/containerd/config.toml, which has no such runtime option",
+     "zh": "在 /etc/containerd/config.toml 設定 debug = true，該檔沒有這個 runtime 選項"
+    },
+    {
+     "k": "C",
+     "en": "Reboot the node, which does not enable logging",
+     "zh": "重新開機節點，不會啟用日誌"
+    },
+    {
+     "k": "D",
+     "en": "Run nvcc --version, which only prints the compiler version",
+     "zh": "執行 nvcc --version，只會列出編譯器版本"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】NVIDIA container runtime 的設定檔是 /etc/nvidia-container-runtime/config.toml，可在對應區段以 debug 欄位指定日誌檔路徑來啟用除錯日誌。[EN] The NVIDIA container runtime config is /etc/nvidia-container-runtime/config.toml, and the debug field in its section sets a log file path to enable debug logging.",
+   "rationales": {
+    "A": "【正確 (A)】NVIDIA container runtime 的設定檔是 /etc/nvidia-container-runtime/config.toml，可在對應區段以 debug 欄位指定日誌檔路徑來啟用除錯日誌。[EN] The NVIDIA container runtime config is /etc/nvidia-container-runtime/config.toml, and the debug field in its section sets a log file path to enable debug logging.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html",
+   "rewriteOf": "AII-bulk-test3_200",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

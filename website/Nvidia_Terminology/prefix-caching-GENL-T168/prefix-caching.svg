@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="#ecf1e5"/><g font-family="Arial,sans-serif"><text x="35" y="39" font-size="11" font-weight="700" letter-spacing="2" fill="#5f704d">PREFIX CACHING · KV CACHE BLOCK REUSE</text>
+<rect x="55" y="72" width="300" height="60" fill="#27371d"/>
+<text x="205" y="98" font-size="12" font-weight="700" text-anchor="middle" fill="#d5ecb8">共享 System Prompt 前綴</text>
+<text x="205" y="118" font-size="11" text-anchor="middle" fill="#9bd243">→ 雜湊為 KV Cache 分頁區塊</text>
+<g fill="#d9ecc0" stroke="#4e7a00"><rect x="55" y="160" width="66" height="44"/><rect x="127" y="160" width="66" height="44"/><rect x="199" y="160" width="66" height="44"/><rect x="271" y="160" width="66" height="44"/></g>
+<text x="189" y="228" font-size="11" text-anchor="middle" fill="#436b00">前綴區塊（已快取）</text>
+<g stroke="#4e7a00" stroke-width="2" fill="none"><path d="M337 182h70"/></g>
+<path d="M407 182l-12 -6v12z" fill="#4e7a00"/>
+<g fill="#e5edd8" stroke="#b6c7a1"><rect x="420" y="80" width="245" height="70"/><rect x="420" y="170" width="245" height="70"/><rect x="420" y="260" width="245" height="70"/></g>
+<g font-size="11" fill="#27371d"><text x="437" y="108">請求 A：重用前綴區塊</text><text x="437" y="128" fill="#4e702e">只計算新內容 → 短 TTFT</text>
+<text x="437" y="198">請求 B：重用前綴區塊</text><text x="437" y="218" fill="#4e702e">跳過重複 Prefill</text>
+<text x="437" y="288">請求 C：重用前綴區塊</text><text x="437" y="308" fill="#4e702e">省下重複運算與時間</text></g>
+<text x="360" y="364" font-size="12" text-anchor="middle" fill="#436b00">多輪對話或共享長系統提示時，省去重複的前綴 Prefill 計算</text>
+<text x="360" y="386" font-size="10" letter-spacing="1" text-anchor="middle" fill="#748264">CONCEPTUAL MECHANISM · 非實際實作細節</text>
+</g></svg>

@@ -72,7 +72,7 @@ function build(items) {
   entries = new Map();
   const byLower = new Map();
   for (const raw of items) {
-    const it = { ...raw, extra: raw.extra || raw.kind === 'extra' };
+    const it = { ...raw, extra: raw.extra || raw.kind !== 'exam' };
     entries.set(it.id, it);
     for (const name of namesOf(it)) {
       const acronym = /^[A-Z0-9][A-Z0-9-]{1,6}$/.test(name) && /[A-Z].*[A-Z]|[A-Z]\d|\d[A-Z]/.test(name);
@@ -201,13 +201,14 @@ function place(el) {
 
 // 詞條出處：Sheet 詞彙顯示單元與章節，補充詞彙另外標示
 export function termWhere(tm) {
-  return tm.extra ? t('gl_supplement') : [tm.track && `NCP-${tm.track}`, sectionLabel(tm.topic)].filter(Boolean).join(' · ');
+  return [tm.kind === 'extension' ? t('gl_extension') : tm.extra ? t('gl_supplement') : tm.subjectName || tm.track, sectionLabel(tm.topic)].filter(Boolean).join(' · ');
 }
 
 // 資料沒有逐詞的官方網址時，改用 Google 限定 docs.nvidia.com 搜尋，避免猜測深層網址
 export function docsSearchUrl(tm) {
   const name = (tm.term || '').replace(/\s*\([^()]*\)\s*/g, ' ').trim() || tm.termEn;
-  return `https://www.google.com/search?q=${encodeURIComponent(`site:docs.nvidia.com ${name}`)}`;
+  const domain = /^[a-z0-9.-]+$/i.test(tm.docsDomain || '') ? `site:${tm.docsDomain} ` : '';
+  return `https://www.google.com/search?q=${encodeURIComponent(`${domain}${name}`)}`;
 }
 
 export const glossaryHref = (id) => `#/glossary?term=${encodeURIComponent(id)}`;

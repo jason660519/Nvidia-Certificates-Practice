@@ -1,0 +1,109 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-10",
+ "items": [
+  {
+   "id": "AII-bulk-test5_088",
+   "sheetId": "test5_088",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "NVIDIA A100 MIG 分割上限 (A100 Maximum MIG Instances)",
+   "qEn": "What is the maximum number of MIG instances that one NVIDIA A100 GPU can be partitioned into?",
+   "qZh": "一顆 NVIDIA A100 GPU 最多可被分割成多少個 MIG 實例？",
+   "options": [
+    {
+     "k": "A",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "k": "B",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "k": "C",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "k": "D",
+     "en": "2",
+     "zh": "2"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】A100 的 MIG 最多可分成 7 個 GPU 實例（例如 7 個 1g.5gb 或 1g.10gb 實例）。[EN] An A100 can be partitioned into at most seven MIG GPU instances, for example seven 1g.5gb or 1g.10gb instances.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】A100 的 MIG 最多可分成 7 個 GPU 實例（例如 7 個 1g.5gb 或 1g.10gb 實例）。[EN] An A100 can be partitioned into at most seven MIG GPU instances, for example seven 1g.5gb or 1g.10gb instances.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/mig-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/",
+   "rewriteOf": "AII-bulk-test5_088",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test5_122",
+   "sheetId": "test5_122",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Slurm 與 Pyxis/Enroot 整合設定 (Slurm Pyxis/Enroot Integration)",
+   "qEn": "In which Slurm configuration file are SPANK plugins such as Pyxis enabled?",
+   "qZh": "Pyxis 等 SPANK 外掛是在哪一個 Slurm 設定檔中啟用？",
+   "options": [
+    {
+     "k": "A",
+     "en": "topology.conf, which describes the switch topology",
+     "zh": "topology.conf，描述交換器拓撲"
+    },
+    {
+     "k": "B",
+     "en": "cgroup.conf, which configures cgroup resource constraints",
+     "zh": "cgroup.conf，設定 cgroup 資源限制"
+    },
+    {
+     "k": "C",
+     "en": "plugstack.conf, which lists SPANK plugins",
+     "zh": "plugstack.conf，列出 SPANK 外掛"
+    },
+    {
+     "k": "D",
+     "en": "gres.conf, which describes generic resources such as GPUs",
+     "zh": "gres.conf，描述 GPU 等通用資源"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】SPANK 外掛（包含 Pyxis）在 plugstack.conf 中以一行設定載入其共享函式庫。[EN] SPANK plugins, including Pyxis, are loaded from plugstack.conf, one line per plugin library.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】SPANK 外掛（包含 Pyxis）在 plugstack.conf 中以一行設定載入其共享函式庫。[EN] SPANK plugins, including Pyxis, are loaded from plugstack.conf, one line per plugin library.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/pyxis",
+   "sourceUrl": "https://github.com/NVIDIA/pyxis",
+   "rewriteOf": "AII-bulk-test5_122",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

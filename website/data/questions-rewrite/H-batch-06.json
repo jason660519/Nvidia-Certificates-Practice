@@ -1,0 +1,359 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-06",
+ "items": [
+  {
+   "id": "AII-bulk-test3_027",
+   "sheetId": "test3_027",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "PowerMax 儲存管理控制台 (Unisphere for PowerMax)",
+   "qEn": "Which Dell management console provides a web interface for managing PowerMax arrays, including SRDF replication relationships?",
+   "qZh": "哪一個 Dell 管理主控台提供網頁介面來管理 PowerMax 陣列，包含 SRDF 複寫關係？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA Base Command Manager, which manages GPU clusters",
+     "zh": "NVIDIA Base Command Manager，管理 GPU 叢集"
+    },
+    {
+     "k": "B",
+     "en": "VMware vCenter, which manages virtual machines",
+     "zh": "VMware vCenter，管理虛擬機器"
+    },
+    {
+     "k": "C",
+     "en": "Unisphere for PowerMax",
+     "zh": "Unisphere for PowerMax"
+    },
+    {
+     "k": "D",
+     "en": "SYMCLI, which is a command-line interface rather than a web portal",
+     "zh": "SYMCLI，是命令列介面而不是網頁入口"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Unisphere for PowerMax 是 PowerMax 的網頁管理介面，可管理儲存群組、SRDF 複寫與效能監控。[EN] Unisphere for PowerMax is the web management interface for PowerMax, covering storage groups, SRDF replication and performance monitoring.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Unisphere for PowerMax 是 PowerMax 的網頁管理介面，可管理儲存群組、SRDF 複寫與效能監控。[EN] Unisphere for PowerMax is the web management interface for PowerMax, covering storage groups, SRDF replication and performance monitoring.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test3_027",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_041",
+   "sheetId": "test3_041",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Slurm 拓撲感知排程與碎片化防範 (Slurm Topology-Aware Scheduling)",
+   "qEn": "Which slurm.conf setting makes Slurm consider the network switch hierarchy so that multi-node jobs are placed on nodes close to each other?",
+   "qZh": "哪一個 slurm.conf 設定可讓 Slurm 考量網路交換器階層，把多節點工作放在彼此相近的節點上？",
+   "options": [
+    {
+     "k": "A",
+     "en": "PriorityType=priority/basic, which only orders jobs by submit time",
+     "zh": "PriorityType=priority/basic，只依提交時間排序工作"
+    },
+    {
+     "k": "B",
+     "en": "SchedulerType=sched/builtin, which only runs jobs in FIFO order",
+     "zh": "SchedulerType=sched/builtin，只依 FIFO 順序執行工作"
+    },
+    {
+     "k": "C",
+     "en": "TopologyPlugin=topology/tree, which describes the switch tree in topology.conf",
+     "zh": "TopologyPlugin=topology/tree，在 topology.conf 描述交換器樹狀結構"
+    },
+    {
+     "k": "D",
+     "en": "ProctrackType=proctrack/linuxproc, which only tracks processes",
+     "zh": "ProctrackType=proctrack/linuxproc，只追蹤程序"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】TopologyPlugin=topology/tree 讓 Slurm 依 topology.conf 的交換器樹狀結構配置節點，減少跨交換器的通訊。[EN] TopologyPlugin=topology/tree lets Slurm allocate nodes according to the switch tree in topology.conf, reducing cross-switch traffic.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】TopologyPlugin=topology/tree 讓 Slurm 依 topology.conf 的交換器樹狀結構配置節點，減少跨交換器的通訊。[EN] TopologyPlugin=topology/tree lets Slurm allocate nodes according to the switch tree in topology.conf, reducing cross-switch traffic.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://slurm.schedmd.com/topology.html",
+   "sourceUrl": "https://slurm.schedmd.com/topology.html",
+   "rewriteOf": "AII-bulk-test3_041",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_072",
+   "sheetId": "test3_072",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.2 NCCL 集合通訊測試、HPL 燃機驗證與跨節點頻寬調優 (nccl-tests, HPL Validation & PCIe/NUMA Affinity Tuning)",
+   "topic": "NCCL 集合通訊效能基準測試 (NCCL Tests Benchmark Suite)",
+   "qEn": "Which open-source benchmark suite measures the bandwidth and latency of NCCL collectives such as all_reduce across GPUs and nodes?",
+   "qZh": "哪一套開源基準測試工具可量測 NCCL 集合通訊（如 all_reduce）在 GPU 與節點間的頻寬與延遲？",
+   "options": [
+    {
+     "k": "A",
+     "en": "TensorRT Model Optimizer, which quantizes models",
+     "zh": "TensorRT Model Optimizer，量化模型"
+    },
+    {
+     "k": "B",
+     "en": "DeepStream, which analyzes video streams",
+     "zh": "DeepStream，分析影像串流"
+    },
+    {
+     "k": "C",
+     "en": "nccl-tests, for example all_reduce_perf",
+     "zh": "nccl-tests，例如 all_reduce_perf"
+    },
+    {
+     "k": "D",
+     "en": "Nsight Compute, which profiles single kernels",
+     "zh": "Nsight Compute，剖析單一 kernel"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】nccl-tests（如 all_reduce_perf）量測 NCCL 集合通訊的頻寬與延遲，常用於驗證叢集網路。[EN] nccl-tests (for example all_reduce_perf) measure the bandwidth and latency of NCCL collectives and are commonly used to validate cluster fabrics.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】nccl-tests（如 all_reduce_perf）量測 NCCL 集合通訊的頻寬與延遲，常用於驗證叢集網路。[EN] nccl-tests (for example all_reduce_perf) measure the bandwidth and latency of NCCL collectives and are commonly used to validate cluster fabrics.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/nccl-tests",
+   "sourceUrl": "https://github.com/NVIDIA/nccl-tests",
+   "rewriteOf": "AII-bulk-test3_072",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_103",
+   "sheetId": "test3_103",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 無特權容器沙箱與核心命名空間 (Enroot Unprivileged Container Sandboxing & Namespaces)",
+   "qEn": "Which Linux kernel features does Enroot rely on to run containers without root privileges or setuid binaries?",
+   "qZh": "Enroot 依賴哪些 Linux 核心功能，讓容器不需 root 權限或 setuid 執行檔即可執行？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A Bluetooth stack",
+     "zh": "藍牙協定堆疊"
+    },
+    {
+     "k": "B",
+     "en": "A SATA disk driver",
+     "zh": "SATA 磁碟驅動"
+    },
+    {
+     "k": "C",
+     "en": "Namespaces, especially user and mount namespaces",
+     "zh": "命名空間，特別是 user 與 mount namespace"
+    },
+    {
+     "k": "D",
+     "en": "A SCSI bus driver",
+     "zh": "SCSI 匯流排驅動"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Enroot 以 Linux namespace（user、mount 等）建立無特權的容器環境，不需要 setuid 程式或常駐 daemon。[EN] Enroot uses Linux namespaces (user, mount and others) to build unprivileged containers, with no setuid binaries or daemon.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Enroot 以 Linux namespace（user、mount 等）建立無特權的容器環境，不需要 setuid 程式或常駐 daemon。[EN] Enroot uses Linux namespaces (user, mount and others) to build unprivileged containers, with no setuid binaries or daemon.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/enroot",
+   "sourceUrl": "https://github.com/NVIDIA/enroot",
+   "rewriteOf": "AII-bulk-test3_103",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_104",
+   "sheetId": "test3_104",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA Clara 基因體學加速架構 (NVIDIA Clara Genomics Infrastructure Platform)",
+   "qEn": "Which NVIDIA software suite accelerates genomic secondary analysis such as read alignment and variant calling on GPUs?",
+   "qZh": "哪一套 NVIDIA 軟體可用 GPU 加速基因體次級分析，例如序列比對與變異偵測？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA Riva, which targets speech AI",
+     "zh": "NVIDIA Riva，針對語音 AI"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA DeepStream, which analyzes video streams",
+     "zh": "NVIDIA DeepStream，分析影像串流"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Clara Parabricks",
+     "zh": "NVIDIA Clara Parabricks"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA Morpheus, which targets cybersecurity AI",
+     "zh": "NVIDIA Morpheus，針對資安 AI"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Clara Parabricks 以 GPU 加速基因體分析流程，如比對與變異偵測。[EN] Clara Parabricks accelerates genomic analysis pipelines such as alignment and variant calling on GPUs.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Clara Parabricks 以 GPU 加速基因體分析流程，如比對與變異偵測。[EN] Clara Parabricks accelerates genomic analysis pipelines such as alignment and variant calling on GPUs.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/clara/parabricks/",
+   "sourceUrl": "https://docs.nvidia.com/clara/parabricks/",
+   "rewriteOf": "AII-bulk-test3_104",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_105",
+   "sheetId": "test3_105",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "多程序服務排程調度精靈 (MPS Control Daemon Scheduler)",
+   "qEn": "Which command starts the CUDA MPS control daemon on a node?",
+   "qZh": "哪一個指令可在節點上啟動 CUDA MPS 控制 daemon？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-cuda-mps-control -d",
+     "zh": "nvidia-cuda-mps-control -d"
+    },
+    {
+     "k": "B",
+     "en": "dcgmi discovery -l, which lists the GPUs known to DCGM",
+     "zh": "dcgmi discovery -l，列出 DCGM 認得的 GPU"
+    },
+    {
+     "k": "C",
+     "en": "nvcc --version, which prints the compiler version",
+     "zh": "nvcc --version，列出編譯器版本"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-smi -pm 1, which enables persistence mode",
+     "zh": "nvidia-smi -pm 1，啟用 persistence mode"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】nvidia-cuda-mps-control -d 以 daemon 模式啟動 MPS 控制程序，之後的 CUDA 程序會透過 MPS 共用 GPU。[EN] nvidia-cuda-mps-control -d starts the MPS control process as a daemon, and later CUDA processes share the GPU through MPS.",
+   "rationales": {
+    "A": "【正確 (A)】nvidia-cuda-mps-control -d 以 daemon 模式啟動 MPS 控制程序，之後的 CUDA 程序會透過 MPS 共用 GPU。[EN] nvidia-cuda-mps-control -d starts the MPS control process as a daemon, and later CUDA processes share the GPU through MPS.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/mps/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/mps/index.html",
+   "rewriteOf": "AII-bulk-test3_105",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_111",
+   "sheetId": "test3_111",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存系統稽核記錄檢查指令 (Storage Solutions Enabler symaudit CLI)",
+   "qEn": "Which Solutions Enabler command reads the audit log of administrative actions performed on an array?",
+   "qZh": "哪一個 Solutions Enabler 指令可讀取在陣列上執行的管理動作稽核日誌？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symrdf query, which shows SRDF pair states",
+     "zh": "symrdf query，顯示 SRDF 配對狀態"
+    },
+    {
+     "k": "B",
+     "en": "symaudit list, which lists records of the array audit log",
+     "zh": "symaudit list，列出陣列稽核日誌的紀錄"
+    },
+    {
+     "k": "C",
+     "en": "symdev list, which lists the devices of an array",
+     "zh": "symdev list，列出陣列的裝置"
+    },
+    {
+     "k": "D",
+     "en": "symcfg verify, which checks the state of an array",
+     "zh": "symcfg verify，檢查陣列的狀態"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】symaudit 用來列出或查詢陣列的稽核日誌，記錄管理者在陣列上執行的動作。[EN] symaudit lists and queries the array audit log, which records the actions that administrators performed on the array.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】symaudit 用來列出或查詢陣列的稽核日誌，記錄管理者在陣列上執行的動作。[EN] symaudit lists and queries the array audit log, which records the actions that administrators performed on the array.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symaudit.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symaudit.md",
+   "rewriteOf": "AII-bulk-test3_111",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

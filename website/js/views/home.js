@@ -39,6 +39,7 @@ export async function renderHome(root) {
   root.innerHTML = `
     <h1>${esc(t('home_hi', { name: userLabel(Store.user) }))}</h1>
     <p class="muted">${esc(t('home_which'))}</p>
+    ${idx.pendingQuestions ? `<p class="muted">${esc(t('home_pending', { n: idx.pendingQuestions }))}</p>` : ''}
 
     <div class="grid cols-4 mb">
       <div class="card stat"><div class="num">${idx.totalQuestions}</div><div class="lbl">${esc(t('home_total_q'))}</div></div>

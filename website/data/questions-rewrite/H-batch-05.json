@@ -1,0 +1,809 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-05",
+ "items": [
+  {
+   "id": "AII-bulk-test1_243",
+   "sheetId": "test1_243",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA Morpheus 資安 AI 框架整合 (NVIDIA Morpheus Cybersecurity AI Framework)",
+   "qEn": "Which NVIDIA framework uses GPU acceleration to build cybersecurity AI pipelines that detect anomalies in network and log data?",
+   "qZh": "哪一個 NVIDIA 框架以 GPU 加速建立資安 AI 管線，用來偵測網路與日誌資料中的異常？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA Holoscan, which targets real-time sensor processing",
+     "zh": "NVIDIA Holoscan，針對即時感測器處理"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA Riva, which targets speech AI",
+     "zh": "NVIDIA Riva，針對語音 AI"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA BioNeMo, which targets biomolecular models",
+     "zh": "NVIDIA BioNeMo，針對生物分子模型"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA Morpheus",
+     "zh": "NVIDIA Morpheus"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NVIDIA Morpheus 是 GPU 加速的資安 AI 框架，可即時分析網路與日誌資料以偵測威脅與異常。[EN] NVIDIA Morpheus is a GPU-accelerated cybersecurity AI framework that analyzes network and log data in real time to detect threats and anomalies.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NVIDIA Morpheus 是 GPU 加速的資安 AI 框架，可即時分析網路與日誌資料以偵測威脅與異常。[EN] NVIDIA Morpheus is a GPU-accelerated cybersecurity AI framework that analyzes network and log data in real time to detect threats and anomalies."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/morpheus/",
+   "sourceUrl": "https://docs.nvidia.com/morpheus/",
+   "rewriteOf": "AII-bulk-test1_243",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_248",
+   "sheetId": "test1_248",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.2 RoCEv2 無損乙太網路、PFC/ECN 壅塞控制與 Cumulus/NVUE 配置 (RoCEv2, PFC/ECN, BGP/EVPN & Cumulus Linux)",
+   "topic": "NVIDIA Spectrum 乙太網路交換器機箱架構 (NVIDIA Spectrum Ethernet Switch 2U Chassis)",
+   "qEn": "Which form factor and speed describe the NVIDIA Spectrum-4 SN5600 Ethernet switch used in Spectrum-X AI fabrics?",
+   "qZh": "哪一組外型與速率描述 Spectrum-X AI 網路所使用的 NVIDIA Spectrum-4 SN5600 乙太網路交換器？",
+   "options": [
+    {
+     "k": "A",
+     "en": "4U with 32 ports of 100 GbE",
+     "zh": "4U，32 個 100 GbE 連接埠"
+    },
+    {
+     "k": "B",
+     "en": "2U with 24 ports of 25 GbE",
+     "zh": "2U，24 個 25 GbE 連接埠"
+    },
+    {
+     "k": "C",
+     "en": "1U with 48 ports of 10 GbE",
+     "zh": "1U，48 個 10 GbE 連接埠"
+    },
+    {
+     "k": "D",
+     "en": "2U with 64 ports of 800 GbE",
+     "zh": "2U，64 個 800 GbE 連接埠"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】SN5600 是 2U 的 Spectrum-4 交換器，提供 64 個 800 GbE 連接埠，用於 Spectrum-X 乙太網路 AI 網路。[EN] The SN5600 is a 2U Spectrum-4 switch with 64 ports of 800 GbE, used in Spectrum-X Ethernet AI fabrics.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】SN5600 是 2U 的 Spectrum-4 交換器，提供 64 個 800 GbE 連接埠，用於 Spectrum-X 乙太網路 AI 網路。[EN] The SN5600 is a 2U Spectrum-4 switch with 64 ports of 800 GbE, used in Spectrum-X Ethernet AI fabrics."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/sn5600",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/sn5600",
+   "rewriteOf": "AII-bulk-test1_248",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_038",
+   "sheetId": "test2_038",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存陣列不中斷升級機制 (Non-Disruptive Upgrade / NDU)",
+   "qEn": "What must be in place so hosts do not lose I/O while an array is upgraded with a non-disruptive upgrade (NDU)?",
+   "qZh": "在陣列進行不中斷升級（NDU）時，必須具備什麼條件，主機才不會中斷 I/O？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Un-zoning the hosts during the upgrade",
+     "zh": "升級期間取消主機的 zoning"
+    },
+    {
+     "k": "B",
+     "en": "Powering the array down at midnight",
+     "zh": "在午夜把陣列關機"
+    },
+    {
+     "k": "C",
+     "en": "Disabling multipathing before the upgrade starts",
+     "zh": "升級開始前先停用多路徑"
+    },
+    {
+     "k": "D",
+     "en": "Redundant paths to the array with multipathing, so that I/O continues on the surviving paths",
+     "zh": "具備通往陣列的備援路徑與多路徑軟體，使 I/O 在存活的路徑上繼續"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NDU 逐一更新控制器，主機端必須有多路徑與備援路徑，I/O 才能在升級期間持續進行。[EN] NDU updates controllers one at a time, so hosts need multipathing and redundant paths for I/O to continue during the upgrade.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NDU 逐一更新控制器，主機端必須有多路徑與備援路徑，I/O 才能在升級期間持續進行。[EN] NDU updates controllers one at a time, so hosts need multipathing and redundant paths for I/O to continue during the upgrade."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test2_038",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_060",
+   "sheetId": "test2_060",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand 子網路管理器動態協調 (Subnet Manager Dynamic Orchestration)",
+   "qEn": "What is the main job of the InfiniBand Subnet Manager in an AI fabric?",
+   "qZh": "InfiniBand Subnet Manager 在 AI 網路中的主要工作是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Discovering the topology, assigning LIDs, and computing and programming the routes",
+     "zh": "探索拓撲、指派 LID，並計算與設定路由"
+    },
+    {
+     "k": "B",
+     "en": "Compressing training data before it is sent",
+     "zh": "在傳送前壓縮訓練資料"
+    },
+    {
+     "k": "C",
+     "en": "Provisioning storage volumes for the hosts",
+     "zh": "為主機佈建儲存磁碟區"
+    },
+    {
+     "k": "D",
+     "en": "Scheduling jobs on compute nodes",
+     "zh": "在運算節點上排程工作"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Subnet Manager 負責探索 InfiniBand 子網路、指派 LID，並計算與設定各交換器的轉送表（包含自適應繞送設定）。[EN] The Subnet Manager discovers the InfiniBand subnet, assigns LIDs, and computes and programs the forwarding tables on the switches, including adaptive routing settings.",
+   "rationales": {
+    "A": "【正確 (A)】Subnet Manager 負責探索 InfiniBand 子網路、指派 LID，並計算與設定各交換器的轉送表（包含自適應繞送設定）。[EN] The Subnet Manager discovers the InfiniBand subnet, assigns LIDs, and computes and programs the forwarding tables on the switches, including adaptive routing settings.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test2_060",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_066",
+   "sheetId": "test2_066",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "GPU 運算引擎使用率指標 (GPU Utilization Percentage / nvidia-smi)",
+   "qEn": "What does the utilization.gpu value reported by nvidia-smi measure?",
+   "qZh": "nvidia-smi 回報的 utilization.gpu 數值代表什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The power draw divided by the thermal design power",
+     "zh": "功耗除以熱設計功耗"
+    },
+    {
+     "k": "B",
+     "en": "The number of ECC errors per hour",
+     "zh": "每小時的 ECC 錯誤數"
+    },
+    {
+     "k": "C",
+     "en": "The share of time over the sample period in which one or more kernels were running on the GPU",
+     "zh": "取樣期間內，GPU 上有一個或多個 kernel 正在執行的時間比例"
+    },
+    {
+     "k": "D",
+     "en": "The PCIe link width that was negotiated",
+     "zh": "協商得到的 PCIe 連結寬度"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】utilization.gpu 是取樣期間內至少有一個 kernel 在 GPU 上執行的時間比例，並不代表 SM 或 Tensor Core 被充分利用。[EN] utilization.gpu is the share of the sample period in which at least one kernel was running; it does not mean the SMs or Tensor Cores were fully used.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】utilization.gpu 是取樣期間內至少有一個 kernel 在 GPU 上執行的時間比例，並不代表 SM 或 Tensor Core 被充分利用。[EN] utilization.gpu is the share of the sample period in which at least one kernel was running; it does not mean the SMs or Tensor Cores were fully used.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test2_066",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_067",
+   "sheetId": "test2_067",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "GPU 驅動核心傾印與 Xid 錯誤日誌 (/var/log/kern.log & dmesg)",
+   "qEn": "Where can an administrator look on a Linux DGX node to see kernel-level messages such as NVIDIA Xid errors?",
+   "qZh": "管理員可在 Linux DGX 節點的哪裡查看核心層訊息，例如 NVIDIA Xid 錯誤？",
+   "options": [
+    {
+     "k": "A",
+     "en": "/dev/null, which discards everything written to it",
+     "zh": "/dev/null，會丟棄寫入的所有內容"
+    },
+    {
+     "k": "B",
+     "en": "/var/log/httpd/error_log, the web server error log",
+     "zh": "/var/log/httpd/error_log，網頁伺服器錯誤日誌"
+    },
+    {
+     "k": "C",
+     "en": "The output of dmesg or /var/log/kern.log (or the system journal)",
+     "zh": "dmesg 的輸出或 /var/log/kern.log（或系統 journal）"
+    },
+    {
+     "k": "D",
+     "en": "The Windows registry, which does not exist on Linux",
+     "zh": "Windows 登錄檔，Linux 上並不存在"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】NVIDIA 驅動以核心訊息回報 Xid 錯誤，可用 dmesg、/var/log/kern.log 或 journalctl -k 查看。[EN] The NVIDIA driver reports Xid errors as kernel messages, visible with dmesg, /var/log/kern.log or journalctl -k.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】NVIDIA 驅動以核心訊息回報 Xid 錯誤，可用 dmesg、/var/log/kern.log 或 journalctl -k 查看。[EN] The NVIDIA driver reports Xid errors as kernel messages, visible with dmesg, /var/log/kern.log or journalctl -k.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/xid-errors/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/xid-errors/index.html",
+   "rewriteOf": "AII-bulk-test2_067",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_145",
+   "sheetId": "test2_145",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "TensorRT-LLM 推論最佳化編譯器 (TensorRT-LLM Inference Compiler Framework)",
+   "qEn": "What is the main benefit of deploying a model with TensorRT-LLM?",
+   "qZh": "用 TensorRT-LLM 部署模型的主要好處是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Optimized LLM inference on NVIDIA GPUs, with fused attention kernels, multi-GPU parallelism and quantization",
+     "zh": "在 NVIDIA GPU 上最佳化 LLM 推論，包含融合的 attention kernel、多 GPU 平行與量化"
+    },
+    {
+     "k": "B",
+     "en": "It only archives text files on a file share",
+     "zh": "它只是把文字檔封存在檔案分享區"
+    },
+    {
+     "k": "C",
+     "en": "It logs transactions slowly over time",
+     "zh": "它以緩慢的速度記錄交易"
+    },
+    {
+     "k": "D",
+     "en": "It runs only in a lab virtual machine",
+     "zh": "它只能在實驗室的虛擬機器中執行"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】TensorRT-LLM 提供 LLM 推論最佳化，包括優化的 attention kernel、in-flight batching、多 GPU 平行（tensor/pipeline）與量化。[EN] TensorRT-LLM optimizes LLM inference with tuned attention kernels, in-flight batching, multi-GPU parallelism (tensor/pipeline) and quantization.",
+   "rationales": {
+    "A": "【正確 (A)】TensorRT-LLM 提供 LLM 推論最佳化，包括優化的 attention kernel、in-flight batching、多 GPU 平行（tensor/pipeline）與量化。[EN] TensorRT-LLM optimizes LLM inference with tuned attention kernels, in-flight batching, multi-GPU parallelism (tensor/pipeline) and quantization.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/",
+   "rewriteOf": "AII-bulk-test2_145",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_170",
+   "sheetId": "test2_170",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "平行共享檔案系統與網路 I/O 輸送限制 (Parallel Shared Filesystem & Network I/O Constraints)",
+   "qEn": "Which two factors most often limit how fast many nodes can load large model weights from a shared parallel file system?",
+   "qZh": "哪兩個因素最常限制許多節點從共用平行檔案系統載入大型模型權重的速度？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The wear endurance of local drives",
+     "zh": "本機磁碟的耐寫度"
+    },
+    {
+     "k": "B",
+     "en": "The file system response time and the network I/O bandwidth and latency",
+     "zh": "檔案系統的回應時間，以及網路 I/O 頻寬與延遲"
+    },
+    {
+     "k": "C",
+     "en": "The GPU core clock speed of each node",
+     "zh": "每個節點的 GPU 核心時脈"
+    },
+    {
+     "k": "D",
+     "en": "The cache hit ratio of the CPU boards",
+     "zh": "CPU 主機板的快取命中率"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】多節點同時載入權重時，瓶頸通常在共用檔案系統的回應能力與網路的頻寬、延遲，而不是 GPU 時脈。[EN] When many nodes load weights at once, the bottleneck is usually the shared file system's responsiveness and network bandwidth and latency, not GPU clocks.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】多節點同時載入權重時，瓶頸通常在共用檔案系統的回應能力與網路的頻寬、延遲，而不是 GPU 時脈。[EN] When many nodes load weights at once, the bottleneck is usually the shared file system's responsiveness and network bandwidth and latency, not GPU clocks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test2_170",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_178",
+   "sheetId": "test2_178",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "平行檔案系統聚合讀取頻寬 (Parallel File System Aggregate Read Bandwidth)",
+   "qEn": "Which result is compared against the line-rate expectation when validating a parallel file system for an AI cluster?",
+   "qZh": "驗證 AI 叢集的平行檔案系統時，會拿哪一項結果與線速預期值比較？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Aggregate read bandwidth measured across many client nodes",
+     "zh": "由多個用戶端節點量測得到的聚合讀取頻寬"
+    },
+    {
+     "k": "B",
+     "en": "Frontend port queue congestion on Fibre Channel",
+     "zh": "Fibre Channel 前端埠佇列壅塞"
+    },
+    {
+     "k": "C",
+     "en": "Storage group expansion rate",
+     "zh": "storage group 的擴充速率"
+    },
+    {
+     "k": "D",
+     "en": "Cache miss latency of a backend array",
+     "zh": "後端陣列的快取未命中延遲"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】平行檔案系統驗證會量測多節點的聚合讀取頻寬，並與網路與儲存的線速預期比較。[EN] Parallel file system validation measures aggregate read bandwidth across many nodes and compares it with the expected line rate of the network and storage.",
+   "rationales": {
+    "A": "【正確 (A)】平行檔案系統驗證會量測多節點的聚合讀取頻寬，並與網路與儲存的線速預期比較。[EN] Parallel file system validation measures aggregate read bandwidth across many nodes and compares it with the expected line rate of the network and storage.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test2_178",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_181",
+   "sheetId": "test2_181",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存系統不中斷移轉 (Non-Disruptive Migration - NDM)",
+   "qEn": "Which Dell capability migrates workloads from VMAX arrays to PowerMax without application downtime?",
+   "qZh": "哪一項 Dell 功能可把工作負載從 VMAX 陣列遷移到 PowerMax，且應用程式不需停機？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Non-Disruptive Migration (NDM)",
+     "zh": "Non-Disruptive Migration（NDM）"
+    },
+    {
+     "k": "B",
+     "en": "RecoverPoint splitters on every host",
+     "zh": "每台主機上的 RecoverPoint splitter"
+    },
+    {
+     "k": "C",
+     "en": "Open Replicator with a full server shutdown during the copy",
+     "zh": "Open Replicator，複製期間需完整關閉伺服器"
+    },
+    {
+     "k": "D",
+     "en": "SAN Copy, which moves images manually over older switches",
+     "zh": "SAN Copy，透過舊式交換器手動搬移映像"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】NDM 透過主機現有的多路徑，在不中斷應用程式下把資料從舊陣列（如 VMAX）遷移到 PowerMax。[EN] NDM migrates data from older arrays such as VMAX to PowerMax without application downtime, using the host's existing multipathing.",
+   "rationales": {
+    "A": "【正確 (A)】NDM 透過主機現有的多路徑，在不中斷應用程式下把資料從舊陣列（如 VMAX）遷移到 PowerMax。[EN] NDM migrates data from older arrays such as VMAX to PowerMax without application downtime, using the host's existing multipathing.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test2_181",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_222",
+   "sheetId": "test2_222",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "NVLink 連線健康與錯誤計數器 (NVLink Error Counters & Throughput Health)",
+   "qEn": "Which command shows NVLink error counters such as replay, recovery and CRC errors for each GPU link?",
+   "qZh": "哪一個指令可顯示每顆 GPU 各 NVLink 連線的錯誤計數器，例如 replay、recovery 與 CRC 錯誤？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-smi nvlink -e (--errorcounters)",
+     "zh": "nvidia-smi nvlink -e（--errorcounters）"
+    },
+    {
+     "k": "B",
+     "en": "nvidia-smi -q -d CLOCK, which prints clock information",
+     "zh": "nvidia-smi -q -d CLOCK，列出時脈資訊"
+    },
+    {
+     "k": "C",
+     "en": "nvidia-smi topo -m, which prints the topology matrix",
+     "zh": "nvidia-smi topo -m，列出拓撲矩陣"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-smi -pm 1, which enables persistence mode",
+     "zh": "nvidia-smi -pm 1，啟用 persistence mode"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】nvidia-smi nvlink -e（--errorcounters）列出各 NVLink 連線的 replay、recovery 與 CRC 等錯誤計數。[EN] nvidia-smi nvlink -e (--errorcounters) lists per-link counters such as replay, recovery and CRC errors.",
+   "rationales": {
+    "A": "【正確 (A)】nvidia-smi nvlink -e（--errorcounters）列出各 NVLink 連線的 replay、recovery 與 CRC 等錯誤計數。[EN] nvidia-smi nvlink -e (--errorcounters) lists per-link counters such as replay, recovery and CRC errors.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test2_222",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_225",
+   "sheetId": "test2_225",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.3 光纖與高速銅纜實體層佈線與收發器檢驗 (Optical/Copper Physical Cabling & Transceivers)",
+   "topic": "跨機列高速光纖傳輸線纜 (Inter-Row Cabling / AOC and Optical Transceivers)",
+   "qEn": "Which cabling is typically used between switches in different rows of a data center for 400 Gb/s links?",
+   "qZh": "資料中心中，不同機列的交換器之間的 400 Gb/s 連線通常使用哪種線材？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Optical links, such as AOC or fiber with optical transceivers",
+     "zh": "光學連線，例如 AOC 或搭配光收發器的光纖"
+    },
+    {
+     "k": "B",
+     "en": "Category 5 unshielded twisted pair",
+     "zh": "Category 5 無遮蔽雙絞線"
+    },
+    {
+     "k": "C",
+     "en": "RJ-11 telephone wire",
+     "zh": "RJ-11 電話線"
+    },
+    {
+     "k": "D",
+     "en": "Coaxial television cable",
+     "zh": "電視同軸電纜"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】跨機列的距離超出 DAC 銅纜範圍，因此使用 AOC 或搭配光收發器的光纖。[EN] Cross-row distances exceed the reach of DAC copper cables, so AOC or fiber with optical transceivers is used.",
+   "rationales": {
+    "A": "【正確 (A)】跨機列的距離超出 DAC 銅纜範圍，因此使用 AOC 或搭配光收發器的光纖。[EN] Cross-row distances exceed the reach of DAC copper cables, so AOC or fiber with optical transceivers is used.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test2_225",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test2_241",
+   "sheetId": "test2_241",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand 子網路管理器與動態自適應繞送 (Subnet Manager & Adaptive Routing)",
+   "qEn": "Which component reacts to congestion in an InfiniBand fabric by programming adaptive routing on the switches?",
+   "qZh": "哪一個元件會針對 InfiniBand 網路的壅塞，在交換器上設定自適應繞送？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The Subnet Manager, which configures routing including adaptive routing on the switches",
+     "zh": "Subnet Manager，負責設定包含自適應繞送的交換器路由"
+    },
+    {
+     "k": "B",
+     "en": "The Docker daemon, which runs containers",
+     "zh": "Docker daemon，負責執行容器"
+    },
+    {
+     "k": "C",
+     "en": "The Slurm scheduler, which places jobs on nodes",
+     "zh": "Slurm 排程器，負責把工作放到節點上"
+    },
+    {
+     "k": "D",
+     "en": "Unisphere, which manages storage arrays",
+     "zh": "Unisphere，負責管理儲存陣列"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Subnet Manager 負責設定交換器的轉送表與自適應繞送功能，交換器再依壅塞狀況動態選路。[EN] The Subnet Manager configures the switches' forwarding tables and adaptive routing, and the switches then choose paths dynamically based on congestion.",
+   "rationales": {
+    "A": "【正確 (A)】Subnet Manager 負責設定交換器的轉送表與自適應繞送功能，交換器再依壅塞狀況動態選路。[EN] The Subnet Manager configures the switches' forwarding tables and adaptive routing, and the switches then choose paths dynamically based on congestion.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test2_241",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_005",
+   "sheetId": "test3_005",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 容器資料集掛載方式 (Enroot Container Dataset Mounts)",
+   "qEn": "How are datasets and containers typically provided to Enroot containers for fast access?",
+   "qZh": "資料集與容器通常如何提供給 Enroot 容器以便快速存取？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Through a floppy disk drive",
+     "zh": "透過軟碟機"
+    },
+    {
+     "k": "B",
+     "en": "Through a squashfs image or a bind mount from a high-performance parallel file system",
+     "zh": "透過 squashfs 映像，或從高效能平行檔案系統做 bind mount"
+    },
+    {
+     "k": "C",
+     "en": "Through an email attachment",
+     "zh": "透過電子郵件附件"
+    },
+    {
+     "k": "D",
+     "en": "Through a swap file on local disk",
+     "zh": "透過本機磁碟上的交換檔"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】Enroot 以 squashfs 映像保存容器，資料集則以 -m/--mount 從平行檔案系統 bind mount 進容器。[EN] Enroot keeps containers as squashfs images, and datasets are bind-mounted from the parallel file system with -m/--mount.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】Enroot 以 squashfs 映像保存容器，資料集則以 -m/--mount 從平行檔案系統 bind mount 進容器。[EN] Enroot keeps containers as squashfs images, and datasets are bind-mounted from the parallel file system with -m/--mount.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/enroot",
+   "sourceUrl": "https://github.com/NVIDIA/enroot",
+   "rewriteOf": "AII-bulk-test3_005",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_018",
+   "sheetId": "test3_018",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Slurm Pyxis 容器外掛整合 (Pyxis Slurm Plugin & Container Integration)",
+   "qEn": "Which Slurm plugin adds container options such as --container-image and --container-mounts to srun and sbatch?",
+   "qZh": "哪一個 Slurm 外掛為 srun 與 sbatch 加入 --container-image 與 --container-mounts 等容器選項？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A host MPIO driver, which manages storage paths",
+     "zh": "主機 MPIO 驅動程式，管理儲存路徑"
+    },
+    {
+     "k": "B",
+     "en": "Unisphere, which manages storage arrays",
+     "zh": "Unisphere，管理儲存陣列"
+    },
+    {
+     "k": "C",
+     "en": "Pyxis",
+     "zh": "Pyxis"
+    },
+    {
+     "k": "D",
+     "en": "Solutions Enabler, which provides the SYMCLI tools",
+     "zh": "Solutions Enabler，提供 SYMCLI 工具"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Pyxis 是 NVIDIA 的 Slurm SPANK 外掛，借助 Enroot 讓 srun 可直接執行容器映像。[EN] Pyxis is NVIDIA's Slurm SPANK plugin that uses Enroot to let srun run container images directly.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Pyxis 是 NVIDIA 的 Slurm SPANK 外掛，借助 Enroot 讓 srun 可直接執行容器映像。[EN] Pyxis is NVIDIA's Slurm SPANK plugin that uses Enroot to let srun run container images directly.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/pyxis",
+   "sourceUrl": "https://github.com/NVIDIA/pyxis",
+   "rewriteOf": "AII-bulk-test3_018",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test3_025",
+   "sheetId": "test3_025",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 系統組態設定檔 (enroot.conf Configuration)",
+   "qEn": "Which file holds the system-wide Enroot configuration, for example paths such as ENROOT_RUNTIME_PATH and ENROOT_DATA_PATH?",
+   "qZh": "哪一個檔案保存 Enroot 的系統層級設定，例如 ENROOT_RUNTIME_PATH 與 ENROOT_DATA_PATH 等路徑？",
+   "options": [
+    {
+     "k": "A",
+     "en": "/etc/enroot/enroot.conf",
+     "zh": "/etc/enroot/enroot.conf"
+    },
+    {
+     "k": "B",
+     "en": "/etc/docker/daemon.json, which configures Docker",
+     "zh": "/etc/docker/daemon.json，設定 Docker"
+    },
+    {
+     "k": "C",
+     "en": "/etc/slurm/slurm.conf, which configures the scheduler",
+     "zh": "/etc/slurm/slurm.conf，設定排程器"
+    },
+    {
+     "k": "D",
+     "en": "/etc/fstab, which lists file system mounts of the host",
+     "zh": "/etc/fstab，列出主機的檔案系統掛載"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Enroot 預設從 /etc/enroot/enroot.conf 讀取設定，環境變數的優先順序高於設定檔。[EN] Enroot reads its configuration from /etc/enroot/enroot.conf by default, and environment variables take precedence over the file.",
+   "rationales": {
+    "A": "【正確 (A)】Enroot 預設從 /etc/enroot/enroot.conf 讀取設定，環境變數的優先順序高於設定檔。[EN] Enroot reads its configuration from /etc/enroot/enroot.conf by default, and environment variables take precedence over the file.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://github.com/NVIDIA/enroot/blob/master/doc/configuration.md",
+   "sourceUrl": "https://github.com/NVIDIA/enroot/blob/master/doc/configuration.md",
+   "rewriteOf": "AII-bulk-test3_025",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

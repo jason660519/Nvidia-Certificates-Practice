@@ -21,7 +21,6 @@ var CT1_TRACK = {
 
 var SHEETS = {
   Terminology: { term: /^\s*abbv/i, ct1: /^\s*ct1\s*$/i },
-  Glossary: { term: /^\s*(term|abbv)/i },
 };
 
 // 同一個 Apps Script 專案的所有 .gs 檔共用一個命名空間，只能有一個 onOpen；
@@ -37,7 +36,7 @@ function onEdit(e) {
   var cols = columns_(sheet, conf);
   if (cols.id < 0 || cols.term < 0) return;
   var c0 = e.range.getColumn(), c1 = e.range.getLastColumn();
-  var touched = [cols.term, cols.ct1].some(function (c) { return c >= 0 && c + 1 >= c0 && c + 1 <= c1; });
+  var touched = [cols.term, cols.ct1, cols.kind, cols.track].some(function (c) { return c >= 0 && c + 1 >= c0 && c + 1 <= c1; });
   if (!touched) return;
   fill_(sheet, conf, cols, Math.max(2, e.range.getRow()), e.range.getLastRow());
 }
@@ -61,13 +60,46 @@ function columns_(sheet, conf) {
     for (var i = 0; i < head.length; i++) if (re && re.test(String(head[i]))) return i;
     return -1;
   };
-  return { id: find(/^\s*id\s*$/i), term: find(conf.term), ct1: find(conf.ct1) };
+  return { id: find(/^\s*id\s*$/i), term: find(conf.term), ct1: find(conf.ct1),
+    kind: find(/^Kind$/i), track: find(/^Track$/i), status: find(/^Status$/i) };
 }
 
 function prefixFor_(sheetName, row, cols) {
-  if (sheetName === 'Glossary') return 'X-';
-  var track = CT1_TRACK[String(row[cols.ct1] || '').trim()];
+  var kind = cols.kind >= 0 ? String(row[cols.kind] || '').trim() : 'exam';
+  if (kind === 'extra') return 'X-';
+  if (kind === 'extension') return 'E-';
+  if (kind !== 'exam') return null;
+  var track = cols.track >= 0 ? String(row[cols.track] || '').trim() : CT1_TRACK[String(row[cols.ct1] || '').trim()];
+  if (!/^[A-Za-z0-9][A-Za-z0-9_-]*$/.test(track || '')) return null;
   return track ? track + '-T' : null;
+}
+
+function fillNcpQuestionIds() {
+  var ss = SpreadsheetApp.getActive();
+  var config = ss.getSheetByName('QuestionBanks');
+  if (!config || config.getLastRow() < 2) return;
+  var data = config.getDataRange().getValues(), head = data.shift();
+  var sheetCol = head.indexOf('SheetName'), enabledCol = head.indexOf('Enabled');
+  var lock = LockService.getDocumentLock();
+  lock.waitLock(10000);
+  try {
+    data.forEach(function (entry) {
+      if (!/^(true|1|yes|啟用)$/i.test(String(entry[enabledCol]))) return;
+      var sheet = ss.getSheetByName(String(entry[sheetCol]));
+      if (!sheet || sheet.getLastRow() < 2) return;
+      var rows = sheet.getDataRange().getValues(), headers = rows.shift();
+      var id = headers.indexOf('ID'), status = headers.indexOf('Status');
+      var question = headers.findIndex(function (h) { return /^題目內容|^Question Text/i.test(String(h)); });
+      if (id < 0 || question < 0) return;
+      rows.forEach(function (row, i) {
+        if (!String(row[question] || '').trim()) return;
+        if (!String(row[id] || '').trim()) sheet.getRange(i + 2, id + 1).setValue('Q-' + Utilities.getUuid());
+        if (status >= 0 && !String(row[status] || '').trim()) sheet.getRange(i + 2, status + 1).setValue('待核對');
+      });
+    });
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 // 回傳補上的數量
@@ -93,6 +125,7 @@ function fill_(sheet, conf, cols, r0, r1) {
       var next = Math.max(high[prefix] || 0, Number(props.getProperty(key) || 0)) + 1;
       var id = prefix + ('00' + next).slice(-Math.max(3, String(next).length));
       sheet.getRange(r, cols.id + 1).setValue(id);
+      if (cols.status >= 0 && !String(row[cols.status] || '').trim()) sheet.getRange(r, cols.status + 1).setValue('待核對');
       high[prefix] = next;
       props.setProperty(key, String(next));
       n++;

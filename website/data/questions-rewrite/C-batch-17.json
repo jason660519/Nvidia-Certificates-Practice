@@ -1,0 +1,449 @@
+{
+ "track": [
+  "GENL"
+ ],
+ "batch": "C-rewrite-17",
+ "items": [
+  {
+   "id": "GENL-core-test5_219",
+   "sheetId": "test5_219",
+   "track": "GENL",
+   "group": "core",
+   "test": 5,
+   "domain": "4.0 模型微調、參數高效微調與人類偏好對齊 (Model Fine-Tuning, PEFT & Alignment)",
+   "sub": "4.2 監督式微調、指令微調與知識蒸餾 (Supervised Fine-Tuning, Instruction Tuning & Distillation)",
+   "topic": "NeMo SFT 資料集清單結構 (NeMo SFT JSONL Dataset Manifest)",
+   "qEn": "What does each line of a typical NeMo SFT JSONL dataset contain?",
+   "qZh": "典型的 NeMo SFT JSONL 資料集中，每一行包含什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A JSON object with fields such as input and output",
+     "zh": "一個 JSON 物件，含 input 與 output 等欄位"
+    },
+    {
+     "k": "B",
+     "en": "A raw audio stream that is stored in a nested folder path",
+     "zh": "存放在巢狀資料夾路徑中的原始音訊串流"
+    },
+    {
+     "k": "C",
+     "en": "A spreadsheet row that is spread across several random folders",
+     "zh": "散落在多個隨機資料夾中的試算表列"
+    },
+    {
+     "k": "D",
+     "en": "A compressed binary image array that is packed in a zip file",
+     "zh": "打包在 zip 檔中的壓縮二進位影像陣列"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 含輸入與輸出欄位的 JSON 物件】SFT 以每行一筆的指令—回應資料訓練，欄位名稱需與設定檔對應。[EN] Each JSONL line holds an input/output pair.",
+   "rationales": {
+    "A": "【正確 (A)】SFT 資料格式。[EN] SFT data format.",
+    "B": "【錯誤 (B)】音訊不是文字 SFT 資料。[EN] Audio is not text SFT data.",
+    "C": "【錯誤 (C)】試算表不是標準格式。[EN] Spreadsheets are not the standard format.",
+    "D": "【錯誤 (D)】影像陣列不是文字 SFT 資料。[EN] Image arrays are not text SFT data."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/user-guide/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/latest/index.html",
+   "rewriteOf": "GENL-core-test5_219",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test5_244",
+   "sheetId": "test5_244",
+   "track": "GENL",
+   "group": "core",
+   "test": 5,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.2 Triton 推論伺服器、多適配器動態部署與 NIM 微服務 (Triton Inference Server, Multi-LoRA & NVIDIA NIM)",
+   "topic": "Triton 響應快取機制 (Triton Response Cache / local_cache)",
+   "qEn": "What does the Triton response cache do?",
+   "qZh": "Triton 的回應快取（response cache）做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It backs up the system logs of the server every week to cloud",
+     "zh": "它每週把伺服器的系統日誌備份到雲端"
+    },
+    {
+     "k": "B",
+     "en": "It stores the untokenized training matrices that the model learned from",
+     "zh": "它儲存模型學習所用的未 token 化訓練矩陣"
+    },
+    {
+     "k": "C",
+     "en": "It stores the OS user credentials of the clients in a safe vault",
+     "zh": "它把用戶端的作業系統使用者憑證存在安全保險庫"
+    },
+    {
+     "k": "D",
+     "en": "It stores responses for identical requests so repeats skip model execution",
+     "zh": "它儲存相同請求的回應，重複請求可略過模型執行"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 快取相同請求的回應】命中快取可省去模型執行，降低延遲與 GPU 負載。[EN] A cache hit returns a stored response without model execution.",
+   "rationales": {
+    "A": "【錯誤 (A)】與日誌備份無關。[EN] Unrelated to log backups.",
+    "B": "【錯誤 (B)】與訓練資料無關。[EN] Unrelated to training data.",
+    "C": "【錯誤 (C)】不儲存憑證。[EN] It does not store credentials.",
+    "D": "【正確 (D)】回應快取的功能。[EN] Function of the response cache."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html",
+   "rewriteOf": "GENL-core-test5_244",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test6_046",
+   "sheetId": "test6_046",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "7.0 模型評估、安全護欄與負責任 AI (Model Evaluation, Guardrails & Trustworthy AI)",
+   "sub": "7.1 自動化評估指標、基準測試與 LLM 裁判機制 (Evaluation Metrics, Benchmarks & LLM-as-a-Judge)",
+   "topic": "大語言模型評審架構 (LLM-as-a-Judge Evaluation Framework)",
+   "qEn": "Which benchmark uses a strong LLM as the judge to rate multi-turn chat quality?",
+   "qZh": "哪一個基準以強大的 LLM 擔任評審，評估多輪對話品質？",
+   "options": [
+    {
+     "k": "A",
+     "en": "MT-Bench",
+     "zh": "MT-Bench"
+    },
+    {
+     "k": "B",
+     "en": "BLEU n-gram overlap",
+     "zh": "BLEU n-gram 重疊"
+    },
+    {
+     "k": "C",
+     "en": "ROC AUC analysis",
+     "zh": "ROC AUC 分析"
+    },
+    {
+     "k": "D",
+     "en": "A purely manual scoring system",
+     "zh": "純人工評分系統"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — MT-Bench】MT-Bench 以強模型為評審，對多輪問答的回覆評分，是 LLM-as-a-judge 的代表。[EN] MT-Bench uses an LLM judge to score multi-turn answers.",
+   "rationales": {
+    "A": "【正確 (A)】LLM-as-a-judge 基準。[EN] An LLM-as-a-judge benchmark.",
+    "B": "【錯誤 (B)】BLEU 比對 n-gram，不由 LLM 評審。[EN] BLEU compares n-grams without an LLM judge.",
+    "C": "【錯誤 (C)】ROC AUC 用於分類評估。[EN] ROC AUC evaluates classifiers.",
+    "D": "【錯誤 (D)】人工評分不使用 LLM 評審。[EN] Manual scoring uses no LLM judge."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
+   "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
+   "rewriteOf": "GENL-core-test6_046",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test6_100",
+   "sheetId": "test6_100",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.3 斷詞機制、嵌入向量與解碼取樣策略 (Tokenization, Embeddings & Decoding Strategies)",
+   "topic": "取樣溫度參數調控 (Generation Sampling Temperature Parameter)",
+   "qEn": "What does lowering temperature toward 0.0 do during generation?",
+   "qZh": "生成時把 temperature 調低到接近 0.0，會有什麼效果？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It limits the length of the output to exactly ten characters or fewer",
+     "zh": "它把輸出長度限制為最多十個字元"
+    },
+    {
+     "k": "B",
+     "en": "It sharpens the token distribution, making outputs nearly deterministic",
+     "zh": "它使 token 機率分佈更尖銳，輸出趨近確定性"
+    },
+    {
+     "k": "C",
+     "en": "It throttles the network bandwidth available to the container engine",
+     "zh": "它限制容器引擎可用的網路頻寬"
+    },
+    {
+     "k": "D",
+     "en": "It cools the silicon of the GPU while it is generating the tokens",
+     "zh": "它在 GPU 生成 token 時降低矽晶片溫度"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 分佈更尖銳、輸出更確定】Temperature 在 softmax 前縮放 logits，越低越傾向選機率最高的 token。[EN] Lower temperature sharpens the distribution toward greedy decoding.",
+   "rationales": {
+    "A": "【錯誤 (A)】與輸出長度無關。[EN] Unrelated to output length.",
+    "B": "【正確 (B)】temperature 的作用。[EN] Role of temperature.",
+    "C": "【錯誤 (C)】與網路頻寬無關。[EN] Unrelated to bandwidth.",
+    "D": "【錯誤 (D)】與硬體溫度無關。[EN] Unrelated to hardware temperature."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/advanced/gpt-runtime.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/advanced/gpt-runtime.html",
+   "rewriteOf": "GENL-core-test6_100",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test6_151",
+   "sheetId": "test6_151",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "自回歸 LLM 推論 Prefill 階段 (Autoregressive LLM Inference Prefill Phase)",
+   "qEn": "What happens in the prefill phase of LLM inference?",
+   "qZh": "LLM 推論的預填（prefill）階段會發生什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The tokenizer turns the prompt text into random binary matrices for the model",
+     "zh": "tokenizer 把提示文字轉成供模型使用的隨機二進位矩陣"
+    },
+    {
+     "k": "B",
+     "en": "The model downloads its weight files over the network before the first token",
+     "zh": "在第一個 token 之前，模型透過網路下載權重檔"
+    },
+    {
+     "k": "C",
+     "en": "The whole input prompt is processed in parallel to build the initial KV cache",
+     "zh": "整段輸入提示被平行處理，建立初始的 KV cache"
+    },
+    {
+     "k": "D",
+     "en": "The context buffers of the session are cleared before generation continues",
+     "zh": "在繼續生成前，工作階段的上下文緩衝被清除"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 平行處理提示並建立 KV cache】預填階段運算密集，決定首 token 延遲；之後才進入逐 token 解碼。[EN] Prefill processes the prompt in parallel and builds the KV cache.",
+   "rationales": {
+    "A": "【錯誤 (A)】tokenizer 輸出的是 token ID。[EN] The tokenizer outputs token IDs.",
+    "B": "【錯誤 (B)】載入權重發生在啟動時。[EN] Weights load at startup.",
+    "C": "【正確 (C)】預填階段的工作。[EN] The work of prefill.",
+    "D": "【錯誤 (D)】預填不是清除緩衝。[EN] Prefill does not clear buffers."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/",
+   "rewriteOf": "GENL-core-test6_151",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test6_190",
+   "sheetId": "test6_190",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "7.0 模型評估、安全護欄與負責任 AI (Model Evaluation, Guardrails & Trustworthy AI)",
+   "sub": "7.1 自動化評估指標、基準測試與 LLM 裁判機制 (Evaluation Metrics, Benchmarks & LLM-as-a-Judge)",
+   "topic": "MMLU 大規模多任務語言理解評測 (MMLU Benchmark)",
+   "qEn": "Which benchmark tests broad knowledge and reasoning across many subjects with multiple-choice questions?",
+   "qZh": "哪一個基準以選擇題測試 LLM 在多個學科上的廣泛知識與推理？",
+   "options": [
+    {
+     "k": "A",
+     "en": "BLEU, which scores machine translation by n-gram overlap",
+     "zh": "BLEU，以 n-gram 重疊評估機器翻譯"
+    },
+    {
+     "k": "B",
+     "en": "F1 confusion metrics, which score classification errors",
+     "zh": "F1 混淆指標，評估分類錯誤"
+    },
+    {
+     "k": "C",
+     "en": "ROUGE, which scores summaries by overlap with references",
+     "zh": "ROUGE，以與參考摘要的重疊評估摘要"
+    },
+    {
+     "k": "D",
+     "en": "MMLU (Massive Multitask Language Understanding), a 57-subject test",
+     "zh": "MMLU（Massive Multitask Language Understanding），涵蓋 57 個學科"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — MMLU】MMLU 涵蓋 57 個學科的選擇題，用來衡量模型知識與推理能力。[EN] MMLU is a 57-subject multiple-choice knowledge benchmark.",
+   "rationales": {
+    "A": "【錯誤 (A)】BLEU 評估機器翻譯。[EN] BLEU evaluates translation.",
+    "B": "【錯誤 (B)】F1 是分類指標，不是知識基準。[EN] F1 is a classification metric.",
+    "C": "【錯誤 (C)】ROUGE 評估摘要。[EN] ROUGE evaluates summarization.",
+    "D": "【正確 (D)】多任務知識基準。[EN] Multitask knowledge benchmark."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
+   "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
+   "rewriteOf": "GENL-core-test6_190",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test6_202",
+   "sheetId": "test6_202",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.3 斷詞機制、嵌入向量與解碼取樣策略 (Tokenization, Embeddings & Decoding Strategies)",
+   "topic": "貪婪解碼數學機制 (Greedy Decoding Mechanism)",
+   "qEn": "What does greedy decoding do at each generation step?",
+   "qZh": "貪婪解碼（greedy decoding）在每個生成步驟做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Picks the single token with the highest probability",
+     "zh": "選擇機率最高的單一 token"
+    },
+    {
+     "k": "B",
+     "en": "Samples randomly from the top 90 percent of probability mass",
+     "zh": "從機率質量前 90% 中隨機取樣"
+    },
+    {
+     "k": "C",
+     "en": "Scales logits by a temperature before softmax",
+     "zh": "在 softmax 前以 temperature 縮放 logits"
+    },
+    {
+     "k": "D",
+     "en": "Averages log-probabilities across several beams",
+     "zh": "在多條 beam 之間平均對數機率"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 選機率最高的 token】貪婪解碼每步只選 argmax，結果確定但可能較不多樣。[EN] Greedy decoding selects the argmax token at every step.",
+   "rationales": {
+    "A": "【正確 (A)】貪婪解碼的定義。[EN] Definition of greedy decoding.",
+    "B": "【錯誤 (B)】這是 top-p 取樣。[EN] That is top-p sampling.",
+    "C": "【錯誤 (C)】這是 temperature 縮放。[EN] That is temperature scaling.",
+    "D": "【錯誤 (D)】這與 beam search 相關。[EN] That relates to beam search."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/advanced/gpt-runtime.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/advanced/gpt-runtime.html",
+   "rewriteOf": "GENL-core-test6_202",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test6_241",
+   "sheetId": "test6_241",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "4.0 模型微調、參數高效微調與人類偏好對齊 (Model Fine-Tuning, PEFT & Alignment)",
+   "sub": "4.1 參數高效微調技術 (Parameter-Efficient Fine-Tuning - LoRA / QLoRA / Prefix / P-Tuning)",
+   "topic": "低秩適應原理與全參數微調差異 (LoRA vs Full Parameter Fine-Tuning)",
+   "qEn": "What is the main technical difference between LoRA and full fine-tuning?",
+   "qZh": "LoRA 與全參數微調的主要技術差異是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "LoRA can run only on CPU hardware because of the matrix dimensions",
+     "zh": "LoRA 因矩陣維度限制只能在 CPU 硬體上執行"
+    },
+    {
+     "k": "B",
+     "en": "LoRA freezes the base weights and trains small low-rank matrices",
+     "zh": "LoRA 凍結基礎權重，只訓練小型低秩矩陣"
+    },
+    {
+     "k": "C",
+     "en": "LoRA removes attention and uses recurrence modules in its place",
+     "zh": "LoRA 移除注意力並改用遞迴模組取代"
+    },
+    {
+     "k": "D",
+     "en": "LoRA retrains the tokenizer from scratch before updating any layer",
+     "zh": "LoRA 在更新任何層之前先從頭重新訓練 tokenizer"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 凍結基礎權重，只訓練低秩矩陣】LoRA 只更新少量參數，因此所需記憶體與儲存都遠低於全參數微調。[EN] LoRA freezes the base model and trains small low-rank matrices.",
+   "rationales": {
+    "A": "【錯誤 (A)】LoRA 在 GPU 上執行。[EN] LoRA runs on GPUs.",
+    "B": "【正確 (B)】LoRA 的核心差異。[EN] The core LoRA difference.",
+    "C": "【錯誤 (C)】不改變模型架構。[EN] It does not change the architecture.",
+    "D": "【錯誤 (D)】不需重訓 tokenizer。[EN] No tokenizer retraining is needed."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/nlp/nemo_megatron/peft/landing_page.html",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/nlp/nemo_megatron/peft/landing_page.html",
+   "rewriteOf": "GENL-core-test6_241",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test6_249",
+   "sheetId": "test6_249",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.3 斷詞機制、嵌入向量與解碼取樣策略 (Tokenization, Embeddings & Decoding Strategies)",
+   "topic": "情境化嵌入向量 (Contextualized Embeddings)",
+   "qEn": "Which embedding type gives the same word different vectors depending on its context?",
+   "qZh": "哪一種嵌入可讓同一個詞在不同上下文中得到不同向量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Contextualized embeddings, such as Transformer hidden states",
+     "zh": "情境化嵌入，例如 Transformer 的隱藏狀態"
+    },
+    {
+     "k": "B",
+     "en": "Static lookup embeddings such as Word2Vec or GloVe",
+     "zh": "靜態查表嵌入，例如 Word2Vec 或 GloVe"
+    },
+    {
+     "k": "C",
+     "en": "Bag-of-words indexes",
+     "zh": "詞袋索引"
+    },
+    {
+     "k": "D",
+     "en": "One-hot vectors",
+     "zh": "One-hot 向量"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 情境化嵌入】Transformer 的隱藏狀態會依上下文改變，因此同形異義詞可有不同向量。[EN] Contextualized embeddings change with context, separating word senses.",
+   "rationales": {
+    "A": "【正確 (A)】情境化嵌入。[EN] Contextualized embeddings.",
+    "B": "【錯誤 (B)】靜態嵌入每個詞只有一個向量。[EN] Static embeddings give one vector per word.",
+    "C": "【錯誤 (C)】詞袋不含語境。[EN] Bag-of-words has no context.",
+    "D": "【錯誤 (D)】One-hot 沒有語意資訊。[EN] One-hot has no semantic information."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/advanced/gpt-runtime.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/advanced/gpt-runtime.html",
+   "rewriteOf": "GENL-core-test6_249",
+   "review": "rewritten-pending-source-check"
+  }
+ ]
+}

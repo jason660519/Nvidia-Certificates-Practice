@@ -1,0 +1,986 @@
+{
+ "track": "AII",
+ "batch": "C-rewrite-09",
+ "items": [
+  {
+   "id": "AII-bulk-test5_227",
+   "sheetId": "test5_227",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "站點規劃與基礎設施指引 (Site Planning & Deployment Guides)",
+   "qEn": "Which factor must be verified first before placing a DGX H100 rack in a data center?",
+   "qZh": "把 DGX H100 機櫃放進資料中心前，應先確認哪一項？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Available power and cooling capacity per rack",
+     "zh": "每個機櫃可用的電力與冷卻容量"
+    },
+    {
+     "k": "B",
+     "en": "The number of printers in the offices next to the data hall",
+     "zh": "資料機房旁邊辦公室的印表機數量"
+    },
+    {
+     "k": "C",
+     "en": "The brand of the raised-floor tiles under the rack",
+     "zh": "機櫃下方高架地板地磚的品牌"
+    },
+    {
+     "k": "D",
+     "en": "The paint color of the rack doors and the cabinets",
+     "zh": "機櫃門與機櫃的塗裝顏色"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 電力與冷卻容量】DGX H100 功耗高，必須先確認機櫃配電與散熱能力，並預留備援。[EN] Power and cooling capacity are the first planning checks.",
+   "rationales": {
+    "A": "【正確 (A)】首要規劃檢查。[EN] First planning check.",
+    "B": "【錯誤 (B)】與印表機無關。[EN] Unrelated to printers.",
+    "C": "【錯誤 (C)】地磚品牌非關鍵。[EN] Tile brand is not critical.",
+    "D": "【錯誤 (D)】顏色與規劃無關。[EN] Color is irrelevant."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "rewriteOf": "AII-bulk-test5_227",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test5_229",
+   "sheetId": "test5_229",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "網卡韌體組態公用程式 (mlxconfig / Mellanox Firmware Tools)",
+   "qEn": "What does the command mlxconfig -d <device> q do?",
+   "qZh": "mlxconfig -d <device> q 這個指令做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It deletes the Kubernetes deployment that uses the device",
+     "zh": "它刪除使用該裝置的 Kubernetes 部署"
+    },
+    {
+     "k": "B",
+     "en": "It formats the disk that is attached to the device",
+     "zh": "它格式化連接到該裝置的磁碟"
+    },
+    {
+     "k": "C",
+     "en": "It restarts Docker so that the device settings are reloaded",
+     "zh": "它重新啟動 Docker，讓裝置設定重新載入"
+    },
+    {
+     "k": "D",
+     "en": "It queries the firmware configuration of the device",
+     "zh": "查詢該裝置的韌體組態"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 查詢韌體組態】mlxconfig 的 q（query）動作列出裝置目前的韌體組態參數。[EN] The q action queries current firmware configuration.",
+   "rationales": {
+    "A": "【錯誤 (A)】與 Kubernetes 無關。[EN] Unrelated to Kubernetes.",
+    "B": "【錯誤 (B)】不會格式化磁碟。[EN] It does not format disks.",
+    "C": "【錯誤 (C)】與 Docker 無關。[EN] Unrelated to Docker.",
+    "D": "【正確 (D)】mlxconfig 查詢。[EN] mlxconfig query."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/ufmenterpriseum",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/ufmenterpriseum",
+   "rewriteOf": "AII-bulk-test5_229",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test5_233",
+   "sheetId": "test5_233",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "三站點遠端複寫拓撲 (SRDF/Star & SRDF/3-Site Frameworks)",
+   "qEn": "What does the third site add in an SRDF/Star design?",
+   "qZh": "在 SRDF/Star 設計中，第三個站點帶來什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "An additional copy at another site for extended disaster protection",
+     "zh": "在另一個站點的額外副本，提供更廣泛的災難保護"
+    },
+    {
+     "k": "B",
+     "en": "A second primary site that accepts writes from the same set of hosts",
+     "zh": "接受同一組主機寫入的第二個主站點"
+    },
+    {
+     "k": "C",
+     "en": "A cooling system that keeps the array within its temperature limits",
+     "zh": "讓陣列保持在溫度限制內的冷卻系統"
+    },
+    {
+     "k": "D",
+     "en": "A replacement for the host backups, so backup software is no longer needed",
+     "zh": "取代主機備份，因此不再需要備份軟體"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 第三個站點的額外副本】三站點設計在一個站點失效後仍保有保護與復原能力。[EN] A third site keeps data protected after one site is lost.",
+   "rationales": {
+    "A": "【正確 (A)】三站點的價值。[EN] Value of a three-site design.",
+    "B": "【錯誤 (B)】SRDF/Star 的第三站點是複寫目標，不是第二個接受寫入的主站點。[EN] The third site is a replication target, not a second primary.",
+    "C": "【錯誤 (C)】與冷卻無關。[EN] Unrelated to cooling.",
+    "D": "【錯誤 (D)】複寫不取代備份。[EN] Replication does not replace backups."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test5_233",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test5_244",
+   "sheetId": "test5_244",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "彈性 RAID 陣列技術 (Flexible RAID Array Technology)",
+   "qEn": "Which failures can RAID 6 tolerate in a drive group?",
+   "qZh": "RAID 6 在磁碟群組中可容忍哪一種故障？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Two simultaneous drive failures",
+     "zh": "兩顆磁碟同時故障"
+    },
+    {
+     "k": "B",
+     "en": "No drive failures",
+     "zh": "不容忍任何磁碟故障"
+    },
+    {
+     "k": "C",
+     "en": "Only controller failures",
+     "zh": "只容忍控制器故障"
+    },
+    {
+     "k": "D",
+     "en": "Only power outages",
+     "zh": "只容忍停電"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 兩顆磁碟同時故障】RAID 6 使用雙同位資料，可承受兩顆磁碟故障。[EN] RAID 6 uses dual parity to survive two drive failures.",
+   "rationales": {
+    "A": "【正確 (A)】雙同位保護。[EN] Dual-parity protection.",
+    "B": "【錯誤 (B)】RAID 0 才不提供保護。[EN] RAID 0 offers no protection.",
+    "C": "【錯誤 (C)】RAID 保護磁碟故障。[EN] RAID protects against drive failures.",
+    "D": "【錯誤 (D)】RAID 不處理停電。[EN] RAID does not address outages."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test5_244",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test5_245",
+   "sheetId": "test5_245",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "SnapVX 快照連結目標虛擬裝置 (SnapVX Linked Target Virtual Device)",
+   "qEn": "What does linking a SnapVX snapshot to a target volume allow?",
+   "qZh": "把 SnapVX 快照連結（link）到目標磁碟區後，可以做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The source volume is deleted once the snapshot is linked to the target",
+     "zh": "快照連結到目標後，來源磁碟區被刪除"
+    },
+    {
+     "k": "B",
+     "en": "The snapshot is converted to tape format and moved to a library",
+     "zh": "快照被轉成磁帶格式並移到磁帶庫"
+    },
+    {
+     "k": "C",
+     "en": "Hosts can access the snapshot data through that target volume",
+     "zh": "主機可透過該目標磁碟區存取快照資料"
+    },
+    {
+     "k": "D",
+     "en": "The array changes the RAID level of the source volume to match the target",
+     "zh": "陣列把來源磁碟區的 RAID 等級改成與目標一致"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 主機可透過目標存取快照】link 讓目標磁碟區呈現快照內容，供測試、備份或還原。[EN] Linking exposes snapshot data through a target volume.",
+   "rationales": {
+    "A": "【錯誤 (A)】不會刪除來源。[EN] The source is not deleted.",
+    "B": "【錯誤 (B)】與磁帶無關。[EN] Unrelated to tape.",
+    "C": "【正確 (C)】link 的功能。[EN] Function of link.",
+    "D": "【錯誤 (D)】與 RAID 無關。[EN] Unrelated to RAID."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test5_245",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_008",
+   "sheetId": "test6_008",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "NVIDIA Blackwell GPU 架構與 Transformer Engine (NVIDIA Blackwell Architecture & Transformer Engine)",
+   "qEn": "Which NVIDIA GPU architecture followed Hopper?",
+   "qZh": "哪一種 NVIDIA GPU 架構接在 Hopper 之後？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Pascal",
+     "zh": "Pascal"
+    },
+    {
+     "k": "B",
+     "en": "Blackwell",
+     "zh": "Blackwell"
+    },
+    {
+     "k": "C",
+     "en": "Fermi",
+     "zh": "Fermi"
+    },
+    {
+     "k": "D",
+     "en": "Kepler",
+     "zh": "Kepler"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — Blackwell】Hopper（H100/H200）之後的資料中心架構是 Blackwell（B200/GB200）。[EN] Blackwell followed Hopper.",
+   "rationales": {
+    "A": "【錯誤 (A)】Pascal 年代更早。[EN] Pascal is older.",
+    "B": "【正確 (B)】Hopper 的後繼架構。[EN] Successor to Hopper.",
+    "C": "【錯誤 (C)】Fermi 年代更早。[EN] Fermi is much older.",
+    "D": "【錯誤 (D)】Kepler 年代更早。[EN] Kepler is older."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_008",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_010",
+   "sheetId": "test6_010",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "NVLink 硬體層 CRC 循環冗餘校驗與重試 (NVLink Hardware-Level CRC & Packet Retry)",
+   "qEn": "Which NVLink generation does the Blackwell architecture use?",
+   "qZh": "Blackwell 架構使用第幾代 NVLink？",
+   "options": [
+    {
+     "k": "A",
+     "en": "PCIe Gen2",
+     "zh": "PCIe Gen2"
+    },
+    {
+     "k": "B",
+     "en": "First-generation NVLink",
+     "zh": "第一代 NVLink"
+    },
+    {
+     "k": "C",
+     "en": "USB 3.0",
+     "zh": "USB 3.0"
+    },
+    {
+     "k": "D",
+     "en": "Fifth-generation NVLink, 1.8 TB/s per GPU",
+     "zh": "第五代 NVLink，每顆 GPU 1.8 TB/s"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 第五代 NVLink】Blackwell 使用第五代 NVLink，每顆 GPU 達 1.8 TB/s。[EN] Blackwell uses fifth-generation NVLink at 1.8 TB/s per GPU.",
+   "rationales": {
+    "A": "【錯誤 (A)】不是 NVLink。[EN] Not NVLink.",
+    "B": "【錯誤 (B)】第一代是 Pascal 世代。[EN] First generation is the Pascal era.",
+    "C": "【錯誤 (C)】不是 NVLink。[EN] Not NVLink.",
+    "D": "【正確 (D)】Blackwell 的 NVLink。[EN] Blackwell's NVLink."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_010",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_013",
+   "sheetId": "test6_013",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Slurm Pyxis 外掛模組與 Enroot 整合 (Slurm Pyxis Plugin & Enroot Integration)",
+   "qEn": "What happens if Pyxis is not installed on the worker nodes when a Slurm job uses --container-image?",
+   "qZh": "工作節點未安裝 Pyxis，卻讓 Slurm 作業使用 --container-image，會發生什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The partition logs on the flash memory of each node are erased",
+     "zh": "各節點快閃記憶體上的分割紀錄被清除"
+    },
+    {
+     "k": "B",
+     "en": "Slurm does not recognize the option and rejects the container request",
+     "zh": "Slurm 不認得該選項，並拒絕容器請求"
+    },
+    {
+     "k": "C",
+     "en": "All of the job scripts are converted into web code before running",
+     "zh": "所有作業腳本在執行前被轉成網頁程式碼"
+    },
+    {
+     "k": "D",
+     "en": "The rack loses power because the plugin is missing from the nodes",
+     "zh": "因為節點缺少外掛，機櫃失去電力"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — Slurm 不認得該選項】--container-image 由 Pyxis 外掛提供，缺少時 srun 會回報未知選項。[EN] The option comes from Pyxis; without it srun reports an unknown option.",
+   "rationales": {
+    "A": "【錯誤 (A)】與快閃記憶體無關。[EN] Unrelated to flash memory.",
+    "B": "【正確 (B)】缺少外掛的結果。[EN] Result of a missing plugin.",
+    "C": "【錯誤 (C)】與網頁無關。[EN] Unrelated to web code.",
+    "D": "【錯誤 (D)】與電力無關。[EN] Unrelated to power."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "rewriteOf": "AII-bulk-test6_013",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_022",
+   "sheetId": "test6_022",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "AI 資料擷取符元化與資料修剪 (Tokenization & Data Pruning in AI Data Ingestion)",
+   "qEn": "What is tokenization in LLM data preparation?",
+   "qZh": "在 LLM 資料準備中，tokenization 是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Compressing network frames so training data moves faster over the fabric",
+     "zh": "壓縮網路訊框，使訓練資料在網路上傳輸更快"
+    },
+    {
+     "k": "B",
+     "en": "Splitting text into tokens that are mapped to integer IDs for the model",
+     "zh": "把文字切成 token，並對應到模型使用的整數 ID"
+    },
+    {
+     "k": "C",
+     "en": "Re-striping the storage volumes that hold the corpus across more drives",
+     "zh": "把存放語料的儲存磁碟區重新條帶化到更多磁碟"
+    },
+    {
+     "k": "D",
+     "en": "Sorting the disk sectors so that the corpus files are read in order",
+     "zh": "排序磁碟磁區，使語料檔依序被讀取"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 切分文字並對應 ID】Tokenizer（如 BPE）決定詞彙表與切分方式，影響模型輸入與序列長度。[EN] A tokenizer splits text into tokens mapped to IDs.",
+   "rationales": {
+    "A": "【錯誤 (A)】與網路壓縮無關。[EN] Unrelated to network compression.",
+    "B": "【正確 (B)】tokenization 的定義。[EN] Definition of tokenization.",
+    "C": "【錯誤 (C)】與儲存無關。[EN] Unrelated to storage.",
+    "D": "【錯誤 (D)】與磁碟排序無關。[EN] Unrelated to disk sorting."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test6_022",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_032",
+   "sheetId": "test6_032",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "串流多處理器遙測與運算傾斜指標 (SM Telemetry & Warp Allocation Skew)",
+   "qEn": "Why should GPU memory use and SM activity be monitored separately?",
+   "qZh": "為什麼要分開監控 GPU 記憶體使用與 SM 活躍度？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A job can be memory-bound or compute-bound, and each signal shows a different limit",
+     "zh": "作業可能受限於記憶體或運算，兩種訊號分別顯示不同的限制"
+    },
+    {
+     "k": "B",
+     "en": "Because the two readings are always identical, so watching one is enough",
+     "zh": "因為兩種讀數永遠相同，只看一種就夠了"
+    },
+    {
+     "k": "C",
+     "en": "Because DCGM exposes only one of the two on data center GPUs and not both",
+     "zh": "因為資料中心 GPU 上的 DCGM 只提供其中一種"
+    },
+    {
+     "k": "D",
+     "en": "Because neither reading changes how a job should be tuned in practice",
+     "zh": "因為兩種讀數都不會改變實務上的調校方式"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 反映不同瓶頸】記憶體高但 SM 活躍度低，可能是資料載入或記憶體受限；兩者需對照判讀。[EN] They expose different bottlenecks and need to be read together.",
+   "rationales": {
+    "A": "【正確 (A)】兩種瓶頸型態。[EN] Two bottleneck types.",
+    "B": "【錯誤 (B)】兩者並不相同。[EN] They are not identical.",
+    "C": "【錯誤 (C)】兩者皆有。[EN] Both exist.",
+    "D": "【錯誤 (D)】監控對調校很重要。[EN] Monitoring matters for tuning."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_032",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_033",
+   "sheetId": "test6_033",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "單位元記憶體錯誤更正碼處理 (Single-Bit ECC Error Handling & Inline Correction)",
+   "qEn": "What does nvidia-smi -q -d ECC report?",
+   "qZh": "nvidia-smi -q -d ECC 會回報什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The room temperature measured by the GPU's inlet sensor",
+     "zh": "由 GPU 進氣感測器量測的機房溫度"
+    },
+    {
+     "k": "B",
+     "en": "ECC error counts, including corrected and uncorrected errors",
+     "zh": "ECC 錯誤計數，包含已修正與未修正的錯誤"
+    },
+    {
+     "k": "C",
+     "en": "The number of jobs waiting in the Slurm queue for GPU nodes",
+     "zh": "Slurm 佇列中等待 GPU 節點的作業數"
+    },
+    {
+     "k": "D",
+     "en": "The DNS server address that the GPU driver uses for lookups",
+     "zh": "GPU 驅動程式查詢時使用的 DNS 伺服器位址"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — ECC 錯誤計數】該指令列出揮發性與永久性的 ECC 單位元與雙位元錯誤計數。[EN] It lists corrected and uncorrected ECC counts.",
+   "rationales": {
+    "A": "【錯誤 (A)】不回報機房溫度。[EN] It does not report room temperature.",
+    "B": "【正確 (B)】ECC 計數。[EN] ECC counters.",
+    "C": "【錯誤 (C)】與 Slurm 無關。[EN] Unrelated to Slurm.",
+    "D": "【錯誤 (D)】與 DNS 無關。[EN] Unrelated to DNS."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_033",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_036",
+   "sheetId": "test6_036",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "GPU 散熱節流與時脈降頻保護機制 (GPU Thermal Throttling & Core Downclocking)",
+   "qEn": "What should you check first when GPU temperatures run high in a rack?",
+   "qZh": "機櫃內 GPU 溫度偏高時，應先檢查什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The DNS TTL value that the monitoring system uses for lookups",
+     "zh": "監控系統查詢時使用的 DNS TTL 值"
+    },
+    {
+     "k": "B",
+     "en": "The Slurm account name under which the hottest jobs are submitted",
+     "zh": "提交最熱作業所用的 Slurm 帳號名稱"
+    },
+    {
+     "k": "C",
+     "en": "Airflow and containment, fan operation, and ambient temperature",
+     "zh": "氣流與隔離、風扇運作與環境溫度"
+    },
+    {
+     "k": "D",
+     "en": "The color labels on the power and data cables near the GPUs",
+     "zh": "GPU 附近電源與資料線纜的顏色標籤"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 氣流、風扇與環境溫度】過熱多半源於氣流受阻、風扇故障或環境溫度過高。[EN] High temperatures usually come from airflow, fans, or ambient temperature.",
+   "rationales": {
+    "A": "【錯誤 (A)】DNS 與溫度無關。[EN] DNS is irrelevant.",
+    "B": "【錯誤 (B)】帳號名稱與溫度無關。[EN] Account name is irrelevant.",
+    "C": "【正確 (C)】優先排查冷卻條件。[EN] Check cooling conditions first.",
+    "D": "【錯誤 (D)】線纜顏色與溫度無關。[EN] Cable color is irrelevant."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_036",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_038",
+   "sheetId": "test6_038",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA 容器執行階段驅動與裝置注入機制 (NVIDIA Container Runtime & OCI Hook Injection)",
+   "qEn": "Which environment variable selects which GPUs a container can see when using the NVIDIA Container Toolkit?",
+   "qZh": "使用 NVIDIA Container Toolkit 時，哪一個環境變數決定容器可看到哪些 GPU？",
+   "options": [
+    {
+     "k": "A",
+     "en": "PATH",
+     "zh": "PATH"
+    },
+    {
+     "k": "B",
+     "en": "HOME",
+     "zh": "HOME"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA_VISIBLE_DEVICES",
+     "zh": "NVIDIA_VISIBLE_DEVICES"
+    },
+    {
+     "k": "D",
+     "en": "LANG",
+     "zh": "LANG"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — NVIDIA_VISIBLE_DEVICES】此變數可指定 GPU 編號、UUID 或 all，由 Container Toolkit 讀取。[EN] NVIDIA_VISIBLE_DEVICES lists the GPUs exposed to the container.",
+   "rationales": {
+    "A": "【錯誤 (A)】PATH 是執行檔搜尋路徑。[EN] PATH is the executable search path.",
+    "B": "【錯誤 (B)】HOME 是家目錄。[EN] HOME is the home directory.",
+    "C": "【正確 (C)】GPU 可見性變數。[EN] GPU visibility variable.",
+    "D": "【錯誤 (D)】LANG 是語系設定。[EN] LANG sets locale."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "rewriteOf": "AII-bulk-test6_038",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_051",
+   "sheetId": "test6_051",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "SnapVX 差異複製粒度與儲存資源集區 (SnapVX Replication Granularity & Storage Resource Pool)",
+   "qEn": "How many SnapVX snapshots can exist for a single source volume at different times?",
+   "qZh": "同一個來源磁碟區，在不同時間點可以有多少個 SnapVX 快照？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Exactly two snapshots, one for each host that mounts the volume",
+     "zh": "恰好兩個快照，每個掛載該磁碟區的主機各一個"
+    },
+    {
+     "k": "B",
+     "en": "Only one snapshot at a time, because a new one replaces the old",
+     "zh": "同一時間只能有一個，因為新快照會取代舊快照"
+    },
+    {
+     "k": "C",
+     "en": "None, because snapshots are only supported on mainframe volumes",
+     "zh": "沒有，因為只有大型主機磁碟區支援快照"
+    },
+    {
+     "k": "D",
+     "en": "Multiple snapshots, each representing a different point in time",
+     "zh": "多個快照，每個代表不同時間點"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 多個不同時間點的快照】SnapVX 以同一名稱建立多個世代快照，保留不同還原點。[EN] SnapVX allows many snapshots (generations) per source.",
+   "rationales": {
+    "A": "【錯誤 (A)】與主機數無關。[EN] Unrelated to host count.",
+    "B": "【錯誤 (B)】沒有只能一個的限制。[EN] No single-snapshot limit.",
+    "C": "【錯誤 (C)】SnapVX 支援快照。[EN] SnapVX supports snapshots.",
+    "D": "【正確 (D)】多世代快照。[EN] Multiple generations."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test6_051",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_057",
+   "sheetId": "test6_057",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "雙位元不可修正 ECC 記憶體錯誤處理 (Uncorrectable Double-Bit ECC Memory Errors)",
+   "qEn": "What is a typical response when one GPU keeps reporting uncorrectable ECC errors?",
+   "qZh": "當某顆 GPU 持續回報不可修正的 ECC 錯誤時，通常的處理方式是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Ignore the errors until the job finishes, then rerun it on the same GPU",
+     "zh": "忽略錯誤直到作業結束，再於同一顆 GPU 重跑"
+    },
+    {
+     "k": "B",
+     "en": "Reinstall the NVIDIA driver on every node and resubmit the failed jobs",
+     "zh": "在每個節點重新安裝 NVIDIA 驅動並重新提交失敗作業"
+    },
+    {
+     "k": "C",
+     "en": "Drain the node, run diagnostics such as dcgmi diag, and RMA the GPU if it persists",
+     "zh": "將節點 drain，執行 dcgmi diag 等診斷，若故障持續則申請 RMA"
+    },
+    {
+     "k": "D",
+     "en": "Lower the GPU power limit permanently so that the errors stop appearing",
+     "zh": "永久降低 GPU 功耗上限，讓錯誤不再出現"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — drain、診斷並視需要 RMA】持續的不可修正錯誤代表硬體問題，需隔離節點並依診斷結果更換。[EN] Persistent uncorrectable ECC errors call for isolation, diagnostics and RMA.",
+   "rationales": {
+    "A": "【錯誤 (A)】忽略會導致資料損壞。[EN] Ignoring risks corruption.",
+    "B": "【錯誤 (B)】錯誤來自硬體記憶體劣化，重新安裝驅動無法解決，應診斷並更換 GPU。[EN] Degraded memory is a hardware fault; reinstalling the driver does not fix it.",
+    "C": "【正確 (C)】標準的處理流程。[EN] Standard handling process.",
+    "D": "【錯誤 (D)】降低功耗上限無法消除記憶體錯誤，只會犧牲效能。[EN] Lowering the power limit does not remove memory errors."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_057",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_058",
+   "sheetId": "test6_058",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "記憶體列重映射與 DCGM 指標 (Row Remapping & DCGM Metrics)",
+   "qEn": "Which counter shows how many row-remapping resources remain for isolating degraded HBM rows on a data center GPU?",
+   "qZh": "哪一個計數器可顯示資料中心 GPU 隔離劣化 HBM 列所剩的 row remapping 資源？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The thermal design power of the GPU, expressed in watts",
+     "zh": "以瓦特表示的 GPU 熱設計功耗"
+    },
+    {
+     "k": "B",
+     "en": "The core clock frequency of the GPU, expressed in MHz",
+     "zh": "以 MHz 表示的 GPU 核心時脈頻率"
+    },
+    {
+     "k": "C",
+     "en": "Row remapper availability, reported by nvidia-smi and DCGM",
+     "zh": "Row remapper 可用量，由 nvidia-smi 與 DCGM 回報"
+    },
+    {
+     "k": "D",
+     "en": "Network link error recovery counters from the attached switch",
+     "zh": "來自所連交換器的網路連線錯誤復原計數器"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — Row remapper 可用量】GPU 以 row remapping 取代劣化的 HBM 列，可用資源耗盡時需更換 GPU。[EN] Row remapper availability shows how many spare rows remain.",
+   "rationales": {
+    "A": "【錯誤 (A)】TDP 是功耗規格。[EN] TDP is a power rating.",
+    "B": "【錯誤 (B)】時脈與 HBM 列重映射無關。[EN] Clock speed is unrelated.",
+    "C": "【正確 (C)】Row remapping 指標。[EN] Row remapping metric.",
+    "D": "【錯誤 (D)】網路計數器與 HBM 無關。[EN] Network counters are unrelated to HBM."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_058",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_078",
+   "sheetId": "test6_078",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "多租戶儲存隔離與遮蔽視圖 (Storage Multi-Tenancy & Masking Views)",
+   "qEn": "How does role-based access control help in a multi-tenant storage environment?",
+   "qZh": "角色型存取控制（RBAC）如何幫助多租戶儲存環境？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It limits each tenant's administrators to the resources they own",
+     "zh": "將各租戶的管理員限制在自己擁有的資源"
+    },
+    {
+     "k": "B",
+     "en": "It removes the need for access control because tenants are trusted",
+     "zh": "因為租戶受信任，所以免除存取控制需求"
+    },
+    {
+     "k": "C",
+     "en": "It gives every tenant user full administrator rights on all arrays",
+     "zh": "給予每位租戶使用者所有陣列的完整管理員權限"
+    },
+    {
+     "k": "D",
+     "en": "It encrypts the front-end ports with a separate key for each tenant",
+     "zh": "為每個租戶以獨立金鑰加密前端埠"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 限制管理權限範圍】RBAC 依角色授權，搭配租戶專屬資源，達成最小權限與隔離。[EN] RBAC scopes admin permissions to each tenant's resources.",
+   "rationales": {
+    "A": "【正確 (A)】最小權限原則。[EN] Least-privilege principle.",
+    "B": "【錯誤 (B)】RBAC 就是存取控制。[EN] RBAC is access control.",
+    "C": "【錯誤 (C)】與 RBAC 目的相反。[EN] Opposite of RBAC.",
+    "D": "【錯誤 (D)】與埠加密無關。[EN] Unrelated to port encryption."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test6_078",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_082",
+   "sheetId": "test6_082",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "NVLink 網路交換網狀架構 (NVLink Network Switch Fabric)",
+   "qEn": "What does NVSwitch do inside an HGX baseboard?",
+   "qZh": "NVSwitch 在 HGX 基板內做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It controls the fan speed curve of the baseboard's cooling system",
+     "zh": "它控制基板冷卻系統的風扇轉速曲線"
+    },
+    {
+     "k": "B",
+     "en": "It moves data between GPU memory and the NVMe drives of the node",
+     "zh": "它在 GPU 記憶體與節點 NVMe 磁碟之間搬移資料"
+    },
+    {
+     "k": "C",
+     "en": "It acts as the network switch that connects the node to the cluster fabric",
+     "zh": "它是把節點連到叢集網路的網路交換器"
+    },
+    {
+     "k": "D",
+     "en": "It connects all GPUs in a non-blocking all-to-all NVLink fabric",
+     "zh": "把所有 GPU 連成非阻塞的全互連 NVLink 網路"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 非阻塞全互連 NVLink 網路】NVSwitch 讓每顆 GPU 以全頻寬與其他 GPU 通訊。[EN] NVSwitch provides non-blocking all-to-all GPU connectivity.",
+   "rationales": {
+    "A": "【錯誤 (A)】與風扇顏色無關。[EN] Unrelated to fan color.",
+    "B": "【錯誤 (B)】在 GPU 記憶體與 NVMe 之間搬移資料不是 NVSwitch 的工作。[EN] Moving data between GPU memory and NVMe is not NVSwitch's job.",
+    "C": "【錯誤 (C)】NVSwitch 連接機箱內的 GPU，不是把節點連到叢集網路的交換器。[EN] NVSwitch links GPUs inside the node, not the node to the cluster fabric.",
+    "D": "【正確 (D)】NVSwitch 的功能。[EN] Function of NVSwitch."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_082",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_099",
+   "sheetId": "test6_099",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存快照磁軌配置精細度 (SnapVX 1-Track 64KB Allocation)",
+   "qEn": "Which Solutions Enabler command lists SRDF device pair states?",
+   "qZh": "哪一個 Solutions Enabler 指令可列出 SRDF 裝置配對的狀態？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symrdf list",
+     "zh": "symrdf list"
+    },
+    {
+     "k": "B",
+     "en": "symdev delete",
+     "zh": "symdev delete"
+    },
+    {
+     "k": "C",
+     "en": "symsnapvx establish",
+     "zh": "symsnapvx establish"
+    },
+    {
+     "k": "D",
+     "en": "symaudit read",
+     "zh": "symaudit read"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — symrdf list】symrdf list 顯示 SRDF 裝置配對與其狀態（如 Synchronized、Split）。[EN] symrdf list shows SRDF device pairs and their states.",
+   "rationales": {
+    "A": "【正確 (A)】SRDF 配對狀態。[EN] SRDF pair states.",
+    "B": "【錯誤 (B)】用於刪除裝置。[EN] Deletes devices.",
+    "C": "【錯誤 (C)】用於建立快照。[EN] Creates snapshots.",
+    "D": "【錯誤 (D)】用於讀取稽核紀錄。[EN] Reads audit logs."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test6_099",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_102",
+   "sheetId": "test6_102",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "多實例 GPU 硬體層級隔離 (MIG Hardware Isolation)",
+   "qEn": "What isolation does MIG provide on a data center GPU?",
+   "qZh": "MIG 在資料中心 GPU 上提供什麼隔離？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Dedicated SMs, memory, and cache per GPU instance, with hardware-level isolation",
+     "zh": "每個 GPU 實例擁有專用 SM、記憶體與快取，並具硬體層級隔離"
+    },
+    {
+     "k": "B",
+     "en": "Only a software label that groups processes sharing one GPU context",
+     "zh": "只是把共用同一個 GPU context 的行程分組的軟體標籤"
+    },
+    {
+     "k": "C",
+     "en": "No isolation, because all instances share the same memory controller",
+     "zh": "沒有隔離，因為所有實例共用同一個記憶體控制器"
+    },
+    {
+     "k": "D",
+     "en": "Isolation of the storage arrays attached to the node, not of the GPU",
+     "zh": "只隔離節點所連的儲存陣列，不隔離 GPU"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 專用資源與硬體隔離】MIG 將 GPU 切分為多個獨立實例，各自有 SM、記憶體與快取。[EN] MIG gives each instance dedicated SMs, memory, and cache.",
+   "rationales": {
+    "A": "【正確 (A)】MIG 的隔離特性。[EN] MIG isolation property.",
+    "B": "【錯誤 (B)】不只是標籤。[EN] More than a label.",
+    "C": "【錯誤 (C)】MIG 提供隔離。[EN] MIG provides isolation.",
+    "D": "【錯誤 (D)】MIG 隔離的是 GPU，不是儲存陣列。[EN] MIG isolates the GPU, not storage arrays."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html",
+   "rewriteOf": "AII-bulk-test6_102",
+   "review": "rewritten-pending-source-check"
+  }
+ ]
+}

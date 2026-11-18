@@ -1,0 +1,909 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-01",
+ "items": [
+  {
+   "id": "AII-bulk-test1_001",
+   "sheetId": "test1_001",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA AI Workbench 隔離工作負載環境 (NVIDIA AI Workbench Isolated Workloads)",
+   "qEn": "Which NVIDIA tool lets a team run isolated, containerized ML experiments in a ready-made workspace on local or remote systems?",
+   "qZh": "哪一個 NVIDIA 工具讓團隊能在現成的工作區中，於本機或遠端系統執行隔離的容器化機器學習實驗？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA DCGM, which collects GPU health and telemetry data",
+     "zh": "NVIDIA DCGM，收集 GPU 健康與遙測資料"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA Base Command Manager, which provisions and monitors cluster nodes",
+     "zh": "NVIDIA Base Command Manager，負責佈建與監控叢集節點"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Fabric Manager, which configures the NVSwitch fabric",
+     "zh": "NVIDIA Fabric Manager，設定 NVSwitch 互連"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA AI Workbench, which manages containerized development environments and projects",
+     "zh": "NVIDIA AI Workbench，管理容器化的開發環境與專案"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NVIDIA AI Workbench 以容器化方式管理開發環境與專案，可在本機或遠端系統間移動。[EN] NVIDIA AI Workbench manages containerized development environments and projects that can move between local and remote systems.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NVIDIA AI Workbench 以容器化方式管理開發環境與專案，可在本機或遠端系統間移動。[EN] NVIDIA AI Workbench manages containerized development environments and projects that can move between local and remote systems."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/ai-workbench/",
+   "sourceUrl": "https://docs.nvidia.com/ai-workbench/",
+   "rewriteOf": "AII-bulk-test1_001",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_004",
+   "sheetId": "test1_004",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "NVIDIA Base Command Platform Web 管理主控台 (NVIDIA Base Command Platform Web Console)",
+   "qEn": "Which NVIDIA service provides a web console for managing jobs, datasets and GPU capacity across a multi-node cluster?",
+   "qZh": "哪一個 NVIDIA 服務提供網頁主控台，用來管理多節點叢集上的工作、資料集與 GPU 容量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA Nsight Systems, which profiles a single application on one GPU",
+     "zh": "NVIDIA Nsight Systems，對單一 GPU 上的應用程式做效能剖析"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA Base Command Platform, which offers a web UI and CLI for jobs and clusters",
+     "zh": "NVIDIA Base Command Platform，提供管理工作與叢集的網頁介面與 CLI"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Triton, which serves trained models over HTTP and gRPC",
+     "zh": "NVIDIA Triton，以 HTTP 與 gRPC 提供已訓練模型的服務"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA NCCL, which implements GPU collective communication",
+     "zh": "NVIDIA NCCL，實作 GPU 集合通訊"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】Base Command Platform 提供網頁介面與 CLI 來管理 AI 工作負載與叢集資源。[EN] Base Command Platform provides a web UI and CLI for managing AI workloads and cluster resources.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】Base Command Platform 提供網頁介面與 CLI 來管理 AI 工作負載與叢集資源。[EN] Base Command Platform provides a web UI and CLI for managing AI workloads and cluster resources.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/base-command-platform/",
+   "sourceUrl": "https://docs.nvidia.com/base-command-platform/",
+   "rewriteOf": "AII-bulk-test1_004",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_008",
+   "sheetId": "test1_008",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "即時 GPU 功耗監控指令 (Real-time GPU Power Monitoring via nvidia-smi)",
+   "qEn": "Which command prints the current power draw of each GPU in CSV format?",
+   "qZh": "哪一個指令可用 CSV 格式列出每顆 GPU 目前的功耗？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symaudit list, which lists entries of the array audit log",
+     "zh": "symaudit list，列出陣列稽核日誌的項目"
+    },
+    {
+     "k": "B",
+     "en": "symcfg verify, which checks the state of a storage array",
+     "zh": "symcfg verify，檢查儲存陣列的狀態"
+    },
+    {
+     "k": "C",
+     "en": "symdev list, which lists the devices of a storage array",
+     "zh": "symdev list，列出儲存陣列的裝置"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-smi --query-gpu=power.draw --format=csv, which prints the power draw of each GPU",
+     "zh": "nvidia-smi --query-gpu=power.draw --format=csv，列出每顆 GPU 的功耗"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】nvidia-smi 的 --query-gpu=power.draw 搭配 --format=csv 可列出每顆 GPU 目前的功耗。[EN] nvidia-smi with --query-gpu=power.draw and --format=csv prints the current power draw of each GPU.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】nvidia-smi 的 --query-gpu=power.draw 搭配 --format=csv 可列出每顆 GPU 目前的功耗。[EN] nvidia-smi with --query-gpu=power.draw and --format=csv prints the current power draw of each GPU."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test1_008",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_009",
+   "sheetId": "test1_009",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存複寫路徑壅塞查詢 (Storage Replication Path Congestion Query via symrdf)",
+   "qEn": "Which Solutions Enabler command shows the state of the device pairs in an SRDF device group?",
+   "qZh": "哪一個 Solutions Enabler 指令可顯示 SRDF 裝置群組中裝置配對的狀態？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symcfg list, which lists the arrays that the host can see",
+     "zh": "symcfg list，列出主機可見的陣列"
+    },
+    {
+     "k": "B",
+     "en": "symrdf -g <group> query, which shows the SRDF pair states of the group",
+     "zh": "symrdf -g <群組> query，顯示群組中 SRDF 配對的狀態"
+    },
+    {
+     "k": "C",
+     "en": "symaudit list, which lists entries of the array audit log",
+     "zh": "symaudit list，列出陣列稽核日誌的項目"
+    },
+    {
+     "k": "D",
+     "en": "symdev show, which shows the details of one device",
+     "zh": "symdev show，顯示單一裝置的詳細資訊"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】symrdf 的 query 動作顯示 SRDF 裝置群組內各配對的狀態，例如 Synchronized 或 Split。[EN] The symrdf query action shows the state of each pair in an SRDF device group, such as Synchronized or Split.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】symrdf 的 query 動作顯示 SRDF 裝置群組內各配對的狀態，例如 Synchronized 或 Split。[EN] The symrdf query action shows the state of each pair in an SRDF device group, such as Synchronized or Split.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md",
+   "rewriteOf": "AII-bulk-test1_009",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_013",
+   "sheetId": "test1_013",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "NVIDIA 現場診斷測試工具 (NVIDIA Field Diagnostic / NVFD)",
+   "qEn": "Which NVIDIA tool runs deep hardware diagnostics on HGX GPU systems to confirm that the GPUs are healthy?",
+   "qZh": "哪一個 NVIDIA 工具可對 HGX GPU 系統執行深度硬體診斷，確認 GPU 是否健康？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-smi topo -m, which only prints the GPU connectivity matrix",
+     "zh": "nvidia-smi topo -m，只列出 GPU 連線矩陣"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA NGC catalog, which hosts container images and models",
+     "zh": "NVIDIA NGC 目錄，提供容器映像與模型"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Triton, which serves models for inference",
+     "zh": "NVIDIA Triton，提供模型推論服務"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA Field Diagnostic (NVFD), which runs hardware diagnostic tests",
+     "zh": "NVIDIA Field Diagnostic（NVFD），執行硬體診斷測試"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NVFD（Field Diagnostic）是 NVIDIA 提供給 HGX／DGX 系統的現場硬體診斷工具。[EN] NVFD (Field Diagnostic) is NVIDIA's field hardware diagnostic tool for HGX and DGX systems.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NVFD（Field Diagnostic）是 NVIDIA 提供給 HGX／DGX 系統的現場硬體診斷工具。[EN] NVFD (Field Diagnostic) is NVIDIA's field hardware diagnostic tool for HGX and DGX systems."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/",
+   "rewriteOf": "AII-bulk-test1_013",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_017",
+   "sheetId": "test1_017",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "非同步遠端儲存複寫傳輸距離 (Asynchronous Remote Storage Replication Distance)",
+   "qEn": "What limits the distance over which SRDF/A can replicate data?",
+   "qZh": "什麼因素限制 SRDF/A 可進行複寫的距離？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A fixed 100 m limit of the copper interconnect cables",
+     "zh": "銅纜互連線材的固定 100 公尺上限"
+    },
+    {
+     "k": "B",
+     "en": "The WAN bandwidth and latency of the link, since SRDF/A has no protocol distance limit",
+     "zh": "連線的 WAN 頻寬與延遲，因為 SRDF/A 協定本身沒有距離上限"
+    },
+    {
+     "k": "C",
+     "en": "A fixed 10 km limit that is built into the SRDF/A protocol",
+     "zh": "SRDF/A 協定內建的固定 10 公里上限"
+    },
+    {
+     "k": "D",
+     "en": "A fixed 500 m limit of the data center building",
+     "zh": "資料中心建築的固定 500 公尺上限"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】SRDF/A 是非同步複寫，對距離沒有協定層級的限制，實務上受 WAN 頻寬與延遲約束。[EN] SRDF/A is asynchronous and has no protocol-level distance limit; in practice WAN bandwidth and latency set the limit.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】SRDF/A 是非同步複寫，對距離沒有協定層級的限制，實務上受 WAN 頻寬與延遲約束。[EN] SRDF/A is asynchronous and has no protocol-level distance limit; in practice WAN bandwidth and latency set the limit.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/srdf/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/srdf/docs",
+   "rewriteOf": "AII-bulk-test1_017",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_021",
+   "sheetId": "test1_021",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "企業儲存遮蔽檢視建立順序 (Storage Masking View Entity Creation Order)",
+   "qEn": "In which order are the objects created to give a host access to PowerMax storage with a masking view?",
+   "qZh": "要讓主機存取 PowerMax 儲存，使用 masking view 時，各物件的建立順序為何？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Port group first, then map the LUNs, then connect the host cables",
+     "zh": "先建立 port group，再對應 LUN，最後連接主機線材"
+    },
+    {
+     "k": "B",
+     "en": "Initiator group, port group and storage group first, then the masking view that combines them",
+     "zh": "先建立 initiator group、port group 與 storage group，再建立將它們結合的 masking view"
+    },
+    {
+     "k": "C",
+     "en": "Storage group first, then format the drives, then create the initiator group",
+     "zh": "先建立 storage group，再格式化磁碟，最後建立 initiator group"
+    },
+    {
+     "k": "D",
+     "en": "Masking view first, then the initiator group, port group and storage group",
+     "zh": "先建立 masking view，再建立 initiator group、port group 與 storage group"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】masking view 把 initiator group、port group 與 storage group 結合在一起，所以必須先有這三者才能建立。[EN] A masking view combines an initiator group, a port group and a storage group, so those three must exist before it is created.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】masking view 把 initiator group、port group 與 storage group 結合在一起，所以必須先有這三者才能建立。[EN] A masking view combines an initiator group, a port group and a storage group, so those three must exist before it is created.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_021",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_022",
+   "sheetId": "test1_022",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.2 NCCL 集合通訊測試、HPL 燃機驗證與跨節點頻寬調優 (nccl-tests, HPL Validation & PCIe/NUMA Affinity Tuning)",
+   "topic": "混合精度訓練最佳化 (Mixed Precision Training / Tensor Core Acceleration)",
+   "qEn": "Which training technique uses FP16 or BF16 together with FP32 master weights to speed up training without losing much accuracy?",
+   "qZh": "哪一種訓練技術以 FP16 或 BF16 搭配 FP32 主權重，在不大幅損失準確度下加速訓練？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Mixed precision training, which keeps FP32 master weights and computes in lower precision",
+     "zh": "混合精度訓練，保留 FP32 主權重並以較低精度運算"
+    },
+    {
+     "k": "B",
+     "en": "Zero padding, which fills every tensor with zeros",
+     "zh": "零填充，把每個張量補滿零"
+    },
+    {
+     "k": "C",
+     "en": "Gradient deduplication, which removes repeated gradient values",
+     "zh": "梯度去重，移除重複的梯度值"
+    },
+    {
+     "k": "D",
+     "en": "Cache flushing, which clears the GPU cache between steps",
+     "zh": "快取清除，在每一步之間清空 GPU 快取"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】混合精度訓練以低精度做大部分運算、以 FP32 保留主權重，可在 Tensor Core 上加速並維持準確度。[EN] Mixed precision trains mostly in lower precision while keeping FP32 master weights, which speeds up Tensor Cores and preserves accuracy.",
+   "rationales": {
+    "A": "【正確 (A)】混合精度訓練以低精度做大部分運算、以 FP32 保留主權重，可在 Tensor Core 上加速並維持準確度。[EN] Mixed precision trains mostly in lower precision while keeping FP32 master weights, which speeds up Tensor Cores and preserves accuracy.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+   "rewriteOf": "AII-bulk-test1_022",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_023",
+   "sheetId": "test1_023",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "隨機小區塊儲存工作負載設定檔 (OLTP Workload Profile for Random Small Block I/O)",
+   "qEn": "Which workload type is meant for random, small-block I/O such as database transactions?",
+   "qZh": "哪一種工作負載類型適用於隨機、小區塊的 I/O，例如資料庫交易？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Backup, which is meant for streaming archive writes",
+     "zh": "Backup，適用於串流式封存寫入"
+    },
+    {
+     "k": "B",
+     "en": "OLTP, which is meant for random, small-block I/O",
+     "zh": "OLTP，適用於隨機、小區塊 I/O"
+    },
+    {
+     "k": "C",
+     "en": "DSS, which is meant for sequential, large-block I/O",
+     "zh": "DSS，適用於循序、大區塊 I/O"
+    },
+    {
+     "k": "D",
+     "en": "Idle, which is meant for volumes without any I/O",
+     "zh": "Idle，適用於沒有任何 I/O 的磁碟區"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】OLTP 的特徵是隨機、小區塊 I/O；DSS 則偏向循序、大區塊。[EN] OLTP is characterized by random, small-block I/O, while DSS leans toward sequential, large-block I/O.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】OLTP 的特徵是隨機、小區塊 I/O；DSS 則偏向循序、大區塊。[EN] OLTP is characterized by random, small-block I/O, while DSS leans toward sequential, large-block I/O.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_023",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_028",
+   "sheetId": "test1_028",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "張量核心架構 (Tensor Cores Architecture)",
+   "qEn": "Which GPU hardware unit is built to perform matrix multiply-accumulate operations at very high speed for deep learning?",
+   "qZh": "哪一種 GPU 硬體單元專為深度學習中的矩陣乘加運算提供極高速度而設計？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The display engine, which only drives monitor outputs",
+     "zh": "顯示引擎，只負責驅動螢幕輸出"
+    },
+    {
+     "k": "B",
+     "en": "The memory cache controller, which only manages cache lines",
+     "zh": "記憶體快取控制器，只負責管理快取行"
+    },
+    {
+     "k": "C",
+     "en": "The video decoder, which only decodes video streams",
+     "zh": "影片解碼器，只負責解碼影片串流"
+    },
+    {
+     "k": "D",
+     "en": "Tensor Cores, which accelerate matrix multiply-accumulate operations",
+     "zh": "Tensor Core，加速矩陣乘加運算"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】Tensor Core 專門加速矩陣乘加運算，是 NVIDIA GPU 深度學習效能的核心。[EN] Tensor Cores are dedicated units that accelerate matrix multiply-accumulate operations, the core of deep learning performance on NVIDIA GPUs.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】Tensor Core 專門加速矩陣乘加運算，是 NVIDIA GPU 深度學習效能的核心。[EN] Tensor Cores are dedicated units that accelerate matrix multiply-accumulate operations, the core of deep learning performance on NVIDIA GPUs."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html",
+   "rewriteOf": "AII-bulk-test1_028",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_031",
+   "sheetId": "test1_031",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "長距離 InfiniBand 網路架構 (Long-Haul InfiniBand / Metro Fabric)",
+   "qEn": "Which NVIDIA InfiniBand product family extends InfiniBand links between data centers over long distances of up to about 40 km?",
+   "qZh": "哪一個 NVIDIA InfiniBand 產品系列可把 InfiniBand 連線延伸到資料中心之間，距離可達約 40 公里？",
+   "options": [
+    {
+     "k": "A",
+     "en": "BlueField DPUs, which offload infrastructure services",
+     "zh": "BlueField DPU，卸載基礎架構服務"
+    },
+    {
+     "k": "B",
+     "en": "MetroX long-haul systems, which connect InfiniBand sites over long distances",
+     "zh": "MetroX 長距離系統，把 InfiniBand 站點跨長距離連接"
+    },
+    {
+     "k": "C",
+     "en": "ConnectX adapters, which are host network adapters",
+     "zh": "ConnectX 網卡，屬於主機網路卡"
+    },
+    {
+     "k": "D",
+     "en": "NVLink Switch, which links GPUs inside a rack",
+     "zh": "NVLink Switch，連接機架內的 GPU"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】MetroX 系列是 NVIDIA 的 InfiniBand 長距離（metro）延伸系統，可連接相距最遠約 40 公里的資料中心。[EN] The MetroX family is NVIDIA's long-haul InfiniBand extension system, connecting data centers up to about 40 km apart.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】MetroX 系列是 NVIDIA 的 InfiniBand 長距離（metro）延伸系統，可連接相距最遠約 40 公里的資料中心。[EN] The MetroX family is NVIDIA's long-haul InfiniBand extension system, connecting data centers up to about 40 km apart.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test1_031",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_036",
+   "sheetId": "test1_036",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "HGX GPU 底板系統互連架構 (NVIDIA HGX Baseboard)",
+   "qEn": "Which component is the baseboard that carries eight Hopper or Blackwell GPUs and their NVLink connections inside an HGX server?",
+   "qZh": "哪個元件是 HGX 伺服器中承載八顆 Hopper 或 Blackwell GPU 及其 NVLink 連線的底板？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A desktop PC motherboard",
+     "zh": "桌上型電腦主機板"
+    },
+    {
+     "k": "B",
+     "en": "The NVIDIA HGX GPU baseboard",
+     "zh": "NVIDIA HGX GPU 底板"
+    },
+    {
+     "k": "C",
+     "en": "A passive rack blanking panel",
+     "zh": "被動式機架空白面板"
+    },
+    {
+     "k": "D",
+     "en": "A top-of-rack Ethernet switch",
+     "zh": "機架頂端的乙太網路交換器"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】HGX 底板承載 8 顆 GPU 並提供 NVLink／NVSwitch 互連，伺服器廠商再把它整合進機箱。[EN] The HGX baseboard carries eight GPUs with NVLink/NVSwitch interconnect, and server vendors integrate it into their chassis.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】HGX 底板承載 8 顆 GPU 並提供 NVLink／NVSwitch 互連，伺服器廠商再把它整合進機箱。[EN] The HGX baseboard carries eight GPUs with NVLink/NVSwitch interconnect, and server vendors integrate it into their chassis.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.nvidia.com/en-us/data-center/hgx/",
+   "sourceUrl": "https://www.nvidia.com/en-us/data-center/hgx/",
+   "rewriteOf": "AII-bulk-test1_036",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_037",
+   "sheetId": "test1_037",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "DGX SuperPOD 站點基礎架構部署參考手冊 (DGX SuperPOD Site Deployment Reference Manuals)",
+   "qEn": "Which document set provides the validated rack, power and floor-plan specifications for preparing a data center for a DGX SuperPOD?",
+   "qZh": "哪一組文件提供為 DGX SuperPOD 準備資料中心時，經過驗證的機架、電力與平面配置規格？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The Triton model repository documentation",
+     "zh": "Triton 模型儲存庫文件"
+    },
+    {
+     "k": "B",
+     "en": "The DGX SuperPOD reference architecture and site deployment guides",
+     "zh": "DGX SuperPOD 參考架構與站點部署指南"
+    },
+    {
+     "k": "C",
+     "en": "The CUDA toolkit programming guide",
+     "zh": "CUDA 工具包程式設計指南"
+    },
+    {
+     "k": "D",
+     "en": "The NGC container catalog release notes",
+     "zh": "NGC 容器目錄的版本說明"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】DGX SuperPOD 參考架構與部署指南包含機架、電力、冷卻與平面配置等站點準備資訊。[EN] The DGX SuperPOD reference architecture and deployment guides contain site-preparation details such as racks, power, cooling and floor plans.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】DGX SuperPOD 參考架構與部署指南包含機架、電力、冷卻與平面配置等站點準備資訊。[EN] The DGX SuperPOD reference architecture and deployment guides contain site-preparation details such as racks, power, cooling and floor plans.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test1_037",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_039",
+   "sheetId": "test1_039",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "非同步記憶體檢查點機制 (Asynchronous In-Memory Checkpointing)",
+   "qEn": "Which checkpointing approach reduces training stalls by writing model state to memory first and flushing it to storage in the background?",
+   "qZh": "哪一種檢查點做法先把模型狀態寫入記憶體，再於背景寫入儲存，以減少訓練停頓？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Tape archiving, which exports the state to magnetic tape",
+     "zh": "磁帶封存，把狀態匯出到磁帶"
+    },
+    {
+     "k": "B",
+     "en": "Synchronous multi-site replication, which waits for every remote copy",
+     "zh": "同步多站點複寫，等待每個遠端副本完成"
+    },
+    {
+     "k": "C",
+     "en": "Asynchronous in-memory checkpointing, which saves to memory and flushes to storage in the background",
+     "zh": "非同步記憶體內檢查點，先存入記憶體，再於背景寫入儲存"
+    },
+    {
+     "k": "D",
+     "en": "Full disk cloning, which copies the drive sector by sector",
+     "zh": "完整磁碟複製，逐磁區複製磁碟"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】非同步記憶體內檢查點把寫入儲存的延遲移到背景，訓練可較快繼續。[EN] Asynchronous in-memory checkpointing moves the storage write latency to the background so training resumes sooner.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】非同步記憶體內檢查點把寫入儲存的延遲移到背景，訓練可較快繼續。[EN] Asynchronous in-memory checkpointing moves the storage write latency to the background so training resumes sooner.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/",
+   "rewriteOf": "AII-bulk-test1_039",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_042",
+   "sheetId": "test1_042",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存資源池架構 (Storage Resource Pools / SRP)",
+   "qEn": "In PowerMax, which logical object pools physical drive capacity from which host data is allocated?",
+   "qZh": "在 PowerMax 中，哪一個邏輯物件把實體磁碟容量集中成資源池，並由其配置主機資料？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A masking view, which links initiators to storage",
+     "zh": "masking view，把 initiator 與儲存連結起來"
+    },
+    {
+     "k": "B",
+     "en": "A host-side mounted network directory",
+     "zh": "主機端掛載的網路目錄"
+    },
+    {
+     "k": "C",
+     "en": "A virtual memory swap file",
+     "zh": "虛擬記憶體的交換檔"
+    },
+    {
+     "k": "D",
+     "en": "A Storage Resource Pool (SRP), which pools physical capacity for allocation",
+     "zh": "Storage Resource Pool（SRP），集中實體容量供配置使用"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】SRP（Storage Resource Pool）把實體容量集中起來，供儲存群組配置使用者資料。[EN] An SRP (Storage Resource Pool) pools physical capacity from which storage groups allocate user data.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】SRP（Storage Resource Pool）把實體容量集中起來，供儲存群組配置使用者資料。[EN] An SRP (Storage Resource Pool) pools physical capacity from which storage groups allocate user data."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_042",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_043",
+   "sheetId": "test1_043",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "NVIDIA 機密運算架構 (NVIDIA Confidential Computing)",
+   "qEn": "Which NVIDIA technology protects data in use on the GPU by isolating it in a hardware-based trusted execution environment?",
+   "qZh": "哪一項 NVIDIA 技術以硬體式可信任執行環境隔離資料，保護 GPU 上處理中的資料？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Kerberos authentication, which only verifies user identities",
+     "zh": "Kerberos 驗證，只負責確認使用者身分"
+    },
+    {
+     "k": "B",
+     "en": "BitLocker, which encrypts disks at rest",
+     "zh": "BitLocker，加密靜態儲存的磁碟"
+    },
+    {
+     "k": "C",
+     "en": "TLS tunnels, which only protect data moving over the network",
+     "zh": "TLS 通道，只保護網路上傳輸中的資料"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA Confidential Computing, which uses a hardware trusted execution environment",
+     "zh": "NVIDIA Confidential Computing，使用硬體可信任執行環境"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NVIDIA Confidential Computing（Hopper 起）以硬體可信任執行環境保護使用中的資料與程式碼。[EN] NVIDIA Confidential Computing (from Hopper) uses a hardware trusted execution environment to protect data and code in use.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NVIDIA Confidential Computing（Hopper 起）以硬體可信任執行環境保護使用中的資料與程式碼。[EN] NVIDIA Confidential Computing (from Hopper) uses a hardware trusted execution environment to protect data and code in use."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/confidential-computing/",
+   "sourceUrl": "https://docs.nvidia.com/confidential-computing/",
+   "rewriteOf": "AII-bulk-test1_043",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_045",
+   "sheetId": "test1_045",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.3 光纖與高速銅纜實體層佈線與收發器檢驗 (Optical/Copper Physical Cabling & Transceivers)",
+   "topic": "Quantum-2 OSFP 雙埠收發器與光纖容錯拓撲 (OSFP Transceivers in Quantum-2)",
+   "qEn": "Which port form factor do Quantum-2 NDR InfiniBand switches use, carrying two 400 Gb/s ports per cage?",
+   "qZh": "Quantum-2 NDR InfiniBand 交換器使用哪一種連接埠規格，每個 cage 提供兩個 400 Gb/s 連接埠？",
+   "options": [
+    {
+     "k": "A",
+     "en": "SCSI 68-pin connectors",
+     "zh": "SCSI 68 針連接器"
+    },
+    {
+     "k": "B",
+     "en": "RJ11 telephone jacks",
+     "zh": "RJ11 電話插孔"
+    },
+    {
+     "k": "C",
+     "en": "Twin-port OSFP cages",
+     "zh": "雙埠 OSFP cage"
+    },
+    {
+     "k": "D",
+     "en": "BNC coaxial connectors",
+     "zh": "BNC 同軸連接器"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】Quantum-2 交換器使用雙埠 OSFP cage，每個 cage 可提供兩個 400Gb/s（NDR）連接埠。[EN] Quantum-2 switches use twin-port OSFP cages, each providing two 400 Gb/s (NDR) ports.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】Quantum-2 交換器使用雙埠 OSFP cage，每個 cage 可提供兩個 400Gb/s（NDR）連接埠。[EN] Quantum-2 switches use twin-port OSFP cages, each providing two 400 Gb/s (NDR) ports.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/qm97x0",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/qm97x0",
+   "rewriteOf": "AII-bulk-test1_045",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_046",
+   "sheetId": "test1_046",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "GPU 與系統互連拓撲矩陣查詢 (nvidia-smi topo --matrix)",
+   "qEn": "Which command prints the connectivity matrix between GPUs and NICs, such as NVLink, PIX or SYS paths?",
+   "qZh": "哪一個指令可列出 GPU 與網卡之間的連線矩陣，例如 NVLink、PIX 或 SYS 路徑？",
+   "options": [
+    {
+     "k": "A",
+     "en": "symcfg verify, which checks the state of a storage array",
+     "zh": "symcfg verify，檢查儲存陣列的狀態"
+    },
+    {
+     "k": "B",
+     "en": "symdev list, which lists devices of a storage array",
+     "zh": "symdev list，列出儲存陣列的裝置"
+    },
+    {
+     "k": "C",
+     "en": "symaudit list, which lists entries of the array audit log",
+     "zh": "symaudit list，列出陣列稽核日誌的項目"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-smi topo -m, which prints the GPU and NIC topology matrix",
+     "zh": "nvidia-smi topo -m，列出 GPU 與網卡的拓撲矩陣"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】nvidia-smi topo -m（--matrix）列出 GPU 與網卡之間的拓撲矩陣，用 NV#、PIX、PXB、SYS 等代號表示連線類型。[EN] nvidia-smi topo -m (--matrix) prints the topology matrix between GPUs and NICs, using codes such as NV#, PIX, PXB and SYS for the connection type.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】nvidia-smi topo -m（--matrix）列出 GPU 與網卡之間的拓撲矩陣，用 NV#、PIX、PXB、SYS 等代號表示連線類型。[EN] nvidia-smi topo -m (--matrix) prints the topology matrix between GPUs and NICs, using codes such as NV#, PIX, PXB and SYS for the connection type."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test1_046",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

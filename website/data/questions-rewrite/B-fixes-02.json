@@ -1,0 +1,1109 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "B-fixes-02",
+ "items": [
+  {
+   "id": "AII-bulk-test1_136",
+   "sheetId": "test1_136",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "DCGM 雙位元 ECC 錯誤監控指標 (DCGM Volatile Double-Bit ECC Error Monitoring)",
+   "qEn": "Which DCGM field reports the total number of volatile double-bit (uncorrectable) ECC errors on a GPU?",
+   "qZh": "哪一個 DCGM 欄位回報 GPU 上揮發性雙位元（不可修正）ECC 錯誤的總數？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_ECC_SBE_VOL_TOTAL, the total of volatile single-bit errors",
+     "zh": "DCGM_FI_DEV_ECC_SBE_VOL_TOTAL，揮發性單位元錯誤總數"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_FAN_SPEED, the fan speed as a percentage",
+     "zh": "DCGM_FI_DEV_FAN_SPEED，風扇轉速百分比"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_MEMORY_TEMP_CELSIUS, the memory temperature in degrees C",
+     "zh": "DCGM_FI_DEV_MEMORY_TEMP_CELSIUS，記憶體溫度（攝氏）"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_DEV_ECC_DBE_VOL_TOTAL, the total of volatile double-bit errors",
+     "zh": "DCGM_FI_DEV_ECC_DBE_VOL_TOTAL，揮發性雙位元錯誤總數"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】DCGM_FI_DEV_ECC_DBE_VOL_TOTAL（欄位 311）是揮發性雙位元 ECC 錯誤總數；非零代表有不可修正的記憶體錯誤。[EN] DCGM_FI_DEV_ECC_DBE_VOL_TOTAL (field 311) is the total of volatile double-bit ECC errors; a non-zero value means uncorrectable memory errors.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【正確 (D)】DCGM_FI_DEV_ECC_DBE_VOL_TOTAL（欄位 311）是揮發性雙位元 ECC 錯誤總數；非零代表有不可修正的記憶體錯誤。[EN] DCGM_FI_DEV_ECC_DBE_VOL_TOTAL (field 311) is the total of volatile double-bit ECC errors; a non-zero value means uncorrectable memory errors."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "AII-bulk-test1_136",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test2_128",
+   "sheetId": "test2_128",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "DCGM 單位元 ECC 錯誤計數指標 (DCGM SBE ECC Metric)",
+   "qEn": "Which DCGM field reports the total number of volatile single-bit (correctable) ECC errors on a GPU?",
+   "qZh": "哪一個 DCGM 欄位回報 GPU 上揮發性單位元（可修正）ECC 錯誤的總數？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_ECC_SBE_VOL_TOTAL, the total of volatile single-bit errors",
+     "zh": "DCGM_FI_DEV_ECC_SBE_VOL_TOTAL，揮發性單位元錯誤總數"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_ECC_DBE_VOL_TOTAL, the total of volatile double-bit errors",
+     "zh": "DCGM_FI_DEV_ECC_DBE_VOL_TOTAL，揮發性雙位元錯誤總數"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_FAN_SPEED, the fan speed as a percentage",
+     "zh": "DCGM_FI_DEV_FAN_SPEED，風扇轉速百分比"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_DEV_PCIE_REPLAY_TOTAL, the PCIe replay counter",
+     "zh": "DCGM_FI_DEV_PCIE_REPLAY_TOTAL，PCIe 重送計數"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】DCGM_FI_DEV_ECC_SBE_VOL_TOTAL（欄位 310）是揮發性單位元 ECC 錯誤總數，這類錯誤可被硬體修正。[EN] DCGM_FI_DEV_ECC_SBE_VOL_TOTAL (field 310) is the total of volatile single-bit ECC errors, which hardware can correct.",
+   "rationales": {
+    "A": "【正確 (A)】DCGM_FI_DEV_ECC_SBE_VOL_TOTAL（欄位 310）是揮發性單位元 ECC 錯誤總數，這類錯誤可被硬體修正。[EN] DCGM_FI_DEV_ECC_SBE_VOL_TOTAL (field 310) is the total of volatile single-bit ECC errors, which hardware can correct.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "AII-bulk-test2_128",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test2_028",
+   "sheetId": "test2_028",
+   "track": "AII",
+   "group": "bulk",
+   "test": 2,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "DCGM 時脈節流原因指標 (DCGM_FI_DEV_GPU_CLOCK_THROTTLE_REASONS)",
+   "qEn": "Which DCGM field returns a bitmask of the reasons the GPU clocks are currently reduced, such as thermal slowdown or a power cap?",
+   "qZh": "哪一個 DCGM 欄位以位元遮罩回報 GPU 時脈目前被降低的原因，例如過熱降速或功耗上限？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_FAN_SPEED, the fan speed as a percentage",
+     "zh": "DCGM_FI_DEV_FAN_SPEED，風扇轉速百分比"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_CLOCKS_EVENT_REASONS, the bitmask of current clock event reasons",
+     "zh": "DCGM_FI_DEV_CLOCKS_EVENT_REASONS，目前時脈事件原因的位元遮罩"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_MEM_COPY_UTIL, the memory copy utilization",
+     "zh": "DCGM_FI_DEV_MEM_COPY_UTIL，記憶體複製使用率"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_DEV_XID_ERROR, the last XID error value",
+     "zh": "DCGM_FI_DEV_XID_ERROR，最近一次 XID 錯誤值"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】DCGM_FI_DEV_CLOCKS_EVENT_REASONS（欄位 112）回報目前的時脈事件原因位元遮罩；舊名 DCGM_FI_DEV_CLOCK_THROTTLE_REASONS 已標示為 deprecated。[EN] DCGM_FI_DEV_CLOCKS_EVENT_REASONS (field 112) is the bitmask of current clock event reasons; the older name DCGM_FI_DEV_CLOCK_THROTTLE_REASONS is marked deprecated.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【正確 (B)】DCGM_FI_DEV_CLOCKS_EVENT_REASONS（欄位 112）回報目前的時脈事件原因位元遮罩；舊名 DCGM_FI_DEV_CLOCK_THROTTLE_REASONS 已標示為 deprecated。[EN] DCGM_FI_DEV_CLOCKS_EVENT_REASONS (field 112) is the bitmask of current clock event reasons; the older name DCGM_FI_DEV_CLOCK_THROTTLE_REASONS is marked deprecated.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "AII-bulk-test2_028",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test3_199",
+   "sheetId": "test3_199",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "DCGM PCIe 鏈路層重傳錯誤計數器 (DCGM_FI_DEV_PCIE_REPLAY_ERRORS)",
+   "qEn": "Which DCGM field reports the PCIe replay counter of a GPU link?",
+   "qZh": "哪一個 DCGM 欄位回報 GPU PCIe 連結的重送（replay）計數？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_MEMORY_TEMP_CELSIUS, the memory temperature in degrees C",
+     "zh": "DCGM_FI_DEV_MEMORY_TEMP_CELSIUS，記憶體溫度（攝氏）"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_FAN_SPEED, the fan speed as a percentage",
+     "zh": "DCGM_FI_DEV_FAN_SPEED，風扇轉速百分比"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_PCIE_REPLAY_TOTAL, the PCIe replay counter",
+     "zh": "DCGM_FI_DEV_PCIE_REPLAY_TOTAL，PCIe 重送計數"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_DEV_ECC_SBE_VOL_TOTAL, the total of volatile single-bit errors",
+     "zh": "DCGM_FI_DEV_ECC_SBE_VOL_TOTAL，揮發性單位元錯誤總數"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】現行 DCGM 文件中欄位 202 名為 DCGM_FI_DEV_PCIE_REPLAY_TOTAL，說明為 PCIe replay counter；計數持續上升常表示訊號品質或接觸問題。[EN] In the current DCGM docs field 202 is DCGM_FI_DEV_PCIE_REPLAY_TOTAL, described as the PCIe replay counter; a rising count often points to signal-quality or contact problems.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【正確 (C)】現行 DCGM 文件中欄位 202 名為 DCGM_FI_DEV_PCIE_REPLAY_TOTAL，說明為 PCIe replay counter；計數持續上升常表示訊號品質或接觸問題。[EN] In the current DCGM docs field 202 is DCGM_FI_DEV_PCIE_REPLAY_TOTAL, described as the PCIe replay counter; a rising count often points to signal-quality or contact problems.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "AII-bulk-test3_199",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test3_039",
+   "sheetId": "test3_039",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "DCGM 記憶體列重新映射失敗度量 (DCGM Row Remapping Failure)",
+   "qEn": "Which DCGM field indicates that a GPU memory row remapping operation has failed?",
+   "qZh": "哪一個 DCGM 欄位表示 GPU 記憶體列重新映射（row remapping）操作已失敗？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_ROW_REMAP_PENDING, which says a remap is waiting to be applied",
+     "zh": "DCGM_FI_DEV_ROW_REMAP_PENDING，表示有重新映射正等待套用"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_FAN_SPEED, the fan speed as a percentage",
+     "zh": "DCGM_FI_DEV_FAN_SPEED，風扇轉速百分比"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_ROW_REMAP_FAILED, which says that remapping of rows has failed",
+     "zh": "DCGM_FI_DEV_ROW_REMAP_FAILED，表示列重新映射已失敗"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_DEV_ECC_SBE_VOL_TOTAL, the total of volatile single-bit errors",
+     "zh": "DCGM_FI_DEV_ECC_SBE_VOL_TOTAL，揮發性單位元錯誤總數"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】DCGM_FI_DEV_ROW_REMAP_FAILED（欄位 395）表示列重新映射失敗；PENDING（欄位 396）則是重新映射尚待套用，兩者意義不同。[EN] DCGM_FI_DEV_ROW_REMAP_FAILED (field 395) means remapping of rows has failed; ROW_REMAP_PENDING (field 396) only means a remap is waiting to be applied.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【正確 (C)】DCGM_FI_DEV_ROW_REMAP_FAILED（欄位 395）表示列重新映射失敗；PENDING（欄位 396）則是重新映射尚待套用，兩者意義不同。[EN] DCGM_FI_DEV_ROW_REMAP_FAILED (field 395) means remapping of rows has failed; ROW_REMAP_PENDING (field 396) only means a remap is waiting to be applied.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "AII-bulk-test3_039",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test6_025",
+   "sheetId": "test6_025",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "DCGM XID 錯誤與不可修正記憶體故障診斷 (DCGM XID 92 Uncorrectable Memory Containment Error)",
+   "qEn": "What does a non-zero value in the DCGM field DCGM_FI_DEV_XID_ERROR tell an engineer?",
+   "qZh": "DCGM 欄位 DCGM_FI_DEV_XID_ERROR 出現非零值，對工程師代表什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The count of CUDA kernels the GPU has launched since boot",
+     "zh": "GPU 自開機以來已啟動的 CUDA kernel 數量"
+    },
+    {
+     "k": "B",
+     "en": "The GPU reported an XID error, and the value is the specific XID code to look up",
+     "zh": "GPU 回報了 XID 錯誤，數值就是需要查詢的 XID 代碼"
+    },
+    {
+     "k": "C",
+     "en": "The current power cap of the GPU, expressed in watts",
+     "zh": "GPU 目前的功耗上限，單位為瓦"
+    },
+    {
+     "k": "D",
+     "en": "The number of NVLink links that are currently active",
+     "zh": "目前處於啟用狀態的 NVLink 連結數量"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】DCGM_FI_DEV_XID_ERROR（欄位 230）的數值就是具體的 XID 錯誤代碼；應依 NVIDIA XID 錯誤目錄查該代碼並排查節點。[EN] DCGM_FI_DEV_XID_ERROR (field 230) carries the specific XID error code; look the code up in the NVIDIA XID catalog and investigate the node.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【正確 (B)】DCGM_FI_DEV_XID_ERROR（欄位 230）的數值就是具體的 XID 錯誤代碼；應依 NVIDIA XID 錯誤目錄查該代碼並排查節點。[EN] DCGM_FI_DEV_XID_ERROR (field 230) carries the specific XID error code; look the code up in the NVIDIA XID catalog and investigate the node.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "GENL-core-test6_025",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test6_102",
+   "sheetId": "test6_102",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "DCGM NVLink 頻寬遙測指標 (DCGM NVLink Bandwidth Metrics: DCGM_FI_DEV_NVLINK_BANDWIDTH)",
+   "qEn": "Which DCGM field reports the aggregate NVLink throughput of a GPU in bytes per second?",
+   "qZh": "哪一個 DCGM 欄位以每秒位元組回報 GPU 的 NVLink 彙總吞吐量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_MEM_COPY_UTIL, the memory copy utilization",
+     "zh": "DCGM_FI_DEV_MEM_COPY_UTIL，記憶體複製使用率"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_GPU_UTIL, the GPU utilization percentage",
+     "zh": "DCGM_FI_DEV_GPU_UTIL，GPU 使用率百分比"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_FAN_SPEED, the fan speed as a percentage",
+     "zh": "DCGM_FI_DEV_FAN_SPEED，風扇轉速百分比"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND, the NVLink throughput in bytes per second",
+     "zh": "DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND，NVLink 每秒位元組吞吐量"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND（欄位 1648）是 GPU 所有 NVLink 連結的彙總傳送加接收吞吐量。[EN] DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND (field 1648) is the aggregate transmit plus receive throughput over all NVLink links of the GPU.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【正確 (D)】DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND（欄位 1648）是 GPU 所有 NVLink 連結的彙總傳送加接收吞吐量。[EN] DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND (field 1648) is the aggregate transmit plus receive throughput over all NVLink links of the GPU."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "GENL-core-test6_102",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test6_106",
+   "sheetId": "test6_106",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "DCGM NVLink 頻寬遙測指標解讀 (Interpreting DCGM_FI_DEV_NVLINK_BANDWIDTH Telemetry)",
+   "qEn": "A multi-GPU training job shows a high value in DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND. What does this indicate?",
+   "qZh": "多 GPU 訓練工作在 DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND 顯示高數值，代表什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The GPUs are exchanging a lot of data over NVLink, as in all-reduce or all-gather steps",
+     "zh": "GPU 之間正透過 NVLink 大量交換資料，例如 all-reduce 或 all-gather 步驟"
+    },
+    {
+     "k": "B",
+     "en": "The GPU fans are running at their maximum speed",
+     "zh": "GPU 風扇正以最高轉速運轉"
+    },
+    {
+     "k": "C",
+     "en": "The local disks are loading the dataset into host memory",
+     "zh": "本機磁碟正把資料集載入主機記憶體"
+    },
+    {
+     "k": "D",
+     "en": "The GPU is waiting for a PCIe link retrain after an error",
+     "zh": "GPU 在錯誤後正等待 PCIe 連結重新訓練"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】該欄位統計 NVLink 的傳送加接收位元組速率；高值代表 GPU 間通訊（如 tensor parallelism 的集合通訊）很繁重。[EN] The field counts NVLink transmit plus receive bytes per second; a high value means heavy GPU-to-GPU communication, such as tensor-parallel collectives.",
+   "rationales": {
+    "A": "【正確 (A)】該欄位統計 NVLink 的傳送加接收位元組速率；高值代表 GPU 間通訊（如 tensor parallelism 的集合通訊）很繁重。[EN] The field counts NVLink transmit plus receive bytes per second; a high value means heavy GPU-to-GPU communication, such as tensor-parallel collectives.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "GENL-core-test6_106",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test6_188",
+   "sheetId": "test6_188",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "DCGM FP8 管線活動指標監控 (DCGM FP8 Pipe Activity: DCGM_FI_PROF_PIPE_FP8_ACTIVE)",
+   "qEn": "What does a sustained high value in the DCGM profiling field DCGM_FI_PROF_TENSOR_UTIL_RATIO (older name DCGM_FI_PROF_PIPE_TENSOR_ACTIVE) indicate?",
+   "qZh": "DCGM 剖析欄位 DCGM_FI_PROF_TENSOR_UTIL_RATIO（舊稱 DCGM_FI_PROF_PIPE_TENSOR_ACTIVE）持續偏高代表什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The Tensor Core pipes are busy for a large share of cycles, so the GPU does matrix math efficiently",
+     "zh": "Tensor Core 管線在大部分週期都在忙碌，GPU 有效率地執行矩陣運算"
+    },
+    {
+     "k": "B",
+     "en": "The GPU memory is almost full and needs to be cleared",
+     "zh": "GPU 記憶體幾乎已滿，需要清除"
+    },
+    {
+     "k": "C",
+     "en": "The network adapter is retransmitting many packets",
+     "zh": "網路卡正在大量重傳封包"
+    },
+    {
+     "k": "D",
+     "en": "The GPU is thermally throttling its clocks",
+     "zh": "GPU 正因過熱而降低時脈"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】欄位 1004 是任一 tensor pipe 活躍的週期比例；它不區分精度，因此不是 FP8 專屬指標。DCGM 文件中沒有名為 PIPE_FP8_ACTIVE 的欄位。[EN] Field 1004 is the ratio of cycles in which any tensor pipe is active; it does not split by precision, so it is not FP8-specific, and the DCGM docs have no PIPE_FP8_ACTIVE field.",
+   "rationales": {
+    "A": "【正確 (A)】欄位 1004 是任一 tensor pipe 活躍的週期比例；它不區分精度，因此不是 FP8 專屬指標。DCGM 文件中沒有名為 PIPE_FP8_ACTIVE 的欄位。[EN] Field 1004 is the ratio of cycles in which any tensor pipe is active; it does not split by precision, so it is not FP8-specific, and the DCGM docs have no PIPE_FP8_ACTIVE field.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "GENL-core-test6_188",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test6_234",
+   "sheetId": "test6_234",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "DCGM FP8 管線活動度指標 (DCGM FP8 Pipe Active / DCGM_FI_PROF_PIPE_FP8_ACTIVE)",
+   "qEn": "Which DCGM profiling field shows how busy the Tensor Cores are during mixed-precision training?",
+   "qZh": "哪一個 DCGM 剖析欄位可顯示混合精度訓練期間 Tensor Core 的忙碌程度？",
+   "options": [
+    {
+     "k": "A",
+     "en": "DCGM_FI_DEV_GPU_UTIL, which only says whether any kernel was running",
+     "zh": "DCGM_FI_DEV_GPU_UTIL，只表示是否有 kernel 在執行"
+    },
+    {
+     "k": "B",
+     "en": "DCGM_FI_DEV_XID_ERROR, the last XID error value",
+     "zh": "DCGM_FI_DEV_XID_ERROR，最近一次 XID 錯誤值"
+    },
+    {
+     "k": "C",
+     "en": "DCGM_FI_DEV_MEM_COPY_UTIL, the memory copy utilization",
+     "zh": "DCGM_FI_DEV_MEM_COPY_UTIL，記憶體複製使用率"
+    },
+    {
+     "k": "D",
+     "en": "DCGM_FI_PROF_TENSOR_UTIL_RATIO, the share of cycles a tensor pipe is active",
+     "zh": "DCGM_FI_PROF_TENSOR_UTIL_RATIO，tensor pipe 活躍週期的比例"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】DCGM_FI_PROF_TENSOR_UTIL_RATIO（欄位 1004，舊稱 PIPE_TENSOR_ACTIVE）才是 Tensor Core 活躍度；GPU_UTIL 只表示有 kernel 在跑，無法反映矩陣單元的使用情況。[EN] DCGM_FI_PROF_TENSOR_UTIL_RATIO (field 1004, formerly PIPE_TENSOR_ACTIVE) shows Tensor Core activity; GPU_UTIL only says a kernel was running and cannot show matrix-unit usage.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【正確 (D)】DCGM_FI_PROF_TENSOR_UTIL_RATIO（欄位 1004，舊稱 PIPE_TENSOR_ACTIVE）才是 Tensor Core 活躍度；GPU_UTIL 只表示有 kernel 在跑，無法反映矩陣單元的使用情況。[EN] DCGM_FI_PROF_TENSOR_UTIL_RATIO (field 1004, formerly PIPE_TENSOR_ACTIVE) shows Tensor Core activity; GPU_UTIL only says a kernel was running and cannot show matrix-unit usage."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html",
+   "rewriteOf": "GENL-core-test6_234",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test3_108",
+   "sheetId": "test3_108",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 命名空間映射與環境變數設定 (Enroot Namespace Mapping & Environment Variables)",
+   "qEn": "Which enroot start option asks to be remapped to root inside the container?",
+   "qZh": "哪一個 enroot start 選項會要求在容器內被重新映射為 root？",
+   "options": [
+    {
+     "k": "A",
+     "en": "--rw, which makes the container root filesystem writable",
+     "zh": "--rw，讓容器根檔案系統可寫入"
+    },
+    {
+     "k": "B",
+     "en": "--mount, which mounts a host path inside the container",
+     "zh": "--mount，把主機路徑掛載進容器"
+    },
+    {
+     "k": "C",
+     "en": "--env, which exports an environment variable inside the container",
+     "zh": "--env，在容器內匯出環境變數"
+    },
+    {
+     "k": "D",
+     "en": "--root, which remaps the user to root inside the container",
+     "zh": "--root，在容器內把使用者重新映射為 root"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】enroot start 的 --root 選項「Ask to be remapped to root inside the container」；--rw、--mount、--env 各有不同用途。[EN] enroot start --root asks to be remapped to root inside the container; --rw, --mount and --env do different jobs.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【正確 (D)】enroot start 的 --root 選項「Ask to be remapped to root inside the container」；--rw、--mount、--env 各有不同用途。[EN] enroot start --root asks to be remapped to root inside the container; --rw, --mount and --env do different jobs."
+   },
+   "evidence": "【官方文件核對】https://github.com/NVIDIA/enroot",
+   "sourceUrl": "https://github.com/NVIDIA/enroot",
+   "rewriteOf": "AII-bulk-test3_108",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test3_026",
+   "sheetId": "test3_026",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 環境變數繼承 (Enroot Environment Variable Passthrough)",
+   "qEn": "Which enroot start option exports an environment variable inside the container?",
+   "qZh": "哪一個 enroot start 選項會在容器內匯出環境變數？",
+   "options": [
+    {
+     "k": "A",
+     "en": "-e, --env KEY[=VAL], which exports the variable inside the container",
+     "zh": "-e, --env KEY[=VAL]，在容器內匯出該變數"
+    },
+    {
+     "k": "B",
+     "en": "-w, --rw, which makes the root filesystem writable",
+     "zh": "-w, --rw，讓根檔案系統可寫入"
+    },
+    {
+     "k": "C",
+     "en": "-m, --mount FSTAB, which mounts a host path in the container",
+     "zh": "-m, --mount FSTAB，把主機路徑掛載進容器"
+    },
+    {
+     "k": "D",
+     "en": "--root, which remaps the user to root",
+     "zh": "--root，把使用者重新映射為 root"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】enroot start 與 exec 使用 -e/--env KEY[=VAL] 在容器內匯出環境變數；不存在 ENROOT_KEEP_ENV 這個設定。[EN] enroot start and exec use -e/--env KEY[=VAL] to export a variable inside the container; there is no ENROOT_KEEP_ENV setting.",
+   "rationales": {
+    "A": "【正確 (A)】enroot start 與 exec 使用 -e/--env KEY[=VAL] 在容器內匯出環境變數；不存在 ENROOT_KEEP_ENV 這個設定。[EN] enroot start and exec use -e/--env KEY[=VAL] to export a variable inside the container; there is no ENROOT_KEEP_ENV setting.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://github.com/NVIDIA/enroot",
+   "sourceUrl": "https://github.com/NVIDIA/enroot",
+   "rewriteOf": "AII-bulk-test3_026",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test3_240",
+   "sheetId": "test3_240",
+   "track": "AII",
+   "group": "bulk",
+   "test": 3,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Enroot 容器自訂目錄掛載 (Enroot Mount Configuration)",
+   "qEn": "Which enroot start option mounts a host directory into the container at runtime?",
+   "qZh": "哪一個 enroot start 選項可在執行時把主機目錄掛載進容器？",
+   "options": [
+    {
+     "k": "A",
+     "en": "--root, which remaps the user to root",
+     "zh": "--root，把使用者重新映射為 root"
+    },
+    {
+     "k": "B",
+     "en": "-w, --rw, which makes the root filesystem writable",
+     "zh": "-w, --rw，讓根檔案系統可寫入"
+    },
+    {
+     "k": "C",
+     "en": "-e, --env, which exports an environment variable",
+     "zh": "-e, --env，匯出環境變數"
+    },
+    {
+     "k": "D",
+     "en": "-m, --mount FSTAB, which performs a mount from the host inside the container",
+     "zh": "-m, --mount FSTAB，從主機在容器內執行掛載"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】enroot start 的 -m/--mount FSTAB 會從主機把路徑掛載進容器（fstab 風格，以冒號分隔）。[EN] enroot start -m/--mount FSTAB performs a mount from the host inside the container, in fstab style with colon-separated fields.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【正確 (D)】enroot start 的 -m/--mount FSTAB 會從主機把路徑掛載進容器（fstab 風格，以冒號分隔）。[EN] enroot start -m/--mount FSTAB performs a mount from the host inside the container, in fstab style with colon-separated fields."
+   },
+   "evidence": "【官方文件核對】https://github.com/NVIDIA/enroot",
+   "sourceUrl": "https://github.com/NVIDIA/enroot",
+   "rewriteOf": "AII-bulk-test3_240",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test6_186",
+   "sheetId": "test6_186",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "NCCL 確定性執行環境變數 (NCCL Deterministic Execution: NCCL_DETERMINISTIC)",
+   "qEn": "Which environment variable restricts NCCL to a specific collective algorithm such as Ring or Tree?",
+   "qZh": "哪一個環境變數可把 NCCL 限制為特定的集合通訊演算法，例如 Ring 或 Tree？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NCCL_P2P_DISABLE, which disables direct GPU peer-to-peer transfers",
+     "zh": "NCCL_P2P_DISABLE，停用 GPU 之間的直接點對點傳輸"
+    },
+    {
+     "k": "B",
+     "en": "NCCL_ALGO, which selects the algorithm NCCL may use",
+     "zh": "NCCL_ALGO，選擇 NCCL 可使用的演算法"
+    },
+    {
+     "k": "C",
+     "en": "NCCL_IB_HCA, which selects the InfiniBand adapters to use",
+     "zh": "NCCL_IB_HCA，選擇要使用的 InfiniBand 網卡"
+    },
+    {
+     "k": "D",
+     "en": "NCCL_SOCKET_IFNAME, which selects the socket network interface",
+     "zh": "NCCL_SOCKET_IFNAME，選擇 socket 使用的網路介面"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】NCCL_ALGO 設定 NCCL 可使用的演算法（如 Ring、Tree）；NCCL 文件中沒有 NCCL_DETERMINISTIC 這個變數。[EN] NCCL_ALGO sets which algorithms NCCL may use (such as Ring or Tree); the NCCL docs have no NCCL_DETERMINISTIC variable.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【正確 (B)】NCCL_ALGO 設定 NCCL 可使用的演算法（如 Ring、Tree）；NCCL 文件中沒有 NCCL_DETERMINISTIC 這個變數。[EN] NCCL_ALGO sets which algorithms NCCL may use (such as Ring or Tree); the NCCL docs have no NCCL_DETERMINISTIC variable.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html",
+   "rewriteOf": "GENL-core-test6_186",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test4_250",
+   "sheetId": "test4_250",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.2 NCCL 集合通訊測試、HPL 燃機驗證與跨節點頻寬調優 (nccl-tests, HPL Validation & PCIe/NUMA Affinity Tuning)",
+   "topic": "NCCL 拓撲圖檔案環境變數 (NCCL_GRAPH_FILE)",
+   "qEn": "Which NCCL environment variable points NCCL to an XML file that describes the system topology, to be loaded before it detects the topology itself?",
+   "qZh": "哪一個 NCCL 環境變數可指向描述系統拓撲的 XML 檔，讓 NCCL 在自行偵測拓撲之前先載入？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NCCL_ALGO=RING, which restricts the algorithm to ring",
+     "zh": "NCCL_ALGO=RING，將演算法限制為 ring"
+    },
+    {
+     "k": "B",
+     "en": "NCCL_TOPO_FILE, which gives the path of the topology XML file",
+     "zh": "NCCL_TOPO_FILE，提供拓撲 XML 檔的路徑"
+    },
+    {
+     "k": "C",
+     "en": "NCCL_DEBUG_SUBSYS=INIT, which limits debug output to initialization",
+     "zh": "NCCL_DEBUG_SUBSYS=INIT，將除錯輸出限於初始化階段"
+    },
+    {
+     "k": "D",
+     "en": "NCCL_TOPO_DUMP_FILE, which only writes the detected topology to a file",
+     "zh": "NCCL_TOPO_DUMP_FILE，只把偵測到的拓撲寫入檔案"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】NCCL_TOPO_FILE 指定拓撲 XML 檔；NCCL_TOPO_DUMP_FILE 只是把偵測結果輸出成檔案，方向相反。[EN] NCCL_TOPO_FILE gives the topology XML file; NCCL_TOPO_DUMP_FILE only writes out what NCCL detected, which is the opposite direction.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【正確 (B)】NCCL_TOPO_FILE 指定拓撲 XML 檔；NCCL_TOPO_DUMP_FILE 只是把偵測結果輸出成檔案，方向相反。[EN] NCCL_TOPO_FILE gives the topology XML file; NCCL_TOPO_DUMP_FILE only writes out what NCCL detected, which is the opposite direction.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html",
+   "rewriteOf": "AII-bulk-test4_250",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test5_238",
+   "sheetId": "test5_238",
+   "track": "AII",
+   "group": "bulk",
+   "test": 5,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.2 NCCL 集合通訊測試、HPL 燃機驗證與跨節點頻寬調優 (nccl-tests, HPL Validation & PCIe/NUMA Affinity Tuning)",
+   "topic": "NCCL 網路介面旗標設定 (NCCL Environment Tuning / NCCL_IB_DISABLE)",
+   "qEn": "Which settings make NCCL skip the InfiniBand/RoCE verbs transport and use TCP sockets on a named network interface?",
+   "qZh": "哪組設定會讓 NCCL 略過 InfiniBand/RoCE verbs 傳輸，改用指定網路介面上的 TCP socket？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NCCL_P2P_DISABLE=1 together with NCCL_IB_HCA=mlx5_0",
+     "zh": "NCCL_P2P_DISABLE=1 搭配 NCCL_IB_HCA=mlx5_0"
+    },
+    {
+     "k": "B",
+     "en": "NCCL_NET_GDR_LEVEL=0 together with NCCL_ALGO=RING",
+     "zh": "NCCL_NET_GDR_LEVEL=0 搭配 NCCL_ALGO=RING"
+    },
+    {
+     "k": "C",
+     "en": "NCCL_IB_DISABLE=0 together with NCCL_SOCKET_IFNAME=ib0",
+     "zh": "NCCL_IB_DISABLE=0 搭配 NCCL_SOCKET_IFNAME=ib0"
+    },
+    {
+     "k": "D",
+     "en": "NCCL_IB_DISABLE=1 together with NCCL_SOCKET_IFNAME=<interface>",
+     "zh": "NCCL_IB_DISABLE=1 搭配 NCCL_SOCKET_IFNAME=<介面>"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NCCL_IB_DISABLE=1 停用 IB/RoCE verbs 傳輸並退回 socket，NCCL_SOCKET_IFNAME 指定使用的網路介面；NCCL 沒有 NCCL_SOCKET_IFACE 這個變數。[EN] NCCL_IB_DISABLE=1 turns off the IB/RoCE verbs transport so NCCL falls back to sockets, and NCCL_SOCKET_IFNAME picks the interface; there is no NCCL_SOCKET_IFACE variable.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【正確 (D)】NCCL_IB_DISABLE=1 停用 IB/RoCE verbs 傳輸並退回 socket，NCCL_SOCKET_IFNAME 指定使用的網路介面；NCCL 沒有 NCCL_SOCKET_IFACE 這個變數。[EN] NCCL_IB_DISABLE=1 turns off the IB/RoCE verbs transport so NCCL falls back to sockets, and NCCL_SOCKET_IFNAME picks the interface; there is no NCCL_SOCKET_IFACE variable."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html",
+   "rewriteOf": "AII-bulk-test5_238",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test4_177",
+   "sheetId": "test4_177",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Slurm 資源調度配置 (Slurm SelectTypeParameters)",
+   "qEn": "Which combination ensures that a Slurm job can only access the GPUs allocated to it?",
+   "qZh": "哪一組設定可確保 Slurm 作業只能存取分配給它的 GPU？",
+   "options": [
+    {
+     "k": "A",
+     "en": "SelectTypeParameters=CR_Socket together with manual nice values",
+     "zh": "SelectTypeParameters=CR_Socket 搭配手動調整 nice 值"
+    },
+    {
+     "k": "B",
+     "en": "PriorityType=priority/multifactor alone, with no GRES or cgroup settings",
+     "zh": "只設定 PriorityType=priority/multifactor，不設定 GRES 或 cgroup"
+    },
+    {
+     "k": "C",
+     "en": "GresTypes=gpu in slurm.conf together with ConstrainDevices=yes in cgroup.conf",
+     "zh": "slurm.conf 的 GresTypes=gpu 搭配 cgroup.conf 的 ConstrainDevices=yes"
+    },
+    {
+     "k": "D",
+     "en": "SchedulerType=sched/backfill, which only changes how jobs are queued",
+     "zh": "SchedulerType=sched/backfill，只改變作業排隊方式"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】GPU 以 GRES 配置，並由 cgroup.conf 的 ConstrainDevices=yes 限制作業只能使用分配到的裝置；CR_ONE_GPU_PER_CORE 並不存在（CR 選項只管 CPU/記憶體等）。[EN] GPUs are allocated as GRES and cgroup.conf ConstrainDevices=yes limits a job to its allocated devices; CR_ONE_GPU_PER_CORE does not exist (the CR options cover CPU and memory).",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【正確 (C)】GPU 以 GRES 配置，並由 cgroup.conf 的 ConstrainDevices=yes 限制作業只能使用分配到的裝置；CR_ONE_GPU_PER_CORE 並不存在（CR 選項只管 CPU/記憶體等）。[EN] GPUs are allocated as GRES and cgroup.conf ConstrainDevices=yes limits a job to its allocated devices; CR_ONE_GPU_PER_CORE does not exist (the CR options cover CPU and memory).",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://slurm.schedmd.com/cgroup.conf.html",
+   "sourceUrl": "https://slurm.schedmd.com/cgroup.conf.html",
+   "rewriteOf": "AII-bulk-test4_177",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test1_221",
+   "sheetId": "test1_221",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "TensorRT-LLM 延遲指標日誌配置 (TensorRT-LLM Latency Logging & Benchmarking Flags)",
+   "qEn": "Which environment variable sets the log verbosity of TensorRT-LLM, for example to TRACE for tensor shape details?",
+   "qZh": "哪一個環境變數可設定 TensorRT-LLM 的日誌詳細程度，例如設為 TRACE 以取得張量形狀資訊？",
+   "options": [
+    {
+     "k": "A",
+     "en": "TLLM_LOG_LEVEL, for example export TLLM_LOG_LEVEL=TRACE",
+     "zh": "TLLM_LOG_LEVEL，例如 export TLLM_LOG_LEVEL=TRACE"
+    },
+    {
+     "k": "B",
+     "en": "TRTLLM_LOG_LEVEL, for example export TRTLLM_LOG_LEVEL=TRACE",
+     "zh": "TRTLLM_LOG_LEVEL，例如 export TRTLLM_LOG_LEVEL=TRACE"
+    },
+    {
+     "k": "C",
+     "en": "CUDA_LOG_LEVEL, for example export CUDA_LOG_LEVEL=TRACE",
+     "zh": "CUDA_LOG_LEVEL，例如 export CUDA_LOG_LEVEL=TRACE"
+    },
+    {
+     "k": "D",
+     "en": "NCCL_DEBUG, which only controls NCCL debug output",
+     "zh": "NCCL_DEBUG，只控制 NCCL 的除錯輸出"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】TensorRT-LLM 疑難排解文件使用 export TLLM_LOG_LEVEL=TRACE 取得引擎與 context 的執行期資訊；TRTLLM_LOG_LEVEL 並非文件中的變數名稱。[EN] The TensorRT-LLM troubleshooting guide uses export TLLM_LOG_LEVEL=TRACE for runtime engine and context details; TRTLLM_LOG_LEVEL is not the documented name.",
+   "rationales": {
+    "A": "【正確 (A)】TensorRT-LLM 疑難排解文件使用 export TLLM_LOG_LEVEL=TRACE 取得引擎與 context 的執行期資訊；TRTLLM_LOG_LEVEL 並非文件中的變數名稱。[EN] The TensorRT-LLM troubleshooting guide uses export TLLM_LOG_LEVEL=TRACE for runtime engine and context details; TRTLLM_LOG_LEVEL is not the documented name.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://nvidia.github.io/TensorRT-LLM/reference/troubleshooting.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/reference/troubleshooting.html",
+   "rewriteOf": "GENL-core-test1_221",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "GENL-core-test1_238",
+   "sheetId": "test1_238",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.2 Triton 推論伺服器、多適配器動態部署與 NIM 微服務 (Triton Inference Server, Multi-LoRA & NVIDIA NIM)",
+   "topic": "Triton 模型儲存庫路徑隔離配置 (Triton Model Repository Isolation Configuration)",
+   "qEn": "Which tritonserver option sets the path of the model repository?",
+   "qZh": "哪一個 tritonserver 選項可設定模型儲存庫（model repository）的路徑？",
+   "options": [
+    {
+     "k": "A",
+     "en": "--model-repository, for example tritonserver --model-repository=/models",
+     "zh": "--model-repository，例如 tritonserver --model-repository=/models"
+    },
+    {
+     "k": "B",
+     "en": "--http-port, which sets the HTTP endpoint port",
+     "zh": "--http-port，設定 HTTP 端點埠"
+    },
+    {
+     "k": "C",
+     "en": "--log-verbose, which raises the logging verbosity",
+     "zh": "--log-verbose，提高日誌詳細程度"
+    },
+    {
+     "k": "D",
+     "en": "--model-control-mode, which selects how models are loaded and unloaded",
+     "zh": "--model-control-mode，選擇模型載入與卸載方式"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】以 --model-repository=<路徑> 指定模型儲存庫；Triton 沒有 TRITON_SERVER_MODEL_REPOSITORY 環境變數。[EN] The model repository is given with --model-repository=<path>; Triton has no TRITON_SERVER_MODEL_REPOSITORY environment variable.",
+   "rationales": {
+    "A": "【正確 (A)】以 --model-repository=<路徑> 指定模型儲存庫；Triton 沒有 TRITON_SERVER_MODEL_REPOSITORY 環境變數。[EN] The model repository is given with --model-repository=<path>; Triton has no TRITON_SERVER_MODEL_REPOSITORY environment variable.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/quickstart.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/quickstart.html",
+   "rewriteOf": "GENL-core-test1_238",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test4_090",
+   "sheetId": "test4_090",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA 容器執行階段設定檔 (/etc/nvidia/nvidia-container-runtime.json)",
+   "qEn": "Where is the default configuration file of the NVIDIA Container Toolkit runtime?",
+   "qZh": "NVIDIA Container Toolkit 執行環境的預設設定檔位於何處？",
+   "options": [
+    {
+     "k": "A",
+     "en": "/etc/nvidia/nvidia-container-runtime.json",
+     "zh": "/etc/nvidia/nvidia-container-runtime.json"
+    },
+    {
+     "k": "B",
+     "en": "/etc/docker/nvidia-cache.conf",
+     "zh": "/etc/docker/nvidia-cache.conf"
+    },
+    {
+     "k": "C",
+     "en": "/etc/nvidia-container-runtime/config.toml",
+     "zh": "/etc/nvidia-container-runtime/config.toml"
+    },
+    {
+     "k": "D",
+     "en": "/var/lib/nvidia/runtime.yaml",
+     "zh": "/var/lib/nvidia/runtime.yaml"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】預設設定檔是 /etc/nvidia-container-runtime/config.toml；nvidia-ctk config 預設讀取此檔。[EN] The default config file is /etc/nvidia-container-runtime/config.toml, which nvidia-ctk config reads by default.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【正確 (C)】預設設定檔是 /etc/nvidia-container-runtime/config.toml；nvidia-ctk config 預設讀取此檔。[EN] The default config file is /etc/nvidia-container-runtime/config.toml, which nvidia-ctk config reads by default.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html",
+   "rewriteOf": "AII-bulk-test4_090",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test4_142",
+   "sheetId": "test4_142",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "GPU 列重映射持續性記錄目錄 (GPU Row Remapping Persistent Log Directory)",
+   "qEn": "Which nvidia-smi display query reports row remapping information of the GPUs?",
+   "qZh": "哪一個 nvidia-smi 顯示查詢可回報 GPU 的列重新映射資訊？",
+   "options": [
+    {
+     "k": "A",
+     "en": "nvidia-smi -q -d ECC_MODE_ONLY",
+     "zh": "nvidia-smi -q -d ECC_MODE_ONLY"
+    },
+    {
+     "k": "B",
+     "en": "nvidia-smi -q -d ROW_REMAPPER",
+     "zh": "nvidia-smi -q -d ROW_REMAPPER"
+    },
+    {
+     "k": "C",
+     "en": "nvidia-smi -q -d FAN_SPEED",
+     "zh": "nvidia-smi -q -d FAN_SPEED"
+    },
+    {
+     "k": "D",
+     "en": "nvidia-smi -q -d REMAP_LOG",
+     "zh": "nvidia-smi -q -d REMAP_LOG"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】nvidia-smi -q -d 的顯示類型包含 ROW_REMAPPER；也可用 --query-remapped-rows 以 CSV 查詢。沒有 /var/log/nvidia-db/ 這種標準位置。[EN] nvidia-smi -q -d accepts ROW_REMAPPER as a display type, and --query-remapped-rows gives CSV output; there is no standard /var/log/nvidia-db/ location.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "B": "【正確 (B)】nvidia-smi -q -d 的顯示類型包含 ROW_REMAPPER；也可用 --query-remapped-rows 以 CSV 查詢。沒有 /var/log/nvidia-db/ 這種標準位置。[EN] nvidia-smi -q -d accepts ROW_REMAPPER as a display type, and --query-remapped-rows gives CSV output; there is no standard /var/log/nvidia-db/ location.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test4_142",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  },
+  {
+   "id": "AII-bulk-test6_096",
+   "sheetId": "test6_096",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "NVIDIA Persistence Daemon 組態目錄 (/etc/nvidia/)",
+   "qEn": "Which nvidia-smi option sets the persistence mode of the target GPUs?",
+   "qZh": "哪一個 nvidia-smi 選項可設定目標 GPU 的 persistence mode？",
+   "options": [
+    {
+     "k": "A",
+     "en": "-pm, --persistence-mode=MODE, which requires root",
+     "zh": "-pm, --persistence-mode=MODE，需要 root 權限"
+    },
+    {
+     "k": "B",
+     "en": "-r, --gpu-reset, which resets the GPU",
+     "zh": "-r, --gpu-reset，重設 GPU"
+    },
+    {
+     "k": "C",
+     "en": "-ac, --applications-clocks, which sets application clocks",
+     "zh": "-ac, --applications-clocks，設定應用程式時脈"
+    },
+    {
+     "k": "D",
+     "en": "--query-remapped-rows, which reports remapped rows",
+     "zh": "--query-remapped-rows，回報已重新映射的列"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】-pm/--persistence-mode 設定 persistence mode（需 root）；/etc/nvidia/ 並非 persistence daemon 的標準設定範本目錄。[EN] -pm/--persistence-mode sets the persistence mode (root required); /etc/nvidia/ is not a standard template directory for the persistence daemon.",
+   "rationales": {
+    "A": "【正確 (A)】-pm/--persistence-mode 設定 persistence mode（需 root）；/etc/nvidia/ 並非 persistence daemon 的標準設定範本目錄。[EN] -pm/--persistence-mode sets the persistence mode (root required); /etc/nvidia/ is not a standard template directory for the persistence daemon.",
+    "B": "【錯誤 (B)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "C": "【錯誤 (C)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for.",
+    "D": "【錯誤 (D)】此選項與題目所問的欄位、變數或選項不符。[EN] This option does not match what the question asks for."
+   },
+   "evidence": "【官方文件核對】https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+   "rewriteOf": "AII-bulk-test6_096",
+   "review": "rewritten-verified-against-docs",
+   "tier": "B-fix"
+  }
+ ]
+}

@@ -1,0 +1,909 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-03",
+ "items": [
+  {
+   "id": "AII-bulk-test1_121",
+   "sheetId": "test1_121",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.1 BMC / Redfish 帶外管理、BIOS 與韌體更新 (BMC / IPMI / Redfish, BIOS & Firmware Updates)",
+   "topic": "系統事件日誌嚴重性等級 (System Event Log Severity Levels / Critical Alert)",
+   "qEn": "Which severity level is normally assigned to an enclosure over-temperature event that needs immediate action?",
+   "qZh": "哪一種嚴重性等級通常會指派給需要立即處理的機箱過溫事件？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Debug",
+     "zh": "Debug（除錯）"
+    },
+    {
+     "k": "B",
+     "en": "Critical",
+     "zh": "Critical（嚴重）"
+    },
+    {
+     "k": "C",
+     "en": "Notice",
+     "zh": "Notice（通知）"
+    },
+    {
+     "k": "D",
+     "en": "Informational",
+     "zh": "Informational（資訊）"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】超出溫度上限且需立即處理的事件屬於 Critical（嚴重）等級；Informational、Notice、Debug 只用於一般訊息。[EN] An over-temperature event that needs immediate action is Critical; Informational, Notice and Debug are for ordinary messages.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】超出溫度上限且需立即處理的事件屬於 Critical（嚴重）等級；Informational、Notice、Debug 只用於一般訊息。[EN] An over-temperature event that needs immediate action is Critical; Informational, Notice and Debug are for ordinary messages.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "rewriteOf": "AII-bulk-test1_121",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_126",
+   "sheetId": "test1_126",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "多實例 GPU 硬體隔離 (MIG Hardware Level Physical Isolation)",
+   "qEn": "Which GPU partitioning feature on an H100 gives each partition its own dedicated compute, cache and memory slices with hardware isolation?",
+   "qZh": "H100 上哪一項 GPU 分割功能，會為每個分割區提供各自專屬的運算、快取與記憶體切片，並具備硬體隔離？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Multi-Instance GPU (MIG), which partitions the GPU in hardware",
+     "zh": "Multi-Instance GPU（MIG），在硬體層分割 GPU"
+    },
+    {
+     "k": "B",
+     "en": "Time-slicing, which switches processes on the same GPU over time",
+     "zh": "時間切片，讓同一顆 GPU 在不同時間輪流服務各程序"
+    },
+    {
+     "k": "C",
+     "en": "MPS, which shares one GPU context among processes in software",
+     "zh": "MPS，在軟體層讓多個程序共用同一個 GPU context"
+    },
+    {
+     "k": "D",
+     "en": "NVLink peer access, which lets GPUs read each other's memory",
+     "zh": "NVLink 對等存取，讓 GPU 互相讀取彼此的記憶體"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】MIG 在硬體層把 GPU 切成多個獨立實例，各有專屬的 SM、快取與記憶體，因此有較強的隔離與服務品質保證。[EN] MIG partitions the GPU in hardware into instances with dedicated SMs, cache and memory, giving stronger isolation and quality of service.",
+   "rationales": {
+    "A": "【正確 (A)】MIG 在硬體層把 GPU 切成多個獨立實例，各有專屬的 SM、快取與記憶體，因此有較強的隔離與服務品質保證。[EN] MIG partitions the GPU in hardware into instances with dedicated SMs, cache and memory, giving stronger isolation and quality of service.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/mig-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/",
+   "rewriteOf": "AII-bulk-test1_126",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_131",
+   "sheetId": "test1_131",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "最大電力消耗與熱設計功耗分析 (System Peak TDP and Current Draw Sizing)",
+   "qEn": "Which specification should a designer use to size the power and cooling of a rack of DGX H100 systems?",
+   "qZh": "設計者應使用哪一項規格，來規劃 DGX H100 機架的電力與散熱？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The maximum system power draw, which is about 10.2 kW per DGX H100",
+     "zh": "系統最大耗電量，每台 DGX H100 約 10.2 kW"
+    },
+    {
+     "k": "B",
+     "en": "The average CPU temperature in an idle room",
+     "zh": "閒置機房中的 CPU 平均溫度"
+    },
+    {
+     "k": "C",
+     "en": "The size of the network uplink",
+     "zh": "網路上行頻寬的大小"
+    },
+    {
+     "k": "D",
+     "en": "The number of GPUs only, ignoring the power draw",
+     "zh": "只看 GPU 數量，不考慮耗電量"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】DGX H100 最大耗電量約 10.2 kW，機架電力與散熱必須依最大值而非平均值規劃。[EN] A DGX H100 draws up to about 10.2 kW, so rack power and cooling must be sized for the maximum, not the average.",
+   "rationales": {
+    "A": "【正確 (A)】DGX H100 最大耗電量約 10.2 kW，機架電力與散熱必須依最大值而非平均值規劃。[EN] A DGX H100 draws up to about 10.2 kW, so rack power and cooling must be sized for the maximum, not the average.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "rewriteOf": "AII-bulk-test1_131",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_139",
+   "sheetId": "test1_139",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存快照即時指標建立機制 (SnapVX Snapshot Creation)",
+   "qEn": "What does creating a SnapVX snapshot do at the moment it is taken?",
+   "qZh": "建立 SnapVX 快照的當下會發生什麼事？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It copies every track of the source to a second set of drives",
+     "zh": "把來源的每個 track 複製到另一組磁碟"
+    },
+    {
+     "k": "B",
+     "en": "It records a point-in-time view using pointers, without an immediate full copy of the data",
+     "zh": "以指標記錄時間點視圖，不會立即完整複製資料"
+    },
+    {
+     "k": "C",
+     "en": "It streams the source volume to magnetic tape",
+     "zh": "把來源磁碟區串流寫入磁帶"
+    },
+    {
+     "k": "D",
+     "en": "It starts synchronous replication to a remote array",
+     "zh": "開始對遠端陣列進行同步複寫"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】SnapVX 快照以指標方式記錄時間點，建立時不需完整複製資料，之後才依變更以 redirect-on-write 方式保存差異。[EN] A SnapVX snapshot records a point in time with pointers, so no full copy is made at creation and only changes are preserved afterwards.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】SnapVX 快照以指標方式記錄時間點，建立時不需完整複製資料，之後才依變更以 redirect-on-write 方式保存差異。[EN] A SnapVX snapshot records a point in time with pointers, so no full copy is made at creation and only changes are preserved afterwards.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symsnapvx.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symsnapvx.md",
+   "rewriteOf": "AII-bulk-test1_139",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_144",
+   "sheetId": "test1_144",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "Quantum-2 自適應繞送與壅塞控制 (Quantum-2 Adaptive Routing and Congestion Control)",
+   "qEn": "Which fabric features of NVIDIA Quantum InfiniBand reduce congestion and packet retries under dense all-to-all traffic?",
+   "qZh": "哪些 NVIDIA Quantum InfiniBand 網路特性，可在高密度 all-to-all 流量下減少壅塞與封包重送？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Blind round-robin across all links with no feedback",
+     "zh": "不看回饋、對所有連結盲目輪流分配"
+    },
+    {
+     "k": "B",
+     "en": "Adaptive routing together with congestion control",
+     "zh": "自適應繞送（adaptive routing）搭配壅塞控制"
+    },
+    {
+     "k": "C",
+     "en": "Always using the oldest path as the fallback",
+     "zh": "永遠以最舊的路徑作為備援"
+    },
+    {
+     "k": "D",
+     "en": "Static manual route pinning on every port",
+     "zh": "在每個連接埠手動固定靜態路由"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】自適應繞送會依壅塞狀況動態選擇路徑，搭配壅塞控制可降低封包丟失與重送。[EN] Adaptive routing picks paths dynamically based on congestion and, together with congestion control, reduces packet loss and retries.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】自適應繞送會依壅塞狀況動態選擇路徑，搭配壅塞控制可降低封包丟失與重送。[EN] Adaptive routing picks paths dynamically based on congestion and, together with congestion control, reduces packet loss and retries.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "AII-bulk-test1_144",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_147",
+   "sheetId": "test1_147",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.1 機房電力、散熱與機櫃硬體部署 (Facility Power, Cooling & Rack Bring-up)",
+   "topic": "資料中心高安培配電單元 (High-Amperage Datacenter Power Distribution Unit: PDU)",
+   "qEn": "Which rack component distributes power from the data center feed to the servers and must be rated for high amperage in AI racks?",
+   "qZh": "哪個機架元件負責把資料中心的電源分配給伺服器，且在 AI 機架中必須支援高電流？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A top-of-rack patch panel",
+     "zh": "機架頂端的跳線面板"
+    },
+    {
+     "k": "B",
+     "en": "A storage processor enclosure",
+     "zh": "儲存處理器機箱"
+    },
+    {
+     "k": "C",
+     "en": "A Power Distribution Unit (PDU)",
+     "zh": "電源分配單元（PDU）"
+    },
+    {
+     "k": "D",
+     "en": "A drive array expansion enclosure",
+     "zh": "磁碟陣列擴充櫃"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】PDU 把供電分配給機架內的伺服器；AI 機架耗電高，需使用高安培（例如三相）規格並採備援設計。[EN] A PDU distributes power to the servers in the rack; AI racks draw a lot, so high-amperage (for example three-phase) redundant PDUs are used.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】PDU 把供電分配給機架內的伺服器；AI 機架耗電高，需使用高安培（例如三相）規格並採備援設計。[EN] A PDU distributes power to the servers in the rack; AI racks draw a lot, so high-amperage (for example three-phase) redundant PDUs are used.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test1_147",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_152",
+   "sheetId": "test1_152",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.3 BlueField DPU、GPUDirect RDMA 與多網路平面拓撲 (BlueField DPU, GPUDirect RDMA & Multi-Rail Fabrics)",
+   "topic": "GPUDirect RDMA 與網路驅動架構 (GPUDirect RDMA & MLNX_OFED)",
+   "qEn": "Which driver stack provides GPUDirect RDMA support so that a ConnectX adapter can access GPU memory directly over InfiniBand?",
+   "qZh": "哪一套驅動程式提供 GPUDirect RDMA 支援，讓 ConnectX 網卡可透過 InfiniBand 直接存取 GPU 記憶體？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A Bluetooth driver",
+     "zh": "藍牙驅動程式"
+    },
+    {
+     "k": "B",
+     "en": "A legacy SCSI bus driver",
+     "zh": "舊式 SCSI 匯流排驅動程式"
+    },
+    {
+     "k": "C",
+     "en": "The NVIDIA networking driver stack (MLNX_OFED / DOCA-OFED) with GPUDirect RDMA support",
+     "zh": "具備 GPUDirect RDMA 支援的 NVIDIA 網路驅動堆疊（MLNX_OFED／DOCA-OFED）"
+    },
+    {
+     "k": "D",
+     "en": "A SATA controller driver",
+     "zh": "SATA 控制器驅動程式"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】NVIDIA 網路驅動堆疊（OFED）搭配 GPU 驅動的對等記憶體模組，使網卡可繞過主機 CPU 緩衝直接存取 GPU 記憶體。[EN] The NVIDIA networking driver stack (OFED) together with the GPU peer-memory module lets the NIC access GPU memory directly, bypassing host CPU buffers.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】NVIDIA 網路驅動堆疊（OFED）搭配 GPU 驅動的對等記憶體模組，使網卡可繞過主機 CPU 緩衝直接存取 GPU 記憶體。[EN] The NVIDIA networking driver stack (OFED) together with the GPU peer-memory module lets the NIC access GPU memory directly, bypassing host CPU buffers.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/cuda/gpudirect-rdma/",
+   "sourceUrl": "https://docs.nvidia.com/cuda/gpudirect-rdma/",
+   "rewriteOf": "AII-bulk-test1_152",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_154",
+   "sheetId": "test1_154",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "VMware 儲存整合 API (vSphere Storage APIs - VAAI / VASA)",
+   "qEn": "Which VMware storage APIs let ESXi offload storage operations to the array and let the array report its capabilities?",
+   "qZh": "哪些 VMware 儲存 API 可讓 ESXi 把儲存作業卸載給陣列，並讓陣列回報其功能？",
+   "options": [
+    {
+     "k": "A",
+     "en": "VAAI and VASA",
+     "zh": "VAAI 與 VASA"
+    },
+    {
+     "k": "B",
+     "en": "RS-232 serial links",
+     "zh": "RS-232 序列連線"
+    },
+    {
+     "k": "C",
+     "en": "A floppy disk controller",
+     "zh": "軟碟控制器"
+    },
+    {
+     "k": "D",
+     "en": "Telnet on port 23",
+     "zh": "連接埠 23 的 Telnet"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】VAAI 讓 ESXi 把複製、清零等作業卸載給陣列；VASA 讓陣列向 vSphere 回報儲存能力與狀態。[EN] VAAI lets ESXi offload operations such as copy and zeroing to the array, and VASA lets the array report storage capabilities and status to vSphere.",
+   "rationales": {
+    "A": "【正確 (A)】VAAI 讓 ESXi 把複製、清零等作業卸載給陣列；VASA 讓陣列向 vSphere 回報儲存能力與狀態。[EN] VAAI lets ESXi offload operations such as copy and zeroing to the array, and VASA lets the array report storage capabilities and status to vSphere.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.vmware.com/en/VMware-vSphere/",
+   "sourceUrl": "https://docs.vmware.com/en/VMware-vSphere/",
+   "rewriteOf": "AII-bulk-test1_154",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_157",
+   "sheetId": "test1_157",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "DGX 節點間 NDR InfiniBand 網路頻寬 (NDR 400 Gb/s InfiniBand Fabric)",
+   "qEn": "What is the per-NIC bandwidth of the InfiniBand compute fabric that connects DGX H100 systems to the switches?",
+   "qZh": "連接 DGX H100 與交換器的 InfiniBand 運算網路，每張網卡的頻寬是多少？",
+   "options": [
+    {
+     "k": "A",
+     "en": "400 Gb/s (NDR)",
+     "zh": "400 Gb/s（NDR）"
+    },
+    {
+     "k": "B",
+     "en": "56 Gb/s",
+     "zh": "56 Gb/s"
+    },
+    {
+     "k": "C",
+     "en": "100 Gb/s",
+     "zh": "100 Gb/s"
+    },
+    {
+     "k": "D",
+     "en": "200 Gb/s",
+     "zh": "200 Gb/s"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】DGX H100 的運算網路使用 ConnectX-7 網卡，每張 400 Gb/s（NDR InfiniBand）。[EN] The DGX H100 compute fabric uses ConnectX-7 adapters at 400 Gb/s each (NDR InfiniBand).",
+   "rationales": {
+    "A": "【正確 (A)】DGX H100 的運算網路使用 ConnectX-7 網卡，每張 400 Gb/s（NDR InfiniBand）。[EN] The DGX H100 compute fabric uses ConnectX-7 adapters at 400 Gb/s each (NDR InfiniBand).",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/",
+   "rewriteOf": "AII-bulk-test1_157",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_163",
+   "sheetId": "test1_163",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "跨站點 DGX 叢集長途 InfiniBand 災難復原架構 (Multi-Site DGX SuperPOD WAN IB Disaster Recovery)",
+   "qEn": "What is the preferred way to protect a large AI cluster against the loss of a whole data center site?",
+   "qZh": "要保護大型 AI 叢集不因整個資料中心站點損失而受害，偏好的做法是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Keep snapshots on the same drives as the primary data",
+     "zh": "把快照存在與主要資料相同的磁碟上"
+    },
+    {
+     "k": "B",
+     "en": "Replicate checkpoints and data to a geographically separate site",
+     "zh": "把檢查點與資料複寫到地理上分開的站點"
+    },
+    {
+     "k": "C",
+     "en": "Store checkpoints only on one engineer's workstation",
+     "zh": "只把檢查點存在某位工程師的工作站"
+    },
+    {
+     "k": "D",
+     "en": "Add more patch cords between nearby racks",
+     "zh": "在相鄰機架之間多接幾條跳線"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】跨站點防護需要把資料與檢查點複寫到地理上分離的站點，同一站點內的快照或線路備援無法防範整站損失。[EN] Surviving the loss of a site requires replicating data and checkpoints to a geographically separate site; snapshots or cabling redundancy inside one site cannot.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】跨站點防護需要把資料與檢查點複寫到地理上分離的站點，同一站點內的快照或線路備援無法防範整站損失。[EN] Surviving the loss of a site requires replicating data and checkpoints to a geographically separate site; snapshots or cabling redundancy inside one site cannot.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "AII-bulk-test1_163",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_165",
+   "sheetId": "test1_165",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA DeepStream 視訊分析管線架構 (NVIDIA DeepStream SDK Video Analytics Pipeline)",
+   "qEn": "Which NVIDIA SDK provides a GPU-accelerated pipeline for analyzing multiple video streams?",
+   "qZh": "哪一套 NVIDIA SDK 提供以 GPU 加速、可分析多路影像串流的管線？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA Fabric Manager",
+     "zh": "NVIDIA Fabric Manager"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA DCGM",
+     "zh": "NVIDIA DCGM"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA DeepStream SDK",
+     "zh": "NVIDIA DeepStream SDK"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA NCCL",
+     "zh": "NVIDIA NCCL"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】DeepStream SDK 以 GStreamer 為基礎，提供多路影像串流的 GPU 加速分析管線。[EN] The DeepStream SDK is based on GStreamer and provides a GPU-accelerated pipeline for analyzing multiple video streams.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】DeepStream SDK 以 GStreamer 為基礎，提供多路影像串流的 GPU 加速分析管線。[EN] The DeepStream SDK is based on GStreamer and provides a GPU-accelerated pipeline for analyzing multiple video streams.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/metropolis/deepstream/dev-guide/",
+   "sourceUrl": "https://docs.nvidia.com/metropolis/deepstream/dev-guide/",
+   "rewriteOf": "AII-bulk-test1_165",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_168",
+   "sheetId": "test1_168",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "PowerMax 雲端遷移與分層整合 (Cloud Mobility for PowerMax)",
+   "qEn": "Which Dell feature lets a PowerMax array move or copy data to public cloud object storage such as AWS S3 or Azure Blob?",
+   "qZh": "哪一項 Dell 功能可讓 PowerMax 陣列把資料搬移或複製到 AWS S3、Azure Blob 等公有雲物件儲存？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Cloud Mobility for PowerMax",
+     "zh": "Cloud Mobility for PowerMax"
+    },
+    {
+     "k": "B",
+     "en": "symaudit, which reads the array audit log",
+     "zh": "symaudit，讀取陣列稽核日誌"
+    },
+    {
+     "k": "C",
+     "en": "TimeFinder Mirror, which copies data between local devices",
+     "zh": "TimeFinder Mirror，在本機裝置之間複製資料"
+    },
+    {
+     "k": "D",
+     "en": "An iSCSI export gateway, which exposes volumes to hosts",
+     "zh": "iSCSI 匯出閘道，把磁碟區提供給主機"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Cloud Mobility for PowerMax 可把資料（例如快照）移到公有雲物件儲存，並可再還原。[EN] Cloud Mobility for PowerMax moves data, such as snapshots, to public cloud object storage and can restore it again.",
+   "rationales": {
+    "A": "【正確 (A)】Cloud Mobility for PowerMax 可把資料（例如快照）移到公有雲物件儲存，並可再還原。[EN] Cloud Mobility for PowerMax moves data, such as snapshots, to public cloud object storage and can restore it again.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_168",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_169",
+   "sheetId": "test1_169",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "NVIDIA 多程序服務 (Multi-Process Service - MPS)",
+   "qEn": "Which NVIDIA feature lets several CUDA processes share one GPU concurrently, with their kernels running on the GPU at the same time?",
+   "qZh": "哪一項 NVIDIA 功能可讓多個 CUDA 程序同時共用一顆 GPU，並讓它們的 kernel 在 GPU 上同時執行？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Putting the GPU into a low-power standby state",
+     "zh": "讓 GPU 進入低功耗待機"
+    },
+    {
+     "k": "B",
+     "en": "Selecting GPUs by the names of folders",
+     "zh": "依資料夾名稱選擇 GPU"
+    },
+    {
+     "k": "C",
+     "en": "Rebooting the node every night",
+     "zh": "每晚重新開機節點"
+    },
+    {
+     "k": "D",
+     "en": "CUDA Multi-Process Service (MPS)",
+     "zh": "CUDA Multi-Process Service（MPS）"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】MPS 讓多個 CUDA 程序共用同一個 GPU context，其 kernel 可在 GPU 上並行執行，提高利用率。[EN] MPS lets several CUDA processes share one GPU context so their kernels can run concurrently, improving utilization.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】MPS 讓多個 CUDA 程序共用同一個 GPU context，其 kernel 可在 GPU 上並行執行，提高利用率。[EN] MPS lets several CUDA processes share one GPU context so their kernels can run concurrently, improving utilization."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deploy/mps/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deploy/mps/index.html",
+   "rewriteOf": "AII-bulk-test1_169",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_171",
+   "sheetId": "test1_171",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "TimeFinder SnapVX 連結目標磁碟區 (SnapVX Linked Target Volumes)",
+   "qEn": "In SnapVX, which devices present the point-in-time data of a snapshot to a host?",
+   "qZh": "在 SnapVX 中，哪些裝置可把快照的時間點資料提供給主機？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The front-end port group",
+     "zh": "前端 port group"
+    },
+    {
+     "k": "B",
+     "en": "The array's cache slots only",
+     "zh": "只有陣列的快取 slot"
+    },
+    {
+     "k": "C",
+     "en": "Linked target devices, to which a snapshot is linked",
+     "zh": "linked target 裝置，快照會連結（link）到這些裝置"
+    },
+    {
+     "k": "D",
+     "en": "The source devices themselves, which keep changing",
+     "zh": "來源裝置本身，內容持續變動"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】把快照連結（link）到 target 裝置後，主機即可透過該 target 存取快照的時間點資料。[EN] Linking a snapshot to a target device lets a host access the snapshot's point-in-time data through that target.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】把快照連結（link）到 target 裝置後，主機即可透過該 target 存取快照的時間點資料。[EN] Linking a snapshot to a target device lets a host access the snapshot's point-in-time data through that target.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symsnapvx.md",
+   "sourceUrl": "https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symsnapvx.md",
+   "rewriteOf": "AII-bulk-test1_171",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_172",
+   "sheetId": "test1_172",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "動態多路徑 I/O 負載平衡演算法 (Dynamic Least Queue Depth / Shortest Response Time MPIO)",
+   "qEn": "Which multipath load-balancing policy sends each I/O down the path with the fewest outstanding requests?",
+   "qZh": "哪一種多路徑負載平衡策略會把每個 I/O 送往待處理請求最少的路徑？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Least queue depth, which picks the path with the fewest queued I/Os",
+     "zh": "Least queue depth，挑選排隊 I/O 最少的路徑"
+    },
+    {
+     "k": "B",
+     "en": "Round robin, which cycles through paths in order",
+     "zh": "Round robin，依序輪流使用各路徑"
+    },
+    {
+     "k": "C",
+     "en": "Fixed path, which always uses one preferred path",
+     "zh": "Fixed path，永遠使用某一條偏好路徑"
+    },
+    {
+     "k": "D",
+     "en": "Failover only, which uses a standby path only after a failure",
+     "zh": "Failover only，只在失效後才使用備用路徑"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Least queue depth（最小佇列深度）依各路徑的待處理 I/O 數量動態選擇路徑，負載較為均衡。[EN] Least queue depth chooses the path dynamically based on outstanding I/Os, which balances load well.",
+   "rationales": {
+    "A": "【正確 (A)】Least queue depth（最小佇列深度）依各路徑的待處理 I/O 數量動態選擇路徑，負載較為均衡。[EN] Least queue depth chooses the path dynamically based on outstanding I/Os, which balances load well.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "sourceUrl": "https://www.dell.com/support/home/en-us/product-support/product/powermax-2500/docs",
+   "rewriteOf": "AII-bulk-test1_172",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_174",
+   "sheetId": "test1_174",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "平行檔案系統與 GPUDirect Storage 架構 (Parallel File Systems & GPUDirect Storage)",
+   "qEn": "Which technology lets a DGX system read from a parallel file system such as Lustre or WekaFS directly into GPU memory?",
+   "qZh": "哪一項技術可讓 DGX 系統把 Lustre 或 WekaFS 等平行檔案系統的資料直接讀入 GPU 記憶體？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A BNC coaxial link",
+     "zh": "BNC 同軸連線"
+    },
+    {
+     "k": "B",
+     "en": "A floppy disk drive",
+     "zh": "軟碟機"
+    },
+    {
+     "k": "C",
+     "en": "A telnet session",
+     "zh": "Telnet 連線"
+    },
+    {
+     "k": "D",
+     "en": "GPUDirect Storage (GDS)",
+     "zh": "GPUDirect Storage（GDS）"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】GPUDirect Storage 在儲存與 GPU 記憶體之間建立直接資料路徑，繞過 CPU 的 bounce buffer。[EN] GPUDirect Storage creates a direct data path between storage and GPU memory, bypassing the CPU bounce buffer.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】GPUDirect Storage 在儲存與 GPU 記憶體之間建立直接資料路徑，繞過 CPU 的 bounce buffer。[EN] GPUDirect Storage creates a direct data path between storage and GPU memory, bypassing the CPU bounce buffer."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/",
+   "rewriteOf": "AII-bulk-test1_174",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_177",
+   "sheetId": "test1_177",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.2 NCCL 集合通訊測試、HPL 燃機驗證與跨節點頻寬調優 (nccl-tests, HPL Validation & PCIe/NUMA Affinity Tuning)",
+   "topic": "叢集分散式追蹤與效能剖析 (NVIDIA Nsight Systems Cluster Profiling)",
+   "qEn": "Which NVIDIA tool provides a system-wide timeline of CPU, GPU, and communication activity to find performance bottlenecks?",
+   "qZh": "哪一個 NVIDIA 工具提供 CPU、GPU 與通訊活動的系統層級時間軸，用來找出效能瓶頸？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA Nsight Systems",
+     "zh": "NVIDIA Nsight Systems"
+    },
+    {
+     "k": "B",
+     "en": "NVIDIA NGC catalog",
+     "zh": "NVIDIA NGC 目錄"
+    },
+    {
+     "k": "C",
+     "en": "NVIDIA Fabric Manager",
+     "zh": "NVIDIA Fabric Manager"
+    },
+    {
+     "k": "D",
+     "en": "NVIDIA Base Command Manager",
+     "zh": "NVIDIA Base Command Manager"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Nsight Systems 提供應用程式在 CPU、GPU 與通訊（含 NCCL）上的系統層級時間軸，用於找出瓶頸。[EN] Nsight Systems gives a system-wide timeline of CPU, GPU and communication (including NCCL) activity to locate bottlenecks.",
+   "rationales": {
+    "A": "【正確 (A)】Nsight Systems 提供應用程式在 CPU、GPU 與通訊（含 NCCL）上的系統層級時間軸，用於找出瓶頸。[EN] Nsight Systems gives a system-wide timeline of CPU, GPU and communication (including NCCL) activity to locate bottlenecks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nsight-systems/",
+   "sourceUrl": "https://docs.nvidia.com/nsight-systems/",
+   "rewriteOf": "AII-bulk-test1_177",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "AII-bulk-test1_182",
+   "sheetId": "test1_182",
+   "track": "AII",
+   "group": "bulk",
+   "test": 1,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "NVSwitch 內部互聯架構 (NVIDIA NVSwitch Fabric Matrix)",
+   "qEn": "Which component lets the GPUs inside a DGX system talk to each other at full NVLink speed without going through PCIe?",
+   "qZh": "哪一個元件讓 DGX 系統內的 GPU 能以完整 NVLink 速度互相通訊，而不必經過 PCIe？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A SATA controller",
+     "zh": "SATA 控制器"
+    },
+    {
+     "k": "B",
+     "en": "A Bluetooth adapter",
+     "zh": "藍牙轉接器"
+    },
+    {
+     "k": "C",
+     "en": "NVSwitch chips, which form an all-to-all NVLink fabric",
+     "zh": "NVSwitch 晶片，構成 all-to-all 的 NVLink 互連"
+    },
+    {
+     "k": "D",
+     "en": "A SCSI bus",
+     "zh": "SCSI 匯流排"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】NVSwitch 把各 GPU 的 NVLink 連成 all-to-all 互連，使 GPU 之間不需經過 PCIe 即可高速通訊。[EN] NVSwitch connects the GPUs' NVLink ports into an all-to-all fabric so GPUs communicate at high speed without PCIe.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】NVSwitch 把各 GPU 的 NVLink 連成 all-to-all 互連，使 GPU 之間不需經過 PCIe 即可高速通訊。[EN] NVSwitch connects the GPUs' NVLink ports into an all-to-all fabric so GPUs communicate at high speed without PCIe.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/",
+   "rewriteOf": "AII-bulk-test1_182",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

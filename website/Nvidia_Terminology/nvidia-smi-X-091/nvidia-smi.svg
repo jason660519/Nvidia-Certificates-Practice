@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="#ecf1e5"/><g font-family="Arial,sans-serif"><text x="35" y="39" font-size="11" font-weight="700" letter-spacing="2" fill="#5f704d">nvidia-smi · GPU MANAGEMENT CLI</text>
+<rect x="60" y="70" width="600" height="250" rx="6" fill="#27371d"/>
+<g font-family="Menlo,Consolas,monospace" font-size="12" fill="#d5ecb8">
+<text x="86" y="102">$ nvidia-smi</text>
+<text x="86" y="130" fill="#9bd243">GPU  Name        Temp  Power   Memory-Usage</text>
+<text x="86" y="154">0    H100 80GB   34C   71W     1234MiB / 81920MiB</text>
+<text x="86" y="178">1    H100 80GB   36C   69W     1180MiB / 81920MiB</text>
+<text x="86" y="206" fill="#9bd243">Utilization   ECC   Clocks</text>
+<text x="86" y="230">97%   98%     On    1980MHz / 2619MHz</text>
+<text x="86" y="258">Processes:   GPU  Memory   Type</text>
+<text x="86" y="282">python3      0    1180MiB  C</text>
+<text x="86" y="306" fill="#9bd243">$ nvidia-smi topo -m   # 顯示 GPU 與 NIC 拓撲</text>
+</g>
+<text x="360" y="352" font-size="12" text-anchor="middle" fill="#436b00">一覽使用率／記憶體／溫度／功耗／ECC／時脈／程序</text>
+<text x="360" y="374" font-size="12" text-anchor="middle" fill="#436b00">-q 深入細節、topo -m 檢視 NVLink／PCIe 與網路拓撲</text>
+<text x="35" y="394" font-size="10" letter-spacing="1" fill="#748264">ILLUSTRATIVE OUTPUT · 數值為示意</text>
+</g></svg>

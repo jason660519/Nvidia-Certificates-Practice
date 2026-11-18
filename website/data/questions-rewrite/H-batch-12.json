@@ -1,0 +1,759 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "H-batch-12",
+ "items": [
+  {
+   "id": "GENL-core-test1_036",
+   "sheetId": "test1_036",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "前綴快取記憶體優化 (KV Cache Reuse / Prefix Caching in TensorRT-LLM Backend)",
+   "qEn": "Which optimization lets the TensorRT-LLM backend skip recomputation for requests that share the same prompt prefix?",
+   "qZh": "哪一種最佳化可讓 TensorRT-LLM backend 對於有相同提示前綴的請求，不必重新計算該前綴？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Time-sliced virtualization of the GPU through a custom driver",
+     "zh": "透過自訂驅動程式對 GPU 做時間切片虛擬化"
+    },
+    {
+     "k": "B",
+     "en": "Scheduling layers across different NUMA nodes",
+     "zh": "把各層排程到不同的 NUMA 節點"
+    },
+    {
+     "k": "C",
+     "en": "Pruning model parameters by magnitude",
+     "zh": "依權重大小剪枝模型參數"
+    },
+    {
+     "k": "D",
+     "en": "Reusing the KV cache blocks of the shared prefix across requests",
+     "zh": "在請求之間重複使用共用前綴的 KV cache 區塊"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】KV cache 區塊重用讓共用相同前綴的請求直接使用已算好的 KV cache，減少預填（prefill）計算與首個 token 延遲。[EN] KV cache block reuse lets requests with the same prefix use already computed KV cache, cutting prefill compute and time to first token.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】KV cache 區塊重用讓共用相同前綴的請求直接使用已算好的 KV cache，減少預填（prefill）計算與首個 token 延遲。[EN] KV cache block reuse lets requests with the same prefix use already computed KV cache, cutting prefill compute and time to first token."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/advanced/kv-cache-reuse.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/advanced/kv-cache-reuse.html",
+   "rewriteOf": "GENL-core-test1_036",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test2_035",
+   "sheetId": "test2_035",
+   "track": "GENL",
+   "group": "core",
+   "test": 2,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "NVIDIA SHARP 網內階層式聚合協議 (NVIDIA SHARP In-Network Computing)",
+   "qEn": "Which NVIDIA technology performs all-reduce style data reduction inside the network switches to speed up collective communication?",
+   "qZh": "哪一項 NVIDIA 技術在網路交換器內執行 all-reduce 這類資料歸約，以加速集合通訊？",
+   "options": [
+    {
+     "k": "A",
+     "en": "ConnectX adapters running in bridge mode",
+     "zh": "以橋接模式運作的 ConnectX 網卡"
+    },
+    {
+     "k": "B",
+     "en": "LinkX cables, which only carry signals",
+     "zh": "LinkX 線材，只負責傳遞訊號"
+    },
+    {
+     "k": "C",
+     "en": "SHARP (Scalable Hierarchical Aggregation and Reduction Protocol)",
+     "zh": "SHARP（Scalable Hierarchical Aggregation and Reduction Protocol）"
+    },
+    {
+     "k": "D",
+     "en": "A top-of-rack router with static routes",
+     "zh": "使用靜態路由的機架頂端路由器"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】SHARP 讓 InfiniBand 交換器在網路內聚合與歸約資料，減少節點間傳輸量並降低 all-reduce 延遲。[EN] SHARP lets InfiniBand switches aggregate and reduce data in the network, cutting inter-node traffic and all-reduce latency.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】SHARP 讓 InfiniBand 交換器在網路內聚合與歸約資料，減少節點間傳輸量並降低 all-reduce 延遲。[EN] SHARP lets InfiniBand switches aggregate and reduce data in the network, cutting inter-node traffic and all-reduce latency.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/sharpv3",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/sharpv3",
+   "rewriteOf": "GENL-core-test2_035",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test2_078",
+   "sheetId": "test2_078",
+   "track": "GENL",
+   "group": "core",
+   "test": 2,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.2 Triton 推論伺服器、多適配器動態部署與 NIM 微服務 (Triton Inference Server, Multi-LoRA & NVIDIA NIM)",
+   "topic": "Triton 模型儲存庫設定檔 config.pbtxt (Triton Model Repository config.pbtxt)",
+   "qEn": "Which file describes the configuration of a model in a Triton model repository, such as inputs, outputs and batching?",
+   "qZh": "哪一個檔案在 Triton 模型儲存庫中描述模型的設定，例如輸入、輸出與批次處理？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A micro-SFP slot description",
+     "zh": "micro-SFP 插槽說明"
+    },
+    {
+     "k": "B",
+     "en": "config.pbtxt in the model directory",
+     "zh": "模型目錄中的 config.pbtxt"
+    },
+    {
+     "k": "C",
+     "en": "An RJ45 wiring diagram",
+     "zh": "RJ45 接線圖"
+    },
+    {
+     "k": "D",
+     "en": "A DB9 serial pin map",
+     "zh": "DB9 序列埠腳位圖"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】config.pbtxt 位於模型目錄，定義輸入／輸出張量、後端、批次處理（如 dynamic_batching）與 instance 群組等設定。[EN] config.pbtxt sits in the model directory and defines input/output tensors, the backend, batching such as dynamic_batching, and instance groups.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】config.pbtxt 位於模型目錄，定義輸入／輸出張量、後端、批次處理（如 dynamic_batching）與 instance 群組等設定。[EN] config.pbtxt sits in the model directory and defines input/output tensors, the backend, batching such as dynamic_batching, and instance groups.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html",
+   "rewriteOf": "GENL-core-test2_078",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test2_098",
+   "sheetId": "test2_098",
+   "track": "GENL",
+   "group": "core",
+   "test": 2,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.2 模型結構、正規化與激活函數 (Model Layers, Normalization & Activations)",
+   "topic": "層正規化架構組件 (Layer Normalization: LayerNorm / RMSNorm)",
+   "qEn": "What is the purpose of layer normalization (LayerNorm or RMSNorm) in a transformer?",
+   "qZh": "Transformer 中的層正規化（LayerNorm 或 RMSNorm）有什麼作用？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It encrypts the model files",
+     "zh": "它加密模型檔案"
+    },
+    {
+     "k": "B",
+     "en": "It stabilizes training by normalizing the activations within each layer",
+     "zh": "它對每一層的啟動值做正規化，以穩定訓練"
+    },
+    {
+     "k": "C",
+     "en": "It routes requests between GPUs",
+     "zh": "它在 GPU 之間轉送請求"
+    },
+    {
+     "k": "D",
+     "en": "It stores the model weights on disk",
+     "zh": "它把模型權重存在磁碟"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】層正規化把每個 token 的啟動值正規化（RMSNorm 只用均方根），讓各層輸入分布穩定，訓練更穩定、收斂更快。[EN] Layer normalization normalizes each token's activations (RMSNorm uses only the root mean square), keeping layer inputs stable so training is steadier and converges faster.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】層正規化把每個 token 的啟動值正規化（RMSNorm 只用均方根），讓各層輸入分布穩定，訓練更穩定、收斂更快。[EN] Layer normalization normalizes each token's activations (RMSNorm uses only the root mean square), keeping layer inputs stable so training is steadier and converges faster.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://arxiv.org/abs/1607.06450",
+   "sourceUrl": "https://arxiv.org/abs/1607.06450",
+   "rewriteOf": "GENL-core-test2_098",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test2_103",
+   "sheetId": "test2_103",
+   "track": "GENL",
+   "group": "core",
+   "test": 2,
+   "domain": "4.0 模型微調、參數高效微調與人類偏好對齊 (Model Fine-Tuning, PEFT & Alignment)",
+   "sub": "4.1 參數高效微調技術 (Parameter-Efficient Fine-Tuning - LoRA / QLoRA / Prefix / P-Tuning)",
+   "topic": "前綴微調注入架構 (Prefix Tuning Integration Frameworks)",
+   "qEn": "Which parameter-efficient fine-tuning method keeps the backbone frozen and learns continuous prefix vectors that are prepended to the attention keys and values?",
+   "qZh": "哪一種參數高效微調方法凍結主幹模型，並學習連續的 prefix 向量，附加到注意力的 key 與 value 前面？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Prefix tuning",
+     "zh": "Prefix tuning"
+    },
+    {
+     "k": "B",
+     "en": "Magnitude pruning, which removes small weights",
+     "zh": "幅度剪枝，移除較小的權重"
+    },
+    {
+     "k": "C",
+     "en": "Post-training quantization, which lowers numeric precision",
+     "zh": "訓練後量化，降低數值精度"
+    },
+    {
+     "k": "D",
+     "en": "Knowledge distillation into a smaller model",
+     "zh": "知識蒸餾到較小的模型"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】Prefix tuning 凍結主幹，只訓練附加在各層注意力 key／value 前的連續 prefix 向量。[EN] Prefix tuning freezes the backbone and trains only continuous prefix vectors prepended to the attention keys and values of each layer.",
+   "rationales": {
+    "A": "【正確 (A)】Prefix tuning 凍結主幹，只訓練附加在各層注意力 key／value 前的連續 prefix 向量。[EN] Prefix tuning freezes the backbone and trains only continuous prefix vectors prepended to the attention keys and values of each layer.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://arxiv.org/abs/2101.00190",
+   "sourceUrl": "https://arxiv.org/abs/2101.00190",
+   "rewriteOf": "GENL-core-test2_103",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test2_129",
+   "sheetId": "test2_129",
+   "track": "GENL",
+   "group": "core",
+   "test": 2,
+   "domain": "7.0 模型評估、安全護欄與負責任 AI (Model Evaluation, Guardrails & Trustworthy AI)",
+   "sub": "7.1 自動化評估指標、基準測試與 LLM 裁判機制 (Evaluation Metrics, Benchmarks & LLM-as-a-Judge)",
+   "topic": "ROUGE 文本重疊評估指標 (ROUGE Score Metric)",
+   "qEn": "Which metric scores generated text, such as summaries, by its n-gram overlap with reference text?",
+   "qZh": "哪一項指標以 n-gram 重疊程度，將生成文字（如摘要）與參考文字比較評分？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Perplexity, which measures how well a model predicts text",
+     "zh": "Perplexity，衡量模型預測文字的能力"
+    },
+    {
+     "k": "B",
+     "en": "GPU utilization percentage",
+     "zh": "GPU 使用率百分比"
+    },
+    {
+     "k": "C",
+     "en": "Throughput in tokens per second",
+     "zh": "每秒 token 吞吐量"
+    },
+    {
+     "k": "D",
+     "en": "ROUGE",
+     "zh": "ROUGE"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】ROUGE 以 n-gram、最長共同子序列等重疊度比較生成文字與參考文字，常用於摘要評估。[EN] ROUGE compares generated text with references through n-gram and longest-common-subsequence overlap and is common for summarization.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】ROUGE 以 n-gram、最長共同子序列等重疊度比較生成文字與參考文字，常用於摘要評估。[EN] ROUGE compares generated text with references through n-gram and longest-common-subsequence overlap and is common for summarization."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://aclanthology.org/W04-1013/",
+   "sourceUrl": "https://aclanthology.org/W04-1013/",
+   "rewriteOf": "GENL-core-test2_129",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test2_137",
+   "sheetId": "test2_137",
+   "track": "GENL",
+   "group": "core",
+   "test": 2,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.1 注意力機制與位置編碼 (Attention Mechanisms & Positional Embeddings)",
+   "topic": "滑動視窗注意力機制 (Sliding Window Attention / SWA)",
+   "qEn": "Which attention variant limits each token to attend only to a fixed window of nearby tokens, cutting the cost of long contexts?",
+   "qZh": "哪一種注意力變體限制每個 token 只關注附近固定視窗內的 token，以降低長上下文的成本？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Random token dropping with no window",
+     "zh": "沒有視窗的隨機 token 丟棄"
+    },
+    {
+     "k": "B",
+     "en": "Full global attention over all tokens",
+     "zh": "對所有 token 的完整全域注意力"
+    },
+    {
+     "k": "C",
+     "en": "Sliding window attention (SWA)",
+     "zh": "滑動視窗注意力（SWA）"
+    },
+    {
+     "k": "D",
+     "en": "Cross attention to an image encoder",
+     "zh": "對影像編碼器的交叉注意力"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】滑動視窗注意力把每個 token 的注意力限制在局部視窗內，計算量與 KV cache 隨視窗而非全長成長。[EN] Sliding window attention limits each token to a local window, so compute and KV cache grow with the window rather than the full length.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】滑動視窗注意力把每個 token 的注意力限制在局部視窗內，計算量與 KV cache 隨視窗而非全長成長。[EN] Sliding window attention limits each token to a local window, so compute and KV cache grow with the window rather than the full length.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://arxiv.org/abs/2004.05150",
+   "sourceUrl": "https://arxiv.org/abs/2004.05150",
+   "rewriteOf": "GENL-core-test2_137",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test2_151",
+   "sheetId": "test2_151",
+   "track": "GENL",
+   "group": "core",
+   "test": 2,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "NCCL 集合通訊庫與張量平行切分 (NVIDIA NCCL & Tensor Parallelism)",
+   "qEn": "Which NVIDIA library provides the all-reduce and all-gather operations that tensor parallelism uses to combine results across GPUs?",
+   "qZh": "哪一個 NVIDIA 函式庫提供 all-reduce 與 all-gather 等操作，讓 tensor parallelism 在 GPU 之間整合結果？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NCCL",
+     "zh": "NCCL"
+    },
+    {
+     "k": "B",
+     "en": "DCGM, which collects GPU telemetry",
+     "zh": "DCGM，收集 GPU 遙測資料"
+    },
+    {
+     "k": "C",
+     "en": "NGC, which hosts containers",
+     "zh": "NGC，提供容器"
+    },
+    {
+     "k": "D",
+     "en": "Triton, which serves models",
+     "zh": "Triton，提供模型服務"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】NCCL 實作 GPU 間的集合通訊（all-reduce、all-gather 等），是 tensor parallelism 的通訊基礎。[EN] NCCL implements GPU collectives such as all-reduce and all-gather, the communication basis of tensor parallelism.",
+   "rationales": {
+    "A": "【正確 (A)】NCCL 實作 GPU 間的集合通訊（all-reduce、all-gather 等），是 tensor parallelism 的通訊基礎。[EN] NCCL implements GPU collectives such as all-reduce and all-gather, the communication basis of tensor parallelism.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/index.html",
+   "rewriteOf": "GENL-core-test2_151",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test3_057",
+   "sheetId": "test3_057",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "非阻塞對稱肥樹網路拓撲 (Non-blocking Symmetric Fat-Tree Topology)",
+   "qEn": "Which network topology gives full bisection bandwidth and a uniform, small number of hops between any two nodes in a large GPU cluster?",
+   "qZh": "哪一種網路拓撲可在大型 GPU 叢集中，讓任意兩節點之間具備完整對分頻寬與一致且較少的躍點？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A bus topology along a single chain",
+     "zh": "沿單一鏈路的匯流排拓撲"
+    },
+    {
+     "k": "B",
+     "en": "A daisy chain of switches",
+     "zh": "交換器串接（daisy chain）"
+    },
+    {
+     "k": "C",
+     "en": "A non-blocking fat-tree",
+     "zh": "無阻塞胖樹（fat-tree）"
+    },
+    {
+     "k": "D",
+     "en": "A single ring of nodes",
+     "zh": "單一環狀節點"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C】無阻塞 fat-tree 在各層維持足夠上行頻寬，任兩節點間躍點數固定且有完整對分頻寬，適合大規模 AI 叢集。[EN] A non-blocking fat-tree keeps enough uplink bandwidth at every level, giving a fixed hop count and full bisection bandwidth between nodes, which suits large AI clusters.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【正確 (C)】無阻塞 fat-tree 在各層維持足夠上行頻寬，任兩節點間躍點數固定且有完整對分頻寬，適合大規模 AI 叢集。[EN] A non-blocking fat-tree keeps enough uplink bandwidth at every level, giving a fixed hop count and full bisection bandwidth between nodes, which suits large AI clusters.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx-superpod/",
+   "sourceUrl": "https://docs.nvidia.com/dgx-superpod/",
+   "rewriteOf": "GENL-core-test3_057",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test3_146",
+   "sheetId": "test3_146",
+   "track": "GENL",
+   "group": "core",
+   "test": 3,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "TensorRT-LLM 建置引擎與 .engine 構件 (TensorRT-LLM trtllm-build Engine)",
+   "qEn": "Which TensorRT-LLM command compiles a checkpoint into an optimized engine for deployment?",
+   "qZh": "哪一個 TensorRT-LLM 指令可把 checkpoint 編譯成可部署的最佳化引擎？",
+   "options": [
+    {
+     "k": "A",
+     "en": "trtllm-build",
+     "zh": "trtllm-build"
+    },
+    {
+     "k": "B",
+     "en": "zip -r, which only archives files",
+     "zh": "zip -r，只封存檔案"
+    },
+    {
+     "k": "C",
+     "en": "git diff, which shows code changes",
+     "zh": "git diff，顯示程式碼差異"
+    },
+    {
+     "k": "D",
+     "en": "vim config.json, which only edits a text file",
+     "zh": "vim config.json，只編輯文字檔"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】trtllm-build 把 checkpoint 編譯為針對特定 GPU 與設定的 TensorRT 引擎（.engine）。[EN] trtllm-build compiles a checkpoint into a TensorRT engine (.engine) tuned for a specific GPU and configuration.",
+   "rationales": {
+    "A": "【正確 (A)】trtllm-build 把 checkpoint 編譯為針對特定 GPU 與設定的 TensorRT 引擎（.engine）。[EN] trtllm-build compiles a checkpoint into a TensorRT engine (.engine) tuned for a specific GPU and configuration.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/commands/trtllm-build.html",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/commands/trtllm-build.html",
+   "rewriteOf": "GENL-core-test3_146",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test4_025",
+   "sheetId": "test4_025",
+   "track": "GENL",
+   "group": "core",
+   "test": 4,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "儲存 I/O 效能監控與 Checkpoint 寫入瓶頸 (Storage I/O Monitoring & Checkpoint Bottlenecks via iostat)",
+   "qEn": "Which command shows live per-device disk throughput and utilization, useful for spotting storage bottlenecks during checkpoint saves?",
+   "qZh": "哪一個指令可即時顯示各裝置的磁碟吞吐量與使用率，有助於在儲存檢查點時找出儲存瓶頸？",
+   "options": [
+    {
+     "k": "A",
+     "en": "ping, which only tests round-trip time",
+     "zh": "ping，只測試往返時間"
+    },
+    {
+     "k": "B",
+     "en": "iostat -xz 1",
+     "zh": "iostat -xz 1"
+    },
+    {
+     "k": "C",
+     "en": "netstat, which only lists sockets",
+     "zh": "netstat，只列出連線"
+    },
+    {
+     "k": "D",
+     "en": "curl, which only transfers data over HTTP",
+     "zh": "curl，只透過 HTTP 傳輸資料"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】iostat -xz 1 每秒輸出各磁碟的延伸統計（吞吐量、佇列、使用率），並略過閒置裝置。[EN] iostat -xz 1 prints extended per-disk statistics every second (throughput, queue, utilization), skipping idle devices.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】iostat -xz 1 每秒輸出各磁碟的延伸統計（吞吐量、佇列、使用率），並略過閒置裝置。[EN] iostat -xz 1 prints extended per-disk statistics every second (throughput, queue, utilization), skipping idle devices.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://man7.org/linux/man-pages/man1/iostat.1.html",
+   "sourceUrl": "https://man7.org/linux/man-pages/man1/iostat.1.html",
+   "rewriteOf": "GENL-core-test4_025",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test4_027",
+   "sheetId": "test4_027",
+   "track": "GENL",
+   "group": "core",
+   "test": 4,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "等價多路徑路由負載均衡協議 (Equal-Cost Multi-Path, ECMP)",
+   "qEn": "Which mechanism spreads traffic evenly across several equal-cost paths between leaf and spine switches?",
+   "qZh": "哪一種機制可把流量平均分散到葉交換器與脊交換器之間多條等價路徑？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Broadcast loops",
+     "zh": "廣播迴圈"
+    },
+    {
+     "k": "B",
+     "en": "ECMP (Equal-Cost Multi-Path)",
+     "zh": "ECMP（等價多路徑）"
+    },
+    {
+     "k": "C",
+     "en": "Disabling dynamic routing",
+     "zh": "停用動態路由"
+    },
+    {
+     "k": "D",
+     "en": "A single static route",
+     "zh": "單一靜態路由"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B】ECMP 讓路由器在多條成本相同的路徑之間分攤流量，是 leaf-spine 網路的基本負載平衡機制。[EN] ECMP lets routers spread traffic over several equal-cost paths and is the basic load-balancing mechanism of leaf-spine fabrics.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【正確 (B)】ECMP 讓路由器在多條成本相同的路徑之間分攤流量，是 leaf-spine 網路的基本負載平衡機制。[EN] ECMP lets routers spread traffic over several equal-cost paths and is the basic load-balancing mechanism of leaf-spine fabrics.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/",
+   "sourceUrl": "https://docs.nvidia.com/networking/",
+   "rewriteOf": "GENL-core-test4_027",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test4_133",
+   "sheetId": "test4_133",
+   "track": "GENL",
+   "group": "core",
+   "test": 4,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "Triton 效能分析工具 (Triton Perf Analyzer / perf_analyzer)",
+   "qEn": "Which Triton tool measures the latency and throughput of an inference endpoint under controlled load?",
+   "qZh": "哪一個 Triton 工具可在受控負載下量測推論端點的延遲與吞吐量？",
+   "options": [
+    {
+     "k": "A",
+     "en": "perf_analyzer (Triton Performance Analyzer)",
+     "zh": "perf_analyzer（Triton Performance Analyzer）"
+    },
+    {
+     "k": "B",
+     "en": "A shell loop that calls curl repeatedly",
+     "zh": "反覆呼叫 curl 的 shell 迴圈"
+    },
+    {
+     "k": "C",
+     "en": "Apache Bench with no inference awareness",
+     "zh": "不理解推論的 Apache Bench"
+    },
+    {
+     "k": "D",
+     "en": "Wireshark, which captures packets",
+     "zh": "Wireshark，擷取封包"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A】perf_analyzer 對 Triton 端點施加可調的併發負載並回報延遲與吞吐量；生成式模型可改用 GenAI-Perf。[EN] perf_analyzer applies adjustable concurrent load to a Triton endpoint and reports latency and throughput; GenAI-Perf can be used for generative models.",
+   "rationales": {
+    "A": "【正確 (A)】perf_analyzer 對 Triton 端點施加可調的併發負載並回報延遲與吞吐量；生成式模型可改用 GenAI-Perf。[EN] perf_analyzer applies adjustable concurrent load to a Triton endpoint and reports latency and throughput; GenAI-Perf can be used for generative models.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【錯誤 (D)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/perf_analyzer/README.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/perf_analyzer/README.html",
+   "rewriteOf": "GENL-core-test4_133",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test4_190",
+   "sheetId": "test4_190",
+   "track": "GENL",
+   "group": "core",
+   "test": 4,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.2 Triton 推論伺服器、多適配器動態部署與 NIM 微服務 (Triton Inference Server, Multi-LoRA & NVIDIA NIM)",
+   "topic": "NVIDIA NGC 企業容器註冊表 (NVIDIA NGC Registry Container Images)",
+   "qEn": "Which NVIDIA service hosts optimized, GPU-ready container images, models and Helm charts?",
+   "qZh": "哪一項 NVIDIA 服務提供已最佳化、可直接用於 GPU 的容器映像、模型與 Helm chart？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A public repository of unvalidated code",
+     "zh": "未經驗證程式碼的公開儲存庫"
+    },
+    {
+     "k": "B",
+     "en": "A local temp folder with script logs",
+     "zh": "存放腳本日誌的本機暫存資料夾"
+    },
+    {
+     "k": "C",
+     "en": "A version control system for source code",
+     "zh": "原始碼版本控制系統"
+    },
+    {
+     "k": "D",
+     "en": "The NVIDIA NGC catalog and registry",
+     "zh": "NVIDIA NGC 目錄與 registry"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】NGC 提供經 NVIDIA 驗證的容器映像、預訓練模型與 Helm chart，並已整合所需的 CUDA 與函式庫。[EN] NGC provides NVIDIA-validated container images, pretrained models and Helm charts with the needed CUDA and libraries included.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】NGC 提供經 NVIDIA 驗證的容器映像、預訓練模型與 Helm chart，並已整合所需的 CUDA 與函式庫。[EN] NGC provides NVIDIA-validated container images, pretrained models and Helm charts with the needed CUDA and libraries included."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/ngc/",
+   "sourceUrl": "https://docs.nvidia.com/ngc/",
+   "rewriteOf": "GENL-core-test4_190",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  },
+  {
+   "id": "GENL-core-test6_087",
+   "sheetId": "test6_087",
+   "track": "GENL",
+   "group": "core",
+   "test": 6,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "資料中心 GPU 管理器遙測框架 (Data Center GPU Manager: DCGM Telemetry)",
+   "qEn": "Which NVIDIA tool collects low-overhead GPU health and profiling telemetry, including tensor core activity?",
+   "qZh": "哪一個 NVIDIA 工具以低負擔蒐集 GPU 健康與剖析遙測資料，包含 Tensor Core 活躍度？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A storage controller firmware diagnostic",
+     "zh": "儲存控制器韌體診斷"
+    },
+    {
+     "k": "B",
+     "en": "A basic terminal logging block",
+     "zh": "基本的終端機記錄區塊"
+    },
+    {
+     "k": "C",
+     "en": "A generic OS syslog tool",
+     "zh": "一般作業系統的 syslog 工具"
+    },
+    {
+     "k": "D",
+     "en": "DCGM (Data Center GPU Manager)",
+     "zh": "DCGM（Data Center GPU Manager）"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D】DCGM 提供 GPU 健康、診斷與剖析（如 Tensor Core 使用率）遙測，負擔低，常搭配 dcgm-exporter 使用。[EN] DCGM provides GPU health, diagnostics and profiling telemetry such as tensor core utilization at low overhead, often used with dcgm-exporter.",
+   "rationales": {
+    "A": "【錯誤 (A)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "B": "【錯誤 (B)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "C": "【錯誤 (C)】此選項描述的是其他技術或功能，與題目所問不符。[EN] This option does not match what the question asks.",
+    "D": "【正確 (D)】DCGM 提供 GPU 健康、診斷與剖析（如 Tensor Core 使用率）遙測，負擔低，常搭配 dcgm-exporter 使用。[EN] DCGM provides GPU health, diagnostics and profiling telemetry such as tensor core utilization at low overhead, often used with dcgm-exporter."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/",
+   "rewriteOf": "GENL-core-test6_087",
+   "review": "rewritten-pending-source-check",
+   "tier": "H-heavy"
+  }
+ ]
+}

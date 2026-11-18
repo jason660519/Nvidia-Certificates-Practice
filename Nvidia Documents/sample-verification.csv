@@ -1,0 +1,85 @@
+﻿item_ids,claim,verdict,source,note
+GENL-core-test4_239,nvidia-smi mig -lgi lists GPU instances,Confirmed,https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html,
+AII-bulk-test5_102,"Triton default ports: HTTP 8000, gRPC 8001, metrics 8002",Confirmed,https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/protocol/README.html,
+GENL-core-test1_190,Triton readiness endpoint /v2/health/ready (non-200 when not ready),Confirmed,https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/protocol/README.html,
+GENL-core-test3_227,NCCL_IB_DISABLE=1 disables the IB/RoCE transport,Confirmed,https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html,
+AII-bulk-test6_132,NCCL_NET_GDR_LEVEL controls GPUDirect RDMA by NIC-GPU distance,Confirmed,https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html,
+GENL-core-test5_060,NCCL_IB_HCA selects the HCAs NCCL uses,Confirmed,https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html,
+AII-bulk-test5_033,nvidia-ctk runtime configure --runtime=docker,Confirmed,https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html,
+AII-bulk-test2_096,NVIDIA_VISIBLE_DEVICES=all exposes every GPU,Confirmed,https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/docker-specialized.html,
+"AII-bulk-test2_023, test4_123, test6_230",Pyxis is a Slurm SPANK plugin adding --container-image; unprivileged via Enroot,Confirmed,https://github.com/NVIDIA/pyxis/wiki/Usage,
+"AII-bulk-test2_196, test6_116, test2_044",enroot import produces .sqsh squashfs; create/start workflow,Confirmed,https://github.com/NVIDIA/enroot/blob/main/doc/usage.md,
+AII-bulk-test4_122,cgroup.conf ConstrainDevices=yes restricts jobs to allocated devices,Confirmed,https://slurm.schedmd.com/cgroup.conf.html,
+"AII-bulk-test4_068, test6_208",DCGM profiling fields SM active (1002) and NVLink TX bytes (1011),Confirmed,https://docs.nvidia.com/datacenter/dcgm/latest/learn/modules/profiling.html,Newer docs rename SM_ACTIVE to SM_UTIL_RATIO; IDs unchanged
+"GENL-core-test3_208, test4_241","nvidia-smi -q -d PERFORMANCE shows throttle reasons; SW Power Cap, HW Slowdown",Confirmed,https://docs.nvidia.com/deploy/nvidia-smi/index.html,Section renamed Clocks Event Reasons in v530
+GENL-core-test3_213,Hopper DPX instructions accelerate dynamic programming,Confirmed,https://developer.nvidia.com/blog/boosting-dynamic-programming-performance-using-nvidia-hopper-gpu-dpx-instructions/,
+"AII-bulk-test3_225, GENL-core-test5_127","GenAI-Perf reports TTFT, inter-token latency and throughput",Confirmed,https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/perf_benchmark/genai-perf-README.html,
+"GENL-core-test2_079, test2_126, test3_026, test3_086","TensorRT-LLM chunked context, Medusa, in-flight batching, INT8/FP8 KV cache",Confirmed,https://nvidia.github.io/TensorRT-LLM/advanced/gpt-attention.html,
+GENL-core-test5_244,Triton response cache returns stored responses for identical requests,Confirmed,https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/response_cache.html,Needs --cache-config and per-model enable
+GENL-core-test4_079,Fabric Manager version must match the driver,Confirmed (drivers before 620),https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html,Explanation updated with the branch caveat
+"GENL-core-test5_172, AII-bulk-test6_058",Row remapping isolates degrading HBM rows; RMA when failure flag or spares exhausted,Confirmed with nuance,https://docs.nvidia.com/deploy/a100-gpu-mem-error-mgmt/pdf/NVIDIA_GPU_Memory_Error_Management.pdf,Option reworded: replacement is not implied by a high count alone
+"AII-bulk-test6_210, test2_134","PortRcvErrors / PortXmitDiscards, perfquery, ibdiagnet",Confirmed,https://docs.nvidia.com/networking/display/ibclusteropmainguide/operations+procedures,Symbol-error counters not separately checked
+AII-bulk-test1_229,UFM gives fabric topology view and unhealthy-port list,Confirmed,https://docs.nvidia.com/networking/display/ufmenterpriseumv6241/diagnostic-utilities,
+GENL-core-test2_201,Sequence parallelism splits LayerNorm/dropout activations along the sequence dimension,Confirmed,https://arxiv.org/abs/2205.05198,
+"GENL-core-test5_091, test4_151",QLoRA: NF4 and double quantization of the quantization constants,Confirmed,https://arxiv.org/abs/2305.14314,
+"AII-bulk-test2_104, test5_185, test2_100","BCM node categories, head node, health checks and actions",Confirmed,https://docs.nvidia.com/base-command-manager/product-manuals/admin/monitoring,
+"AII-bulk-test1_123, test5_007, test5_224",PowerMax masking view = initiator group + port group + storage group,Confirmed,https://www.dell.com/support/manuals/en-us/powermax-os-10/esd_p_product_guide_pmax_10_2_magnolia/components-of-an-auto-provisioning-group,
+AII-bulk-test3_011,PowerMax eManagement embeds Solutions Enabler and Unisphere in the array,Confirmed,https://www.dell.com/support/manuals/en-us/powermax-os-10/esd_p_product_guide_pmax_10_2_magnolia/embedded-management,
+"AII-bulk-test5_059, test1_112",SRDF/A delta sets in cycles; symrdf failover,Confirmed,https://www.dell.com/support/manuals/en-us/solutions-enabler/esd_p_se_srdf_family_cli_user_guide/symcli-srdf-commands,
+"AII-bulk-test1_106, test5_233",SRDF/Star is a three-site solution,Confirmed,https://www.dell.com/support/manuals/en-us/solutions-enabler/esd_p_se_srdf_family_cli_user_guide/symcli-srdf-commands,Star-managed failover goes through symstar
+"AII-bulk-test2_034, test4_038, test4_097, test1_198",Secure snapshots cannot be terminated until expiry (only authorized Dell support),Confirmed,https://infohub.delltechnologies.com/en-us/l/dell-emc-powermax-and-vmax-all-flash-timefinder-snapvx-local-replication-1/secure-snaps/,
+"GENL-core-test1_131, test4_159","FP8 on Hopper/Ada/Blackwell; E4M3 forward, E5M2 backward",Confirmed,https://docs.nvidia.com/deeplearning/transformer-engine/user-guide/,
+"AII-bulk-test1_249, test3_101, test3_137",SHARP performs reductions in the switch fabric,Confirmed,https://developer.nvidia.com/blog/advancing-performance-with-nvidia-sharp-in-network-computing/,
+AII-bulk-test3_151,perftest ib_write_bw measures RDMA write bandwidth,Confirmed,https://github.com/linux-rdma/perftest,
+AII-bulk-test3_150,NIM = prebuilt containers with standard OpenAI-compatible APIs,Confirmed,https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html,
+AII-bulk-test1_058,ModelOpt provides PTQ and pruning,Confirmed,https://github.com/NVIDIA/Model-Optimizer,Product renamed NVIDIA Model Optimizer
+AII-bulk-test3_081,symsnapvx create,INCORRECT - fixed (action is establish),https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symsnapvx.md,The original bank item had the same error; test6_099 distractor also updated
+AII-bulk-test3_207,ibstat shows State Down / Physical state Polling with no cable,Unverified (plausible),,No document found in search
+AII-bulk-test1_212,enroot.conf holds runtime options such as paths and mounts,Unverified,,Mount definitions are normally in fstab files; consider rewording
+AII-bulk-test4_034,Scalable Unit is typically 32 DGX nodes,Unverified,,Taken from earlier glossary text
+AII-bulk-test6_183,Omniverse Nucleus is the collaboration server for shared USD,Unverified,,Not checked in this pass
+AII-bulk-test4_034,Scalable Unit = 32 DGX nodes,Confirmed,https://docs.nvidia.com/dgx-superpod/reference-architecture-scalable-infrastructure-h100/latest/dgx-superpod-architecture.html,Full 4-SU system is 127 nodes because UFM takes one slot
+AII-bulk-test1_212,enroot.conf sets runtime options,Confirmed with nuance,https://github.com/NVIDIA/enroot/blob/main/doc/configuration.md,Question reworded: mounts are defined in mounts.d/*.fstab
+AII-bulk-test6_183,Omniverse Nucleus = database and collaboration server for USD,Confirmed,https://docs.omniverse.nvidia.com/nucleus/latest/architecture.html
+AII-bulk-test3_052,"Xid 79 logs ""GPU has fallen off the bus""",Confirmed (Xid text); nvidia-smi message not in docs,https://docs.nvidia.com/deploy/xid-errors/latest/analyzing-xid-catalog.html
+AII-bulk-test3_207,ibstat Down/Polling with no link,Confirmed (MLNX-OS shows Down/Polling for unconnected ports),https://docs.nvidia.com/networking/display/mlnxosv3111014/infiniband+interface+commands
+"AII-bulk-test6_179, test6_102, test3_239","MIG = hardware partition; MPS = shared memory and L2, software SM allocation",Confirmed,https://docs.nvidia.com/deploy/pdf/CUDA_Multi_Process_Service_Overview.pdf
+AII-bulk-test1_035,PSU hold-up capacitors ride through short AC dropouts,Generic engineering fact; NVIDIA docs give no hold-up figure,https://docs.nvidia.com/dgx-superpod/design-guides/dgx-superpod-data-center-design-h100/latest/electrical.html,"Stem generalized to ""a server power supply"""
+"ORIGINAL B-tier: AII-bulk-test3_182, test3_211, test5_148, test5_190",symrdf terminate,INCORRECT in original - no such action; deletepair is correct,https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symrdf.md,Rewritten in B-fixes-01.json
+ORIGINAL B-tier: AII-bulk-test5_198,symsnapvx create marked correct,INCORRECT in original - action is establish,https://developer.dell.com/apis/4262a330-43aa-4f98-8ff5-df8ef1ac5c50/versions/10.1.0/docs/Solutions%20Enabler%20CLI%20Reference/10.1.0/symcli101/symsnapvx.md,Rewritten in B-fixes-01.json
+"ORIGINAL B-tier: AII-bulk-test2_110, test6_202",nvidia-smi nvswitch -a shows NVSwitch firmware versions,Not found in docs; documented tool is nvfwupd show_version,https://docs.nvidia.com/dgx/dgxh100-fw-update-guide/view-fw-components-packages.html,Rewritten in B-fixes-01.json
+ORIGINAL B-tier: GENL-core-test2_008,--enable_kv_cache_reuse as a trtllm-build option,INCORRECT framing - it is a runtime setting; build needs --use_paged_context_fmha,https://nvidia.github.io/TensorRT-LLM/advanced/kv-cache-reuse.html,Rewritten in B-fixes-01.json
+AII-bulk-test1_136,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+AII-bulk-test2_128,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+AII-bulk-test2_028,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+AII-bulk-test3_199,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+AII-bulk-test3_039,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+GENL-core-test6_025,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+GENL-core-test6_102,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+GENL-core-test6_106,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+GENL-core-test6_188,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+GENL-core-test6_234,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/dcgm/latest/dcgm-api/dcgm-api-field-ids.html,replaced with documented name/option
+AII-bulk-test3_108,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://github.com/NVIDIA/enroot,replaced with documented name/option
+AII-bulk-test3_026,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://github.com/NVIDIA/enroot,replaced with documented name/option
+AII-bulk-test3_240,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://github.com/NVIDIA/enroot,replaced with documented name/option
+GENL-core-test6_186,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html,replaced with documented name/option
+AII-bulk-test4_250,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html,replaced with documented name/option
+AII-bulk-test5_238,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/env.html,replaced with documented name/option
+AII-bulk-test4_177,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://slurm.schedmd.com/cgroup.conf.html,replaced with documented name/option
+GENL-core-test1_221,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://nvidia.github.io/TensorRT-LLM/reference/troubleshooting.html,replaced with documented name/option
+GENL-core-test1_238,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/quickstart.html,replaced with documented name/option
+AII-bulk-test4_090,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html,replaced with documented name/option
+AII-bulk-test4_142,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/deploy/nvidia-smi/index.html,replaced with documented name/option
+AII-bulk-test6_096,ORIGINAL B-tier identifier not in official docs,WRONG -> rewritten in B-fixes-02,https://docs.nvidia.com/deploy/nvidia-smi/index.html,replaced with documented name/option
+AII-bulk-test4_066,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,duplicate of 6_096 stem; /etc/nvidia persistence template dir is not a documented location
+AII-bulk-test2_086,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,same as 4_066
+GENL-core-test1_163,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,ENABLE_TE_PLUGINS not found in any official doc
+GENL-core-test3_056,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,"TRT_LLM_KV_CACHE_ALLOCATION_RATIO not found; answer hedged with ""or similar"""
+GENL-core-test6_113,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,TRITON_SERVER_NUMA_AWARE not found (Triton uses --host-policy)
+AII-bulk-test6_189,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,BCM_CLUSTER_SERVER_IP not found
+AII-bulk-test4_183,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,duplicate of 6_189
+AII-bulk-test3_165,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,"health.conf path not found; answer hedged ""or equivalent"""
+AII-bulk-test3_184,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,BCM node file path not verifiable
+AII-bulk-test3_250,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,cm.db does not exist (BCM uses a MySQL database)
+AII-bulk-test4_014,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,cmd-pxe-config not verifiable; stem garbled
+AII-bulk-test3_063,ORIGINAL B-tier unverifiable identifier/path,RETIRE CANDIDATE (not rewritten),,provisioning.log path not verifiable; answer hedged

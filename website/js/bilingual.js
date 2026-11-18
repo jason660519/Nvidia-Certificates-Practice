@@ -230,7 +230,13 @@ export function parseSource(q) {
     const m = s.match(new RegExp(`【${label}】([^【]*)`));
     return m ? m[1].trim() : '';
   };
-  const name = get('官方文件名稱') || s.replace(/https?:\/\/\S+/g, '').trim();
+  let name = get('官方文件名稱') || s.replace(/https?:\/\/\S+/g, '').trim();
+  const originalUrl = get('官方文件網址');
+  if (q.sourceUrl && originalUrl) {
+    try {
+      if (new URL(q.sourceUrl).hostname !== new URL(originalUrl).hostname) name = new URL(q.sourceUrl).hostname;
+    } catch (_) { /* 舊出處原文保留，連結以正式欄位為準。 */ }
+  }
   return {
     nameZh: name,
     nameEn: toEn(name),

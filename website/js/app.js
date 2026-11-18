@@ -1,6 +1,7 @@
 // 應用入口：路由、頁首、語系、初始化
 import { APP, LOCALE, SYNC } from './config.js';
 import { Store } from './store.js';
+import { Data } from './data.js';
 import { Sync } from './sync.js';
 import { I18N, t, userLabel } from './i18n.js';
 import { esc, qs, toast } from './ui.js';
@@ -78,7 +79,7 @@ function renderShell() {
         </div>
       </div>
     </header>
-    <main class="main" id="view"></main>
+    <main class="main${path === '/glossary' ? ' main-wide' : ''}" id="view"></main>
     <footer class="footer">${esc(t('app_title'))} v${esc(APP.version)} · ${esc(t('footer_source'))}</footer>
   `;
 
@@ -154,6 +155,7 @@ function init() {
   Store.restoreSession();
   window.addEventListener('hashchange', render);
   render();
+  setInterval(checkContentUpdate, 60000);
   if (!enabled && SYNC.enabled) {
     console.warn('已設定 SYNC.enabled 但缺少 Supabase url/anonKey，暫以本機模式運作。');
   }
@@ -169,6 +171,28 @@ function init() {
     });
     navigator.serviceWorker.register('sw.js').catch(() => { /* 忽略 */ });
   }
+}
+
+async function checkContentUpdate() {
+  if (!Data.index?.sourceFingerprint || document.getElementById('content-update')) return;
+  try {
+    const response = await fetch(`${APP.dataBase}version.json`, { cache: 'no-store' });
+    if (!response.ok) return;
+    const next = await response.json();
+    if (!next.fingerprint || next.fingerprint === Data.index.sourceFingerprint) return;
+    const banner = document.createElement('aside');
+    banner.id = 'content-update';
+    banner.className = 'card content-update';
+    banner.setAttribute('role', 'status');
+    const label = document.createElement('span');
+    label.textContent = t('content_available');
+    const button = document.createElement('button');
+    button.className = 'btn sm';
+    button.textContent = t('content_reload');
+    button.addEventListener('click', () => location.reload());
+    banner.append(label, button);
+    document.body.append(banner);
+  } catch (_) { /* 離線時保留目前已載入的內容。 */ }
 }
 
 init();

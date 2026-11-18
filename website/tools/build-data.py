@@ -7,8 +7,8 @@ NVIDIA 認證練習網站 — 資料轉檔腳本（ETL）
 
 流程：
   1. 以 rclone 將 .gsheet 匯出為 xlsx
-  2. 解析 4 張題庫表 + Terminology 詞彙表
-  3. 依 QA-Report.md 修正品質問題：
+  2. 依 Subjects / QuestionBanks 設定解析題庫與統一 Terminology 詞彙表
+  3. 保留審核狀態、永久 ID 與來源時間，整理網站呈現：
        - 去除重複題（標記 dupOf，網站不重複出題）
        - 移除選項中的「（錯誤作法）」洩題字樣
        - 標記缺中文翻譯的選項（zh 為空）
@@ -16,7 +16,7 @@ NVIDIA 認證練習網站 — 資料轉檔腳本（ETL）
 
 需求：rclone（已設定 gdrive remote）、python3 + openpyxl
 用法：uv run --with openpyxl python3 tools/build-data.py
-      （--skip-export：沿用上次匯出的 xlsx，不重新從 Google Drive 下載）
+      （--xlsx PATH：明確指定已匯出的檔案供離線驗證）
 """
 
 import json
@@ -25,7 +25,10 @@ import re
 import subprocess
 import sys
 import tempfile
-from datetime import datetime, timezone
+import hashlib
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from functools import lru_cache
 
 try:
     import openpyxl
@@ -39,41 +42,31 @@ Q_DIR = os.path.join(OUT_DIR, 'questions')
 RCLONE_REMOTE = 'gdrive'
 GSHEET_PATH = 'Nvidia Certificates/Nvidia Certificates.xlsx'
 
-# 題庫表 → 單元 / 分組
-SHEETS = [
-    # sheet 名稱,        單元,  分組 id,      分組名稱,  測驗數
-    ('ARI-Test1~5',      'ARI', 'core', '標準版', 5),
-    ('AII-Test1~4',      'AII', 'core', '精選版', 4),
-    ('AII-Test1~6-1500QA', 'AII', 'bulk', '大量版', 6),
-    ('GENL-Test1~6',     'GENL', 'core', '標準版', 6),
-]
-
-TRACK_INFO = {
-    'ARI': {'name': 'NCP-ARI', 'full': 'AI Rack and Interconnect', 'fullZh': 'AI 機櫃與互連'},
-    'AII': {'name': 'NCP-AII', 'full': 'AI Infrastructure',        'fullZh': 'AI 基礎設施'},
-    'GENL': {'name': 'NCP-GENL', 'full': 'Generative AI LLMs',      'fullZh': '生成式 AI 與大型語言模型'},
-}
-
-# Terminology 的 CT1 → 單元
-CT1_MAP = {
-    'NCP-ARI(AI Rack and Interconnect)': 'ARI',
-    'NCP-AII(AI Infrastructure)': 'AII',
-    'NCP-GENL(Generative AI LLMs)': 'GENL',
-}
-
 OPT_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F']
-
-# 欄位索引（0-based）
-Q_COL = dict(cert=0, qid=1, dom=2, sub=3, topic=4, q=5,
-             opt=6, ans=12, expl=13, rat=14, ev=20, src=21, brk=22)
-T_COL = dict(lv=0, ct1=1, ct2=2, ct3=3, term=4, term_en=5,
-             mean_en=6, kw_zh=7, mean_zh=8, video=9, note=12, others=13, licence=15)
 
 
 def cell(row, i):
     if i >= len(row) or row[i] is None:
         return ''
     return str(row[i]).strip()
+
+
+def content_timestamps(ws, row):
+    result = {}
+    for label, key in [('CreatedAt', 'createdAt'), ('UpdatedAt', 'updatedAt')]:
+        col = header_index(ws, rf'^\s*{label}\s*$')
+        value = row[col] if col is not None and col < len(row) else None
+        if value is None or value == '':
+            result[key] = None
+            continue
+        if isinstance(value, str):
+            value = datetime.fromisoformat(value.strip().replace('Z', '+00:00'))
+        if not isinstance(value, datetime):
+            raise ValueError(f'{ws.title} 的 {label} 不是有效時間：{value!r}')
+        if value.tzinfo is None:
+            value = value.replace(tzinfo=ZoneInfo('Australia/Sydney'))
+        result[key] = value.isoformat(timespec='seconds')
+    return result
 
 
 def strip_leak(text):
@@ -136,14 +129,13 @@ def clean_bits(*texts):
 
 
 def export_xlsx():
-    tmp = os.path.join(tempfile.gettempdir(), 'Nvidia_Certificates.xlsx')
-    # rclone 對 Google 文件匯出無法比對大小，目的檔存在時可能直接略過下載，導致讀到舊資料
-    if os.path.exists(tmp):
-        os.remove(tmp)
+    handle = tempfile.NamedTemporaryFile(prefix='Nvidia_Certificates_', suffix='.xlsx', delete=False)
+    tmp = handle.name
+    handle.close()
     print('→ rclone 匯出 Google Sheet ...')
     r = subprocess.run(
         ['rclone', 'copyto', f'{RCLONE_REMOTE}:{GSHEET_PATH}', tmp,
-         '--drive-export-formats', 'xlsx'],
+         '--drive-export-formats', 'xlsx', '--ignore-times'],
         capture_output=True, text=True)
     if r.returncode != 0:
         sys.exit('rclone 匯出失敗：\n' + (r.stderr or r.stdout))
@@ -151,40 +143,133 @@ def export_xlsx():
     return tmp
 
 
-def build_questions(wb):
+def normalize_status(value):
+    value = str(value or '').strip().lower()
+    if value in ('已核對', 'verified', 'approved'):
+        return 'verified'
+    if value in ('停用', '退役', 'retired', 'deprecated'):
+        return 'retired'
+    if value in ('', '待核對', 'pending'):
+        return 'pending'
+    raise ValueError(f'未知 Status：{value}')
+
+
+def enabled(value):
+    return str(value).strip().lower() in ('true', '1', 'yes', '啟用')
+
+
+def named_rows(ws):
+    rows = ws.iter_rows(values_only=True)
+    headers = [str(v or '').strip() for v in next(rows)]
+    for row in rows:
+        if any(v is not None and v != '' for v in row):
+            yield dict(zip(headers, row))
+
+
+def source_fingerprint(wb, banks):
+    with open(__file__, 'rb') as fh:
+        source = [['builder', hashlib.sha256(fh.read()).hexdigest()]]
+    for name in ['Subjects', 'QuestionBanks', 'Terminology'] + [b[0] for b in banks]:
+        rows = [[v.isoformat() if isinstance(v, datetime) else v for v in row]
+                for row in wb[name].iter_rows(values_only=True)]
+        source.append([name, rows])
+    return hashlib.sha256(json.dumps(source, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+
+
+def publish_json(path, value, indent=None):
+    with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=os.path.dirname(path), delete=False) as fh:
+        json.dump(value, fh, ensure_ascii=False, indent=indent)
+        tmp = fh.name
+    os.replace(tmp, path)
+
+
+def load_catalog(wb):
+    subjects, banks = {}, []
+    for row in named_rows(wb['Subjects']):
+        sid = str(row.get('SubjectID') or '').strip()
+        if not ID_SAFE.fullmatch(sid) or sid in subjects:
+            raise ValueError(f'SubjectID 不合法或重複：{sid}')
+        subjects[sid] = {
+            'name': str(row.get('Code') or sid), 'full': str(row.get('NameEN') or sid),
+            'fullZh': str(row.get('NameZH') or ''), 'provider': str(row.get('Provider') or ''),
+            'officialUrl': str(row.get('Official URL') or ''),
+            'docsDomain': str(row.get('DocsDomain') or ''), 'order': int(row.get('Order') or 0),
+            'enabled': enabled(row.get('Enabled')),
+        }
+    subjects = dict(sorted(subjects.items(), key=lambda pair: pair[1]['order']))
+    seen = set()
+    for row in named_rows(wb['QuestionBanks']):
+        if not enabled(row.get('Enabled')):
+            continue
+        sheet, sid, group = (str(row.get(k) or '').strip() for k in ('SheetName', 'SubjectID', 'GroupID'))
+        if sid not in subjects or sheet not in wb.sheetnames or not ID_SAFE.fullmatch(group):
+            raise ValueError(f'QuestionBanks 設定錯誤：{sheet} / {sid} / {group}')
+        if not subjects[sid]['enabled']:
+            continue
+        if sheet in seen or (sid, group) in seen:
+            raise ValueError(f'QuestionBanks 分頁或科目內 GroupID 重複：{sheet} / {sid} / {group}')
+        seen.update((sheet, (sid, group)))
+        banks.append((sheet, sid, group, str(row.get('NameZH') or row.get('NameEN') or group)))
+    return subjects, banks
+
+
+def build_questions(wb, banks):
     files = {}
     seen = {}          # 正規化題幹 → 首次出現的 id
     dup_count = 0
     leak_count = 0
     sets_meta = {}
 
-    for sheet, track, group, group_label, n_tests in SHEETS:
+    ids = set()
+    for sheet, track, group, group_label in banks:
         ws = wb[sheet]
+        id_col = header_index(ws, r'^ID$')
+        status_col = header_index(ws, r'^Status$')
+        url_col = header_index(ws, r'^Official URL$')
+        test_col = header_index(ws, r'^Test$')
+        required = {'cert': r'證書分類|^SubjectID$', 'qid': r'題目編號|^Question No',
+                    'dom': r'父類|^Domain$', 'sub': r'子類|^Sub.Category$', 'topic': r'孫類|^Topic$',
+                    'q': r'題目內容|^Question Text', 'ans': r'正確答案|^Correct Answer',
+                    'expl': r'整體解答|^Overall Explanation', 'ev': r'^補充說明1|^Evidence$',
+                    'src': r'^補充說明2|^Source$', 'brk': r'^補充說明3|^Breakdown$'}
+        columns = {k: header_index(ws, pattern) for k, pattern in required.items()}
+        if id_col is None or status_col is None or url_col is None or columns['q'] is None:
+            raise ValueError(f'{sheet} 缺少 ID、Status、Official URL 或題目內容欄位')
+        def get(row, key):
+            col = columns[key]
+            return cell(row, col) if col is not None else ''
         bucket = {}
         for row in ws.iter_rows(min_row=2, values_only=True):
-            qtext = cell(row, Q_COL['q'])
+            qtext = get(row, 'q')
             if not qtext:
                 continue
-            qid = cell(row, Q_COL['qid'])
+            qid = get(row, 'qid')
             m = re.match(r'test(\d+)', qid)
-            if not m:
-                continue
-            test_no = int(m.group(1))
+            test_value = float(cell(row, test_col) or (m.group(1) if m else 1)) if test_col is not None else float(m.group(1) if m else 1)
+            if not test_value.is_integer() or test_value < 1:
+                raise ValueError(f'{sheet} 的 Test 必須為正整數：{test_value}')
+            test_no = int(test_value)
+            item_id = cell(row, id_col)
+            if not ID_SAFE.fullmatch(item_id) or item_id in ids:
+                raise ValueError(f'{sheet} ID 空白、不合法或重複：{item_id}')
+            ids.add(item_id)
+            status = normalize_status(cell(row, status_col))
 
             q_en, q_zh = split_question(qtext)
 
             # 重複題偵測（以題幹正規化後比對）
-            key = re.sub(r'\s+', '', qtext)
+            key = (track, re.sub(r'\s+', '', qtext))
             dup_of = None
-            if key in seen:
+            if status == 'verified' and key in seen:
                 dup_of = seen[key]
                 dup_count += 1
-            else:
-                seen[key] = qid
+            elif status == 'verified':
+                seen[key] = item_id
 
             options = []
             for idx, letter in enumerate(OPT_LETTERS):
-                raw = cell(row, Q_COL['opt'] + idx)
+                opt_col = header_index(ws, rf'^選項{letter}\s*\(|^Option {letter}$')
+                raw = cell(row, opt_col) if opt_col is not None else ''
                 if not raw:
                     continue
                 cleaned = strip_leak(raw)
@@ -193,35 +278,43 @@ def build_questions(wb):
                 o_en, o_zh = split_bilingual(cleaned)
                 options.append({'k': letter, 'en': o_en, 'zh': o_zh})
 
-            ans = answer_letters(cell(row, Q_COL['ans']))
+            ans = answer_letters(get(row, 'ans'))
+            if status == 'verified' and (not options or not ans or not set(ans) <= {o['k'] for o in options}):
+                raise ValueError(f'{item_id} 已核對題的選項或答案鍵不合法')
             rationales = {}
             for idx, letter in enumerate(OPT_LETTERS):
-                rt = cell(row, Q_COL['rat'] + idx)
+                rat_col = header_index(ws, rf'^選項{letter}正確|^Rationale {letter}$')
+                rt = cell(row, rat_col) if rat_col is not None else ''
                 if rt:
                     rationales[letter] = rt
 
-            src = cell(row, Q_COL['src'])
+            src = get(row, 'src')
+            official_url = cell(row, url_col)
+            if status == 'verified' and not official_url.startswith(('https://', 'http://')):
+                raise ValueError(f'{item_id} 已核對題缺少 Official URL')
             item = {
-                'id': f'{track}-{group}-{qid}',
+                'id': item_id,
+                'status': status,
                 'sheetId': qid,
                 'track': track,
                 'group': group,
                 'test': test_no,
-                'domain': cell(row, Q_COL['dom']),
-                'sub': cell(row, Q_COL['sub']),
-                'topic': cell(row, Q_COL['topic']),
+                'domain': get(row, 'dom'),
+                'sub': get(row, 'sub'),
+                'topic': get(row, 'topic'),
                 'qEn': q_en,
                 'qZh': q_zh,
                 'options': options,
                 'answer': ans,
                 'type': 'multi' if len(ans) > 1 else 'single',
-                'explanation': cell(row, Q_COL['expl']),
+                'explanation': get(row, 'expl'),
                 'rationales': rationales,
-                'evidence': cell(row, Q_COL['ev']),
+                'evidence': get(row, 'ev'),
                 'source': src,
-                'sourceUrl': extract_url(src),
-                'breakdown': cell(row, Q_COL['brk']),
+                'sourceUrl': official_url,
+                'breakdown': get(row, 'brk'),
                 'dupOf': dup_of,
+                **content_timestamps(ws, row),
             }
             bucket.setdefault(test_no, []).append(item)
 
@@ -231,21 +324,23 @@ def build_questions(wb):
         })
         for test_no in sorted(bucket):
             items = bucket[test_no]
-            uniq = [x for x in items if not x['dupOf']]
+            approved = [x for x in items if x['status'] == 'verified']
+            uniq = [x for x in approved if not x['dupOf']]
             fid = f'{track}-{group}-{test_no}'
             fname = f'{fid}.json'
             with open(os.path.join(Q_DIR, fname), 'w', encoding='utf-8') as fh:
                 json.dump({'id': fid, 'track': track, 'group': group,
                            'test': test_no, 'items': items}, fh, ensure_ascii=False)
-            files[fid] = len(items)
+            files[fid] = len(approved)
             sets_meta[f'{track}-{group}']['sets'].append({
                 'id': fid, 'label': f'Test {test_no}', 'file': fname,
-                'count': len(items), 'uniqueCount': len(uniq),
+                'count': len(approved), 'uniqueCount': len(uniq), 'catalogCount': len(items),
             })
 
     return sets_meta, files, dup_count, leak_count
 
 
+@lru_cache(maxsize=None)
 def header_index(ws, pattern):
     """依表頭名稱找欄位（選填欄位可能被加在任何位置）。"""
     for row in ws.iter_rows(min_row=1, max_row=1, values_only=True):
@@ -263,61 +358,14 @@ def split_aliases(raw):
 # 已發出過的 ID 記在 id-registry.json（隨 repo 版控），刪掉的列其號碼也不會再被建議。
 REGISTRY_PATH = os.path.join(HERE, 'id-registry.json')
 ID_SAFE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_-]*$')
-STATUS_RETIRED = re.compile(r'^\s*(retired|deprecated|停用|退役)\s*$', re.I)
 
 
 def id_prefix(kind, track):
-    return f'{track}-T' if kind == 'exam' else 'X-'
+    return f'{track}-T' if kind == 'exam' else 'E-' if kind == 'extension' else 'X-'
 
 
-def is_retired(raw):
-    return bool(STATUS_RETIRED.match(raw or ''))
 
 
-def build_terminology(wb, report):
-    """考試詞彙（Terminology 工作表）：會出現在詞卡，也會出現在點選解釋與詞彙庫。"""
-    ws = wb['Terminology']
-    id_col = header_index(ws, r'^\s*id\s*$')
-    alias_col = header_index(ws, r'alias|別名')
-    url_col = header_index(ws, r'official\s*url|官方(網址|連結)')
-    status_col = header_index(ws, r'^\s*(status|狀態)')
-    terms = []
-    for rno, row in enumerate(ws.iter_rows(min_row=2, values_only=True), start=2):
-        term = cell(row, T_COL['term'])
-        if not term:
-            continue
-        track = CT1_MAP.get(cell(row, T_COL['ct1']), '')
-        if not track:
-            report.warn(f'Terminology 第 {rno} 列「{term}」：CT1 無法對應單元，已略過')
-            continue
-        tid = cell(row, id_col) if id_col is not None else ''
-        if not tid:
-            report.missing_id('Terminology', rno, term, id_prefix('exam', track))
-            continue
-        report.seen_id(tid, f'Terminology 第 {rno} 列「{term}」', term)
-        if status_col is not None and is_retired(cell(row, status_col)):
-            continue
-        item = {
-            'id': tid,
-            'kind': 'exam',
-            'track': track,
-            'section': cell(row, T_COL['ct2']),
-            'topic': cell(row, T_COL['ct3']),
-            'term': term,
-            'termEn': cell(row, T_COL['term_en']),
-            'keywordZh': cell(row, T_COL['kw_zh']),
-            'meaningEn': cell(row, T_COL['mean_en']),
-            'meaningZh': cell(row, T_COL['mean_zh']),
-            'note': cell(row, T_COL['note']),
-            'licence': cell(row, T_COL['licence']),
-            'aliases': split_aliases(cell(row, alias_col)) if alias_col is not None else [],
-            '_where': f'Terminology 第 {rno} 列',
-        }
-        url = cell(row, url_col) if url_col is not None else ''
-        if url.startswith('http'):
-            item['officialUrl'] = url
-        terms.append(item)
-    return terms
 
 
 # 補充詞彙工作表的欄位（依表頭名稱對應，欄位順序可自由調整）
@@ -336,47 +384,6 @@ GLOSSARY_HEADERS = {
 }
 
 
-def build_glossary(wb, report):
-    """補充詞彙（Glossary 工作表，選用）：只用於點選解釋與詞彙庫，不進詞卡。"""
-    if 'Glossary' not in wb.sheetnames:
-        return []
-    ws = wb['Glossary']
-    col = {k: header_index(ws, pat) for k, pat in GLOSSARY_HEADERS.items()}
-    get = lambda row, k: cell(row, col[k]) if col[k] is not None else ''
-    items = []
-    for rno, row in enumerate(ws.iter_rows(min_row=2, values_only=True), start=2):
-        term = get(row, 'term')
-        if not term:
-            continue
-        track = get(row, 'track').upper().replace('NCP-', '')
-        if track and track not in TRACK_INFO:
-            report.warn(f'Glossary 第 {rno} 列「{term}」：Track「{track}」不是 ARI / AII / GENL，視為通用')
-            track = ''
-        tid = get(row, 'id')
-        if not tid:
-            report.missing_id('Glossary', rno, term, id_prefix('extra', track))
-            continue
-        report.seen_id(tid, f'Glossary 第 {rno} 列「{term}」', term)
-        if is_retired(get(row, 'status')):
-            continue
-        item = {
-            'id': tid,
-            'kind': 'extra',
-            'track': track,
-            'term': term,
-            'termEn': get(row, 'term_en'),
-            'keywordZh': get(row, 'kw_zh'),
-            'meaningEn': get(row, 'mean_en'),
-            'meaningZh': get(row, 'mean_zh'),
-            'note': get(row, 'note'),
-            'aliases': split_aliases(get(row, 'aliases')),
-            '_where': f'Glossary 第 {rno} 列',
-        }
-        url = get(row, 'url')
-        if url.startswith('http'):
-            item['officialUrl'] = url
-        items.append(item)
-    return items
 
 
 class Report:
@@ -404,6 +411,50 @@ class Report:
             print('[警告]', w)
         for e in self.errors:
             print('[錯誤]', e)
+
+
+def build_unified_terms(wb, subjects, report):
+    ws = wb['Terminology']
+    patterns = {**GLOSSARY_HEADERS, 'term': r'^abbv/teacher$|^Term$', 'kind': r'^Kind$',
+                'section': r'^CT2$|^Section$', 'topic': r'^CT3$|^Topic$', 'licence': r'^Licence$'}
+    cols = {key: header_index(ws, pat) for key, pat in patterns.items()}
+    for key in ('id', 'kind', 'track', 'status', 'url', 'term'):
+        if cols[key] is None:
+            report.error(f'Terminology 缺少 {key} 欄位')
+    if report.errors:
+        return []
+    def get(row, key):
+        return cell(row, cols[key]) if cols[key] is not None else ''
+    items = []
+    for rno, row in enumerate(ws.iter_rows(min_row=2, values_only=True), 2):
+        term = get(row, 'term')
+        if not term:
+            continue
+        tid, kind, track = get(row, 'id'), get(row, 'kind'), get(row, 'track')
+        if kind not in ('exam', 'extra', 'extension'):
+            report.error(f'Terminology 第 {rno} 列 Kind 不合法：{kind}')
+        if (track or kind == 'exam') and track not in subjects:
+            report.error(f'Terminology 第 {rno} 列 Track 不存在或未啟用：{track}')
+        if not tid:
+            report.missing_id('Terminology', rno, term, id_prefix(kind, track))
+            continue
+        report.seen_id(tid, f'Terminology 第 {rno} 列', term)
+        status = normalize_status(get(row, 'status'))
+        if status == 'verified' and not get(row, 'url').startswith(('https://', 'http://')):
+            report.error(f'{tid} 已核對詞彙缺少 Official URL')
+        subject = subjects.get(track, {})
+        items.append({
+            'id': tid, 'kind': kind, 'track': track, 'status': status,
+            'subjectName': subject.get('name', ''), 'docsDomain': subject.get('docsDomain', ''),
+            'subjectEnabled': subject.get('enabled', True),
+            'section': get(row, 'section'), 'topic': get(row, 'topic'),
+            'term': term, 'termEn': get(row, 'term_en'), 'keywordZh': get(row, 'kw_zh'),
+            'meaningEn': get(row, 'mean_en'), 'meaningZh': get(row, 'mean_zh'),
+            'note': get(row, 'note'), 'licence': get(row, 'licence'),
+            'aliases': split_aliases(get(row, 'aliases')), 'officialUrl': get(row, 'url'),
+            '_where': f'Terminology 第 {rno} 列', **content_timestamps(ws, row),
+        })
+    return items
 
 
 def load_registry():
@@ -476,9 +527,8 @@ def run_coverage_report():
 
 
 def main():
-    os.makedirs(Q_DIR, exist_ok=True)
-    xlsx = export_xlsx() if '--skip-export' not in sys.argv else \
-        os.path.join(tempfile.gettempdir(), 'Nvidia_Certificates.xlsx')
+    global Q_DIR
+    xlsx = sys.argv[sys.argv.index('--xlsx') + 1] if '--xlsx' in sys.argv else export_xlsx()
 
     wb = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)
 
@@ -491,37 +541,45 @@ def main():
     registry = load_registry()
 
     report = Report()
-    terms = build_terminology(wb, report)
-    extras = build_glossary(wb, report)
-    validate_glossary(terms + extras, report)
+    subjects, banks = load_catalog(wb)
+    fingerprint = source_fingerprint(wb, banks)
+    try:
+        with open(os.path.join(OUT_DIR, 'index.json'), encoding='utf-8') as fh:
+            if json.load(fh).get('sourceFingerprint') == fingerprint:
+                print('Google Sheet 內容未變更。')
+                return
+    except FileNotFoundError:
+        pass
+    terms = build_unified_terms(wb, subjects, report)
+    validate_glossary(terms, report)
     check_ids(report, registry, previous_ids)
     report.print()
     if report.errors:
         sys.exit(f'\n發現 {len(report.errors)} 個錯誤，未輸出任何檔案。請修正 Sheet 後重新執行。')
-    save_registry(registry, report)
-
-    sets_meta, files, dup_count, leak_count = build_questions(wb)
-
-    with open(os.path.join(OUT_DIR, 'terminology.json'), 'w', encoding='utf-8') as fh:
-        clean = [{k: v for k, v in t.items() if not k.startswith('_')} for t in terms + extras]
-        json.dump({'items': clean}, fh, ensure_ascii=False)
+    staging = tempfile.TemporaryDirectory(prefix='ncp-publish-')
+    final_q_dir = Q_DIR
+    Q_DIR = staging.name
+    sets_meta, files, dup_count, leak_count = build_questions(wb, banks)
+    for row in named_rows(wb['QuestionBanks']):
+        key = f'{row.get("SubjectID")}-{row.get("GroupID")}'
+        if key in sets_meta:
+            sets_meta[key]['labelEn'] = str(row.get('NameEN') or '')
 
     # 組裝 index.json
     tracks = []
-    for track_id in ['AII', 'ARI', 'GENL']:
-        info = TRACK_INFO[track_id]
-        groups = []
-        for key in [f'{track_id}-core', f'{track_id}-bulk']:
-            if key in sets_meta:
-                groups.append(sets_meta[key])
-        track_terms = [t for t in terms if t['track'] == track_id]
-        if not groups and not track_terms:
+    for track_id, info in subjects.items():
+        if not info['enabled']:
             continue
+        groups = [g for g in sets_meta.values() if g['track'] == track_id]
+        track_terms = [t for t in terms if t['track'] == track_id and t['kind'] == 'exam' and t['status'] == 'verified']
         tracks.append({
             'id': track_id,
             'name': info['name'],
             'full': info['full'],
             'fullZh': info['fullZh'],
+            'provider': info['provider'],
+            'officialUrl': info['officialUrl'],
+            'docsDomain': info['docsDomain'],
             'questionCount': sum(s['count'] for g in groups for s in g['sets']),
             'uniqueQuestionCount': sum(s['uniqueCount'] for g in groups for s in g['sets']),
             'termCount': len(track_terms),
@@ -530,22 +588,46 @@ def main():
         })
 
     index = {
-        'generatedAt': datetime.now(timezone.utc).astimezone().isoformat(timespec='seconds'),
+        'generatedAt': datetime.now(ZoneInfo('Australia/Sydney')).isoformat(timespec='seconds'),
         'totalQuestions': sum(v for v in files.values()),
         'tracks': tracks,
+        'questionLocations': {},
+        'sourceFingerprint': fingerprint,
     }
-    with open(os.path.join(OUT_DIR, 'index.json'), 'w', encoding='utf-8') as fh:
-        json.dump(index, fh, ensure_ascii=False, indent=1)
+    for file in os.listdir(Q_DIR):
+        with open(os.path.join(Q_DIR, file), encoding='utf-8') as fh:
+            for item in json.load(fh)['items']:
+                index['questionLocations'][item['id']] = file
+    index['catalogQuestions'] = len(index['questionLocations'])
+    index['pendingQuestions'] = 0
+    index['retiredQuestions'] = 0
+    for file in os.listdir(Q_DIR):
+        with open(os.path.join(Q_DIR, file), encoding='utf-8') as fh:
+            for item in json.load(fh)['items']:
+                if item['status'] == 'pending':
+                    index['pendingQuestions'] += 1
+                elif item['status'] == 'retired':
+                    index['retiredQuestions'] += 1
+    clean = [{k: v for k, v in term.items() if not k.startswith('_')} for term in terms]
+    os.makedirs(final_q_dir, exist_ok=True)
+    for file in os.listdir(Q_DIR):
+        with open(os.path.join(Q_DIR, file), encoding='utf-8') as fh:
+            publish_json(os.path.join(final_q_dir, file), json.load(fh))
+    publish_json(os.path.join(OUT_DIR, 'terminology.json'), {'items': clean})
+    save_registry(registry, report)
+    publish_json(os.path.join(OUT_DIR, 'index.json'), index, indent=1)
+    publish_json(os.path.join(OUT_DIR, 'version.json'), {'fingerprint': fingerprint, 'generatedAt': index['generatedAt']})
 
     print('\n=== 轉檔完成 ===')
     print('題目檔數：', len(files))
     print('題目總數：', index['totalQuestions'])
     print('偵測重複題（冗餘）：', dup_count)
     print('移除洩題字樣的選項：', leak_count)
-    print('考試詞彙：', len(terms), '｜補充詞彙：', len(extras))
+    print('考試詞彙：', sum(t['kind'] == 'exam' for t in terms), '｜補充詞彙：', sum(t['kind'] != 'exam' for t in terms))
     print('輸出目錄：', OUT_DIR)
 
-    run_coverage_report()
+    Q_DIR = final_q_dir
+    staging.cleanup()
 
 
 if __name__ == '__main__':

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="#ecf1e5"/><g font-family="Arial,sans-serif"><text x="35" y="39" font-size="11" font-weight="700" letter-spacing="2" fill="#5f704d">SWITCH-SIDE ACCELERATIONS · AR AND SHARP</text>
+<rect x="40" y="72" width="310" height="268" fill="none" stroke="#b6c7a1" stroke-dasharray="6 5"/>
+<text x="195" y="100" font-size="12" font-weight="700" text-anchor="middle" fill="#334c23">Adaptive Routing</text>
+<g fill="#fff" stroke="#c7d3b7"><rect x="64" y="158" width="96" height="52"/></g>
+<text x="112" y="189" font-size="11" text-anchor="middle" fill="#334c23">Node</text>
+<g fill="#76b900" stroke="#4e7a00"><rect x="246" y="130" width="86" height="112"/></g>
+<text x="289" y="180" font-size="11" text-anchor="middle" fill="#162505">Switch</text>
+<text x="289" y="198" font-size="10" text-anchor="middle" fill="#3f562d">Quantum</text>
+<g stroke="#c1523b" stroke-width="2" fill="none"><path d="M160 172 246 156m-9-4 9 4-2 9"/><path d="M205 156l16 16m0-16-16 16"/></g>
+<text x="203" y="140" font-size="10" fill="#c1523b">壅塞</text>
+<g stroke="#4e7a00" stroke-width="3" fill="none"><path d="M160 196 246 216m-9-7 9 7-9 4"/></g>
+<text x="203" y="238" font-size="10" fill="#436b00">即時改道</text>
+<text x="195" y="306" font-size="10" text-anchor="middle" fill="#6c785f">依交換器佇列負載繞開壅塞鏈路</text>
+<rect x="370" y="72" width="310" height="268" fill="none" stroke="#b6c7a1" stroke-dasharray="6 5"/>
+<text x="525" y="100" font-size="12" font-weight="700" text-anchor="middle" fill="#334c23">SHARP</text>
+<g fill="#27371d"><rect x="470" y="126" width="110" height="36"/></g>
+<text x="525" y="149" font-size="11" text-anchor="middle" fill="#d5ecb8">結果廣播</text>
+<g fill="#76b900" stroke="#4e7a00"><rect x="390" y="196" width="270" height="50"/></g>
+<text x="525" y="218" font-size="11" text-anchor="middle" fill="#162505">交換器內 All-Reduce 加總</text>
+<text x="525" y="235" font-size="10" text-anchor="middle" fill="#3f562d">MPI / NCCL 卸載</text>
+<g fill="#fff" stroke="#c7d3b7"><rect x="386" y="286" width="58" height="34"/><rect x="457" y="286" width="58" height="34"/><rect x="528" y="286" width="58" height="34"/><rect x="599" y="286" width="58" height="34"/></g>
+<g fill="#334c23" font-size="10" text-anchor="middle"><text x="415" y="307">Node</text><text x="486" y="307">Node</text><text x="557" y="307">Node</text><text x="628" y="307">Node</text></g>
+<g stroke="#8fbc4e" stroke-width="2" fill="none"><path d="M415 286v-40M486 286v-40M557 286v-40M628 286v-40M525 196v-34m-6 8 6-8 6 8"/></g>
+<text x="35" y="372" font-size="10" letter-spacing="1" fill="#748264">CONCEPTUAL · NVIDIA QUANTUM SWITCH FEATURES</text>
+</g></svg>

@@ -1,0 +1,989 @@
+{
+ "track": [
+  "AII",
+  "GENL"
+ ],
+ "batch": "C-rewrite-11",
+ "items": [
+  {
+   "id": "AII-bulk-test6_237",
+   "sheetId": "test6_237",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存快照 1-Track 配置粒度 (TimeFinder SnapVX 1-Track Allocation Granularity)",
+   "qEn": "Why can a SnapVX snapshot be created almost instantly?",
+   "qZh": "為什麼 SnapVX 快照幾乎可以瞬間建立？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It waits for the next maintenance window before copying anything",
+     "zh": "它先等待下一個維護時段，再開始複製"
+    },
+    {
+     "k": "B",
+     "en": "It is pointer-based, so no data is copied at creation time",
+     "zh": "它以指標為基礎，建立時不複製任何資料"
+    },
+    {
+     "k": "C",
+     "en": "It reformats the volume into a snapshot-friendly layout first",
+     "zh": "它先把磁碟區重新格式化成適合快照的配置"
+    },
+    {
+     "k": "D",
+     "en": "It copies all of the data to tape first and then makes it available",
+     "zh": "它先把所有資料複製到磁帶，再讓快照可用"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 以指標為基礎，不複製資料】快照只建立指向現有資料的指標，之後僅在資料變動時才保留舊資料。[EN] Snapshot creation only records pointers, so it is nearly instant.",
+   "rationales": {
+    "A": "【錯誤 (A)】無需等待維護時段。[EN] No maintenance window is needed.",
+    "B": "【正確 (B)】指標式快照。[EN] Pointer-based snapshot.",
+    "C": "【錯誤 (C)】不會格式化磁碟區。[EN] The volume is not reformatted.",
+    "D": "【錯誤 (D)】不涉及磁帶。[EN] No tape is involved."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test6_237",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_238",
+   "sheetId": "test6_238",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "安全快照與不可變保留鎖 (Secure Snap / Compliance Lock)",
+   "qEn": "What does the principle of least privilege mean for storage administrators?",
+   "qZh": "最小權限原則對儲存管理員代表什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Disable all logging so that admins are never blocked",
+     "zh": "停用所有日誌，使管理員不會被阻擋"
+    },
+    {
+     "k": "B",
+     "en": "Grant only the permissions required for each role",
+     "zh": "只授與各角色所需的權限"
+    },
+    {
+     "k": "C",
+     "en": "Give everyone full administrator rights to avoid delays",
+     "zh": "給予所有人完整管理員權限以避免延遲"
+    },
+    {
+     "k": "D",
+     "en": "Share one admin password among the whole storage team",
+     "zh": "整個儲存團隊共用同一組管理員密碼"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 只授與所需權限】最小權限降低誤操作與被入侵時的影響範圍，常搭配 RBAC 實作。[EN] Least privilege limits each role to what it needs, often via RBAC.",
+   "rationales": {
+    "A": "【錯誤 (A)】停用日誌違反稽核需求。[EN] Disabling logs defeats auditing.",
+    "B": "【正確 (B)】最小權限的定義。[EN] Definition of least privilege.",
+    "C": "【錯誤 (C)】與原則相反。[EN] The opposite of the principle.",
+    "D": "【錯誤 (D)】共用密碼無法追蹤個人。[EN] Shared passwords cannot be attributed."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test6_238",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_241",
+   "sheetId": "test6_241",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "Multi-Rail 軌道最佳化網路拓撲 (Multi-Rail Network Topologies)",
+   "qEn": "Why separate compute and storage traffic onto different NICs in a DGX system?",
+   "qZh": "為什麼在 DGX 系統中要把運算流量與儲存流量分開到不同網卡？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Because it disables RDMA so that the traffic classes no longer collide",
+     "zh": "因為這會停用 RDMA，使流量類別不再互相衝突"
+    },
+    {
+     "k": "B",
+     "en": "Because it halves the number of cables that are needed in each rack",
+     "zh": "因為這會使每個機櫃需要的線纜減半"
+    },
+    {
+     "k": "C",
+     "en": "So storage traffic does not interfere with GPU collective traffic",
+     "zh": "避免儲存流量干擾 GPU 集合通訊"
+    },
+    {
+     "k": "D",
+     "en": "Because it forces the GPUs to run hotter and finish training sooner",
+     "zh": "因為這會讓 GPU 運作得更熱並提早完成訓練"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 避免互相干擾】SuperPOD 將運算、儲存與管理網路分開，使 NCCL 通訊不受儲存流量影響。[EN] Separate fabrics keep storage traffic from interfering with NCCL traffic.",
+   "rationales": {
+    "A": "【錯誤 (A)】不會停用 RDMA。[EN] It does not disable RDMA.",
+    "B": "【錯誤 (B)】分離不會減少線纜。[EN] Separation does not remove cables.",
+    "C": "【正確 (C)】網路平面分離。[EN] Network plane separation.",
+    "D": "【錯誤 (D)】與 GPU 溫度無關。[EN] Unrelated to GPU temperature."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/ufmenterpriseum",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/ufmenterpriseum",
+   "rewriteOf": "AII-bulk-test6_241",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test6_245",
+   "sheetId": "test6_245",
+   "track": "AII",
+   "group": "bulk",
+   "test": 6,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "PowerMax 集中儲存管理主控台 (Unisphere for PowerMax)",
+   "qEn": "Which tool provides a GUI and REST API for managing a PowerMax array?",
+   "qZh": "哪一個工具提供 PowerMax 陣列的圖形介面與 REST API 管理？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Unisphere for PowerMax",
+     "zh": "Unisphere for PowerMax"
+    },
+    {
+     "k": "B",
+     "en": "NCCL",
+     "zh": "NCCL"
+    },
+    {
+     "k": "C",
+     "en": "Triton Inference Server",
+     "zh": "Triton Inference Server"
+    },
+    {
+     "k": "D",
+     "en": "Slurm",
+     "zh": "Slurm"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — Unisphere for PowerMax】Unisphere 提供 GUI 與 REST API，用於管理 PowerMax 的磁碟區、群組與效能。[EN] Unisphere for PowerMax provides a GUI and REST API.",
+   "rationales": {
+    "A": "【正確 (A)】PowerMax 管理介面。[EN] PowerMax management interface.",
+    "B": "【錯誤 (B)】NCCL 是通訊函式庫。[EN] NCCL is a communication library.",
+    "C": "【錯誤 (C)】Triton 是推論伺服器。[EN] Triton is an inference server.",
+    "D": "【錯誤 (D)】Slurm 是作業排程器。[EN] Slurm is a scheduler."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test6_245",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_011",
+   "sheetId": "test1_011",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.3 優化器、學習率排程與數值穩定度 (Optimizers, LR Schedulers & Numerical Stability)",
+   "topic": "低精度訓練梯度下溢異常 (Gradient Underflow in Mixed Precision)",
+   "qEn": "What is gradient underflow in FP16 training, and how is it commonly mitigated?",
+   "qZh": "FP16 訓練中的梯度下溢（gradient underflow）是什麼？通常如何緩解？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Weights explode to infinity during training; adding more GPUs fixes it",
+     "zh": "訓練時權重爆炸為無限大；增加 GPU 即可解決"
+    },
+    {
+     "k": "B",
+     "en": "Very small gradients round to zero in low precision; loss scaling helps",
+     "zh": "極小的梯度在低精度下被捨入為零；loss scaling 可緩解"
+    },
+    {
+     "k": "C",
+     "en": "Checkpoint directories are overwritten; use a new output folder each time",
+     "zh": "檢查點目錄被覆寫；每次改用新的輸出資料夾"
+    },
+    {
+     "k": "D",
+     "en": "The scheduler loses its heartbeat with the node; restart the Slurm daemon",
+     "zh": "排程器與節點失去心跳；重新啟動 Slurm daemon"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 梯度捨入為零，以 loss scaling 緩解】FP16 範圍有限，小梯度會下溢；放大損失再反向縮放可保住梯度。[EN] Small gradients underflow to zero in FP16; loss scaling preserves them.",
+   "rationales": {
+    "A": "【錯誤 (A)】這是梯度爆炸。[EN] That describes exploding gradients.",
+    "B": "【正確 (B)】梯度下溢與 loss scaling。[EN] Gradient underflow and loss scaling.",
+    "C": "【錯誤 (C)】與檢查點無關。[EN] Unrelated to checkpoints.",
+    "D": "【錯誤 (D)】與排程器無關。[EN] Unrelated to the scheduler."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/user-guide/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/latest/index.html",
+   "rewriteOf": "GENL-core-test1_011",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_020",
+   "sheetId": "test1_020",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.2 模型結構、正規化與激活函數 (Model Layers, Normalization & Activations)",
+   "topic": "Megatron 偏差加法與激活函數融合算子 (Bias-GeLU Fusion Kernel)",
+   "qEn": "What does Bias-GeLU fusion do in a Megatron training pipeline?",
+   "qZh": "Bias-GeLU 融合在 Megatron 訓練管線中做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It clears double-bit ECC counters",
+     "zh": "它清除雙位元 ECC 計數器"
+    },
+    {
+     "k": "B",
+     "en": "It merges the tokenizer vocabulary with the embedding matrix",
+     "zh": "它把 tokenizer 詞彙表與嵌入矩陣合併"
+    },
+    {
+     "k": "C",
+     "en": "It links InfiniBand routing tables to the NICs",
+     "zh": "它把 InfiniBand 路由表連結到網卡"
+    },
+    {
+     "k": "D",
+     "en": "It fuses the bias addition and GeLU activation into one GPU kernel",
+     "zh": "它把偏置加法與 GeLU 激活函數融合成單一 GPU kernel"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 融合偏置加法與 GeLU】融合 kernel 減少記憶體讀寫與 kernel 啟動次數，提升訓練效率。[EN] Fusion reduces memory traffic and kernel launches.",
+   "rationales": {
+    "A": "【錯誤 (A)】與 ECC 無關。[EN] Unrelated to ECC.",
+    "B": "【錯誤 (B)】與詞彙表無關。[EN] Unrelated to vocabulary.",
+    "C": "【錯誤 (C)】與網路無關。[EN] Unrelated to networking.",
+    "D": "【正確 (D)】kernel 融合。[EN] Kernel fusion."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/nlp/nemo_megatron/index.html",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/nlp/nemo_megatron/index.html",
+   "rewriteOf": "GENL-core-test1_020",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_023",
+   "sheetId": "test1_023",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "TensorRT-LLM 引擎最大序列數調優與顯存分配 (max_num_seqs tuning in TensorRT-LLM)",
+   "qEn": "What is a risk of setting max_batch_size too high when building a TensorRT-LLM engine?",
+   "qZh": "建置 TensorRT-LLM 引擎時，把 max_batch_size 設得過高有什麼風險？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Silent corruption of the model weights that are stored in the engine file",
+     "zh": "引擎檔內保存的模型權重被無聲損毀"
+    },
+    {
+     "k": "B",
+     "en": "Total network packet loss between the GPUs that serve the engine",
+     "zh": "提供引擎服務的 GPU 之間網路封包全部遺失"
+    },
+    {
+     "k": "C",
+     "en": "Faster server start-up in all cases, because less memory is reserved",
+     "zh": "在所有情況下伺服器啟動都更快，因為保留的記憶體較少"
+    },
+    {
+     "k": "D",
+     "en": "Higher memory use and possible out-of-memory failures; too low underuses the GPU",
+     "zh": "記憶體用量增加並可能發生 OOM；設太低則無法充分利用 GPU"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 記憶體與利用率的取捨】批次上限影響 KV cache 與緩衝區所需記憶體；過大可能 OOM，過小則吞吐量不足。[EN] Batch limits trade memory against utilization.",
+   "rationales": {
+    "A": "【錯誤 (A)】設定不會損毀權重。[EN] Settings do not corrupt weights.",
+    "B": "【錯誤 (B)】與網路無關。[EN] Unrelated to the network.",
+    "C": "【錯誤 (C)】與啟動速度無必然關係。[EN] No guaranteed start-up benefit.",
+    "D": "【正確 (D)】容量與吞吐的取捨。[EN] Capacity versus throughput trade-off."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/",
+   "rewriteOf": "GENL-core-test1_023",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_040",
+   "sheetId": "test1_040",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.1 注意力機制與位置編碼 (Attention Mechanisms & Positional Embeddings)",
+   "topic": "縮放點積注意力除以維度平方根原理 (Scaled Dot-Product Attention / 1/sqrt(d_k))",
+   "qEn": "Why are attention scores divided by the square root of the head dimension?",
+   "qZh": "為什麼注意力分數要除以 head 維度的平方根？",
+   "options": [
+    {
+     "k": "A",
+     "en": "To reduce the heat that the GPU produces while computing attention",
+     "zh": "降低 GPU 計算注意力時產生的熱量"
+    },
+    {
+     "k": "B",
+     "en": "To match the sequence length to the NVLink lane width of the GPU",
+     "zh": "使序列長度符合 GPU 的 NVLink 通道寬度"
+    },
+    {
+     "k": "C",
+     "en": "To keep dot products from growing too large and saturating softmax",
+     "zh": "避免點積過大而使 softmax 飽和"
+    },
+    {
+     "k": "D",
+     "en": "To convert the attention weights into integers for faster matmuls",
+     "zh": "把注意力權重轉成整數以加快矩陣乘法"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 避免點積過大導致梯度消失】維度越大，點積方差越大；縮放可讓 softmax 保持穩定。[EN] Scaling keeps softmax out of saturated, low-gradient regions.",
+   "rationales": {
+    "A": "【錯誤 (A)】與發熱無關。[EN] Unrelated to heat.",
+    "B": "【錯誤 (B)】與 NVLink 無關。[EN] Unrelated to NVLink.",
+    "C": "【正確 (C)】縮放點積注意力的目的。[EN] Purpose of scaled dot-product attention.",
+    "D": "【錯誤 (D)】與整數化無關。[EN] Unrelated to integer conversion."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/megatron-core/developer-guide/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/megatron-core/developer-guide/latest/index.html",
+   "rewriteOf": "GENL-core-test1_040",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_101",
+   "sheetId": "test1_101",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "5.0 模型量化、壓縮與硬體加速優化 (Model Quantization, Compression & Hardware Acceleration)",
+   "sub": "5.1 訓練後量化與權重/激活值量化演算法 (Post-Training Quantization - PTQ / GPTQ / AWQ / SmoothQuant)",
+   "topic": "SmoothQuant 激活離群值遷移量化 (SmoothQuant Outlier Migration Quantization)",
+   "qEn": "What does SmoothQuant do to make 8-bit quantization of LLMs work?",
+   "qZh": "SmoothQuant 如何讓 LLM 的 8 位元量化更可行？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It zeroes the smallest weights of each layer to shrink the model",
+     "zh": "它把每層最小的權重歸零以縮小模型"
+    },
+    {
+     "k": "B",
+     "en": "It replaces the numbers in each layer with entries from a codebook lookup",
+     "zh": "它以碼本查表的項目取代每層中的數值"
+    },
+    {
+     "k": "C",
+     "en": "It fuses several layers together into one compiled execution node",
+     "zh": "它把多個層融合成單一編譯後的執行節點"
+    },
+    {
+     "k": "D",
+     "en": "It rescales channels to move activation outlier difficulty into the weights",
+     "zh": "它重新縮放通道，把激活值離群值的難度轉移到權重"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 把離群值難度轉移到權重】SmoothQuant 以數學等價的縮放平滑激活離群值，使 W8A8 量化更穩定。[EN] SmoothQuant migrates activation outliers into weights for W8A8.",
+   "rationales": {
+    "A": "【錯誤 (A)】這是剪枝。[EN] That is pruning.",
+    "B": "【錯誤 (B)】這是碼本量化。[EN] That is codebook quantization.",
+    "C": "【錯誤 (C)】這是層融合。[EN] That is layer fusion.",
+    "D": "【正確 (D)】SmoothQuant 的核心。[EN] SmoothQuant's core idea."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-Model-Optimizer/",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-Model-Optimizer/",
+   "rewriteOf": "GENL-core-test1_101",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_131",
+   "sheetId": "test1_131",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.3 推論效能指標、吞吐量延遲取捨與硬體資源剖析 (Inference Metrics, TTFT/ITL, Profiling & GPU Resource Management)",
+   "topic": "GPU 計算能力查詢與 FP8 硬體支援驗證 (GPU Compute Capability Check for FP8 Support)",
+   "qEn": "Which NVIDIA GPU generations include FP8 Tensor Core support?",
+   "qZh": "哪些 NVIDIA GPU 世代具備 FP8 Tensor Core 支援？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Fermi only",
+     "zh": "只有 Fermi"
+    },
+    {
+     "k": "B",
+     "en": "Pascal only",
+     "zh": "只有 Pascal"
+    },
+    {
+     "k": "C",
+     "en": "Hopper, Ada, and Blackwell",
+     "zh": "Hopper、Ada 與 Blackwell"
+    },
+    {
+     "k": "D",
+     "en": "Kepler only",
+     "zh": "只有 Kepler"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — Hopper、Ada 與 Blackwell】FP8 由 Ada 與 Hopper 起支援，Blackwell 延續並加入 FP4；可用 nvidia-smi --query-gpu=compute_cap 查詢算力版本。[EN] FP8 is supported from Ada/Hopper onward.",
+   "rationales": {
+    "A": "【錯誤 (A)】Fermi 太舊。[EN] Fermi is too old.",
+    "B": "【錯誤 (B)】Pascal 沒有 FP8。[EN] Pascal lacks FP8.",
+    "C": "【正確 (C)】支援 FP8 的世代。[EN] Generations with FP8.",
+    "D": "【錯誤 (D)】Kepler 太舊。[EN] Kepler is too old."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nim/large-language-models/latest/benchmarking.html",
+   "sourceUrl": "https://docs.nvidia.com/nim/large-language-models/latest/benchmarking.html",
+   "rewriteOf": "GENL-core-test1_131",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_142",
+   "sheetId": "test1_142",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.1 模型平行策略：張量、管線、序列與專家平行 (Tensor, Pipeline, Sequence & Expert Parallelism)",
+   "topic": "Megatron Core 模型平行初始化日誌驗證 (Megatron Core Initialization Logs for Model Parallel Ranks)",
+   "qEn": "How can you confirm that Megatron model-parallel groups initialized correctly in a NeMo training job?",
+   "qZh": "如何確認 NeMo 訓練作業中的 Megatron 模型平行群組已正確初始化？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Inspect the backbone parameters configured on the leaf and spine switches",
+     "zh": "檢查 leaf 與 spine 交換器上設定的骨幹參數"
+    },
+    {
+     "k": "B",
+     "en": "Check the training logs for the tensor- and pipeline-parallel rank assignments",
+     "zh": "檢查訓練日誌中的張量平行與管線平行 rank 指派"
+    },
+    {
+     "k": "C",
+     "en": "Query the subnet manager for the training status of every rank",
+     "zh": "向子網管理器查詢每個 rank 的訓練狀態"
+    },
+    {
+     "k": "D",
+     "en": "Run ibstat on each node with a distributed training flag enabled",
+     "zh": "在每個節點啟用分散式訓練旗標後執行 ibstat"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 檢查日誌中的平行 rank】Megatron Core 初始化時會記錄各 rank 所屬的 TP、PP 與 DP 群組。[EN] Megatron logs the TP/PP/DP rank assignment at initialization.",
+   "rationales": {
+    "A": "【錯誤 (A)】交換器參數與模型平行無關。[EN] Switch parameters do not show model-parallel setup.",
+    "B": "【正確 (B)】直接查看初始化日誌。[EN] Read the initialization logs.",
+    "C": "【錯誤 (C)】SM 不記錄訓練狀態。[EN] The SM does not track training status.",
+    "D": "【錯誤 (D)】ibstat 沒有此旗標。[EN] ibstat has no such flag."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/user-guide/latest/modelalignment/index.html",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/latest/modelalignment/index.html",
+   "rewriteOf": "GENL-core-test1_142",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_147",
+   "sheetId": "test1_147",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.2 資料平行、記憶體優化與混合精度訓練 (Data Parallelism, ZeRO/FSDP & Mixed Precision)",
+   "topic": "PyTorch 記憶體分析器活化值追蹤 (PyTorch Memory Profiler Activation Trace Timeline Maps)",
+   "qEn": "Which tool helps you find which tensors consume GPU memory during a PyTorch training step?",
+   "qZh": "哪一個工具可協助找出 PyTorch 訓練步驟中哪些張量佔用 GPU 記憶體？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Perplexity verification scales",
+     "zh": "Perplexity 驗證刻度"
+    },
+    {
+     "k": "B",
+     "en": "ROUGE-1 evaluation logs",
+     "zh": "ROUGE-1 評估日誌"
+    },
+    {
+     "k": "C",
+     "en": "The PyTorch memory profiler",
+     "zh": "PyTorch 記憶體分析器"
+    },
+    {
+     "k": "D",
+     "en": "BLEU score reports",
+     "zh": "BLEU 分數報告"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — PyTorch 記憶體分析器】記憶體分析器可顯示各時間點的張量配置與峰值，協助找出激活值造成的記憶體壓力。[EN] The PyTorch memory profiler shows tensor allocations over time.",
+   "rationales": {
+    "A": "【錯誤 (A)】Perplexity 評估語言模型品質。[EN] Perplexity evaluates language-model quality.",
+    "B": "【錯誤 (B)】ROUGE 評估摘要品質。[EN] ROUGE evaluates summaries.",
+    "C": "【正確 (C)】記憶體分析工具。[EN] Memory profiling tool.",
+    "D": "【錯誤 (D)】BLEU 評估翻譯品質。[EN] BLEU evaluates translation quality."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+   "rewriteOf": "GENL-core-test1_147",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_182",
+   "sheetId": "test1_182",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.4 高速互連通訊、NCCL 與叢集排程管理 (Interconnects, NCCL Collectives & Cluster Orchestration)",
+   "topic": "NCCL 通信時間與匯流排頻寬效率 (NCCL Communication Time & Bus Bandwidth Efficiency)",
+   "qEn": "Which indicator suggests poor multi-node scaling caused by communication overhead in all-reduce?",
+   "qZh": "哪一項指標顯示多節點擴充效果不佳，是因為 all-reduce 的通訊負擔？",
+   "options": [
+    {
+     "k": "A",
+     "en": "PCIe link width mapping reported for each GPU in the training node",
+     "zh": "訓練節點上各 GPU 回報的 PCIe 連線寬度對應"
+    },
+    {
+     "k": "B",
+     "en": "Local disk I/O wait time measured on every node during training",
+     "zh": "訓練期間每個節點量測的本機磁碟 I/O 等待時間"
+    },
+    {
+     "k": "C",
+     "en": "Low bus bandwidth or a large share of time spent in NCCL communication",
+     "zh": "匯流排頻寬偏低，或大量時間花在 NCCL 通訊"
+    },
+    {
+     "k": "D",
+     "en": "GPU core saturation measured while the job runs its compute kernels",
+     "zh": "作業執行運算 kernel 時量測的 GPU 核心飽和度"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 低匯流排頻寬或 NCCL 通訊佔比高】nccl-tests 或 profiler 可看出通訊是否拖慢擴充效率。[EN] Low bus bandwidth or high NCCL time signals communication overhead.",
+   "rationales": {
+    "A": "【錯誤 (A)】PCIe 寬度不是通訊負擔指標。[EN] PCIe width is not a communication overhead indicator.",
+    "B": "【錯誤 (B)】磁碟等待屬資料載入問題。[EN] Disk wait indicates an input problem.",
+    "C": "【正確 (C)】通訊瓶頸指標。[EN] Communication bottleneck indicator.",
+    "D": "【錯誤 (D)】核心飽和表示運算受限。[EN] Core saturation means compute-bound."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/index.html",
+   "rewriteOf": "GENL-core-test1_182",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_185",
+   "sheetId": "test1_185",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.1 注意力機制與位置編碼 (Attention Mechanisms & Positional Embeddings)",
+   "topic": "旋轉位置編碼機制 (Rotary Position Embedding / RoPE Operational Layout)",
+   "qEn": "How does Rotary Position Embedding (RoPE) encode position?",
+   "qZh": "Rotary Position Embedding（RoPE）如何編碼位置？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It multiplies attention weights by a distance decay matrix after softmax",
+     "zh": "它在 softmax 後把注意力權重乘上距離衰減矩陣"
+    },
+    {
+     "k": "B",
+     "en": "It rotates pairs of query and key dimensions by a position-dependent angle",
+     "zh": "它依位置對 query 與 key 的維度成對旋轉一個與位置相關的角度"
+    },
+    {
+     "k": "C",
+     "en": "It adds absolute index tokens to the vocabulary before the embedding layer",
+     "zh": "它在嵌入層之前把絕對索引 token 加入詞彙表"
+    },
+    {
+     "k": "D",
+     "en": "It adds a fixed sinusoid to the input embeddings at the first layer only",
+     "zh": "它只在第一層把固定的正弦波加到輸入嵌入"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 以位置相關的旋轉編碼位置】RoPE 旋轉 query 與 key，使注意力分數自然包含相對位置資訊。[EN] RoPE rotates query and key pairs by position-dependent angles.",
+   "rationales": {
+    "A": "【錯誤 (A)】這更像 ALiBi 的作法。[EN] That is closer to ALiBi.",
+    "B": "【正確 (B)】RoPE 的作法。[EN] How RoPE works.",
+    "C": "【錯誤 (C)】RoPE 不修改詞彙表。[EN] RoPE does not alter the vocabulary.",
+    "D": "【錯誤 (D)】這是原始 Transformer 的正弦位置編碼。[EN] That is the original sinusoidal encoding."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/megatron-core/developer-guide/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/megatron-core/developer-guide/latest/index.html",
+   "rewriteOf": "GENL-core-test1_185",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_190",
+   "sheetId": "test1_190",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.2 Triton 推論伺服器、多適配器動態部署與 NIM 微服務 (Triton Inference Server, Multi-LoRA & NVIDIA NIM)",
+   "topic": "Triton 健康與就緒狀態探針 (Triton Health Readiness Probe & HTTP 503)",
+   "qEn": "Which Triton endpoint reports whether the server is ready to serve inference requests?",
+   "qZh": "哪一個 Triton 端點可回報伺服器是否已準備好處理推論請求？",
+   "options": [
+    {
+     "k": "A",
+     "en": "/etc/triton/ready",
+     "zh": "/etc/triton/ready"
+    },
+    {
+     "k": "B",
+     "en": "/v2/health/ready",
+     "zh": "/v2/health/ready"
+    },
+    {
+     "k": "C",
+     "en": "/var/log/consul",
+     "zh": "/var/log/consul"
+    },
+    {
+     "k": "D",
+     "en": "/slurm/accounting/status",
+     "zh": "/slurm/accounting/status"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — /v2/health/ready】Triton 的 HTTP 健康檢查端點，未就緒時回傳非 200 狀態（常見為 503）。[EN] /v2/health/ready returns non-200 when not ready.",
+   "rationales": {
+    "A": "【錯誤 (A)】不是 HTTP 端點。[EN] Not an HTTP endpoint.",
+    "B": "【正確 (B)】Triton 就緒檢查端點。[EN] Triton readiness endpoint.",
+    "C": "【錯誤 (C)】不是 Triton 端點。[EN] Not a Triton endpoint.",
+    "D": "【錯誤 (D)】不是 Triton 端點。[EN] Not a Triton endpoint."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html",
+   "rewriteOf": "GENL-core-test1_190",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_192",
+   "sheetId": "test1_192",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "6.0 高效能推論部署與服務架構 (High-Performance Inference & Serving Optimization)",
+   "sub": "6.1 TensorRT-LLM 編譯優化與推論加速技術 (TensorRT-LLM, In-Flight Batching, PagedAttention & Speculative Decoding)",
+   "topic": "投機解碼草稿與目標模型協同運作 (Draft and Target Models Operation in Speculative Decoding)",
+   "qEn": "In speculative decoding, how do the draft model and the target model work together?",
+   "qZh": "在推測解碼（speculative decoding）中，draft 模型與 target 模型如何配合？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The draft model trains on user input while the target stays read-only",
+     "zh": "draft 模型根據使用者輸入訓練，target 模型保持唯讀"
+    },
+    {
+     "k": "B",
+     "en": "The draft model computes queries and the target model computes keys and values",
+     "zh": "draft 模型計算 query，target 模型計算 key 與 value"
+    },
+    {
+     "k": "C",
+     "en": "The draft model serves low-priority users and the target model serves high-priority users",
+     "zh": "draft 模型服務低優先使用者，target 模型服務高優先使用者"
+    },
+    {
+     "k": "D",
+     "en": "A small draft model proposes several tokens, and the large target model verifies them in one pass",
+     "zh": "小型 draft 模型提出多個候選 token，大型 target 模型一次驗證"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — draft 提案、target 平行驗證】推測解碼用小模型加速生成，並由大模型保證輸出分布不變。[EN] A small model drafts tokens and the large model verifies them in parallel.",
+   "rationales": {
+    "A": "【錯誤 (A)】兩者不在推論時訓練。[EN] No training happens at inference.",
+    "B": "【錯誤 (B)】兩個模型不是拆分注意力矩陣。[EN] The models do not split attention matrices.",
+    "C": "【錯誤 (C)】與使用者優先權無關。[EN] Unrelated to user priority.",
+    "D": "【正確 (D)】推測解碼流程。[EN] Speculative decoding flow."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://nvidia.github.io/TensorRT-LLM/",
+   "sourceUrl": "https://nvidia.github.io/TensorRT-LLM/",
+   "rewriteOf": "GENL-core-test1_192",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_202",
+   "sheetId": "test1_202",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.2 資料平行、記憶體優化與混合精度訓練 (Data Parallelism, ZeRO/FSDP & Mixed Precision)",
+   "topic": "ZeRO-Stage 3 記憶體切分機制 (ZeRO-Stage 3 Memory Sharding)",
+   "qEn": "What does ZeRO Stage 3 shard across data-parallel ranks?",
+   "qZh": "ZeRO Stage 3 會把什麼分片到各資料平行 rank？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Only the KV cache that grows during autoregressive decoding",
+     "zh": "只有自迴歸解碼期間增長的 KV cache"
+    },
+    {
+     "k": "B",
+     "en": "Optimizer states, gradients, and the model parameters",
+     "zh": "最佳化器狀態、梯度與模型參數"
+    },
+    {
+     "k": "C",
+     "en": "Only optimizer states and gradients, as in ZeRO Stage 2",
+     "zh": "只有最佳化器狀態與梯度，如 ZeRO Stage 2"
+    },
+    {
+     "k": "D",
+     "en": "Only the optimizer states, which is ZeRO Stage 1",
+     "zh": "只有最佳化器狀態，即 ZeRO Stage 1"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 最佳化器狀態、梯度與參數】Stage 1 切分最佳化器狀態，Stage 2 再切梯度，Stage 3 連參數也切分。[EN] Stage 3 shards optimizer states, gradients, and parameters.",
+   "rationales": {
+    "A": "【錯誤 (A)】KV cache 屬推論。[EN] The KV cache belongs to inference.",
+    "B": "【正確 (B)】Stage 3 的完整切分。[EN] Full sharding of Stage 3.",
+    "C": "【錯誤 (C)】這是 Stage 2。[EN] That is Stage 2.",
+    "D": "【錯誤 (D)】這是 Stage 1。[EN] That is Stage 1."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+   "sourceUrl": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+   "rewriteOf": "GENL-core-test1_202",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_203",
+   "sheetId": "test1_203",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.1 注意力機制與位置編碼 (Attention Mechanisms & Positional Embeddings)",
+   "topic": "多查詢注意力機制優勢 (Multi-Query Attention Benefits)",
+   "qEn": "Which technique shares keys and values across attention heads to shrink the KV cache?",
+   "qZh": "哪一種技術讓各注意力頭共用 key 與 value，以縮小 KV cache？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Removing the pipeline schedule so that no pipeline bubbles can occur",
+     "zh": "移除管線排程，使不會產生管線氣泡"
+    },
+    {
+     "k": "B",
+     "en": "Multi-Query Attention (MQA), or Grouped-Query Attention as a compromise",
+     "zh": "Multi-Query Attention（MQA），或折衷的 Grouped-Query Attention"
+    },
+    {
+     "k": "C",
+     "en": "Increasing the weight precision of the attention projections",
+     "zh": "提高注意力投影的權重精度"
+    },
+    {
+     "k": "D",
+     "en": "Sending the attention metrics to the monitoring dashboards",
+     "zh": "把注意力指標送到監控儀表板"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — MQA 與 GQA】共用 K/V 減少每個 token 的 KV cache 大小與記憶體頻寬需求，加快解碼。[EN] Sharing K/V across heads shrinks the KV cache and bandwidth.",
+   "rationales": {
+    "A": "【錯誤 (A)】與管線排程無關。[EN] Unrelated to pipeline scheduling.",
+    "B": "【正確 (B)】共用 K/V 的注意力變體。[EN] K/V-sharing attention variants.",
+    "C": "【錯誤 (C)】提高精度不會縮小 KV cache。[EN] Higher precision does not shrink the KV cache.",
+    "D": "【錯誤 (D)】與指標無關。[EN] Unrelated to metrics."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/megatron-core/developer-guide/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/megatron-core/developer-guide/latest/index.html",
+   "rewriteOf": "GENL-core-test1_203",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_205",
+   "sheetId": "test1_205",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "3.0 分散式平行訓練與叢集基礎設施 (Distributed Parallel Training & Cluster Infrastructure)",
+   "sub": "3.1 模型平行策略：張量、管線、序列與專家平行 (Tensor, Pipeline, Sequence & Expert Parallelism)",
+   "topic": "Megatron-LM 張量並行同步屏障 (Megatron-LM Tensor Parallelism All-Reduce Synchronization)",
+   "qEn": "In tensor parallelism, which collective merges the partial results of a layer across GPUs?",
+   "qZh": "在張量平行中，哪一種集合操作用來合併各 GPU 上某一層的部分結果？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Container cgroup memory limits",
+     "zh": "容器 cgroup 記憶體限制"
+    },
+    {
+     "k": "B",
+     "en": "All-reduce across the tensor-parallel group",
+     "zh": "在張量平行群組內做 all-reduce"
+    },
+    {
+     "k": "C",
+     "en": "Node inventory mapping",
+     "zh": "節點庫存對應"
+    },
+    {
+     "k": "D",
+     "en": "CPU context-switching loops",
+     "zh": "CPU context 切換迴圈"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 張量平行群組內的 all-reduce】列平行與行平行層的部分和需要 all-reduce 才能得到完整輸出。[EN] Tensor-parallel layers use all-reduce to combine partial outputs.",
+   "rationales": {
+    "A": "【錯誤 (A)】cgroup 限制記憶體，不合併結果。[EN] cgroups limit memory, not merge results.",
+    "B": "【正確 (B)】TP 的結果合併。[EN] TP result merging.",
+    "C": "【錯誤 (C)】庫存不是通訊。[EN] Inventory is not communication.",
+    "D": "【錯誤 (D)】與 GPU 通訊無關。[EN] Unrelated to GPU communication."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/user-guide/latest/modelalignment/index.html",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/latest/modelalignment/index.html",
+   "rewriteOf": "GENL-core-test1_205",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "GENL-core-test1_220",
+   "sheetId": "test1_220",
+   "track": "GENL",
+   "group": "core",
+   "test": 1,
+   "domain": "1.0 Transformer 與大型語言模型基礎架構 (LLM & Transformer Architecture Fundamentals)",
+   "sub": "1.2 模型結構、正規化與激活函數 (Model Layers, Normalization & Activations)",
+   "topic": "RMSNorm 均方根正規化機制 (RMSNorm Normalization Mechanism)",
+   "qEn": "How does RMSNorm normalize activations?",
+   "qZh": "RMSNorm 如何正規化激活值？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It scales the weights of every layer by a fixed logarithmic grid",
+     "zh": "以固定的對數網格縮放每一層的權重"
+    },
+    {
+     "k": "B",
+     "en": "It rounds each input value to the nearest power of two before the layer",
+     "zh": "在進入該層前把每個輸入值四捨五入到最近的 2 的次方"
+    },
+    {
+     "k": "C",
+     "en": "It uses a rolling global variance computed across the whole batch",
+     "zh": "使用整個批次計算的滾動全域變異數"
+    },
+    {
+     "k": "D",
+     "en": "It divides by the root mean square across features and skips the mean subtraction",
+     "zh": "除以特徵維度的均方根，並省略減去平均值的步驟"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 以均方根縮放，不減平均】RMSNorm 比 LayerNorm 少一個平均值計算，運算較省，許多現代 LLM 採用。[EN] RMSNorm scales by RMS and omits mean subtraction.",
+   "rationales": {
+    "A": "【錯誤 (A)】沒有對數網格。[EN] No logarithmic grid.",
+    "B": "【錯誤 (B)】不做 2 的次方四捨五入。[EN] No power-of-two rounding.",
+    "C": "【錯誤 (C)】不使用批次統計。[EN] It does not use batch statistics.",
+    "D": "【正確 (D)】RMSNorm 的作法。[EN] How RMSNorm works."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/nlp/nemo_megatron/index.html",
+   "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/nlp/nemo_megatron/index.html",
+   "rewriteOf": "GENL-core-test1_220",
+   "review": "rewritten-pending-source-check"
+  }
+ ]
+}

@@ -1,0 +1,986 @@
+{
+ "track": "AII",
+ "batch": "C-rewrite-06",
+ "items": [
+  {
+   "id": "AII-bulk-test4_002",
+   "sheetId": "test4_002",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Slurm 資源排程與分散式 GPU 分配 (Slurm Resource Scheduling & Distributed GPU Allocation)",
+   "qEn": "Which workload manager schedules multi-node GPU jobs using partitions, queues, and resource requests?",
+   "qZh": "哪一個工作排程器使用分割區、佇列與資源需求來排程多節點 GPU 作業？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Slurm Workload Manager",
+     "zh": "Slurm 工作管理器"
+    },
+    {
+     "k": "B",
+     "en": "Docker daemon container hooks",
+     "zh": "Docker daemon 容器 hook"
+    },
+    {
+     "k": "C",
+     "en": "Unisphere multi-array performance engine",
+     "zh": "Unisphere 多陣列效能引擎"
+    },
+    {
+     "k": "D",
+     "en": "The InfiniBand Subnet Manager",
+     "zh": "InfiniBand 子網管理器"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — Slurm】Slurm 以 partition、QOS 與 --gpus 等資源請求分配多節點 GPU 作業。[EN] Slurm allocates multi-node GPU jobs via partitions and resource requests.",
+   "rationales": {
+    "A": "【正確 (A)】Slurm 作業排程。[EN] Slurm job scheduling.",
+    "B": "【錯誤 (B)】Docker 是容器執行環境。[EN] Docker is a container runtime.",
+    "C": "【錯誤 (C)】Unisphere 管理儲存。[EN] Unisphere manages storage.",
+    "D": "【錯誤 (D)】子網管理器管理 IB 路由。[EN] The SM manages IB routing, not jobs."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/base-command-manager/index.html",
+   "sourceUrl": "https://docs.nvidia.com/base-command-manager/index.html",
+   "rewriteOf": "AII-bulk-test4_002",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_007",
+   "sheetId": "test4_007",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "快閃儲存磨損耐久度監控 (Flash Disk Wear Endurance Tracking)",
+   "qEn": "Which SSD metric shows how much of its write endurance has been used?",
+   "qZh": "哪一項 SSD 指標可顯示寫入耐久度已使用的比例？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Cache miss latency measured on the backend media of the array during peak hours",
+     "zh": "尖峰時段在陣列後端媒體上量測的快取未命中延遲"
+    },
+    {
+     "k": "B",
+     "en": "Front-end port queuing measured on the Fibre Channel interfaces during peak hours",
+     "zh": "尖峰時段在光纖通道介面上量測的前端埠佇列"
+    },
+    {
+     "k": "C",
+     "en": "Percentage used (wear level) reported by the drive, such as NVMe percentage used",
+     "zh": "磁碟回報的已用百分比（磨損等級），例如 NVMe percentage used"
+    },
+    {
+     "k": "D",
+     "en": "Storage group capacity growth shown in the Unisphere dashboards over the last month",
+     "zh": "Unisphere 儀表板顯示的過去一個月 Storage Group 容量成長"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 已用百分比（wear level）】NVMe 的 percentage used 反映耐久度消耗，可用於預測更換時機。[EN] NVMe percentage used reflects endurance consumed.",
+   "rationales": {
+    "A": "【錯誤 (A)】快取延遲與磨損無關。[EN] Cache latency is unrelated to wear.",
+    "B": "【錯誤 (B)】埠佇列反映網路壅塞。[EN] Port queuing reflects congestion.",
+    "C": "【正確 (C)】耐久度消耗指標。[EN] Endurance consumption metric.",
+    "D": "【錯誤 (D)】容量不是磨損指標。[EN] Capacity is not a wear metric."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test4_007",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_013",
+   "sheetId": "test4_013",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "InfiniBand 自適應路由與壅塞消除 (InfiniBand Adaptive Routing & Hotspot Prevention)",
+   "qEn": "What does adaptive routing do on an NVIDIA Quantum InfiniBand fabric?",
+   "qZh": "NVIDIA Quantum InfiniBand 網路上的自適應路由（adaptive routing）做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It isolates compute nodes so they cannot exchange data",
+     "zh": "它隔離運算節點，使其無法交換資料"
+    },
+    {
+     "k": "B",
+     "en": "It chooses paths dynamically based on congestion to avoid hotspots",
+     "zh": "它依壅塞狀況動態選擇路徑，避免熱點"
+    },
+    {
+     "k": "C",
+     "en": "It converts traffic into unmapped scalar files",
+     "zh": "它把流量轉成未映射的純量檔案"
+    },
+    {
+     "k": "D",
+     "en": "It uses one fixed path without checking link state",
+     "zh": "它使用固定路徑，不檢查連線狀態"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 依壅塞動態選路】自適應路由根據交換器看到的負載選擇路徑，分散流量。[EN] Adaptive routing picks paths by congestion to spread traffic.",
+   "rationales": {
+    "A": "【錯誤 (A)】與隔離無關。[EN] Unrelated to isolation.",
+    "B": "【正確 (B)】動態選路避免熱點。[EN] Dynamic path choice avoids hotspots.",
+    "C": "【錯誤 (C)】與資料格式無關。[EN] Unrelated to data formats.",
+    "D": "【錯誤 (D)】這是靜態路由的描述。[EN] This describes static routing."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/ufmenterpriseum",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/ufmenterpriseum",
+   "rewriteOf": "AII-bulk-test4_013",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_018",
+   "sheetId": "test4_018",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "NVLink 鏈路層 CRC 檢驗與硬體重傳 (NVLink Link-Layer CRC & Hardware Packet Retry)",
+   "qEn": "Which mechanism detects corrupted NVLink transfers and retransmits them?",
+   "qZh": "哪一種機制可偵測損毀的 NVLink 傳輸並重送？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Manual background scripts that administrators run on a schedule",
+     "zh": "管理員依排程執行的手動背景腳本"
+    },
+    {
+     "k": "B",
+     "en": "Folder listing validation routines run by the host OS after each copy",
+     "zh": "主機作業系統在每次複製後執行的資料夾清單驗證"
+    },
+    {
+     "k": "C",
+     "en": "Text-only directory size comparisons that run in local memory loops",
+     "zh": "在本機記憶體迴圈中進行的純文字目錄大小比對"
+    },
+    {
+     "k": "D",
+     "en": "CRC checks at the link layer with automatic link-level retry",
+     "zh": "鏈路層的 CRC 檢查，搭配自動鏈路重送"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 鏈路層 CRC 與重送】NVLink 在鏈路層以 CRC 偵測錯誤，錯誤封包會被重送。[EN] NVLink uses link-layer CRC and retry.",
+   "rationales": {
+    "A": "【錯誤 (A)】人工腳本不在傳輸層運作。[EN] Manual scripts do not run at the transport layer.",
+    "B": "【錯誤 (B)】OS 清單不檢查 NVLink 傳輸。[EN] OS listings do not check NVLink transfers.",
+    "C": "【錯誤 (C)】目錄大小不是傳輸檢查。[EN] Directory sizes are not transport checks.",
+    "D": "【正確 (D)】NVLink 鏈路層 CRC 與重送。[EN] NVLink link-layer CRC and retry."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "rewriteOf": "AII-bulk-test4_018",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_022",
+   "sheetId": "test4_022",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "NVIDIA Triton 多框架並發推論 (NVIDIA Triton Concurrent Multi-Framework Inference)",
+   "qEn": "What does Triton Inference Server do when several models from different frameworks run at the same time?",
+   "qZh": "當多個不同框架的模型同時執行時，Triton Inference Server 會做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It drops all incoming data across the switch interfaces connected to the server",
+     "zh": "它丟棄伺服器所連交換器介面上的所有傳入資料"
+    },
+    {
+     "k": "B",
+     "en": "It deletes the checkpoint logs of the other models to free up disk space",
+     "zh": "它刪除其他模型的檢查點日誌以釋放磁碟空間"
+    },
+    {
+     "k": "C",
+     "en": "It serves models from several backends, such as PyTorch, TensorRT, and ONNX, concurrently",
+     "zh": "同時服務來自 PyTorch、TensorRT、ONNX 等多個後端的模型"
+    },
+    {
+     "k": "D",
+     "en": "It panics the node and restarts the whole cluster to reload the models",
+     "zh": "它讓節點崩潰並重啟整個叢集以重新載入模型"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 多後端並行服務】Triton 支援多框架後端，可同時管理多個模型與實例。[EN] Triton serves multiple framework backends concurrently.",
+   "rationales": {
+    "A": "【錯誤 (A)】Triton 不丟棄資料。[EN] Triton does not drop data.",
+    "B": "【錯誤 (B)】與檢查點日誌無關。[EN] Unrelated to checkpoint logs.",
+    "C": "【正確 (C)】多後端並行。[EN] Concurrent multi-backend serving.",
+    "D": "【錯誤 (D)】不會引發節點崩潰。[EN] It does not crash nodes."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "rewriteOf": "AII-bulk-test4_022",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_026",
+   "sheetId": "test4_026",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.1 BMC / Redfish 帶外管理、BIOS 與韌體更新 (BMC / IPMI / Redfish, BIOS & Firmware Updates)",
+   "topic": "伺服器基板管理控制器與集中式 Syslog 遙測日誌 (BMC & Centralized Syslog Telemetry)",
+   "qEn": "Which mechanism collects BMC and host hardware events centrally so hardware changes can be audited in time order?",
+   "qZh": "哪一種機制可集中收集 BMC 與主機的硬體事件，讓硬體變更能依時間順序稽核？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Host OS application file-change logs from a single server only",
+     "zh": "僅來自單一伺服器的主機作業系統應用程式檔案變更日誌"
+    },
+    {
+     "k": "B",
+     "en": "CloudIQ health score graphs that summarize array efficiency",
+     "zh": "彙整陣列效率的 CloudIQ 健康分數圖表"
+    },
+    {
+     "k": "C",
+     "en": "Manually written notes kept by the data center team after each change",
+     "zh": "資料中心團隊在每次變更後手寫的筆記"
+    },
+    {
+     "k": "D",
+     "en": "A centralized syslog server that collects BMC and host logs in time order",
+     "zh": "集中式 syslog 伺服器，依時間順序收集 BMC 與主機日誌"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 集中式 syslog】將 BMC SEL 與主機日誌送到集中 syslog，可統一保存並依時間稽核。[EN] Forwarding BMC and host logs to a central syslog server enables time-ordered auditing.",
+   "rationales": {
+    "A": "【錯誤 (A)】只含單一主機應用層。[EN] Covers only one host application layer.",
+    "B": "【錯誤 (B)】健康分數不是事件紀錄。[EN] Health scores are not event records.",
+    "C": "【錯誤 (C)】手寫紀錄不完整且不即時。[EN] Handwritten notes are incomplete and not real time.",
+    "D": "【正確 (D)】集中收集與時間序稽核。[EN] Central collection with time-ordered audit."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/bmc.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/bmc.html",
+   "rewriteOf": "AII-bulk-test4_026",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_034",
+   "sheetId": "test4_034",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "1.0 實體層與硬體部署 (Physical Layer and Hardware Deployment)",
+   "sub": "1.2 DGX/HGX 硬體架構、GPU/NVLink 與硬體信任根 (DGX/HGX Architecture, NVLink & TPM Security)",
+   "topic": "NVIDIA DGX POD 架構規模評估與部署規劃 (NVIDIA DGX POD Architecture Sizing & Planning)",
+   "qEn": "What is a Scalable Unit (SU) in a DGX SuperPOD design?",
+   "qZh": "在 DGX SuperPOD 設計中，Scalable Unit（SU）是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A BMC firmware update package that the vendor releases for every DGX node each quarter",
+     "zh": "原廠每季為每台 DGX 節點釋出的 BMC 韌體更新套件"
+    },
+    {
+     "k": "B",
+     "en": "A repeatable building block of compute nodes and networking, typically 32 DGX nodes",
+     "zh": "可重複擴充的基本單元，包含運算節點與網路，通常為 32 台 DGX 節點"
+    },
+    {
+     "k": "C",
+     "en": "A single storage volume that is presented from one array to the whole cluster",
+     "zh": "由單一陣列提供給整個叢集的單一儲存磁碟區"
+    },
+    {
+     "k": "D",
+     "en": "A Slurm user account that is allowed to submit jobs to every partition in the cluster",
+     "zh": "被允許向叢集每個分割區提交作業的 Slurm 使用者帳號"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 可重複擴充的基本單元】SuperPOD 以 SU 為單位擴充，每個 SU 包含固定數量的節點與對應網路。[EN] A SuperPOD scales by repeatable SUs of nodes and networking.",
+   "rationales": {
+    "A": "【錯誤 (A)】SU 不是韌體套件。[EN] An SU is not a firmware package.",
+    "B": "【正確 (B)】SU 的定義。[EN] Definition of an SU.",
+    "C": "【錯誤 (C)】SU 不是磁碟區。[EN] An SU is not a volume.",
+    "D": "【錯誤 (D)】SU 不是帳號。[EN] An SU is not an account."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/index.html",
+   "rewriteOf": "AII-bulk-test4_034",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_038",
+   "sheetId": "test4_038",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "不可變安全快照保護 (Secure Snap Immutability Protection)",
+   "qEn": "Why do compliance archives on PowerMax use secure snapshots?",
+   "qZh": "PowerMax 上的合規封存為什麼要使用安全快照？",
+   "options": [
+    {
+     "k": "A",
+     "en": "To prevent modification or deletion before the lock expires, even by privileged users",
+     "zh": "為了在鎖定到期前防止修改或刪除，即使是有特權的使用者"
+    },
+    {
+     "k": "B",
+     "en": "To copy every change offsite to a tertiary cloud vault automatically and keep it there",
+     "zh": "自動把每次變更複製到異地第三層雲端保險庫並保存在那裡"
+    },
+    {
+     "k": "C",
+     "en": "To convert the FBA volumes into CKD volumes so mainframe hosts can read them",
+     "zh": "把 FBA 磁碟區轉成 CKD 磁碟區，讓大型主機可讀取"
+    },
+    {
+     "k": "D",
+     "en": "To encrypt the boot sector of the host operating system with a locally stored key",
+     "zh": "以本機保存的金鑰加密主機作業系統的開機磁區"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — 鎖定到期前防止修改與刪除】安全快照的保留設定使其在到期前不可變，可抵禦勒索軟體或誤刪。[EN] Secure snapshots are immutable until expiry, guarding against ransomware and deletion.",
+   "rationales": {
+    "A": "【正確 (A)】安全快照的不可變保護。[EN] Immutability of secure snapshots.",
+    "B": "【錯誤 (B)】遠端複製不提供不可變性。[EN] Offsite copying does not make data immutable.",
+    "C": "【錯誤 (C)】格式轉換與合規保護無關。[EN] Format conversion is unrelated.",
+    "D": "【錯誤 (D)】與快照保護無關。[EN] Unrelated to snapshot protection."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test4_038",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_049",
+   "sheetId": "test4_049",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "3.0 系統與高速網路架構 (Systems and Networks)",
+   "sub": "3.1 InfiniBand 架構、子網管理器 (OpenSM/UFM) 與診斷工具 (InfiniBand Fabric, OpenSM/UFM & IB Tools)",
+   "topic": "軌道最佳化無超額訂閱網路拓撲 (Rail-Optimized Non-Blocking Topology)",
+   "qEn": "Which network topology gives non-blocking bandwidth for full-cluster collective communication in a DGX SuperPOD?",
+   "qZh": "哪一種網路拓撲可在 DGX SuperPOD 中為全叢集集合通訊提供非阻塞頻寬？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A mixed pool of old and new switches that were added without any overall design",
+     "zh": "未經整體設計、隨意加入的新舊交換器混用池"
+    },
+    {
+     "k": "B",
+     "en": "Consumer wireless repeaters placed at random around the rows of servers",
+     "zh": "隨機放在伺服器排周圍的家用無線中繼器"
+    },
+    {
+     "k": "C",
+     "en": "A rail-optimized, non-blocking fat-tree with matched cabling and uniform switching",
+     "zh": "以一致線材與統一交換器建置的 rail-optimized、非阻塞 fat-tree"
+    },
+    {
+     "k": "D",
+     "en": "Patch cables of random lengths routed loosely through the ceilings of nearby offices",
+     "zh": "鬆散穿過鄰近辦公室天花板的隨機長度跳線"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — rail-optimized 非阻塞 fat-tree】SuperPOD 採用 rail-optimized 與 fat-tree 設計，使集合通訊在全叢集規模下不產生阻塞。[EN] SuperPOD uses rail-optimized non-blocking fat-tree networks for collectives.",
+   "rationales": {
+    "A": "【錯誤 (A)】混用未設計的網路會造成阻塞。[EN] Unplanned mixed fabrics cause blocking.",
+    "B": "【錯誤 (B)】家用無線不適用於資料中心網路。[EN] Consumer wireless is not for data center fabrics.",
+    "C": "【正確 (C)】SuperPOD 的網路拓撲。[EN] SuperPOD network topology.",
+    "D": "【錯誤 (D)】隨意佈線無法保證頻寬。[EN] Ad hoc cabling cannot guarantee bandwidth."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/networking/display/ufmenterpriseum",
+   "sourceUrl": "https://docs.nvidia.com/networking/display/ufmenterpriseum",
+   "rewriteOf": "AII-bulk-test4_049",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_065",
+   "sheetId": "test4_065",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.1 BMC / Redfish 帶外管理、BIOS 與韌體更新 (BMC / IPMI / Redfish, BIOS & Firmware Updates)",
+   "topic": "BMC 事件日誌與集中式 Syslog (BMC Event Logs & Syslog)",
+   "qEn": "Which source records BMC hardware events such as fan, power supply, or temperature faults on a DGX node?",
+   "qZh": "哪一種來源會記錄 DGX 節點上 BMC 的硬體事件，例如風扇、電源或溫度故障？",
+   "options": [
+    {
+     "k": "A",
+     "en": "The BMC System Event Log (SEL)",
+     "zh": "BMC 系統事件日誌（SEL）"
+    },
+    {
+     "k": "B",
+     "en": "Local configuration notes kept by staff",
+     "zh": "工作人員保存的本機設定筆記"
+    },
+    {
+     "k": "C",
+     "en": "The application file-change log on the host",
+     "zh": "主機應用程式的檔案變更日誌"
+    },
+    {
+     "k": "D",
+     "en": "CloudIQ efficiency graphs",
+     "zh": "CloudIQ 效率圖表"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — BMC SEL】BMC 的 SEL 記錄風扇、電源與溫度等硬體事件，可透過 IPMI 讀取。[EN] The BMC SEL records hardware events such as fan, PSU and temperature faults.",
+   "rationales": {
+    "A": "【正確 (A)】BMC 硬體事件紀錄。[EN] BMC hardware event record.",
+    "B": "【錯誤 (B)】手寫筆記不是硬體事件來源。[EN] Notes are not a hardware event source.",
+    "C": "【錯誤 (C)】應用程式日誌不含 BMC 事件。[EN] Application logs do not contain BMC events.",
+    "D": "【錯誤 (D)】CloudIQ 不是節點事件紀錄。[EN] CloudIQ is not a node event log."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/dgx/dgxh100-user-guide/bmc.html",
+   "sourceUrl": "https://docs.nvidia.com/dgx/dgxh100-user-guide/bmc.html",
+   "rewriteOf": "AII-bulk-test4_065",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_068",
+   "sheetId": "test4_068",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "SM 執行偏差與 Warp 追蹤分析 (SM Execution Skew & Warp Tracking)",
+   "qEn": "Which DCGM metric shows how actively a GPU's streaming multiprocessors are working?",
+   "qZh": "哪一個 DCGM 指標可顯示 GPU 的 streaming multiprocessor 工作的活躍程度？",
+   "options": [
+    {
+     "k": "A",
+     "en": "Storage group capacity shown in the Unisphere dashboards",
+     "zh": "Unisphere 儀表板顯示的 Storage Group 容量"
+    },
+    {
+     "k": "B",
+     "en": "NVMe drive wear statistics reported by the controllers",
+     "zh": "控制器回報的 NVMe 磁碟磨損統計"
+    },
+    {
+     "k": "C",
+     "en": "SM activity (for example, DCGM_FI_PROF_SM_ACTIVE)",
+     "zh": "SM 活躍度（例如 DCGM_FI_PROF_SM_ACTIVE）"
+    },
+    {
+     "k": "D",
+     "en": "Cache miss read IOPS shown in the array performance charts",
+     "zh": "陣列效能圖表中顯示的快取未命中讀取 IOPS"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — SM 活躍度】DCGM 的 profiling 指標（如 SM active）反映 SM 實際工作比例。[EN] DCGM profiling metrics such as SM active show SM utilization.",
+   "rationales": {
+    "A": "【錯誤 (A)】容量與運算無關。[EN] Capacity is unrelated to compute.",
+    "B": "【錯誤 (B)】磨損不反映 SM。[EN] Wear does not reflect SM use.",
+    "C": "【正確 (C)】SM 使用率指標。[EN] SM utilization metric.",
+    "D": "【錯誤 (D)】儲存 IOPS 與 SM 無關。[EN] Storage IOPS is unrelated to SMs."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "rewriteOf": "AII-bulk-test4_068",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_079",
+   "sheetId": "test4_079",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Omniverse 企業即時協作與模擬平台 (NVIDIA Omniverse Enterprise Collaboration)",
+   "qEn": "Which format underlies NVIDIA Omniverse scenes for interoperable 3D collaboration?",
+   "qZh": "NVIDIA Omniverse 的場景以哪一種格式為基礎，以支援跨工具的 3D 協作？",
+   "options": [
+    {
+     "k": "A",
+     "en": "OpenUSD (Universal Scene Description)",
+     "zh": "OpenUSD（Universal Scene Description）"
+    },
+    {
+     "k": "B",
+     "en": "Fibre Channel zoning files",
+     "zh": "光纖通道 zoning 檔"
+    },
+    {
+     "k": "C",
+     "en": "Slurm accounting logs",
+     "zh": "Slurm 會計日誌"
+    },
+    {
+     "k": "D",
+     "en": "Plain CSV storage tables",
+     "zh": "純 CSV 儲存表格"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — OpenUSD】Omniverse 以 OpenUSD 作為場景描述格式，讓不同 3D 工具可交換與協作。[EN] Omniverse is built on OpenUSD for interchange across 3D tools.",
+   "rationales": {
+    "A": "【正確 (A)】Omniverse 的場景格式。[EN] Omniverse scene format.",
+    "B": "【錯誤 (B)】zoning 與 3D 無關。[EN] Zoning is unrelated to 3D.",
+    "C": "【錯誤 (C)】會計日誌與 3D 無關。[EN] Accounting logs are unrelated to 3D.",
+    "D": "【錯誤 (D)】CSV 不描述 3D 場景。[EN] CSV does not describe 3D scenes."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "rewriteOf": "AII-bulk-test4_079",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_080",
+   "sheetId": "test4_080",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "SnapVX 磁軌配置粒度與差異快照 (SnapVX 1-Track Allocation Granularity)",
+   "qEn": "Why must a SnapVX snapshot of a storage group be created consistently across all its devices?",
+   "qZh": "為什麼 SnapVX 對 storage group 建立快照時，必須在所有裝置上一致？",
+   "options": [
+    {
+     "k": "A",
+     "en": "So that each of the volumes gets its own RAID level and protection group",
+     "zh": "讓每個磁碟區各自擁有獨立的 RAID 等級與保護群組"
+    },
+    {
+     "k": "B",
+     "en": "So the copy captures one consistent point in time across all its volumes",
+     "zh": "使整個副本在所有磁碟區上都是同一個一致的時間點"
+    },
+    {
+     "k": "C",
+     "en": "So that the host cache is disabled for as long as the snapshot exists",
+     "zh": "讓主機快取在快照存在期間一直保持停用"
+    },
+    {
+     "k": "D",
+     "en": "So that the FBA volumes are converted to CKD volumes for the host",
+     "zh": "讓 FBA 磁碟區轉換為主機使用的 CKD 磁碟區"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 同一時間點的一致快照】跨多個磁碟區的應用程式（如資料庫）需要一致的時間點，避免還原後資料不一致。[EN] Consistent snapshots capture one point in time across all volumes of an application.",
+   "rationales": {
+    "A": "【錯誤 (A)】RAID 等級與快照無關。[EN] RAID level is unrelated.",
+    "B": "【正確 (B)】應用一致性快照。[EN] Application-consistent snapshot.",
+    "C": "【錯誤 (C)】與主機快取無關。[EN] Unrelated to host cache.",
+    "D": "【錯誤 (D)】格式轉換與快照無關。[EN] Format conversion is unrelated."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test4_080",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_081",
+   "sheetId": "test4_081",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "5.0 系統驗證、故障排除與效能優化 (Validation, Troubleshooting, and Optimization)",
+   "sub": "5.1 DCGM 診斷、Xid 錯誤碼、ECC 記憶體與硬體健康排查 (DCGM Diagnostics, Xid Errors, ECC & RMA Troubleshooting)",
+   "topic": "GPU ECC 單位元記憶體錯誤自動修正 (GPU ECC Single-Bit Error Handling)",
+   "qEn": "What does ECC do when a single-bit error occurs in GPU memory?",
+   "qZh": "GPU 記憶體發生單位元錯誤時，ECC 會做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It crashes the whole node and restarts the entire cluster immediately",
+     "zh": "它使整個節點當機，並立即重啟整個叢集"
+    },
+    {
+     "k": "B",
+     "en": "It deletes the historical checkpoint logs to free emergency space",
+     "zh": "它刪除歷史檢查點日誌以釋出緊急空間"
+    },
+    {
+     "k": "C",
+     "en": "It drops all the data pipelines on the network switches around the node",
+     "zh": "它丟棄節點周圍網路交換器上的所有資料管線"
+    },
+    {
+     "k": "D",
+     "en": "It corrects the bit in hardware, usually without interrupting the running job",
+     "zh": "它在硬體中修正該位元，通常不會中斷正在執行的作業"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 硬體修正單位元錯誤】ECC 可修正單位元錯誤並記錄計數；只有不可修正的雙位元錯誤才會中斷作業。[EN] ECC corrects single-bit errors in hardware and logs them.",
+   "rationales": {
+    "A": "【錯誤 (A)】單位元錯誤不會使節點崩潰。[EN] A single-bit error does not crash the node.",
+    "B": "【錯誤 (B)】與檢查點日誌無關。[EN] Unrelated to checkpoint logs.",
+    "C": "【錯誤 (C)】與交換器無關。[EN] Unrelated to switches.",
+    "D": "【正確 (D)】單位元 ECC 修正。[EN] Single-bit ECC correction."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+   "rewriteOf": "AII-bulk-test4_081",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_096",
+   "sheetId": "test4_096",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "全快閃儲存快取最佳化演算法 (Optimized Flash Cache Algorithms)",
+   "qEn": "Which cache replacement policy evicts the data that has gone longest without being accessed?",
+   "qZh": "哪一種快取替換策略會驅逐最久未被存取的資料？",
+   "options": [
+    {
+     "k": "A",
+     "en": "LRU (least recently used)",
+     "zh": "LRU（最近最少使用）"
+    },
+    {
+     "k": "B",
+     "en": "Write-only buffering with no eviction",
+     "zh": "只寫入、不驅逐的緩衝"
+    },
+    {
+     "k": "C",
+     "en": "FIFO, which evicts the oldest-loaded item regardless of use",
+     "zh": "FIFO，不論使用情形都驅逐最早載入的項目"
+    },
+    {
+     "k": "D",
+     "en": "Random eviction across unmanaged memory",
+     "zh": "在未管理記憶體中隨機驅逐"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — LRU】LRU 驅逐最久未被使用的項目，適合有時間局部性的存取模式。[EN] LRU evicts the least recently used item.",
+   "rationales": {
+    "A": "【正確 (A)】最近最少使用。[EN] Least recently used.",
+    "B": "【錯誤 (B)】沒有驅逐就無法管理快取。[EN] Without eviction, a cache cannot be managed.",
+    "C": "【錯誤 (C)】FIFO 依載入順序，不依使用。[EN] FIFO uses load order, not use.",
+    "D": "【錯誤 (D)】隨機驅逐不依使用紀錄。[EN] Random eviction ignores usage history."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test4_096",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_097",
+   "sheetId": "test4_097",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "SnapVX 安全快照與防竄改保留機制 (SnapVX Secure Snap & Retention Locks)",
+   "qEn": "What is the key difference between a regular snapshot and a secure snapshot?",
+   "qZh": "一般快照與安全快照的主要差別是什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A regular snapshot is stored only in a tape library, while secure ones stay on flash",
+     "zh": "一般快照只存放在磁帶庫，安全快照則留在快閃儲存"
+    },
+    {
+     "k": "B",
+     "en": "A secure snapshot converts the whole volume to CKD so that mainframe hosts can read it",
+     "zh": "安全快照把整個磁碟區轉為 CKD，讓大型主機可讀取"
+    },
+    {
+     "k": "C",
+     "en": "A secure snapshot encrypts the boot sector of the host operating system with a local key",
+     "zh": "安全快照以本機金鑰加密主機作業系統的開機磁區"
+    },
+    {
+     "k": "D",
+     "en": "A secure snapshot cannot be deleted or modified before its expiration, even by administrators",
+     "zh": "安全快照在到期前無法被刪除或修改，即使是管理員也一樣"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：D — 到期前不可刪除或修改】安全快照以到期時間鎖定，提供合規與防勒索的保護。[EN] Secure snapshots are locked until expiry, even against administrators.",
+   "rationales": {
+    "A": "【錯誤 (A)】一般快照不限於磁帶庫。[EN] Regular snapshots are not limited to tape.",
+    "B": "【錯誤 (B)】與磁碟區格式無關。[EN] Unrelated to volume format.",
+    "C": "【錯誤 (C)】與開機磁區無關。[EN] Unrelated to boot sectors.",
+    "D": "【正確 (D)】安全快照的鎖定特性。[EN] Lock feature of secure snapshots."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test4_097",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_120",
+   "sheetId": "test4_120",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.3 NVIDIA GPU 驅動程式、Fabric Manager 與 MIG/系統服務設定 (Drivers, Fabric Manager & MIG Config)",
+   "topic": "NVIDIA DALI GPU 資料預處理與增強 (NVIDIA DALI Data Loading and Augmentation)",
+   "qEn": "Which library is used to build GPU-accelerated data loading pipelines for image and video training data?",
+   "qZh": "哪一個函式庫可用來建置圖像與視訊訓練資料的 GPU 加速載入管線？",
+   "options": [
+    {
+     "k": "A",
+     "en": "NVIDIA DALI (Data Loading and Augmentation Library)",
+     "zh": "NVIDIA DALI（資料載入與增強函式庫）"
+    },
+    {
+     "k": "B",
+     "en": "Single-threaded Python loops on the host CPU",
+     "zh": "主機 CPU 上的單執行緒 Python 迴圈"
+    },
+    {
+     "k": "C",
+     "en": "Storage-controller formatting scripts",
+     "zh": "儲存控制器格式化腳本"
+    },
+    {
+     "k": "D",
+     "en": "External cloud converters that return flat text",
+     "zh": "回傳純文字的外部雲端轉換服務"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：A — NVIDIA DALI】DALI 在 GPU 上執行解碼與增強，減少 CPU 成為訓練瓶頸的機會。[EN] DALI runs decoding and augmentation on the GPU.",
+   "rationales": {
+    "A": "【正確 (A)】GPU 加速資料管線。[EN] GPU-accelerated data pipeline.",
+    "B": "【錯誤 (B)】單執行緒是瓶頸。[EN] Single-threaded code is the bottleneck.",
+    "C": "【錯誤 (C)】控制器不做資料增強。[EN] Controllers do not augment data.",
+    "D": "【錯誤 (D)】外部服務不是本地管線。[EN] An external service is not a local pipeline."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html",
+   "rewriteOf": "AII-bulk-test4_120",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_122",
+   "sheetId": "test4_122",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.3 Slurm 排程器、Base Command Manager (BCM) 與多租戶工作負載調度 (Slurm, Base Command Manager & Scheduling)",
+   "topic": "Slurm cgroup 核心與裝置硬體隔離限制 (Slurm cgroup.conf Hardware Core/Device Constraint)",
+   "qEn": "Which cgroup.conf setting restricts each Slurm job to the GPU devices it was allocated?",
+   "qZh": "哪一個 cgroup.conf 設定可限制每個 Slurm 作業只能使用分配到的 GPU 裝置？",
+   "options": [
+    {
+     "k": "A",
+     "en": "A Windows registry key",
+     "zh": "Windows 登錄檔項目"
+    },
+    {
+     "k": "B",
+     "en": "ConstrainDevices=yes",
+     "zh": "ConstrainDevices=yes"
+    },
+    {
+     "k": "C",
+     "en": "The /dev/null device",
+     "zh": "/dev/null 裝置"
+    },
+    {
+     "k": "D",
+     "en": "An Apache error log entry",
+     "zh": "Apache 錯誤日誌項目"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — ConstrainDevices=yes】啟用後 Slurm 透過 cgroup 限制作業只能存取被分配的裝置，包括 GPU。[EN] ConstrainDevices=yes limits jobs to allocated devices via cgroups.",
+   "rationales": {
+    "A": "【錯誤 (A)】Slurm 在 Linux 上運作，不用登錄檔。[EN] Slurm runs on Linux and does not use the registry.",
+    "B": "【正確 (B)】cgroup 裝置限制。[EN] cgroup device constraint.",
+    "C": "【錯誤 (C)】/dev/null 不是設定項目。[EN] /dev/null is not a setting.",
+    "D": "【錯誤 (D)】Apache 日誌與 Slurm 無關。[EN] Apache logs are unrelated."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/base-command-manager/index.html",
+   "sourceUrl": "https://docs.nvidia.com/base-command-manager/index.html",
+   "rewriteOf": "AII-bulk-test4_122",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_123",
+   "sheetId": "test4_123",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "4.0 軟體堆疊與工作負載管理 (Software Stack and Workload Management)",
+   "sub": "4.1 容器執行階段、NGC 私有倉庫與 Enroot/Pyxis 整合 (NVIDIA Container Toolkit, NGC Registry & Enroot/Pyxis)",
+   "topic": "Pyxis Slurm 容器整合外掛 (Pyxis Slurm SPANK Plugin for Enroot)",
+   "qEn": "What does the srun --container-image option do when Pyxis is installed?",
+   "qZh": "安裝 Pyxis 後，srun 的 --container-image 選項會做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It encrypts the local storage directories of all the worker nodes with AES",
+     "zh": "它以 AES 加密所有工作節點的本機儲存目錄"
+    },
+    {
+     "k": "B",
+     "en": "It converts the Python scripts of the job into web layouts shown in a browser",
+     "zh": "它把作業的 Python 腳本轉成在瀏覽器顯示的網頁版面"
+    },
+    {
+     "k": "C",
+     "en": "It runs the job step inside the named Enroot container image, without root",
+     "zh": "在指定的 Enroot 容器映像內執行作業步驟，且不需 root 權限"
+    },
+    {
+     "k": "D",
+     "en": "It allocates accounting budgets to each team based on GPU hours used",
+     "zh": "它依 GPU 使用小時數為各團隊分配會計預算"
+    }
+   ],
+   "answer": [
+    "C"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：C — 在指定容器映像內執行】Pyxis 讓 srun 直接啟動 Enroot 容器，作業步驟在映像中執行。[EN] With Pyxis, srun runs the step inside the named Enroot container.",
+   "rationales": {
+    "A": "【錯誤 (A)】與加密無關。[EN] Unrelated to encryption.",
+    "B": "【錯誤 (B)】與網頁無關。[EN] Unrelated to web layouts.",
+    "C": "【正確 (C)】Pyxis 的容器執行。[EN] Pyxis container execution.",
+    "D": "【錯誤 (D)】與預算無關。[EN] Unrelated to budgets."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html",
+   "rewriteOf": "AII-bulk-test4_123",
+   "review": "rewritten-pending-source-check"
+  },
+  {
+   "id": "AII-bulk-test4_125",
+   "sheetId": "test4_125",
+   "track": "AII",
+   "group": "bulk",
+   "test": 4,
+   "domain": "2.0 系統與伺服器組態設定 (Systems and Servers Configuration)",
+   "sub": "2.2 作業系統安裝、儲存陣列 (RAID/NVMe/GDS) 與安全啟動 (OS Provisioning, Storage & GPUDirect Storage)",
+   "topic": "儲存資源池微碼軌道配置單位 (Storage Resource Pool Track Allocation Unit)",
+   "qEn": "What is a PowerMax Storage Resource Pool (SRP) used for?",
+   "qZh": "PowerMax 的 Storage Resource Pool（SRP）用來做什麼？",
+   "options": [
+    {
+     "k": "A",
+     "en": "It replaces the host operating system that runs on the front-end directors",
+     "zh": "它取代前端 director 上執行的主機作業系統"
+    },
+    {
+     "k": "B",
+     "en": "It provides a pool of physical capacity from which thin devices are provisioned",
+     "zh": "提供實體容量池，讓精簡配置裝置依需求取用"
+    },
+    {
+     "k": "C",
+     "en": "It is a CloudIQ alert rule that notifies the storage team of capacity events",
+     "zh": "它是通知儲存團隊容量事件的 CloudIQ 告警規則"
+    },
+    {
+     "k": "D",
+     "en": "It encrypts all of the front-end ports of the array with keys from a vault",
+     "zh": "它以保險庫提供的金鑰加密陣列所有前端埠"
+    }
+   ],
+   "answer": [
+    "B"
+   ],
+   "type": "single",
+   "explanation": "【正確答案：B — 實體容量池供精簡配置】SRP 為 thin devices 提供容量來源，配置時不必預先分配實體空間。[EN] An SRP is the capacity pool that backs thin devices.",
+   "rationales": {
+    "A": "【錯誤 (A)】SRP 是儲存元件。[EN] An SRP is a storage component.",
+    "B": "【正確 (B)】SRP 的容量池概念。[EN] SRP as a capacity pool.",
+    "C": "【錯誤 (C)】不是 CloudIQ 規則。[EN] Not a CloudIQ rule.",
+    "D": "【錯誤 (D)】與埠加密無關。[EN] Unrelated to port encryption."
+   },
+   "evidence": "【待官方原文核對】此題由人工重寫，尚未逐字對照官方原文；參考文件：https://docs.nvidia.com/gpudirect-storage/index.html",
+   "sourceUrl": "https://docs.nvidia.com/gpudirect-storage/index.html",
+   "rewriteOf": "AII-bulk-test4_125",
+   "review": "rewritten-pending-source-check"
+  }
+ ]
+}

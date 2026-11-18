@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="#ecf1e5"/><g font-family="Arial,sans-serif"><text x="35" y="39" font-size="11" font-weight="700" letter-spacing="2" fill="#5f704d">PARTITIONED GPU VS SHARED COMPUTE ENGINES</text>
+<rect x="50" y="92" width="290" height="236" fill="#fff" stroke="#c7d3b7"/>
+<text x="195" y="120" font-size="13" font-weight="700" text-anchor="middle" fill="#334c23">MIG</text>
+<text x="195" y="140" font-size="10" text-anchor="middle" fill="#6c785f">硬體切分 · 最多 7 個實例</text>
+<g fill="#76b900" stroke="#4e7a00"><rect x="66" y="158" width="56" height="62"/><rect x="132" y="158" width="56" height="62"/><rect x="198" y="158" width="56" height="62"/><rect x="264" y="158" width="56" height="62"/><rect x="66" y="230" width="56" height="62"/><rect x="132" y="230" width="56" height="62"/><rect x="198" y="230" width="56" height="62"/></g>
+<g fill="#162505" font-size="9" text-anchor="middle"><text x="94" y="192">SM+記憶</text><text x="160" y="192">SM+記憶</text><text x="226" y="192">SM+記憶</text><text x="292" y="192">SM+記憶</text><text x="94" y="264">SM+記憶</text><text x="160" y="264">SM+記憶</text><text x="226" y="264">SM+記憶</text></g>
+<text x="195" y="314" font-size="10" text-anchor="middle" fill="#436b00">獨立的 SM、HBM 與快取 · 故障與頻寬隔離</text>
+<rect x="380" y="92" width="290" height="236" fill="#fff" stroke="#c7d3b7"/>
+<text x="525" y="120" font-size="13" font-weight="700" text-anchor="middle" fill="#334c23">MPS</text>
+<text x="525" y="140" font-size="10" text-anchor="middle" fill="#6c785f">邏輯共享 · 同一 GPU</text>
+<g fill="#c8e39b" stroke="#8fbc4e"><rect x="398" y="158" width="70" height="56"/><rect x="478" y="158" width="70" height="56"/><rect x="558" y="158" width="70" height="56"/></g>
+<g fill="#2c3f19" font-size="10" text-anchor="middle"><text x="433" y="190">程序 A</text><text x="513" y="190">程序 B</text><text x="593" y="190">程序 C</text></g>
+<g fill="#e5edd8" stroke="#b6c7a1"><rect x="398" y="230" width="230" height="62"/></g>
+<g fill="#5f714d" text-anchor="middle"><text x="513" y="256" font-size="11">共用 SM 與記憶體</text><text x="513" y="274" font-size="10">無硬體隔離邊界</text></g>
+<text x="35" y="372" font-size="10" letter-spacing="1" fill="#748264">MIG 著重隔離 · MPS 著重併發</text>
+</g></svg>

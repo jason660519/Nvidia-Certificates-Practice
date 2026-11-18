@@ -10,6 +10,14 @@ const DICT = {
   app_title: ['NVIDIA Certification Practice & Review', 'NVIDIA 認證練習與複習'],
   app_short: ['NCP Practice', 'NCP 練習'],
   loading: ['Loading…', '載入中…'],
+  status_pending: ['Pending review', '待核對'],
+  status_verified: ['Verified', '已核對'],
+  status_retired: ['Retired', '停用'],
+  content_updated: ['Updated', '更新時間'],
+  content_available: ['New study content is available. Reload after finishing your practice.', '學習內容已更新，完成目前練習後可重新載入。'],
+  content_reload: ['Reload content', '載入新內容'],
+  quiz_pending: ['No verified questions are available yet. Questions will open after review.', '目前尚無已核對題目，完成核對後會開放練習。'],
+  home_pending: ['{n} questions await review and are excluded from practice.', '另有 {n} 題待核對，暫不納入日常練習。'],
   loading_stats: ['Crunching numbers…', '統計中…'],
   load_failed: ['Failed to load', '載入失敗'],
   load_failed_hint: [
@@ -113,9 +121,10 @@ const DICT = {
 
   // 詞彙小卡
   gl_supplement: ['Supplementary glossary', '補充詞彙'],
+  gl_extension: ['Technology extensions', '技術延伸'],
   gl_close: ['Close', '關閉'],
   gl_official: ['Official docs', '官方文件'],
-  gl_search_docs: ['Search NVIDIA docs', '搜尋 NVIDIA 文件'],
+  gl_search_docs: ['Search reference docs', '搜尋參考文件'],
   gl_open: ['Open in glossary', '在詞彙庫開啟'],
   gl_title: ['Glossary', '專業詞彙庫'],
   gl_search_ph: ['Search terms, e.g. PDU, NVLink, KV cache', '搜尋詞彙，例如 PDU、NVLink、KV cache'],
@@ -135,6 +144,101 @@ const DICT = {
   gl_copy_list: ['Copy list', '複製清單'],
   gl_list_copied: ['List copied', '已複製清單'],
   gl_remove: ['Remove', '移除'],
+
+  // 詞彙庫新版：索引頁
+  gl_hero_sub: ['Understand a whole technology through one term.', '從一個詞，理解整個技術世界。'],
+  gl_hero_desc: [
+    'Explore the core concepts of AI, GPUs and the data center — build understanding with diagrams and connect your certification study.',
+    '探索 AI、GPU 與資料中心的核心概念，用圖解建立理解，串起你的認證學習。',
+  ],
+  gl_explore_terms: ['Explore terms', '探索詞彙'],
+  gl_filter_heading: ['Filter terms', '篩選詞彙'],
+  gl_reset: ['Reset', '重設'],
+  gl_search_label: ['Search', '搜尋'],
+  gl_search_broad_ph: ['Search a term, acronym or Chinese name…', '搜尋詞彙、縮寫或中文…'],
+  gl_results_eyebrow: ['EXPLORE THE GLOSSARY', 'EXPLORE THE GLOSSARY'],
+  gl_results_heading: ['Explore the glossary', '探索專業詞彙'],
+  gl_az_title: ['A–Z index', 'A–Z 索引'],
+  gl_az_aria: ['Filter by first letter', '依首字母篩選'],
+  gl_az_all: ['Numbers & symbols', '數字與特殊字元'],
+  gl_az_initial: ['Starts with {x}', '首字母 {x}'],
+  gl_sort_label: ['Sort', '排序'],
+  gl_sort_featured: ['Illustrated first', '精選圖解優先'],
+  gl_sort_az: ['Term A–Z', '詞名 A–Z'],
+  gl_sort_updated: ['Recently updated', '最近更新'],
+  gl_view_label: ['View', '顯示方式'],
+  gl_view_grid: ['Card view', '卡片檢視'],
+  gl_view_list: ['List view', '列表檢視'],
+  gl_filter_open: ['Filters', '篩選'],
+  gl_filter_title: ['Filter terms', '篩選詞彙'],
+  gl_show_n: ['Show {n} terms', '顯示 {n} 個詞彙'],
+  gl_result_count: ['{n} terms', '{n} 個詞彙'],
+  gl_clear_all: ['Clear all', '清除全部'],
+  gl_empty_title: ['No terms match these filters', '沒有符合條件的詞彙'],
+  gl_empty_hint: ['Try another keyword, or remove some filters.', '試試其他關鍵字，或移除部分篩選條件。'],
+  gl_per_page: ['Per page', '每頁'],
+  gl_page_n: ['Page {n}', '第 {n} 頁'],
+  gl_prev: ['Previous page', '上一頁'],
+  gl_next: ['Next page', '下一頁'],
+  gl_more_tags: ['+{n}', '＋{n}'],
+  gl_illustrated: ['Illustrated', '圖文'],
+  gl_meta_note: [
+    'Local illustrated terms sit alongside the synced NVIDIA glossary; use the “Source kind” filter to switch between them.',
+    '本站自建圖文詞條與同步的 NVIDIA 官方詞彙並列；可用「內容來源類別」切換顯示。',
+  ],
+  gl_dim_kind: ['Source kind', '內容來源類別'],
+  gl_dim_review: ['Review status', '審核狀態'],
+  gl_kind_exam: ['Exam terms', '認證詞彙'],
+  gl_kind_extra: ['Supplementary', '補充詞彙'],
+  gl_kind_extension: ['Technology extensions', '技術延伸'],
+  gl_letter_chip: ['Letter {x}', '首字母 {x}'],
+  gl_search_chip: ['Search: {q}', '搜尋：{q}'],
+  gl_remove_chip: ['Remove {label}', '移除{label}'],
+
+  // 詞彙庫新版：詞條頁
+  gl_back: ['← Back to glossary', '← 返回詞彙庫'],
+  gl_illustrated_glossary: ['ILLUSTRATED GLOSSARY', '圖文詞彙'],
+  gl_technical_glossary: ['TECHNICAL GLOSSARY', '技術詞彙'],
+  gl_on_this_page: ['On this page', '本頁內容'],
+  gl_related: ['Related terms', '相關詞彙'],
+  gl_sources: ['Sources', '參考來源'],
+  gl_no_sources: ['No reference source recorded yet.', '目前沒有已收錄的參考來源。'],
+  gl_scope_checked: [
+    'Sources checked {date}. This article is a local draft and has not completed per-term review.',
+    '來源檢視日期 {date}。本篇示範長文為本機草稿，尚未完成逐詞審核。',
+  ],
+  gl_short_definition: ['Quick definition', '快速理解'],
+  gl_not_found_title: ['Term not found', '找不到這個詞彙'],
+  gl_not_found_hint: ['This ID may be retired or not present in the current data.', '此 ID 可能已停用或不在目前資料中。'],
+  gl_basic_note: [
+    'This entry currently uses its short definition. Illustrated articles are added term by term.',
+    '此詞目前使用短定義。圖文詳解會依學習需求逐批補充。',
+  ],
+  gl_english_summary: ['English summary', '英文摘要'],
+  gl_lang_notice: [
+    'The full article is available in Traditional Chinese. English mode shows the English definition only.',
+    '完整詳解以繁體中文撰寫；純英文模式僅顯示英文定義。',
+  ],
+  gl_zoom: ['Zoom in', '放大檢視'],
+  gl_aliases: ['Aliases', '別名'],
+  gl_tag_terms_aria: ['Show terms tagged {label}', '查看「{label}」相關詞彙'],
+  gl_pending: ['Pending review', '待核對'],
+  gl_verified: ['Verified', '已核對'],
+
+  // 詞彙庫新版：官方 Glossary 同步
+  gl_kind_official: ['Official glossary', '官方詞彙'],
+  gl_dim_otopics: ['Official topics', '官方主題分類'],
+  gl_official_glossary: ['NVIDIA official glossary', 'NVIDIA 官方詞彙'],
+  gl_official_definition: ['Official definition', '官方定義'],
+  gl_view_official: ['View on NVIDIA', '前往 NVIDIA 官方'],
+  gl_official_related: ['Official entry', '官方對應詞條'],
+  gl_local_related: ['Local term', '自建詞條'],
+  gl_official_note: [
+    'Synced from the NVIDIA glossary. Shown with the official definition, topics and a link; local articles are unaffected.',
+    '由 NVIDIA 官方詞彙庫同步，提供官方定義、主題分類與連結；不影響本站自建詞條。',
+  ],
+  gl_official_short: ['Official', '官方'],
+
 
   // 測驗設定
   quiz_title: ['Unit Quiz', '單元測驗'],
@@ -302,9 +406,9 @@ const GROUP_EN = {
 };
 
 // 分組顯示名稱：英文模式下改用英文；中文模式維持原樣
-export function groupLabel(label) {
+export function groupLabel(label, english) {
   if (!I18N.isEn()) return label;
-  return GROUP_EN[label] || label;
+  return english || GROUP_EN[label] || label;
 }
 
 // 章節名稱：資料格式為「1.0 中文 (English)」
