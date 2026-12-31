@@ -1,14 +1,23 @@
 // 進度儀表板：整體統計、各單元表現、弱點分析、詞彙熟練度
-import { Data } from '../data.js';
+import { Data, catalogCountOfTrack } from '../data.js';
 import { Store } from '../store.js';
 import { I18N, t, userLabel, sectionLabel } from '../i18n.js';
 import { esc, qs, toast, confirmDialog } from '../ui.js';
 import { LEITNER_DAYS } from '../config.js';
 
+const fmt = (n) => Number(n || 0).toLocaleString('en-US');
+
 export async function renderDashboard(root) {
   const idx = await Data.loadIndex();
   const s = Store.state;
   const dateLocale = I18N.isEn() ? 'en-US' : 'zh-TW';
+  const catalog = idx.catalogQuestions ?? idx.tracks.reduce((a, tr) => a + catalogCountOfTrack(tr), 0);
+  const ready = idx.totalQuestions || 0;
+  const pendingQ = idx.pendingQuestions || 0;
+  const retired = idx.retiredQuestions || 0;
+  const examTerms = await Data.examTermCounts();
+  const trackTerms = Object.fromEntries(await Promise.all(idx.tracks.map(async (tr) => [tr.id, await Data.examTermCounts(tr.id)])));
+  const trackQuestions = Object.fromEntries(await Promise.all(idx.tracks.map(async (tr) => [tr.id, await Data.questionStatusCounts(tr.id)])));
 
   root.innerHTML = `
     <h1>${esc(t('db_title'))}</h1>
@@ -69,16 +78,33 @@ export async function renderDashboard(root) {
       <div class="card stat"><div class="num" style="color:var(--bad)">${wrongIds.length}</div><div class="lbl">${esc(t('home_to_review'))}</div></div>
     </div>
 
+    <div class="card mb">
+      <h3>${esc(t('db_bank'))}</h3>
+      <div class="grid cols-4">
+        <div class="stat"><div class="num">${fmt(catalog)}</div><div class="lbl">${esc(t('home_catalog_q'))}</div></div>
+        <div class="stat"><div class="num">${fmt(ready)}</div><div class="lbl">${esc(t('home_ready_q'))}</div></div>
+        <div class="stat"><div class="num">${fmt(pendingQ)}</div><div class="lbl">${esc(t('home_pending_q'))}</div></div>
+        <div class="stat"><div class="num">${fmt(retired)}</div><div class="lbl">${esc(t('status_retired'))}</div></div>
+      </div>
+    </div>
+
     <div class="card">
       <h3>${esc(t('db_by_track'))}</h3>
       ${idx.tracks.map((tr) => {
         const d = byTrack[tr.id];
         const rate = d.total ? Math.round((d.correct / d.total) * 100) : 0;
+        const q = trackQuestions[tr.id] || { verified: tr.uniqueQuestionCount || 0, pending: 0, catalog: catalogCountOfTrack(tr) };
+        const terms = trackTerms[tr.id] || { verified: tr.termCount, pending: 0 };
         return `<div style="margin-bottom:14px">
           <div class="row-between" style="margin-bottom:4px">
             <b>${esc(tr.name)}</b>
             <span class="faint">${d.total ? `${d.correct}/${d.total}（${rate}%）` : esc(t('db_not_attempted'))}</span>
           </div>
+          <p class="faint" style="margin:0 0 6px">${esc(t('db_track_bank', {
+            ready: fmt(q.verified),
+            pending: fmt(q.pending),
+            catalog: fmt(q.catalog),
+          }))} · ${esc(t('home_n_terms', { n: terms.verified }))}${terms.pending ? ` · ${esc(t('home_n_pending_terms', { n: fmt(terms.pending) }))}` : ''}</p>
           <div class="bar ${rate >= 70 ? 'ok' : ''}"><i style="width:${rate}%"></i></div>
         </div>`;
       }).join('')}
@@ -96,6 +122,7 @@ export async function renderDashboard(root) {
       <div class="card">
         <h3>${esc(t('db_vocab'))}</h3>
         <p class="faint">${esc(t('db_vocab_seen', { seen: seenTerms, total: totalTerms }))}</p>
+        ${examTerms.pending ? `<p class="faint">${esc(t('db_terms_pending', { n: fmt(examTerms.pending) }))}</p>` : ''}
         ${LEITNER_DAYS.map((_, i) => `
           <div class="row-between" style="padding:4px 0">
             <span class="faint" style="color:var(--text)">${esc(t('db_box', { i }))}（${esc(i === 0 ? t('db_box_weak') : t('db_box_due', { n: LEITNER_DAYS[i] }))}）</span>
