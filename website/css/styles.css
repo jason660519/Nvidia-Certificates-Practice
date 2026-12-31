@@ -417,6 +417,11 @@ kbd {
 .pick:hover { border-color: var(--text-dim); }
 .pick.active { border-color: var(--nv-green); background: rgba(118,185,0,.08); }
 .pick.active b { color: var(--nv-green); }
+.pick:disabled, .choice:disabled {
+  opacity: .55; cursor: not-allowed;
+}
+.pick:disabled:hover, .choice:disabled:hover { border-color: var(--border); }
+.track-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 .start-bar {
   position: sticky; bottom: 0; z-index: 20; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
   background: rgba(22,27,34,.96); backdrop-filter: blur(6px);

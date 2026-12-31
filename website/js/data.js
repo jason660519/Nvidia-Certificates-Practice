@@ -46,6 +46,41 @@ export const Data = {
     return (await this.loadAllTerms()).filter((x) => x.kind === 'exam' && x.status === 'verified');
   },
 
+  // 題目狀態統計：從現有題組檔計數，不改動題庫內容
+  async questionStatusCounts(trackId) {
+    const idx = await this.loadIndex();
+    const tracks = trackId ? idx.tracks.filter((t) => t.id === trackId) : idx.tracks;
+    const counts = { catalog: 0, verified: 0, pending: 0, retired: 0 };
+    for (const track of tracks) {
+      for (const g of track.groups) {
+        for (const s of g.sets) {
+          const set = await this.loadSet(s.file);
+          for (const item of set.items) {
+            counts.catalog += 1;
+            if (item.status === 'verified') counts.verified += 1;
+            else if (item.status === 'retired') counts.retired += 1;
+            else counts.pending += 1;
+          }
+        }
+      }
+    }
+    return counts;
+  },
+
+  // 考試詞彙：catalog / verified / pending，全部來自 terminology.json
+  async examTermCounts(trackId) {
+    const items = (await this.loadAllTerms()).filter((x) => {
+      if (x.kind !== 'exam') return false;
+      if (trackId && trackId !== 'ALL' && x.track !== trackId) return false;
+      return true;
+    });
+    return {
+      catalog: items.length,
+      verified: items.filter((x) => x.status === 'verified').length,
+      pending: items.filter((x) => x.status === 'pending').length,
+    };
+  },
+
   // 依 set file 名稱載入題組（如 'ARI-core-1.json'）
   async loadSet(file) {
     return getJSON('questions/' + file);
@@ -92,6 +127,18 @@ export const Data = {
     return pools;
   },
 };
+
+export function catalogCountOfSets(sets) {
+  return (sets || []).reduce((sum, set) => sum + (Number(set.catalogCount) || 0), 0);
+}
+
+export function catalogCountOfGroup(group) {
+  return catalogCountOfSets(group?.sets);
+}
+
+export function catalogCountOfTrack(track) {
+  return (track?.groups || []).reduce((sum, group) => sum + catalogCountOfGroup(group), 0);
+}
 
 export function shuffle(arr) {
   const a = arr.slice();

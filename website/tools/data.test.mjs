@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { Data } from '../js/data.js';
+import { Data, catalogCountOfGroup, catalogCountOfTrack } from '../js/data.js';
 import { parseSource } from '../js/bilingual.js';
 
 const items = [
@@ -33,5 +33,9 @@ assert.equal((await Data.findQuestion('Q-retired-id')).status, 'retired');
 assert.equal(await Data.findQuestion('missing'), null);
 assert.deepEqual((await Data.loadTerms()).map(t => t.id), ['T-reviewed']);
 assert.deepEqual((await Data.loadAllTerms()).map(t => t.id), ['T-reviewed', 'T-pending', 'X-kept']);
+assert.deepEqual(await Data.examTermCounts(), { catalog: 2, verified: 1, pending: 1 });
+assert.deepEqual(await Data.questionStatusCounts('AWS-SAA'), { catalog: 3, verified: 1, pending: 1, retired: 1 });
+assert.equal(catalogCountOfGroup({ sets: [{ catalogCount: 50 }, { catalogCount: 20 }] }), 70);
+assert.equal(catalogCountOfTrack({ groups: [{ sets: [{ catalogCount: 50 }] }, { sets: [{ catalogCount: 250 }] }] }), 300);
 assert.equal(parseSource({ source: '【官方文件名稱】Old NVIDIA source【官方文件網址】https://docs.nvidia.com/old', sourceUrl: 'https://huggingface.co/docs/transformers/' }).nameEn, 'huggingface.co');
 console.log('Passed: review gates, historical ID lookup, subject IDs with hyphens, merged term kinds, retired/disabled subjects.');

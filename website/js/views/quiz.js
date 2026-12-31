@@ -1,5 +1,5 @@
 // 各單元測驗：設定 → 作答（共用 runner）→ 成績
-import { Data, shuffle } from '../data.js';
+import { Data, shuffle, catalogCountOfGroup, catalogCountOfTrack } from '../data.js';
 import { runQuiz } from '../runner.js';
 import { I18N, t, groupLabel } from '../i18n.js';
 import { enLabel } from '../bilingual.js';
@@ -85,13 +85,14 @@ export async function renderQuiz(root, params) {
   const track = () => idx.tracks.find((x) => x.id === prefs.track);
   const group = () => track().groups.find((g) => g.group === prefs.group) || track().groups[0];
   const groupCount = (g) => g.sets.reduce((a, x) => a + x.uniqueCount, 0);
+  const setReady = (x) => Number(x?.uniqueCount) || 0;
 
   function renderTracks() {
     tracksEl.innerHTML = idx.tracks.map((tr) => `
       <button type="button" class="choice ${tr.id === prefs.track ? 'active' : ''}" data-v="${tr.id}" aria-pressed="${tr.id === prefs.track}">
         <span class="choice-title">${esc(tr.name)}</span>
         <span class="choice-sub">${esc(tr.full)}${showZh && tr.fullZh ? ` · ${esc(tr.fullZh)}` : ''}</span>
-        <span class="choice-n">${esc(t('home_n_questions', { n: fmt(tr.uniqueQuestionCount) }))}</span>
+        <span class="choice-n">${esc(t('quiz_ready_bank', { ready: fmt(tr.uniqueQuestionCount), bank: fmt(catalogCountOfTrack(tr)) }))}</span>
       </button>`).join('');
   }
 
@@ -107,22 +108,33 @@ export async function renderQuiz(root, params) {
       <button type="button" class="choice ${g.group === prefs.group ? 'active' : ''}" data-v="${g.group}" aria-pressed="${g.group === prefs.group}">
         <span class="choice-title">${esc(groupLabel(g.label, g.labelEn))}</span>
         <span class="choice-sub">${esc(t(GROUP_DESC[g.label] || 'quiz_grp_std'))} · ${esc(t('quiz_n_tests', { n: g.sets.length }))}</span>
-        <span class="choice-n">${esc(t('home_n_questions', { n: fmt(groupCount(g)) }))}</span>
+        <span class="choice-n">${esc(t('quiz_ready_bank', { ready: fmt(groupCount(g)), bank: fmt(catalogCountOfGroup(g)) }))}</span>
       </button>`).join('');
   }
 
   function renderSets() {
     const g = group();
     if (!g) { setsEl.innerHTML = ''; return; }
-    if (prefs.set !== 'ALL' && !g.sets.some((x) => x.id === prefs.set)) prefs.set = 'ALL';
+    const selected = g.sets.find((x) => x.id === prefs.set);
+    if (prefs.set !== 'ALL' && (!selected || !setReady(selected))) prefs.set = 'ALL';
+    const allDisabled = !groupCount(g);
     setsEl.innerHTML = `
-      <button type="button" class="pick ${prefs.set === 'ALL' ? 'active' : ''}" data-v="ALL" aria-pressed="${prefs.set === 'ALL'}">
-        <b>${esc(t('quiz_random_scope'))}</b><span>${esc(t('quiz_random_desc'))} · ${esc(fmt(groupCount(g)))}</span>
+      <button type="button" class="pick ${prefs.set === 'ALL' ? 'active' : ''}" data-v="ALL" aria-pressed="${prefs.set === 'ALL'}" ${allDisabled ? 'disabled' : ''}>
+        <b>${esc(t('quiz_random_scope'))}</b>
+        <span>${allDisabled
+          ? `${esc(t('quiz_awaiting'))} · ${esc(t('quiz_bank_n', { n: fmt(catalogCountOfGroup(g)) }))}`
+          : `${esc(t('quiz_random_desc'))} · ${esc(t('quiz_ready_bank', { ready: fmt(groupCount(g)), bank: fmt(catalogCountOfGroup(g)) }))}`}</span>
       </button>
-      ${g.sets.map((x) => `
-        <button type="button" class="pick ${prefs.set === x.id ? 'active' : ''}" data-v="${x.id}" aria-pressed="${prefs.set === x.id}">
-          <b>${esc(x.label)}</b><span>${esc(t('quiz_n_short', { n: x.uniqueCount }))}</span>
-        </button>`).join('')}`;
+      ${g.sets.map((x) => {
+        const empty = !setReady(x);
+        return `
+        <button type="button" class="pick ${prefs.set === x.id ? 'active' : ''}" data-v="${x.id}" aria-pressed="${prefs.set === x.id}" ${empty ? 'disabled' : ''}>
+          <b>${esc(x.label)}</b>
+          <span>${empty
+            ? `${esc(t('quiz_awaiting'))} · ${esc(t('quiz_bank_n', { n: fmt(x.catalogCount) }))}`
+            : esc(t('quiz_n_short', { n: x.uniqueCount }))}</span>
+        </button>`;
+      }).join('')}`;
   }
 
   function renderCounts() {
@@ -195,7 +207,7 @@ export async function renderQuiz(root, params) {
   });
   setsEl.addEventListener('click', (e) => {
     const b = e.target.closest('[data-v]');
-    if (!b || b.dataset.v === prefs.set) return;
+    if (!b || b.disabled || b.dataset.v === prefs.set) return;
     prefs.set = b.dataset.v;
     changed(3);
   });

@@ -23,6 +23,9 @@ function dots(box) {
 export async function renderFlashcards(root, params) {
   const all = await Data.loadTerms();
   const idx = await Data.loadIndex();
+  const termCounts = Object.fromEntries(await Promise.all(
+    ['ALL', ...idx.tracks.map((tr) => tr.id)].map(async (id) => [id, await Data.examTermCounts(id)])
+  ));
   const showZh = I18N.showZh();
   const prefs = Object.assign({ track: 'ALL', section: 'ALL', scope: 'all', shuffled: false }, loadPrefs());
   if (params.track && idx.tracks.some((tr) => tr.id === params.track)) {
@@ -123,7 +126,11 @@ export async function renderFlashcards(root, params) {
 
   function render() {
     if (!session.queue.length) {
-      area.innerHTML = `<div class="card empty">${esc(t('fc_none'))}</div>`;
+      const pendingTerms = termCounts[prefs.track]?.pending || 0;
+      area.innerHTML = `<div class="card empty">
+        <p>${esc(pendingTerms ? t('fc_none_pending', { n: pendingTerms }) : t('fc_none'))}</p>
+        ${pendingTerms ? `<a class="btn" href="#/glossary">${esc(t('fc_open_glossary'))}</a>` : ''}
+      </div>`;
       return;
     }
     const tm = current();
