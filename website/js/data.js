@@ -14,6 +14,7 @@ async function getJSON(path) {
 
 export const Data = {
   index: null,
+  oldIndex: null,
   terms: null,
   official: null,
 
@@ -81,9 +82,27 @@ export const Data = {
     };
   },
 
-  // 依 set file 名稱載入題組（如 'ARI-core-1.json'）
+  // 依 set file 名稱載入題組（如 'DRAFT-NCP-AII-1.json'）
   async loadSet(file) {
     return getJSON('questions/' + file);
+  },
+
+  // 舊題庫：只給 Old questions 頁使用，不進入目前練習題組
+  async loadOldIndex() {
+    if (!this.oldIndex) this.oldIndex = await getJSON('old-questions/index.json');
+    return this.oldIndex;
+  },
+
+  async loadOldSet(file) {
+    return getJSON('old-questions/questions/' + file);
+  },
+
+  async findOldQuestion(id) {
+    const idx = await this.loadOldIndex();
+    const file = idx.questionLocations?.[id];
+    if (!file) return null;
+    const set = await this.loadOldSet(file);
+    return set.items.find((x) => x.id === id) || null;
   },
 
   // 取得某單元全部題目（合併 core / bulk 各份測驗）

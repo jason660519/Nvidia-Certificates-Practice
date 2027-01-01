@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCA-OFW-1",
+  "track": "OFW",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCA-OFW-2027_001",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-001",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 OpenUSD 基礎 (OpenUSD Fundamentals)",
+      "sub": "1.1 Stage、Layer、Prim 與 Property (Stages, Layers, Prims, and Properties)",
+      "topic": "USD 以 prim 組成階層命名空間 (USD Organizes Scene Data into Hierarchical Namespaces of Prims)",
+      "qEn": "USD organizes scene data into hierarchical namespaces. Which objects make up those namespaces?",
+      "qZh": "USD 以階層命名空間組織場景資料。這些命名空間由哪些物件組成？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Prims",
+          "zh": "Prim"
+        },
+        {
+          "k": "B",
+          "en": "Only render delegates, with no scene objects",
+          "zh": "只有 render delegate，沒有場景物件"
+        },
+        {
+          "k": "C",
+          "en": "Only variant selectors, with no prim hierarchy",
+          "zh": "只有 variant selector，沒有 prim 階層"
+        },
+        {
+          "k": "D",
+          "en": "Only Hydra imaging plugins, with no namespace objects",
+          "zh": "只有 Hydra imaging plugin，沒有命名空間物件"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Prim】USD 以 prim 組成的階層命名空間來組織場景資料。[EN] USD organizes scene data into hierarchical namespaces of prims.",
+      "rationales": {
+        "A": "【正確 (A)：Prim】USD 以 prim 組成的階層命名空間來組織場景資料。[EN] USD organizes scene data into hierarchical namespaces of prims.",
+        "B": "【錯誤 (B)：只有 render delegate，沒有場景物件】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 variant selector，沒有 prim 階層】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有 Hydra imaging plugin，沒有命名空間物件】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"USD organizes data into hierarchical namespaces of Prims\"【核心考點解析】USD 以 prim 組成的階層命名空間來組織場景資料。",
+      "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/intro.html",
+      "breakdown": "【題幹破題關鍵字】USD 以 prim 組成階層命名空間 (USD Organizes Scene Data into Hierarchical Namespaces of Prims)【正確對應操作】(A) Prim【誘答選項排除解析】• (B) 只有 render delegate，沒有場景物件：與引用來源不符。• (C) 只有 variant selector，沒有 prim 階層：與引用來源不符。• (D) 只有 Hydra imaging plugin，沒有命名空間物件：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_002",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-002",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 OpenUSD 基礎 (OpenUSD Fundamentals)",
+      "sub": "1.2 屬性與關係 (Attributes and Relationships)",
+      "topic": "Prim 可包含 Attributes 與 Relationships (A Prim Can Contain Attributes and Relationships)",
+      "qEn": "Besides child prims, what can a prim contain?",
+      "qZh": "除了子 prim 之外，prim 還能包含什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Attributes and relationships, collectively known as properties",
+          "zh": "Attributes 與 relationships，合稱為 properties"
+        },
+        {
+          "k": "B",
+          "en": "Only child prims, with no attributes or relationships",
+          "zh": "只有子 prim，沒有 attribute 或 relationship"
+        },
+        {
+          "k": "C",
+          "en": "Only a layer stack, with no properties on the prim",
+          "zh": "只有 layer stack，prim 上沒有 property"
+        },
+        {
+          "k": "D",
+          "en": "Only a render delegate attached to the prim",
+          "zh": "只有掛在 prim 上的 render delegate"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Attributes 與 relationships，合稱為 properties】除了子 prim，prim 還可包含稱為 properties 的 attributes 與 relationships。[EN] Besides child prims, a prim can contain attributes and relationships, called properties.",
+      "rationales": {
+        "A": "【正確 (A)：Attributes 與 relationships，合稱為 properties】除了子 prim，prim 還可包含稱為 properties 的 attributes 與 relationships。[EN] Besides child prims, a prim can contain attributes and relationships, called properties.",
+        "B": "【錯誤 (B)：只有子 prim，沒有 attribute 或 relationship】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 layer stack，prim 上沒有 property】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有掛在 prim 上的 render delegate】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"In addition to child prims, each prim can contain Attributes and Relationships, collectively known as Properties.\"【核心考點解析】除了子 prim，prim 還可包含稱為 properties 的 attributes 與 relationships。",
+      "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/intro.html",
+      "breakdown": "【題幹破題關鍵字】Prim 可包含 Attributes 與 Relationships (A Prim Can Contain Attributes and Relationships)【正確對應操作】(A) Attributes 與 relationships，合稱為 properties【誘答選項排除解析】• (B) 只有子 prim，沒有 attribute 或 relationship：與引用來源不符。• (C) 只有 layer stack，prim 上沒有 property：與引用來源不符。• (D) 只有掛在 prim 上的 render delegate：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_003",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-003",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 組合與場景組裝 (Composition and Scene Assembly)",
+      "sub": "2.1 Reference 與 Payload (References versus Payloads)",
+      "topic": "Payload 是可稍後載入的延後 reference (A Payload Is a Deferred Reference That Can Be Loaded Later)",
+      "qEn": "A large asset should stay out of memory until a shot needs it. Which composition arc is a deferred reference that can be loaded later?",
+      "qZh": "大型資產應留在記憶體之外，直到鏡頭需要它。哪一種組合弧是可稍後載入的延後 reference？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A payload, a deferred reference that can be loaded or unloaded after the stage is opened",
+          "zh": "Payload，一種可在 stage 開啟後載入或卸載的延後 reference"
+        },
+        {
+          "k": "B",
+          "en": "A reference, which composes the target prim as soon as the stage opens",
+          "zh": "Reference，stage 一開啟就組合目標 prim"
+        },
+        {
+          "k": "C",
+          "en": "An inherit, used to mass-edit every prim of one class",
+          "zh": "Inherit，用來大量編輯同一類的每個 prim"
+        },
+        {
+          "k": "D",
+          "en": "A specialize, used to refine a base prim in every view of the scene",
+          "zh": "Specialize，用來在場景的每個視圖中精煉 base prim"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Payload，一種可在 stage 開啟後載入或卸載的延後 reference】Payload 是可在 stage 開啟後載入的延後 reference。[EN] A payload is a deferred reference that can be loaded after the stage is opened.",
+      "rationales": {
+        "A": "【正確 (A)：Payload，一種可在 stage 開啟後載入或卸載的延後 reference】Payload 是可在 stage 開啟後載入的延後 reference。[EN] A payload is a deferred reference that can be loaded after the stage is opened.",
+        "B": "【錯誤 (B)：Reference，stage 一開啟就組合目標 prim】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：Inherit，用來大量編輯同一類的每個 prim】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：Specialize，用來在場景的每個視圖中精煉 base prim】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The payload arc provides a “deferred reference” that can be selectively “loaded” (or unloaded) from a Stage after the stage was initially opened\"【核心考點解析】Payload 是可在 stage 開啟後載入的延後 reference。",
+      "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/intro.html",
+      "breakdown": "【題幹破題關鍵字】Payload 是可稍後載入的延後 reference (A Payload Is a Deferred Reference That Can Be Loaded Later)【正確對應操作】(A) Payload，一種可在 stage 開啟後載入或卸載的延後 reference【誘答選項排除解析】• (B) Reference，stage 一開啟就組合目標 prim：與引用來源不符。• (C) Inherit，用來大量編輯同一類的每個 prim：與引用來源不符。• (D) Specialize，用來在場景的每個視圖中精煉 base prim：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_004",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-004",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 組合與場景組裝 (Composition and Scene Assembly)",
+      "sub": "2.2 Sublayer 工作流 (Workstreams with Sublayers)",
+      "topic": "subLayers 讓不同部門在各自的 layer 編輯同一資產 (subLayers Let Departments Edit the Same Asset in Separate Layers)",
+      "qEn": "Layout, animation, and lighting artists must edit the same asset in separate files without erasing one another's work. Which composition arc supports that?",
+      "qZh": "Layout、動畫與燈光美術必須在各自的檔案中編輯同一個資產，且不能抹除他人的工作。哪一種組合弧支援這種做法？",
+      "options": [
+        {
+          "k": "A",
+          "en": "subLayers, so each artist works in a separate layer that is combined in a strength ordering",
+          "zh": "subLayers，讓每位美術在各自的 layer 工作，再依強度順序組合"
+        },
+        {
+          "k": "B",
+          "en": "Flattening every department into one file that each artist overwrites",
+          "zh": "把每個部門扁平化成一個檔，再由每位美術覆寫"
+        },
+        {
+          "k": "C",
+          "en": "A payload that unloads the asset whenever another department edits it",
+          "zh": "其他部門一編輯就卸載資產的 payload"
+        },
+        {
+          "k": "D",
+          "en": "A variant set that replaces the asset instead of combining department layers",
+          "zh": "以 variant set 取代資產，而不是組合各部門的 layer"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — subLayers，讓每位美術在各自的 layer 工作，再依強度順序組合】subLayers 讓不同部門的美術在各自的 layer 編輯同一個資產。[EN] subLayers let artists in different departments edit the same asset in separate layers.",
+      "rationales": {
+        "A": "【正確 (A)：subLayers，讓每位美術在各自的 layer 工作，再依強度順序組合】subLayers 讓不同部門的美術在各自的 layer 編輯同一個資產。[EN] subLayers let artists in different departments edit the same asset in separate layers.",
+        "B": "【錯誤 (B)：把每個部門扁平化成一個檔，再由每位美術覆寫】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：其他部門一編輯就卸載資產的 payload】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：以 variant set 取代資產，而不是組合各部門的 layer】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"USD’s most basic composition arc, the subLayers operator, facilitates multiple artists in different departments, or within the same department, to simultaneously work on the same asset or scene, by allowing each artist to work in their own file (called a Layer), all of which will be combined and resolved in a strength ordering clearly specified in the USD files themselves.\"【核心考點解析】subLayers 讓不同部門的美術在各自的 layer 編輯同一個資產。",
+      "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/intro.html",
+      "breakdown": "【題幹破題關鍵字】subLayers 讓不同部門在各自的 layer 編輯同一資產 (subLayers Let Departments Edit the Same Asset in Separate Layers)【正確對應操作】(A) subLayers，讓每位美術在各自的 layer 工作，再依強度順序組合【誘答選項排除解析】• (B) 把每個部門扁平化成一個檔，再由每位美術覆寫：與引用來源不符。• (C) 其他部門一編輯就卸載資產的 payload：與引用來源不符。• (D) 以 variant set 取代資產，而不是組合各部門的 layer：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_005",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-005",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 OpenUSD 價值與生態系 (OpenUSD Value and Ecosystem)",
+      "sub": "4.1 Hydra 與渲染器整合 (Hydra and Renderer Integration)",
+      "topic": "Hydra 連接 scene delegate 與 render delegate (Hydra Connects Scene Delegates and Render Delegates)",
+      "qEn": "A viewport must send a USD scene to a chosen renderer. What does Hydra connect so that scene data can reach that renderer?",
+      "qZh": "視埠必須把 USD 場景送到選定的渲染器。Hydra 連接什麼，才能讓場景資料到達該渲染器？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Scene delegates that consume scene data, and render delegates that send the scene data to particular renderers",
+          "zh": "取用場景資料的 scene delegate，以及把場景資料送到特定渲染器的 render delegate"
+        },
+        {
+          "k": "B",
+          "en": "Only the Storm renderer, with no other render delegate",
+          "zh": "只有 Storm 渲染器，沒有其他 render delegate"
+        },
+        {
+          "k": "C",
+          "en": "A payload arc that loads the renderer as scene geometry",
+          "zh": "把渲染器當成場景幾何載入的 payload 弧"
+        },
+        {
+          "k": "D",
+          "en": "A variant selector that chooses the shading network",
+          "zh": "選擇著色網路的 variant selector"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 取用場景資料的 scene delegate，以及把場景資料送到特定渲染器的 render delegate】Hydra 連接 scene delegate 與 render delegate，讓場景能送到選定的渲染器。[EN] Hydra connects scene delegates to render delegates so a scene can be sent to a chosen renderer.",
+      "rationales": {
+        "A": "【正確 (A)：取用場景資料的 scene delegate，以及把場景資料送到特定渲染器的 render delegate】Hydra 連接 scene delegate 與 render delegate，讓場景能送到選定的渲染器。[EN] Hydra connects scene delegates to render delegates so a scene can be sent to a chosen renderer.",
+        "B": "【錯誤 (B)：只有 Storm 渲染器，沒有其他 render delegate】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：把渲染器當成場景幾何載入的 payload 弧】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：選擇著色網路的 variant selector】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"It connects “scene delegates” (that consume scene data) and “render delegates” (that send the scene data to particular renderers)\"【核心考點解析】Hydra 連接 scene delegate 與 render delegate，讓場景能送到選定的渲染器。",
+      "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/intro.html",
+      "breakdown": "【題幹破題關鍵字】Hydra 連接 scene delegate 與 render delegate (Hydra Connects Scene Delegates and Render Delegates)【正確對應操作】(A) 取用場景資料的 scene delegate，以及把場景資料送到特定渲染器的 render delegate【誘答選項排除解析】• (B) 只有 Storm 渲染器，沒有其他 render delegate：與引用來源不符。• (C) 把渲染器當成場景幾何載入的 payload 弧：與引用來源不符。• (D) 選擇著色網路的 variant selector：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_006",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-006",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 OpenUSD 基礎 (OpenUSD Fundamentals)",
+      "sub": "1.3 Stage 是組合後的 scenegraph (A Stage Is the Composed Scenegraph)",
+      "topic": "Stage 用於解析組合後的場景描述 (A Stage Resolves Composed Scene Description)",
+      "qEn": "After layers are composed, where does an application resolve the scene and read or author data?",
+      "qZh": "layer 組合之後，應用程式在哪裡解析場景並讀取或撰寫資料？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A Stage, which resolves the composed scene description and is used to extract and author data",
+          "zh": "Stage，用來解析組合後的場景描述，並從中擷取與撰寫資料"
+        },
+        {
+          "k": "B",
+          "en": "A single unresolved layer, before any composition arc is applied",
+          "zh": "尚未套用任何組合弧的單一未解析 layer"
+        },
+        {
+          "k": "C",
+          "en": "A render delegate, which stores the authored scene description",
+          "zh": "儲存已撰寫場景描述的 render delegate"
+        },
+        {
+          "k": "D",
+          "en": "A variant selector, which replaces the composed stage",
+          "zh": "取代組合後 stage 的 variant selector"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Stage，用來解析組合後的場景描述，並從中擷取與撰寫資料】Stage 是用來解析組合後場景描述的 scenegraph。[EN] A Stage is the scenegraph used to resolve composed scene description.",
+      "rationales": {
+        "A": "【正確 (A)：Stage，用來解析組合後的場景描述，並從中擷取與撰寫資料】Stage 是用來解析組合後場景描述的 scenegraph。[EN] A Stage is the scenegraph used to resolve composed scene description.",
+        "B": "【錯誤 (B)：尚未套用任何組合弧的單一未解析 layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：儲存已撰寫場景描述的 render delegate】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：取代組合後 stage 的 variant selector】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"a compact scenegraph known as a Stage, for resolving the resulting composed scene description and extracting (and authoring) data from it.\"【核心考點解析】Stage 是用來解析組合後場景描述的 scenegraph。",
+      "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/intro.html",
+      "breakdown": "【題幹破題關鍵字】Stage 用於解析組合後的場景描述 (A Stage Resolves Composed Scene Description)【正確對應操作】(A) Stage，用來解析組合後的場景描述，並從中擷取與撰寫資料【誘答選項排除解析】• (B) 尚未套用任何組合弧的單一未解析 layer：與引用來源不符。• (C) 儲存已撰寫場景描述的 render delegate：與引用來源不符。• (D) 取代組合後 stage 的 variant selector：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_007",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-007",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 組合與場景組裝 (Composition and Scene Assembly)",
+      "sub": "2.3 非破壞性協作 (Non-Destructive Collaboration)",
+      "topic": "每位美術可在各自的 layer 獨立工作，而不抹除他人成果 (Each Artist Can Work Independently Without Erasing Another Artist's Work)",
+      "qEn": "Two departments edit the same shot in separate layers. How can those edits coexist without either department rewriting the other's file?",
+      "qZh": "兩個部門在各自的 layer 編輯同一個鏡頭。這些編輯如何並存，而不讓任一部門重寫對方的檔案？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Each artist works independently without erasing or editing any other artist’s work",
+          "zh": "每位美術獨立工作，不抹除或編輯其他美術的成果"
+        },
+        {
+          "k": "B",
+          "en": "By flattening both departments into one file and discarding the separate layers",
+          "zh": "把兩個部門扁平化成一個檔，並捨棄各自的 layer"
+        },
+        {
+          "k": "C",
+          "en": "By requiring both departments to edit the same layer in place",
+          "zh": "要求兩個部門就地編輯同一個 layer"
+        },
+        {
+          "k": "D",
+          "en": "By deleting the other department's layer after each edit",
+          "zh": "每次編輯後刪除另一部門的 layer"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 每位美術獨立工作，不抹除或編輯其他美術的成果】USD 讓每位美術獨立工作，而不抹除或編輯其他美術的成果。[EN] USD lets each artist work independently without erasing or editing another artist’s work.",
+      "rationales": {
+        "A": "【正確 (A)：每位美術獨立工作，不抹除或編輯其他美術的成果】USD 讓每位美術獨立工作，而不抹除或編輯其他美術的成果。[EN] USD lets each artist work independently without erasing or editing another artist’s work.",
+        "B": "【錯誤 (B)：把兩個部門扁平化成一個檔，並捨棄各自的 layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：要求兩個部門就地編輯同一個 layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：每次編輯後刪除另一部門的 layer】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"it allows each artist to work independently without erasing or editing any other artist’s work\"【核心考點解析】USD 讓每位美術獨立工作，而不抹除或編輯其他美術的成果。",
+      "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/intro.html",
+      "breakdown": "【題幹破題關鍵字】每位美術可在各自的 layer 獨立工作，而不抹除他人成果 (Each Artist Can Work Independently Without Erasing Another Artist's Work)【正確對應操作】(A) 每位美術獨立工作，不抹除或編輯其他美術的成果【誘答選項排除解析】• (B) 把兩個部門扁平化成一個檔，並捨棄各自的 layer：與引用來源不符。• (C) 要求兩個部門就地編輯同一個 layer：與引用來源不符。• (D) 每次編輯後刪除另一部門的 layer：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_008",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-008",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 組合與場景組裝 (Composition and Scene Assembly)",
+      "sub": "2.4 Variant Set (Variant Sets)",
+      "topic": "VariantSet 讓使用者非破壞性地切換資產變體 (VariantSets Let Consumers Switch Asset Variations Non-Destructively)",
+      "qEn": "An asset has a red variant and a blue variant. Which USD mechanism lets a consumer switch between them without rewriting the asset?",
+      "qZh": "一個資產有紅色與藍色變體。哪一種 USD 機制能讓使用者在兩者之間切換，而不重寫資產？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A VariantSet, whose variant selector downstream consumers can switch non-destructively",
+          "zh": "VariantSet，下游使用者可用 variant selector 做非破壞性切換"
+        },
+        {
+          "k": "B",
+          "en": "A reference that replaces the asset file with a different asset",
+          "zh": "用另一個資產取代原資產檔的 reference"
+        },
+        {
+          "k": "C",
+          "en": "A payload that unloads the unused color and deletes it from the asset",
+          "zh": "卸載未使用顏色並從資產刪除它的 payload"
+        },
+        {
+          "k": "D",
+          "en": "An inherit that changes every mesh in the scene to the new color",
+          "zh": "把場景中每個 mesh 改成新顏色的 inherit"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — VariantSet，下游使用者可用 variant selector 做非破壞性切換】VariantSet 讓使用者非破壞性地切換資產變體。[EN] VariantSets let consumers switch asset variations non-destructively.",
+      "rationales": {
+        "A": "【正確 (A)：VariantSet，下游使用者可用 variant selector 做非破壞性切換】VariantSet 讓使用者非破壞性地切換資產變體。[EN] VariantSets let consumers switch asset variations non-destructively.",
+        "B": "【錯誤 (B)：用另一個資產取代原資產檔的 reference】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：卸載未使用顏色並從資產刪除它的 payload】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：把場景中每個 mesh 改成新顏色的 inherit】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"VariantSets allow an asset creator to bundle different multiple variations of an asset all into a single package with a “variant selector” that downstream asset consumers can switch, non-destructively, in stronger layers to change the variation they desire\"【核心考點解析】VariantSet 讓使用者非破壞性地切換資產變體。",
+      "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/intro.html",
+      "breakdown": "【題幹破題關鍵字】VariantSet 讓使用者非破壞性地切換資產變體 (VariantSets Let Consumers Switch Asset Variations Non-Destructively)【正確對應操作】(A) VariantSet，下游使用者可用 variant selector 做非破壞性切換【誘答選項排除解析】• (B) 用另一個資產取代原資產檔的 reference：與引用來源不符。• (C) 卸載未使用顏色並從資產刪除它的 payload：與引用來源不符。• (D) 把場景中每個 mesh 改成新顏色的 inherit：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_009",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-009",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 OpenUSD 基礎 (OpenUSD Fundamentals)",
+      "sub": "1.4 Schema (Schemas)",
+      "topic": "IsA schema 定義 prim 在 Stage 上的角色 (An IsA Schema Defines a Prim's Role on the Stage)",
+      "qEn": "A prim's typeName selects the schema that defines its role on the stage. Which schema kind defines that role?",
+      "qZh": "prim 的 typeName 會選出定義其在 stage 上角色的 schema。哪一種 schema 定義該角色？",
+      "options": [
+        {
+          "k": "A",
+          "en": "An IsA schema, a prim schema that defines the prim's role or purpose on the Stage",
+          "zh": "IsA schema，一種定義 prim 在 Stage 上角色或用途的 prim schema"
+        },
+        {
+          "k": "B",
+          "en": "An API schema, which a prim can apply many of and which does not set typeName",
+          "zh": "API schema，一個 prim 可套用多個，且不設定 typeName"
+        },
+        {
+          "k": "C",
+          "en": "A session layer used only as application scratch space",
+          "zh": "只作為應用程式暫存空間的 session layer"
+        },
+        {
+          "k": "D",
+          "en": "A value clip that sequences time samples across files",
+          "zh": "跨檔案排列 time sample 的 value clip"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — IsA schema，一種定義 prim 在 Stage 上角色或用途的 prim schema】IsA schema 定義 prim 在 stage 上的角色或用途。[EN] An IsA schema defines a prim's role or purpose on the stage.",
+      "rationales": {
+        "A": "【正確 (A)：IsA schema，一種定義 prim 在 Stage 上角色或用途的 prim schema】IsA schema 定義 prim 在 stage 上的角色或用途。[EN] An IsA schema defines a prim's role or purpose on the stage.",
+        "B": "【錯誤 (B)：API schema，一個 prim 可套用多個，且不設定 typeName】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只作為應用程式暫存空間的 session layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：跨檔案排列 time sample 的 value clip】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"An IsA schema is a prim Schema that defines the prim’s role or purpose on the Stage.\"【核心考點解析】IsA schema 定義 prim 在 stage 上的角色或用途。",
+      "source": "【官方文件名稱】USD Glossary【官方文件網址】https://openusd.org/release/glossary.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/glossary.html",
+      "breakdown": "【題幹破題關鍵字】IsA schema 定義 prim 在 Stage 上的角色 (An IsA Schema Defines a Prim's Role on the Stage)【正確對應操作】(A) IsA schema，一種定義 prim 在 Stage 上角色或用途的 prim schema【誘答選項排除解析】• (B) API schema，一個 prim 可套用多個，且不設定 typeName：與引用來源不符。• (C) 只作為應用程式暫存空間的 session layer：與引用來源不符。• (D) 跨檔案排列 time sample 的 value clip：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-OFW-2027_010",
+      "status": "pending",
+      "sheetId": "draft-nca-ofw-010",
+      "track": "OFW",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 OpenUSD 價值與生態系 (OpenUSD Value and Ecosystem)",
+      "sub": "4.2 大型場景擴展性 (Large-Scene Scalability)",
+      "topic": "大型場景以 unloaded 開啟後，Model Hierarchy 通常可在一秒內或數秒內開啟 (An Unloaded Large Scene Can Open Its Model Hierarchy Quickly)",
+      "qEn": "A very large USD scene can take seconds or minutes to open. If assets are packaged with payloads and the stage is opened unloaded, about how quickly can the Model Hierarchy view typically be opened?",
+      "qZh": "非常大的 USD 場景可能需要數秒或數分鐘才能開啟。若資產以 payload 封裝，且 stage 以 unloaded 方式開啟，Model Hierarchy 檢視通常多快可以開啟？",
+      "options": [
+        {
+          "k": "A",
+          "en": "In under a second, or a small number of seconds",
+          "zh": "不到一秒，或幾秒之內"
+        },
+        {
+          "k": "B",
+          "en": "In the same seconds or minutes required to open the fully loaded scene",
+          "zh": "仍需與完整載入場景相同的數秒或數分鐘"
+        },
+        {
+          "k": "C",
+          "en": "Only after every payload has been loaded",
+          "zh": "必須先載入每一個 payload"
+        },
+        {
+          "k": "D",
+          "en": "Only after the scene has been flattened into one layer",
+          "zh": "必須先把場景扁平化成單一 layer"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 不到一秒，或幾秒之內】USD 效能頁指出，大型場景可能需要數秒或數分鐘才能開啟，但 Model Hierarchy 檢視通常可在一秒內或數秒內開啟。[EN] The USD performance page says large scenes can take seconds or minutes to open, but the Model Hierarchy view can typically be opened in under a second, or a small number of seconds.",
+      "rationales": {
+        "A": "【正確 (A)：不到一秒，或幾秒之內】USD 效能頁指出，大型場景可能需要數秒或數分鐘才能開啟，但 Model Hierarchy 檢視通常可在一秒內或數秒內開啟。[EN] The USD performance page says large scenes can take seconds or minutes to open, but the Model Hierarchy view can typically be opened in under a second, or a small number of seconds.",
+        "B": "【錯誤 (B)：仍需與完整載入場景相同的數秒或數分鐘】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：必須先載入每一個 payload】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：必須先把場景扁平化成單一 layer】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Large scenes can take seconds or minutes to open, but typically the Model Hierarchy view can be opened in under a second, or a small number of seconds.\"【核心考點解析】USD 效能頁指出，大型場景可能需要數秒或數分鐘才能開啟，但 Model Hierarchy 檢視通常可在一秒內或數秒內開啟。",
+      "source": "【官方文件名稱】Maximizing USD Performance【官方文件網址】https://openusd.org/release/maxperf.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/maxperf.html",
+      "breakdown": "【題幹破題關鍵字】大型場景以 unloaded 開啟後，Model Hierarchy 通常可在一秒內或數秒內開啟 (An Unloaded Large Scene Can Open Its Model Hierarchy Quickly)【正確對應操作】(A) 不到一秒，或幾秒之內【誘答選項排除解析】• (B) 仍需與完整載入場景相同的數秒或數分鐘：與引用來源不符。• (C) 必須先載入每一個 payload：與引用來源不符。• (D) 必須先把場景扁平化成單一 layer：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

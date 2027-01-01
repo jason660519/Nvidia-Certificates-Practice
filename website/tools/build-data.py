@@ -30,13 +30,16 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from functools import lru_cache
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.path.normpath(os.path.join(HERE, '..', 'data'))
+if os.path.exists(os.path.join(OUT_DIR, 'reviewed-bank.lock')):
+    print('目前練習題庫已鎖定為已核對題目，略過 Google Sheet 覆寫。')
+    sys.exit(0)
+
 try:
     import openpyxl
 except ImportError:
     sys.exit('缺少 openpyxl，請改用：uv run --with openpyxl python3 tools/build-data.py')
-
-HERE = os.path.dirname(os.path.abspath(__file__))
-OUT_DIR = os.path.normpath(os.path.join(HERE, '..', 'data'))
 Q_DIR = os.path.join(OUT_DIR, 'questions')
 
 RCLONE_REMOTE = 'gdrive'
