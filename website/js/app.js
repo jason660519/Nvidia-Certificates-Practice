@@ -14,6 +14,7 @@ import { renderGlossary } from './views/glossary.js';
 import { renderQuiz } from './views/quiz.js';
 import { renderReview } from './views/review.js';
 import { renderDashboard } from './views/dashboard.js';
+import { renderOldQuestions } from './views/old-questions.js';
 
 const ROUTES = {
   '': renderHome,
@@ -23,6 +24,7 @@ const ROUTES = {
   '/quiz': renderQuiz,
   '/review': renderReview,
   '/dashboard': renderDashboard,
+  '/old-questions': renderOldQuestions,
 };
 
 const NAV = [
@@ -32,6 +34,7 @@ const NAV = [
   { href: '#/quiz', key: 'nav_quiz' },
   { href: '#/review', key: 'nav_review' },
   { href: '#/dashboard', key: 'nav_dashboard' },
+  { href: '#/old-questions', key: 'nav_old_questions' },
 ];
 
 const SYNC_KEY = {
@@ -67,7 +70,7 @@ function renderShell() {
       <div class="header-inner">
         <div class="brand"><span class="dot"></span><span class="brand-text">${esc(t('app_short'))}</span></div>
         <nav class="nav">
-          ${NAV.map((n) => `<a href="${n.href}" class="${`#${path}` === n.href || (n.href === '#/' && (path === '/' || path === '')) ? 'active' : ''}">${esc(t(n.key))}</a>`).join('')}
+          ${NAV.map((n) => `<a href="${n.href}" class="${n.href === `#${path}` || (n.href === '#/' && (path === '/' || path === '')) || (n.href === '#/old-questions' && path.startsWith('/old-questions')) ? 'active' : ''}">${esc(t(n.key))}</a>`).join('')}
         </nav>
         <div class="userbox">
           <select class="input" id="mode-sel" aria-label="Language">

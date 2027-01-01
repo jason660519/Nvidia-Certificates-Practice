@@ -1,0 +1,697 @@
+{
+  "id": "DRAFT-NCP-AIN-1",
+  "track": "AIN",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCP-AIN-2027_001",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-001",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.1 Quantum-X800 XDR (Quantum-X800 XDR)",
+      "topic": "新大型 AI 部署建議 Quantum-X800 (Quantum-X800 for New Large AI Deployments)",
+      "qEn": "For new large-scale AI deployments, which InfiniBand switch family does the Quantum switching FAQ recommend, and at what XDR speed?",
+      "qZh": "針對新的大規模 AI 部署，Quantum 交換器 FAQ 建議哪一系列 InfiniBand 交換器？其 XDR 速率是多少？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Quantum-2 at 200 Gb/s HDR",
+          "zh": "Quantum-2，200 Gb/s HDR"
+        },
+        {
+          "k": "B",
+          "en": "Quantum-X800, delivering 800 Gb/s XDR connectivity",
+          "zh": "Quantum-X800，提供 800 Gb/s XDR 連線"
+        },
+        {
+          "k": "C",
+          "en": "A 1 Gb/s management switch only",
+          "zh": "僅 1 Gb/s 管理交換器"
+        },
+        {
+          "k": "D",
+          "en": "Spectrum Ethernet only, with no InfiniBand option",
+          "zh": "僅 Spectrum 乙太網路，沒有 InfiniBand 選項"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — Quantum-X800，提供 800 Gb/s XDR 連線】FAQ 建議新的大規模 AI 部署使用提供 800 Gb/s XDR 的 Quantum-X800。[EN] The FAQ recommends Quantum-X800 with 800 Gb/s XDR for new large-scale AI deployments.",
+      "rationales": {
+        "A": "【錯誤 (A)：Quantum-2，200 Gb/s HDR】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：Quantum-X800，提供 800 Gb/s XDR 連線】FAQ 建議新的大規模 AI 部署使用提供 800 Gb/s XDR 的 Quantum-X800。[EN] The FAQ recommends Quantum-X800 with 800 Gb/s XDR for new large-scale AI deployments.",
+        "C": "【錯誤 (C)：僅 1 Gb/s 管理交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 Spectrum 乙太網路，沒有 InfiniBand 選項】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"For new large-scale AI deployments, the best choice is NVIDIA Quantum-X800 InfiniBand. It delivers 800Gb/s XDR connectivity\"【核心考點解析】FAQ 建議新的大規模 AI 部署使用提供 800 Gb/s XDR 的 Quantum-X800。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches FAQ【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】新大型 AI 部署建議 Quantum-X800 (Quantum-X800 for New Large AI Deployments)【正確對應操作】(B) Quantum-X800，提供 800 Gb/s XDR 連線【誘答選項排除解析】• (A) Quantum-2，200 Gb/s HDR：與引用來源不符。• (C) 僅 1 Gb/s 管理交換器：與引用來源不符。• (D) 僅 Spectrum 乙太網路，沒有 InfiniBand 選項：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_002",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-002",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.2 UFM 光纖管理 (UFM Fabric Management)",
+      "topic": "UFM 用於佈建、監控與疑難排解 InfiniBand (UFM Provisions, Monitors, and Troubleshoots InfiniBand)",
+      "qEn": "An InfiniBand administrator needs to provision, monitor, manage, and troubleshoot the fabric. Which NVIDIA platform is used for that?",
+      "qZh": "InfiniBand 管理員需要佈建、監控、管理並排除網路故障。這項工作使用哪一個 NVIDIA 平台？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A single unmanaged leaf switch with no fabric manager",
+          "zh": "一台沒有 fabric manager 的未受管 leaf 交換器"
+        },
+        {
+          "k": "B",
+          "en": "The NVIDIA UFM platform",
+          "zh": "NVIDIA UFM 平台"
+        },
+        {
+          "k": "C",
+          "en": "Only ibstat on one host, with no fabric-wide manager",
+          "zh": "只在一台主機上執行 ibstat，沒有整個 fabric 的管理器"
+        },
+        {
+          "k": "D",
+          "en": "Only the subnet manager command line, with no monitoring platform",
+          "zh": "只有子網管理器命令列，沒有監控平台"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — NVIDIA UFM 平台】UFM 用於佈建、監控、管理與排除 InfiniBand 基礎設施故障。[EN] UFM is used to provision, monitor, manage, and troubleshoot InfiniBand infrastructure.",
+      "rationales": {
+        "A": "【錯誤 (A)：一台沒有 fabric manager 的未受管 leaf 交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：NVIDIA UFM 平台】UFM 用於佈建、監控、管理與排除 InfiniBand 基礎設施故障。[EN] UFM is used to provision, monitor, manage, and troubleshoot InfiniBand infrastructure.",
+        "C": "【錯誤 (C)：只在一台主機上執行 ibstat，沒有整個 fabric 的管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有子網管理器命令列，沒有監控平台】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The NVIDIA UFM platform empowers data center administrators to efficiently provision, monitor, manage, and proactively troubleshoot their InfiniBand network infrastructure.\"【核心考點解析】UFM 用於佈建、監控、管理與排除 InfiniBand 基礎設施故障。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switching【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】UFM 用於佈建、監控與疑難排解 InfiniBand (UFM Provisions, Monitors, and Troubleshoots InfiniBand)【正確對應操作】(B) NVIDIA UFM 平台【誘答選項排除解析】• (A) 一台沒有 fabric manager 的未受管 leaf 交換器：與引用來源不符。• (C) 只在一台主機上執行 ibstat，沒有整個 fabric 的管理器：與引用來源不符。• (D) 只有子網管理器命令列，沒有監控平台：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_003",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-003",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.3 跨世代橋接 (Cross-Generation Bridging)",
+      "topic": "Q3200 橋接 Quantum-X800 與 Quantum-2 (Q3200 Bridges Quantum-X800 and Quantum-2)",
+      "qEn": "A fabric still has Quantum-2 NDR leaf switches and is adding Quantum-X800 XDR spines. Which switch does NVIDIA recommend to bridge those two generations?",
+      "qZh": "網路仍有 Quantum-2 NDR leaf 交換器，並正在加入 Quantum-X800 XDR spine。NVIDIA 建議用哪一台交換器橋接這兩個世代？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Q3200",
+          "zh": "Q3200"
+        },
+        {
+          "k": "B",
+          "en": "An unmanaged 1 Gb/s access switch",
+          "zh": "未受管的 1 Gb/s 存取交換器"
+        },
+        {
+          "k": "C",
+          "en": "A BlueField-2 BMC used as the only fabric switch",
+          "zh": "把 BlueField-2 BMC 當成唯一的網路交換器"
+        },
+        {
+          "k": "D",
+          "en": "A Quantum-2 switch with no speed conversion",
+          "zh": "沒有速率轉換的 Quantum-2 交換器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Q3200】Q3200 用來橋接 Quantum-X800 XDR 與 Quantum-2 NDR。[EN] The Q3200 bridges Quantum-X800 XDR and Quantum-2 NDR.",
+      "rationales": {
+        "A": "【正確 (A)：Q3200】Q3200 用來橋接 Quantum-X800 XDR 與 Quantum-2 NDR。[EN] The Q3200 bridges Quantum-X800 XDR and Quantum-2 NDR.",
+        "B": "【錯誤 (B)：未受管的 1 Gb/s 存取交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：把 BlueField-2 BMC 當成唯一的網路交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有速率轉換的 Quantum-2 交換器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA recommends the Q3200, a multi-speed switch purpose-built to bridge these two generations.\"【核心考點解析】Q3200 用來橋接 Quantum-X800 XDR 與 Quantum-2 NDR。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches FAQ【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】Q3200 橋接 Quantum-X800 與 Quantum-2 (Q3200 Bridges Quantum-X800 and Quantum-2)【正確對應操作】(A) Q3200【誘答選項排除解析】• (B) 未受管的 1 Gb/s 存取交換器：與引用來源不符。• (C) 把 BlueField-2 BMC 當成唯一的網路交換器：與引用來源不符。• (D) 沒有速率轉換的 Quantum-2 交換器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_004",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-004",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 NVIDIA Spectrum 網路 (NVIDIA Spectrum Networking)",
+      "sub": "2.1 Spectrum-X 與 ConnectX-8 (Spectrum-X and ConnectX-8)",
+      "topic": "Spectrum-X 結合 Spectrum-4 與 ConnectX-8 (Spectrum-X Couples Spectrum-4 and ConnectX-8)",
+      "qEn": "In the DGX B300 SuperPOD Spectrum-X design, which switch and NIC are tightly coupled?",
+      "qZh": "在 DGX B300 SuperPOD Spectrum-X 設計中，哪一種交換器與 NIC 被緊密結合？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A 1 Gb/s management switch and a host BMC port",
+          "zh": "1 Gb/s 管理交換器與主機 BMC 埠"
+        },
+        {
+          "k": "B",
+          "en": "NVIDIA Spectrum-4 Ethernet switch and NVIDIA ConnectX-8 Smart NIC",
+          "zh": "NVIDIA Spectrum-4 乙太網路交換器與 NVIDIA ConnectX-8 Smart NIC"
+        },
+        {
+          "k": "C",
+          "en": "Quantum-2 and ConnectX-5 only",
+          "zh": "僅 Quantum-2 與 ConnectX-5"
+        },
+        {
+          "k": "D",
+          "en": "An out-of-band serial console and a BlueField BMC",
+          "zh": "頻外序列主控台與 BlueField BMC"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — NVIDIA Spectrum-4 乙太網路交換器與 NVIDIA ConnectX-8 Smart NIC】Spectrum-X 緊密結合 Spectrum-4 與 ConnectX-8。[EN] Spectrum-X tightly couples Spectrum-4 and ConnectX-8.",
+      "rationales": {
+        "A": "【錯誤 (A)：1 Gb/s 管理交換器與主機 BMC 埠】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：NVIDIA Spectrum-4 乙太網路交換器與 NVIDIA ConnectX-8 Smart NIC】Spectrum-X 緊密結合 Spectrum-4 與 ConnectX-8。[EN] Spectrum-X tightly couples Spectrum-4 and ConnectX-8.",
+        "C": "【錯誤 (C)：僅 Quantum-2 與 ConnectX-5】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：頻外序列主控台與 BlueField BMC】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Spectrum-X is built on network innovations powered by the tight coupling of the NVIDIA Spectrum-4 Ethernet switch and NVIDIA ConnectX-8 Smart NIC.\"【核心考點解析】Spectrum-X 緊密結合 Spectrum-4 與 ConnectX-8。",
+      "source": "【官方文件名稱】NVIDIA SuperPOD DGX B300 Spectrum-4 Reference Architecture【官方文件網址】https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf",
+      "breakdown": "【題幹破題關鍵字】Spectrum-X 結合 Spectrum-4 與 ConnectX-8 (Spectrum-X Couples Spectrum-4 and ConnectX-8)【正確對應操作】(B) NVIDIA Spectrum-4 乙太網路交換器與 NVIDIA ConnectX-8 Smart NIC【誘答選項排除解析】• (A) 1 Gb/s 管理交換器與主機 BMC 埠：與引用來源不符。• (C) 僅 Quantum-2 與 ConnectX-5：與引用來源不符。• (D) 頻外序列主控台與 BlueField BMC：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_005",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-005",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "5.0 疑難排解工具 (Troubleshooting Tools)",
+      "sub": "5.1 NetQ 監控 Spectrum-X (NetQ Monitoring Spectrum-X)",
+      "topic": "NetQ 提供 Spectrum-X 即時遙測 (NetQ Provides Real-Time Spectrum-X Telemetry)",
+      "qEn": "On a Spectrum-X compute fabric, which NVIDIA tool provides real-time telemetry and monitoring?",
+      "qZh": "在 Spectrum-X 計算網路上，哪一套 NVIDIA 工具提供即時遙測與監控？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only a local syslog collector on one switch",
+          "zh": "只有一台交換器上的本機 syslog 收集器"
+        },
+        {
+          "k": "B",
+          "en": "NVIDIA NetQ",
+          "zh": "NVIDIA NetQ"
+        },
+        {
+          "k": "C",
+          "en": "Only NVUE show commands, with no telemetry service",
+          "zh": "只有 NVUE show 指令，沒有遙測服務"
+        },
+        {
+          "k": "D",
+          "en": "Only interface counters copied by hand",
+          "zh": "只手動複製介面計數器"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — NVIDIA NetQ】NetQ 為 Spectrum-X 提供即時遙測與監控。[EN] NetQ provides real-time telemetry and monitoring for Spectrum-X.",
+      "rationales": {
+        "A": "【錯誤 (A)：只有一台交換器上的本機 syslog 收集器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：NVIDIA NetQ】NetQ 為 Spectrum-X 提供即時遙測與監控。[EN] NetQ provides real-time telemetry and monitoring for Spectrum-X.",
+        "C": "【錯誤 (C)：只有 NVUE show 指令，沒有遙測服務】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只手動複製介面計數器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA NetQ delivers real-time network telemetry and monitoring for Spectrum-X\"【核心考點解析】NetQ 為 Spectrum-X 提供即時遙測與監控。",
+      "source": "【官方文件名稱】NVIDIA SuperPOD DGX B300 Spectrum-4 Reference Architecture【官方文件網址】https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf",
+      "breakdown": "【題幹破題關鍵字】NetQ 提供 Spectrum-X 即時遙測 (NetQ Provides Real-Time Spectrum-X Telemetry)【正確對應操作】(B) NVIDIA NetQ【誘答選項排除解析】• (A) 只有一台交換器上的本機 syslog 收集器：與引用來源不符。• (C) 只有 NVUE show 指令，沒有遙測服務：與引用來源不符。• (D) 只手動複製介面計數器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_006",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-006",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 NVIDIA Spectrum 網路 (NVIDIA Spectrum Networking)",
+      "sub": "2.2 自適應路由監控條件 (Adaptive Routing Monitoring Requirements)",
+      "topic": "NetQ 顯示自適應路由資料需要 RoCE lossless (NetQ Adaptive Routing Data Requires RoCE Lossless)",
+      "qEn": "NetQ is not showing Spectrum adaptive-routing data. Which RoCE mode must be enabled for that display?",
+      "qZh": "NetQ 沒有顯示 Spectrum 自適應路由資料。要顯示該資料必須啟用哪一種 RoCE 模式？",
+      "options": [
+        {
+          "k": "A",
+          "en": "RoCE lossy mode only",
+          "zh": "僅 RoCE lossy 模式"
+        },
+        {
+          "k": "B",
+          "en": "RoCE lossless mode",
+          "zh": "RoCE lossless 模式"
+        },
+        {
+          "k": "C",
+          "en": "Best-effort Ethernet with PFC disabled and no RoCE",
+          "zh": "停用 PFC 且不使用 RoCE 的 best-effort 乙太網路"
+        },
+        {
+          "k": "D",
+          "en": "Fibre Channel over the same ports",
+          "zh": "在相同連接埠上使用 Fibre Channel"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — RoCE lossless 模式】只有啟用 RoCE lossless 模式時才會顯示自適應路由資料。[EN] Adaptive routing data is displayed only when RoCE lossless mode is enabled.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅 RoCE lossy 模式】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：RoCE lossless 模式】只有啟用 RoCE lossless 模式時才會顯示自適應路由資料。[EN] Adaptive routing data is displayed only when RoCE lossless mode is enabled.",
+        "C": "【錯誤 (C)：停用 PFC 且不使用 RoCE 的 best-effort 乙太網路】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：在相同連接埠上使用 Fibre Channel】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"RoCE lossless mode must be enabled to display adaptive routing data.\"【核心考點解析】只有啟用 RoCE lossless 模式時才會顯示自適應路由資料。",
+      "source": "【官方文件名稱】Cumulus NetQ Adaptive Routing【官方文件網址】https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-53/Monitor-Operations/Monitor-ECMP/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-53/Monitor-Operations/Monitor-ECMP/",
+      "breakdown": "【題幹破題關鍵字】NetQ 顯示自適應路由資料需要 RoCE lossless (NetQ Adaptive Routing Data Requires RoCE Lossless)【正確對應操作】(B) RoCE lossless 模式【誘答選項排除解析】• (A) 僅 RoCE lossy 模式：與引用來源不符。• (C) 停用 PFC 且不使用 RoCE 的 best-effort 乙太網路：與引用來源不符。• (D) 在相同連接埠上使用 Fibre Channel：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_007",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-007",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.4 SHARP 網內運算 (SHARP In-Network Computing)",
+      "topic": "SHARP 將 AllReduce 等集合運算卸載到交換器 (SHARP Offloads Collectives Such as AllReduce)",
+      "qEn": "A training job is spending time in AllReduce. What does NVIDIA SHARP do with that collective?",
+      "qZh": "訓練工作在 AllReduce 上耗時。NVIDIA SHARP 如何處理這個集合運算？",
+      "options": [
+        {
+          "k": "A",
+          "en": "It disables GPU communication until the job ends",
+          "zh": "在工作結束前停用 GPU 通訊"
+        },
+        {
+          "k": "B",
+          "en": "It offloads collective operations like AllReduce directly onto the switches",
+          "zh": "將 AllReduce 等集合運算直接卸載到交換器上執行"
+        },
+        {
+          "k": "C",
+          "en": "It converts the InfiniBand fabric to a management VLAN",
+          "zh": "把 InfiniBand 網路轉成管理 VLAN"
+        },
+        {
+          "k": "D",
+          "en": "It only writes cable labels for the AllReduce path",
+          "zh": "只為 AllReduce 路徑寫入纜線標籤"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 將 AllReduce 等集合運算直接卸載到交換器上執行】SHARP 將 AllReduce 等集合運算卸載到交換器上執行。[EN] SHARP offloads collectives such as AllReduce onto the switches.",
+      "rationales": {
+        "A": "【錯誤 (A)：在工作結束前停用 GPU 通訊】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：將 AllReduce 等集合運算直接卸載到交換器上執行】SHARP 將 AllReduce 等集合運算卸載到交換器上執行。[EN] SHARP offloads collectives such as AllReduce onto the switches.",
+        "C": "【錯誤 (C)：把 InfiniBand 網路轉成管理 VLAN】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只為 AllReduce 路徑寫入纜線標籤】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The key capability is NVIDIA SHARP, which offloads collective operations like AllReduce directly onto the switches.\"【核心考點解析】SHARP 將 AllReduce 等集合運算卸載到交換器上執行。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches FAQ【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】SHARP 將 AllReduce 等集合運算卸載到交換器 (SHARP Offloads Collectives Such as AllReduce)【正確對應操作】(B) 將 AllReduce 等集合運算直接卸載到交換器上執行【誘答選項排除解析】• (A) 在工作結束前停用 GPU 通訊：與引用來源不符。• (C) 把 InfiniBand 網路轉成管理 VLAN：與引用來源不符。• (D) 只為 AllReduce 路徑寫入纜線標籤：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_008",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-008",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 Kubernetes 整合 (Kubernetes Integration)",
+      "sub": "4.1 Network Operator (Network Operator)",
+      "topic": "NCP-AIN 要求部署 Network Operator (NCP-AIN Requires Deploying Network Operator)",
+      "qEn": "A Kubernetes GPU cluster needs RDMA and InfiniBand devices exposed to pods. Which NVIDIA component should be deployed for that?",
+      "qZh": "Kubernetes GPU 叢集需要把 RDMA 與 InfiniBand 裝置提供給 pod。應部署哪一個 NVIDIA 元件？",
+      "options": [
+        {
+          "k": "A",
+          "en": "NVIDIA Network Operator",
+          "zh": "NVIDIA Network Operator"
+        },
+        {
+          "k": "B",
+          "en": "The GPU device plugin alone, with no network device plugin",
+          "zh": "只有 GPU device plugin，沒有網路 device plugin"
+        },
+        {
+          "k": "C",
+          "en": "The Kubernetes dashboard alone, with no network device plugin",
+          "zh": "只有 Kubernetes dashboard，沒有網路 device plugin"
+        },
+        {
+          "k": "D",
+          "en": "A hostNetwork pod with no RDMA device plugin",
+          "zh": "沒有 RDMA device plugin 的 hostNetwork pod"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — NVIDIA Network Operator】Network Operator 管理 Kubernetes 中的 RDMA 介面與 InfiniBand 網路。[EN] Network Operator manages RDMA interfaces and InfiniBand networks in Kubernetes.",
+      "rationales": {
+        "A": "【正確 (A)：NVIDIA Network Operator】Network Operator 管理 Kubernetes 中的 RDMA 介面與 InfiniBand 網路。[EN] Network Operator manages RDMA interfaces and InfiniBand networks in Kubernetes.",
+        "B": "【錯誤 (B)：只有 GPU device plugin，沒有網路 device plugin】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 Kubernetes dashboard，沒有網路 device plugin】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有 RDMA device plugin 的 hostNetwork pod】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Deploy the NVIDIA Network Operator to manage RDMA interfaces and InfiniBand networks within Kubernetes clusters.\"【核心考點解析】Network Operator 管理 Kubernetes 中的 RDMA 介面與 InfiniBand 網路。",
+      "source": "【官方文件名稱】NVIDIA AI Networking Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
+      "breakdown": "【題幹破題關鍵字】NCP-AIN 要求部署 Network Operator (NCP-AIN Requires Deploying Network Operator)【正確對應操作】(A) NVIDIA Network Operator【誘答選項排除解析】• (B) 只有 GPU device plugin，沒有網路 device plugin：與引用來源不符。• (C) 只有 Kubernetes dashboard，沒有網路 device plugin：與引用來源不符。• (D) 沒有 RDMA device plugin 的 hostNetwork pod：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_009",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-009",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.5 PKey 多租戶 (PKey Multi-Tenancy)",
+      "topic": "以 PKey 確保 InfiniBand 多租戶安全 (Use PKeys for Secure InfiniBand Multi-Tenancy)",
+      "qEn": "Two tenants share one InfiniBand fabric and must not see each other's traffic. Which fabric partition setting enforces that isolation?",
+      "qZh": "兩個租戶共用同一個 InfiniBand 網路，且不可看到對方流量。哪一項網路分割設定可強制這種隔離？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Partition keys (PKeys)",
+          "zh": "分割區金鑰（PKeys）"
+        },
+        {
+          "k": "B",
+          "en": "Disabling the subnet manager permanently",
+          "zh": "永久停用子網管理器"
+        },
+        {
+          "k": "C",
+          "en": "Using one shared default partition for every tenant",
+          "zh": "所有租戶共用一個預設分割區"
+        },
+        {
+          "k": "D",
+          "en": "Replacing the subnet manager with unmanaged switches",
+          "zh": "以未受管交換器取代子網管理器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 分割區金鑰（PKeys）】PKey 用於 InfiniBand 的安全多租戶。[EN] PKeys provide secure multi-tenancy on InfiniBand.",
+      "rationales": {
+        "A": "【正確 (A)：分割區金鑰（PKeys）】PKey 用於 InfiniBand 的安全多租戶。[EN] PKeys provide secure multi-tenancy on InfiniBand.",
+        "B": "【錯誤 (B)：永久停用子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：所有租戶共用一個預設分割區】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：以未受管交換器取代子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Configure partition keys (PKeys) to ensure secure multi-tenancy in InfiniBand networks.\"【核心考點解析】PKey 用於 InfiniBand 的安全多租戶。",
+      "source": "【官方文件名稱】NVIDIA AI Networking Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
+      "breakdown": "【題幹破題關鍵字】以 PKey 確保 InfiniBand 多租戶安全 (Use PKeys for Secure InfiniBand Multi-Tenancy)【正確對應操作】(A) 分割區金鑰（PKeys）【誘答選項排除解析】• (B) 永久停用子網管理器：與引用來源不符。• (C) 所有租戶共用一個預設分割區：與引用來源不符。• (D) 以未受管交換器取代子網管理器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_010",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-010",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 NVIDIA Spectrum 網路 (NVIDIA Spectrum Networking)",
+      "sub": "2.3 ConnectX-8 速率 (ConnectX-8 Speed)",
+      "topic": "GB300 上的 ConnectX-8 提供 800 Gb/s (ConnectX-8 on GB300 Delivers 800 Gb/s)",
+      "qEn": "On the GB300 NVL72 networking section, what speed do the ConnectX-8 NICs deliver?",
+      "qZh": "在 GB300 NVL72 網路章節中，ConnectX-8 NIC 提供多少速率？",
+      "options": [
+        {
+          "k": "A",
+          "en": "10 Gb/s",
+          "zh": "10 Gb/s"
+        },
+        {
+          "k": "B",
+          "en": "100 Gb/s",
+          "zh": "100 Gb/s"
+        },
+        {
+          "k": "C",
+          "en": "800 Gb/s",
+          "zh": "800 Gb/s"
+        },
+        {
+          "k": "D",
+          "en": "1 Gb/s",
+          "zh": "1 Gb/s"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：C — 800 Gb/s】GB300 NVL72 頁面寫明 ConnectX-8 NIC 提供 800 Gb/s。[EN] The GB300 NVL72 page says ConnectX-8 NICs deliver 800 Gb/s.",
+      "rationales": {
+        "A": "【錯誤 (A)：10 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：100 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【正確 (C)：800 Gb/s】GB300 NVL72 頁面寫明 ConnectX-8 NIC 提供 800 Gb/s。[EN] The GB300 NVL72 page says ConnectX-8 NICs deliver 800 Gb/s.",
+        "D": "【錯誤 (D)：1 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Each compute tray is equipped with ConnectX-8 network interface cards (NICs) delivering 800 Gb/s\"【核心考點解析】GB300 NVL72 頁面寫明 ConnectX-8 NIC 提供 800 Gb/s。",
+      "source": "【官方文件名稱】NVIDIA GB300 NVL72 System Hardware and Components【官方文件網址】https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components",
+      "breakdown": "【題幹破題關鍵字】GB300 上的 ConnectX-8 提供 800 Gb/s (ConnectX-8 on GB300 Delivers 800 Gb/s)【正確對應操作】(C) 800 Gb/s【誘答選項排除解析】• (A) 10 Gb/s：與引用來源不符。• (B) 100 Gb/s：與引用來源不符。• (D) 1 Gb/s：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_011",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-011",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "6.0 自動化與設定 (Automation and Configuration)",
+      "sub": "6.1 NVUE (NVUE)",
+      "topic": "NVUE 指令以 nv 開頭 (NVUE Commands Begin with nv)",
+      "qEn": "An engineer is configuring a Cumulus Linux Spectrum switch with the NVIDIA object-model CLI. What prefix do those commands use, and what does nv set do?",
+      "qZh": "工程師正用 NVIDIA 物件模型 CLI 設定 Cumulus Linux Spectrum 交換器。這些指令使用什麼字首？nv set 做什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Commands begin with nv, and nv set configures the switch",
+          "zh": "指令以 nv 開頭，nv set 用來設定交換器"
+        },
+        {
+          "k": "B",
+          "en": "Commands begin with net, and nv set only shows interface counters",
+          "zh": "指令以 net 開頭，nv set 只顯示介面計數器"
+        },
+        {
+          "k": "C",
+          "en": "Commands begin with clag, and nv set restarts the switch",
+          "zh": "指令以 clag 開頭，nv set 用來重啟交換器"
+        },
+        {
+          "k": "D",
+          "en": "Commands begin with nv, and nv set only displays the running config",
+          "zh": "指令以 nv 開頭，但 nv set 只顯示執行中設定"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 指令以 nv 開頭，nv set 用來設定交換器】NVUE 指令以 nv 開頭，nv set 屬於設定類別。[EN] NVUE commands begin with nv, and nv set is the configuration category.",
+      "rationales": {
+        "A": "【正確 (A)：指令以 nv 開頭，nv set 用來設定交換器】NVUE 指令以 nv 開頭，nv set 屬於設定類別。[EN] NVUE commands begin with nv, and nv set is the configuration category.",
+        "B": "【錯誤 (B)：指令以 net 開頭，nv set 只顯示介面計數器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：指令以 clag 開頭，nv set 用來重啟交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：指令以 nv 開頭，但 nv set 只顯示執行中設定】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVUE commands all begin with nv and fall into one of four syntax categories: Configuration (nv set and nv unset)\"【核心考點解析】NVUE 指令以 nv 開頭，nv set 屬於設定類別。",
+      "source": "【官方文件名稱】NVIDIA NVUE CLI【官方文件網址】https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/System-Configuration/NVIDIA-User-Experience-NVUE/NVUE-CLI/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/System-Configuration/NVIDIA-User-Experience-NVUE/NVUE-CLI/",
+      "breakdown": "【題幹破題關鍵字】NVUE 指令以 nv 開頭 (NVUE Commands Begin with nv)【正確對應操作】(A) 指令以 nv 開頭，nv set 用來設定交換器【誘答選項排除解析】• (B) 指令以 net 開頭，nv set 只顯示介面計數器：與引用來源不符。• (C) 指令以 clag 開頭，nv set 用來重啟交換器：與引用來源不符。• (D) 指令以 nv 開頭，但 nv set 只顯示執行中設定：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_012",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-012",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "5.0 疑難排解工具 (Troubleshooting Tools)",
+      "sub": "5.2 WJH (WJH)",
+      "topic": "WJH 以丟棄封包診斷網路問題 (WJH Diagnoses Network Problems from Dropped Packets)",
+      "qEn": "Packets are disappearing on a Spectrum switch and the operator needs the drop reason. What does the WJH service inspect?",
+      "qZh": "Spectrum 交換器上封包消失，操作人員需要知道丟棄原因。WJH 服務檢查什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Dropped packets, including layer 1, layer 2, layer 3, tunnel, buffer, and ACL issues",
+          "zh": "丟棄的封包，包含 layer 1、layer 2、layer 3、tunnel、buffer 與 ACL 問題"
+        },
+        {
+          "k": "B",
+          "en": "Only successful packets, with no drop reason",
+          "zh": "只看成功轉送的封包，不提供丟棄原因"
+        },
+        {
+          "k": "C",
+          "en": "Only BGP session state, with no packet-drop categories",
+          "zh": "只看 BGP session 狀態，沒有封包丟棄類別"
+        },
+        {
+          "k": "D",
+          "en": "Only interface up/down status, with no layer 1 through ACL detail",
+          "zh": "只看介面 up/down，沒有 layer 1 到 ACL 的細節"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 丟棄的封包，包含 layer 1、layer 2、layer 3、tunnel、buffer 與 ACL 問題】WJH 從這些類別的丟棄封包診斷網路問題。[EN] WJH diagnoses network problems from dropped packets across those categories.",
+      "rationales": {
+        "A": "【正確 (A)：丟棄的封包，包含 layer 1、layer 2、layer 3、tunnel、buffer 與 ACL 問題】WJH 從這些類別的丟棄封包診斷網路問題。[EN] WJH diagnoses network problems from dropped packets across those categories.",
+        "B": "【錯誤 (B)：只看成功轉送的封包，不提供丟棄原因】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只看 BGP session 狀態，沒有封包丟棄類別】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只看介面 up/down，沒有 layer 1 到 ACL 的細節】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The WJH service (`what-just-happened`) enables you to diagnose network problems by looking at dropped packets. WJH can monitor layer 1, layer 2, layer 3, tunnel, buffer and ACL related issues.\"【核心考點解析】WJH 從這些類別的丟棄封包診斷網路問題。",
+      "source": "【官方文件名稱】NVIDIA What Just Happened【官方文件網址】https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/Monitoring-and-Troubleshooting/Network-Troubleshooting/Mellanox-WJH/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/Monitoring-and-Troubleshooting/Network-Troubleshooting/Mellanox-WJH/",
+      "breakdown": "【題幹破題關鍵字】WJH 以丟棄封包診斷網路問題 (WJH Diagnoses Network Problems from Dropped Packets)【正確對應操作】(A) 丟棄的封包，包含 layer 1、layer 2、layer 3、tunnel、buffer 與 ACL 問題【誘答選項排除解析】• (B) 只看成功轉送的封包，不提供丟棄原因：與引用來源不符。• (C) 只看 BGP session 狀態，沒有封包丟棄類別：與引用來源不符。• (D) 只看介面 up/down，沒有 layer 1 到 ACL 的細節：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_013",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-013",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "5.0 疑難排解工具 (Troubleshooting Tools)",
+      "sub": "5.3 cl-resource-query (cl-resource-query)",
+      "topic": "cl-resource-query 檢查硬體路由與 MAC 資源 (cl-resource-query Checks Hardware Route and MAC Resources)",
+      "qEn": "A Spectrum switch may be exhausting ASIC table space. Which command reports host, MAC, route, and ECMP entries in use?",
+      "qZh": "Spectrum 交換器可能耗盡 ASIC 資料表空間。哪一個指令會回報已使用的 host、MAC、route 與 ECMP 項目？",
+      "options": [
+        {
+          "k": "A",
+          "en": "cl-resource-query",
+          "zh": "cl-resource-query"
+        },
+        {
+          "k": "B",
+          "en": "nv show interface",
+          "zh": "nv show interface"
+        },
+        {
+          "k": "C",
+          "en": "net show bgp summary",
+          "zh": "net show bgp summary"
+        },
+        {
+          "k": "D",
+          "en": "clagctl status",
+          "zh": "clagctl status"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — cl-resource-query】cl-resource-query 回報已使用的硬體轉送資源。[EN] cl-resource-query reports hardware forwarding resources in use.",
+      "rationales": {
+        "A": "【正確 (A)：cl-resource-query】cl-resource-query 回報已使用的硬體轉送資源。[EN] cl-resource-query reports hardware forwarding resources in use.",
+        "B": "【錯誤 (B)：nv show interface】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：net show bgp summary】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：clagctl status】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"You can use the `cl-resource-query` command to retrieve information about host entries, MAC entries, layer 2 and layer 3 routes, and ECMP routes that are in use.\"【核心考點解析】cl-resource-query 回報已使用的硬體轉送資源。",
+      "source": "【官方文件名稱】Cumulus Linux Resource Diagnostics【官方文件網址】https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-510/Monitoring-and-Troubleshooting/Resource-Diagnostics-Using-cl-resource-query/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-510/Monitoring-and-Troubleshooting/Resource-Diagnostics-Using-cl-resource-query/",
+      "breakdown": "【題幹破題關鍵字】cl-resource-query 檢查硬體路由與 MAC 資源 (cl-resource-query Checks Hardware Route and MAC Resources)【正確對應操作】(A) cl-resource-query【誘答選項排除解析】• (B) nv show interface：與引用來源不符。• (C) net show bgp summary：與引用來源不符。• (D) clagctl status：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

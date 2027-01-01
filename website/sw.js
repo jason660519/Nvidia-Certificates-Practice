@@ -1,6 +1,6 @@
 // Service Worker：一律網路優先，離線時才回退快取。
 // 殼層若用快取優先，部署新版後舊 CSS / app.js 會和新模組混用，造成版面錯亂。
-const CACHE = 'ncp-v7';
+const CACHE = 'ncp-v8';
 const SHELL = [
   './',
   './index.html',

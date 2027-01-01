@@ -74,6 +74,7 @@ export async function renderHome(root) {
       <a class="btn primary" href="#/quiz">${esc(t('home_random_quiz'))}</a>
       <a class="btn" href="#/review">${esc(t('home_go_review'))}${wrong ? ` (${wrong})` : ''}</a>
       <a class="btn ghost" href="#/dashboard">${esc(t('home_view_progress'))}</a>
+      <a class="btn ghost" href="#/old-questions">${esc(t('home_old_questions'))}</a>
     </div>
   `;
 

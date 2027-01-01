@@ -21,11 +21,27 @@ function dots(box) {
 }
 
 export async function renderFlashcards(root, params) {
-  const all = await Data.loadTerms();
   const idx = await Data.loadIndex();
-  const termCounts = Object.fromEntries(await Promise.all(
-    ['ALL', ...idx.tracks.map((tr) => tr.id)].map(async (id) => [id, await Data.examTermCounts(id)])
-  ));
+  const all = [];
+  for (const tr of idx.tracks) {
+    const questions = await Data.loadTrackQuestions(tr.id);
+    for (const q of questions) {
+      const keys = Array.isArray(q.answer) ? q.answer : [q.answer];
+      const picked = (q.options || []).filter((opt) => keys.includes(opt.k));
+      all.push({
+        id: q.id,
+        track: q.track,
+        section: q.domain,
+        topic: q.topic || q.domain,
+        term: q.qEn,
+        termEn: '',
+        keywordZh: q.qZh,
+        meaningEn: picked.map((opt) => `${opt.k}. ${opt.en}`).join(' · ') + (q.explanation ? `\n${q.explanation}` : ''),
+        meaningZh: picked.map((opt) => `${opt.k}. ${opt.zh || opt.en}`).join(' · '),
+      });
+    }
+  }
+  const trackCounts = Object.fromEntries(idx.tracks.map((tr) => [tr.id, all.filter((x) => x.track === tr.id).length]));
   const showZh = I18N.showZh();
   const prefs = Object.assign({ track: 'ALL', section: 'ALL', scope: 'all', shuffled: false }, loadPrefs());
   if (params.track && idx.tracks.some((tr) => tr.id === params.track)) {
@@ -47,7 +63,7 @@ export async function renderFlashcards(root, params) {
     <div class="card toolbar">
       <div class="seg" id="fc-track" role="group" aria-label="${esc(t('fc_track'))}">
         <button type="button" data-v="ALL">${esc(t('fc_all_tracks'))} <span class="n">${all.length}</span></button>
-        ${idx.tracks.map((tr) => `<button type="button" data-v="${tr.id}">${esc(tr.name)} <span class="n">${tr.termCount}</span></button>`).join('')}
+        ${idx.tracks.map((tr) => `<button type="button" data-v="${tr.id}">${esc(tr.name)} <span class="n">${trackCounts[tr.id] || 0}</span></button>`).join('')}
       </div>
       <div class="toolbar-row">
         <label class="inline-field">
@@ -126,10 +142,8 @@ export async function renderFlashcards(root, params) {
 
   function render() {
     if (!session.queue.length) {
-      const pendingTerms = termCounts[prefs.track]?.pending || 0;
       area.innerHTML = `<div class="card empty">
-        <p>${esc(pendingTerms ? t('fc_none_pending', { n: pendingTerms }) : t('fc_none'))}</p>
-        ${pendingTerms ? `<a class="btn" href="#/glossary">${esc(t('fc_open_glossary'))}</a>` : ''}
+        <p>${esc(t('fc_none'))}</p>
       </div>`;
       return;
     }

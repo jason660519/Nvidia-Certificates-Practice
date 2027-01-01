@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCA-GENM-1",
+  "track": "NCA-GENM",
+  "group": "practice",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCA-GENM-2027_001",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-001",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "4.0 多模態資料 (Multimodal Data)",
+      "sub": "4.1 NVIDIA Riva 語音 (NVIDIA Riva Speech)",
+      "topic": "Riva 是 GPU 加速的 Speech AI SDK (Riva Is a GPU-Accelerated Speech AI SDK)",
+      "qEn": "A product needs speech recognition and speech synthesis with real-time performance. Which NVIDIA SDK is built for that?",
+      "qZh": "產品需要即時的語音辨識與語音合成。哪一套 NVIDIA SDK 是為此而建？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A CPU-only batch transcoder with no speech models",
+          "zh": "沒有語音模型的純 CPU 批次轉碼器"
+        },
+        {
+          "k": "B",
+          "en": "NVIDIA Riva, a GPU-accelerated SDK for Speech AI applications",
+          "zh": "NVIDIA Riva，用於 Speech AI 應用的 GPU 加速 SDK"
+        },
+        {
+          "k": "C",
+          "en": "A text-only LLM with no speech recognition or synthesis",
+          "zh": "沒有語音辨識或合成的純文字 LLM"
+        },
+        {
+          "k": "D",
+          "en": "A diffusion image generator with no speech models",
+          "zh": "沒有語音模型的擴散影像生成器"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — NVIDIA Riva，用於 Speech AI 應用的 GPU 加速 SDK】Riva 是 GPU 加速的 Speech AI SDK。[EN] Riva is the GPU-accelerated Speech AI SDK.",
+      "rationales": {
+        "A": "【錯誤 (A)：沒有語音模型的純 CPU 批次轉碼器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：NVIDIA Riva，用於 Speech AI 應用的 GPU 加速 SDK】Riva 是 GPU 加速的 Speech AI SDK。[EN] Riva is the GPU-accelerated Speech AI SDK.",
+        "C": "【錯誤 (C)：沒有語音辨識或合成的純文字 LLM】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有語音模型的擴散影像生成器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA Riva is a GPU-accelerated SDK for building Speech AI applications, customized for your use case, and delivering real-time performance.\"【核心考點解析】Riva 是 GPU 加速的 Speech AI SDK。",
+      "source": "【官方文件名稱】NVIDIA Riva【官方文件網址】https://docs.nvidia.com/riva/index.html【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/riva/index.html",
+      "breakdown": "【題幹破題關鍵字】Riva 是 GPU 加速的 Speech AI SDK (Riva Is a GPU-Accelerated Speech AI SDK)【正確對應操作】(B) NVIDIA Riva，用於 Speech AI 應用的 GPU 加速 SDK【誘答選項排除解析】• (A) 沒有語音模型的純 CPU 批次轉碼器：與引用來源不符。• (C) 沒有語音辨識或合成的純文字 LLM：與引用來源不符。• (D) 沒有語音模型的擴散影像生成器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_002",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-002",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "4.0 多模態資料 (Multimodal Data)",
+      "sub": "4.1 NVIDIA Riva 語音 (NVIDIA Riva Speech)",
+      "topic": "Riva 提供語音辨識、語音合成與 NLP (Riva Provides ASR, Speech Synthesis, and NLP)",
+      "qEn": "A speech application must recognize speech, synthesize speech, and run related language inferences. Which API does the Riva Speech server expose for that?",
+      "qZh": "語音應用必須辨識語音、合成語音，並執行相關語言推論。Riva Speech server 為此公開哪一種 API？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Text tokenization only, with no speech endpoint",
+          "zh": "只有文字斷詞，沒有語音端點"
+        },
+        {
+          "k": "B",
+          "en": "Speech recognition, speech synthesis, and a variety of natural language processing inferences",
+          "zh": "語音辨識、語音合成，以及多種自然語言處理推論"
+        },
+        {
+          "k": "C",
+          "en": "Speech recognition only, with no synthesis or language inference",
+          "zh": "只有語音辨識，沒有合成或語言推論"
+        },
+        {
+          "k": "D",
+          "en": "Audio file conversion only, with no model inference",
+          "zh": "只有音訊檔轉換，沒有模型推論"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 語音辨識、語音合成，以及多種自然語言處理推論】Riva Speech server API 涵蓋語音辨識、語音合成與 NLP 推論。[EN] The Riva Speech server API covers speech recognition, speech synthesis, and NLP inferences.",
+      "rationales": {
+        "A": "【錯誤 (A)：只有文字斷詞，沒有語音端點】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：語音辨識、語音合成，以及多種自然語言處理推論】Riva Speech server API 涵蓋語音辨識、語音合成與 NLP 推論。[EN] The Riva Speech server API covers speech recognition, speech synthesis, and NLP inferences.",
+        "C": "【錯誤 (C)：只有語音辨識，沒有合成或語言推論】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有音訊檔轉換，沒有模型推論】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The Riva Speech server exposes a simple API for performing speech recognition, speech synthesis, and a variety of natural language processing inferences\"【核心考點解析】Riva Speech server API 涵蓋語音辨識、語音合成與 NLP 推論。",
+      "source": "【官方文件名稱】NVIDIA Riva【官方文件網址】https://docs.nvidia.com/riva/index.html【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/riva/index.html",
+      "breakdown": "【題幹破題關鍵字】Riva 提供語音辨識、語音合成與 NLP (Riva Provides ASR, Speech Synthesis, and NLP)【正確對應操作】(B) 語音辨識、語音合成，以及多種自然語言處理推論【誘答選項排除解析】• (A) 只有文字斷詞，沒有語音端點：與引用來源不符。• (C) 只有語音辨識，沒有合成或語言推論：與引用來源不符。• (D) 只有音訊檔轉換，沒有模型推論：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_003",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-003",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "6.0 軟體開發 (Software Development)",
+      "sub": "6.1 CLIP 文字轉影像 (CLIP Text-to-Image)",
+      "topic": "以 CLIP 從英文文字提示生成影像 (Generate Images from English Text Prompts Using CLIP)",
+      "qEn": "A diffusion workflow must create images from English text prompts. Which pretraining approach is used for that text-to-image generation?",
+      "qZh": "擴散工作流程必須從英文文字提示產生影像。這種文生圖使用哪一種預訓練方法？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Contrastive language-image pretraining (CLIP)",
+          "zh": "對比式語言-影像預訓練（CLIP）"
+        },
+        {
+          "k": "B",
+          "en": "A vision classifier trained only on unlabeled pixels",
+          "zh": "只在未標註像素上訓練的視覺分類器"
+        },
+        {
+          "k": "C",
+          "en": "A speech recognizer with no image decoder",
+          "zh": "沒有影像解碼器的語音辨識器"
+        },
+        {
+          "k": "D",
+          "en": "A retrieval index that stores only captions and never generates images",
+          "zh": "只儲存字幕、從不生成影像的檢索索引"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 對比式語言-影像預訓練（CLIP）】CLIP 用於從英文文字提示產生影像。[EN] CLIP is used to generate images from English text prompts.",
+      "rationales": {
+        "A": "【正確 (A)：對比式語言-影像預訓練（CLIP）】CLIP 用於從英文文字提示產生影像。[EN] CLIP is used to generate images from English text prompts.",
+        "B": "【錯誤 (B)：只在未標註像素上訓練的視覺分類器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：沒有影像解碼器的語音辨識器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只儲存字幕、從不生成影像的檢索索引】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Generate images from English text-prompts using contrastive language-image pretraining (CLIP).\"【核心考點解析】CLIP 用於從英文文字提示產生影像。",
+      "source": "【官方文件名稱】NVIDIA Generative AI Multimodal Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 CLIP 從英文文字提示生成影像 (Generate Images from English Text Prompts Using CLIP)【正確對應操作】(A) 對比式語言-影像預訓練（CLIP）【誘答選項排除解析】• (B) 只在未標註像素上訓練的視覺分類器：與引用來源不符。• (C) 沒有影像解碼器的語音辨識器：與引用來源不符。• (D) 只儲存字幕、從不生成影像的檢索索引：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_004",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-004",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "3.0 實驗 (Experimentation)",
+      "sub": "3.1 擴散去噪 (Diffusion Denoising)",
+      "topic": "以去噪擴散過程提升生成影像品質 (Improve Image Quality with Denoising Diffusion)",
+      "qEn": "Generated images are noisy and lack detail. Which diffusion step improves that quality?",
+      "qZh": "生成影像有雜訊且細節不足。哪一個擴散步驟可提升品質？",
+      "options": [
+        {
+          "k": "A",
+          "en": "The denoising diffusion process",
+          "zh": "去噪擴散過程"
+        },
+        {
+          "k": "B",
+          "en": "Adding more noise on every step and never denoising",
+          "zh": "每一步都加更多雜訊，從不降低雜訊"
+        },
+        {
+          "k": "C",
+          "en": "Changing only the output filename",
+          "zh": "只改輸出檔名"
+        },
+        {
+          "k": "D",
+          "en": "Removing the text prompt and sampling noise only",
+          "zh": "移除文字提示，只抽樣雜訊"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 去噪擴散過程】去噪擴散可提升生成影像品質。[EN] Denoising diffusion improves generated-image quality.",
+      "rationales": {
+        "A": "【正確 (A)：去噪擴散過程】去噪擴散可提升生成影像品質。[EN] Denoising diffusion improves generated-image quality.",
+        "B": "【錯誤 (B)：每一步都加更多雜訊，從不降低雜訊】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只改輸出檔名】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：移除文字提示，只抽樣雜訊】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Improve the quality of generated images with the denoising diffusion process.\"【核心考點解析】去噪擴散可提升生成影像品質。",
+      "source": "【官方文件名稱】NVIDIA Generative AI Multimodal Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md",
+      "breakdown": "【題幹破題關鍵字】以去噪擴散過程提升生成影像品質 (Improve Image Quality with Denoising Diffusion)【正確對應操作】(A) 去噪擴散過程【誘答選項排除解析】• (B) 每一步都加更多雜訊，從不降低雜訊：與引用來源不符。• (C) 只改輸出檔名：與引用來源不符。• (D) 移除文字提示，只抽樣雜訊：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_005",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-005",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "4.0 多模態資料 (Multimodal Data)",
+      "sub": "4.2 早期、晚期與中期融合 (Early, Late, and Intermediate Fusion)",
+      "topic": "區分早期、晚期與中期融合 (Distinguish Early, Late, and Intermediate Fusion)",
+      "qEn": "A multimodal agent can combine text and image features at the input, at the output, or inside the model. Which fusion distinction does that design require?",
+      "qZh": "多模態代理可在輸入、輸出或模型內部結合文字與影像特徵。這種設計需要區分哪一種融合？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Early, late, and intermediate fusion",
+          "zh": "早期、晚期與中期融合"
+        },
+        {
+          "k": "B",
+          "en": "Early fusion only, with late and intermediate fusion unused",
+          "zh": "只用早期融合，不使用晚期與中期融合"
+        },
+        {
+          "k": "C",
+          "en": "A single-modality model that never combines features",
+          "zh": "從不結合特徵的單一模態模型"
+        },
+        {
+          "k": "D",
+          "en": "No fusion choice, because modalities are never combined",
+          "zh": "不做融合選擇，因為模態從不結合"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 早期、晚期與中期融合】多模態設計需區分早期、晚期與中期融合。[EN] Multimodal design distinguishes early, late, and intermediate fusion.",
+      "rationales": {
+        "A": "【正確 (A)：早期、晚期與中期融合】多模態設計需區分早期、晚期與中期融合。[EN] Multimodal design distinguishes early, late, and intermediate fusion.",
+        "B": "【錯誤 (B)：只用早期融合，不使用晚期與中期融合】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：從不結合特徵的單一模態模型】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：不做融合選擇，因為模態從不結合】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Model fusion, and the differences between early, late, and intermediate fusion.\"【核心考點解析】多模態設計需區分早期、晚期與中期融合。",
+      "source": "【官方文件名稱】NVIDIA Generative AI Multimodal Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md",
+      "breakdown": "【題幹破題關鍵字】區分早期、晚期與中期融合 (Distinguish Early, Late, and Intermediate Fusion)【正確對應操作】(A) 早期、晚期與中期融合【誘答選項排除解析】• (B) 只用早期融合，不使用晚期與中期融合：與引用來源不符。• (C) 從不結合特徵的單一模態模型：與引用來源不符。• (D) 不做融合選擇，因為模態從不結合：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_006",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-006",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "7.0 效能最佳化 (Performance Optimization)",
+      "sub": "7.1 Riva 與 Kubernetes 擴展 (Riva and Kubernetes Scaling)",
+      "topic": "以 Helm chart 在 Kubernetes 擴展對話式 AI (Scale Conversational AI with a Helm Chart on Kubernetes)",
+      "qEn": "A conversational AI service must scale across a Kubernetes cluster. Which packaging method is used for that production deployment?",
+      "qZh": "對話式 AI 服務必須在 Kubernetes 叢集中擴展。這種正式部署使用哪一種封裝方式？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A Helm chart for scaling in Kubernetes",
+          "zh": "用於在 Kubernetes 中擴展的 Helm chart"
+        },
+        {
+          "k": "B",
+          "en": "Copying the service onto one unreplicated node",
+          "zh": "把服務複製到一個沒有副本的節點"
+        },
+        {
+          "k": "C",
+          "en": "Running the service only on an unclustered workstation",
+          "zh": "只在未組成叢集的工作站上執行服務"
+        },
+        {
+          "k": "D",
+          "en": "Disabling Kubernetes and serving from one process with no replicas",
+          "zh": "停用 Kubernetes，並以沒有副本的單一程序提供服務"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 用於在 Kubernetes 中擴展的 Helm chart】正式環境的對話式 AI 可用 Helm chart 在 Kubernetes 上擴展。[EN] Production conversational AI can be scaled on Kubernetes with a Helm chart.",
+      "rationales": {
+        "A": "【正確 (A)：用於在 Kubernetes 中擴展的 Helm chart】正式環境的對話式 AI 可用 Helm chart 在 Kubernetes 上擴展。[EN] Production conversational AI can be scaled on Kubernetes with a Helm chart.",
+        "B": "【錯誤 (B)：把服務複製到一個沒有副本的節點】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只在未組成叢集的工作站上執行服務】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：停用 Kubernetes，並以沒有副本的單一程序提供服務】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Deploy a production-level conversational AI application with a Helm chart for scaling in Kubernetes clusters.\"【核心考點解析】正式環境的對話式 AI 可用 Helm chart 在 Kubernetes 上擴展。",
+      "source": "【官方文件名稱】NVIDIA Generative AI Multimodal Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 Helm chart 在 Kubernetes 擴展對話式 AI (Scale Conversational AI with a Helm Chart on Kubernetes)【正確對應操作】(A) 用於在 Kubernetes 中擴展的 Helm chart【誘答選項排除解析】• (B) 把服務複製到一個沒有副本的節點：與引用來源不符。• (C) 只在未組成叢集的工作站上執行服務：與引用來源不符。• (D) 停用 Kubernetes，並以沒有副本的單一程序提供服務：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_007",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-007",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "4.0 多模態資料 (Multimodal Data)",
+      "sub": "4.3 Riva ASR 與 TTS (Riva ASR and TTS)",
+      "topic": "在 Riva 上自訂並部署 ASR 與 TTS (Customize and Deploy ASR and TTS on Riva)",
+      "qEn": "A contact-center model must be adapted for a new accent and a new voice. Which Riva task covers that work?",
+      "qZh": "客服中心模型必須適應新口音與新聲音。哪一項 Riva 工作涵蓋這件事？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Customize and deploy ASR and TTS models on NVIDIA Riva",
+          "zh": "在 NVIDIA Riva 上自訂並部署 ASR 與 TTS 模型"
+        },
+        {
+          "k": "B",
+          "en": "Customize only the serving port number",
+          "zh": "只自訂服務連接埠號"
+        },
+        {
+          "k": "C",
+          "en": "Customize only the container image tag",
+          "zh": "只自訂容器映像標籤"
+        },
+        {
+          "k": "D",
+          "en": "Leave the pretrained ASR and TTS models unchanged",
+          "zh": "維持預訓練 ASR 與 TTS 模型不變"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 在 NVIDIA Riva 上自訂並部署 ASR 與 TTS 模型】Riva 自訂涵蓋 ASR 與 TTS。考試頁面將第二項寫成 test-to-speech。[EN] Riva customization covers ASR and TTS. The exam page spells the second skill as test-to-speech.",
+      "rationales": {
+        "A": "【正確 (A)：在 NVIDIA Riva 上自訂並部署 ASR 與 TTS 模型】Riva 自訂涵蓋 ASR 與 TTS。考試頁面將第二項寫成 test-to-speech。[EN] Riva customization covers ASR and TTS. The exam page spells the second skill as test-to-speech.",
+        "B": "【錯誤 (B)：只自訂服務連接埠號】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只自訂容器映像標籤】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：維持預訓練 ASR 與 TTS 模型不變】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Customize and deploy automatic speech recognition (ASR) and test-to-speech (TTS) models on NVIDIA Riva.\"【核心考點解析】Riva 自訂涵蓋 ASR 與 TTS。考試頁面將第二項寫成 test-to-speech。",
+      "source": "【官方文件名稱】NVIDIA Generative AI Multimodal Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md",
+      "breakdown": "【題幹破題關鍵字】在 Riva 上自訂並部署 ASR 與 TTS (Customize and Deploy ASR and TTS on Riva)【正確對應操作】(A) 在 NVIDIA Riva 上自訂並部署 ASR 與 TTS 模型【誘答選項排除解析】• (B) 只自訂服務連接埠號：與引用來源不符。• (C) 只自訂容器映像標籤：與引用來源不符。• (D) 維持預訓練 ASR 與 TTS 模型不變：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_008",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-008",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "5.0 資料分析與視覺化 (Data Analysis and Visualization)",
+      "sub": "5.1 OCR 擷取 (OCR Extraction)",
+      "topic": "以 OCR 擷取 PDF (PDF Extraction Using OCR)",
+      "qEn": "Scanned PDF manuals must become searchable text for a multimodal agent. Which extraction method should be used?",
+      "qZh": "掃描的 PDF 手冊必須轉成可供多模態代理搜尋的文字。應使用哪一種擷取方法？",
+      "options": [
+        {
+          "k": "A",
+          "en": "PDF extraction using OCR",
+          "zh": "以 OCR 擷取 PDF"
+        },
+        {
+          "k": "B",
+          "en": "PDF extraction by reading only the file metadata",
+          "zh": "只讀檔案中繼資料來擷取 PDF"
+        },
+        {
+          "k": "C",
+          "en": "PDF extraction by copying the page images with no text recognition",
+          "zh": "只複製頁面影像，不做文字辨識"
+        },
+        {
+          "k": "D",
+          "en": "No extraction, because scanned PDFs cannot be indexed",
+          "zh": "不做擷取，因為掃描 PDF 無法建立索引"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 以 OCR 擷取 PDF】OCR 用於從 PDF 擷取文字。[EN] OCR is used to extract text from PDFs.",
+      "rationales": {
+        "A": "【正確 (A)：以 OCR 擷取 PDF】OCR 用於從 PDF 擷取文字。[EN] OCR is used to extract text from PDFs.",
+        "B": "【錯誤 (B)：只讀檔案中繼資料來擷取 PDF】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只複製頁面影像，不做文字辨識】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：不做擷取，因為掃描 PDF 無法建立索引】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"PDF extraction using OCR.\"【核心考點解析】OCR 用於從 PDF 擷取文字。",
+      "source": "【官方文件名稱】NVIDIA Generative AI Multimodal Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 OCR 擷取 PDF (PDF Extraction Using OCR)【正確對應操作】(A) 以 OCR 擷取 PDF【誘答選項排除解析】• (B) 只讀檔案中繼資料來擷取 PDF：與引用來源不符。• (C) 只複製頁面影像，不做文字辨識：與引用來源不符。• (D) 不做擷取，因為掃描 PDF 無法建立索引：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_009",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-009",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "8.0 可信賴 AI (Trustworthy AI)",
+      "sub": "8.1 內容真實性 (Content Authenticity)",
+      "topic": "理解內容真實性並建置可信模型 (Understand Content Authenticity and Build Trustworthy Models)",
+      "qEn": "A generated image may be mistaken for a photograph. Which trust concern should the diffusion workflow address?",
+      "qZh": "生成影像可能被誤認為照片。擴散工作流程應處理哪一項可信度問題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Content authenticity and how to build trustworthy models",
+          "zh": "內容真實性，以及如何建置可信模型"
+        },
+        {
+          "k": "B",
+          "en": "Ignoring authenticity when the image is visually sharp",
+          "zh": "影像夠清晰時忽略真實性"
+        },
+        {
+          "k": "C",
+          "en": "Treating the image only as a file checksum",
+          "zh": "只把影像當成檔案校驗和"
+        },
+        {
+          "k": "D",
+          "en": "Disabling evaluation of generated content",
+          "zh": "停用生成內容評估"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 內容真實性，以及如何建置可信模型】生成媒體工作流程包含內容真實性與可信模型。[EN] Generated media workflows include content authenticity and trustworthy models.",
+      "rationales": {
+        "A": "【正確 (A)：內容真實性，以及如何建置可信模型】生成媒體工作流程包含內容真實性與可信模型。[EN] Generated media workflows include content authenticity and trustworthy models.",
+        "B": "【錯誤 (B)：影像夠清晰時忽略真實性】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只把影像當成檔案校驗和】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：停用生成內容評估】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Understand content authenticity and how to build trustworthy models.\"【核心考點解析】生成媒體工作流程包含內容真實性與可信模型。",
+      "source": "【官方文件名稱】NVIDIA Generative AI Multimodal Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate.md",
+      "breakdown": "【題幹破題關鍵字】理解內容真實性並建置可信模型 (Understand Content Authenticity and Build Trustworthy Models)【正確對應操作】(A) 內容真實性，以及如何建置可信模型【誘答選項排除解析】• (B) 影像夠清晰時忽略真實性：與引用來源不符。• (C) 只把影像當成檔案校驗和：與引用來源不符。• (D) 停用生成內容評估：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENM-2027_010",
+      "status": "verified",
+      "sheetId": "draft-nca-genm-010",
+      "track": "NCA-GENM",
+      "group": "practice",
+      "test": 1,
+      "domain": "2.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
+      "sub": "2.1 NIM 多模態輸入 (NIM Multimodal Inputs)",
+      "topic": "NIM LLM and VLM 可處理影像、音訊、影片與文字 (NIM LLM and VLM Can Handle Image, Audio, Video, and Text)",
+      "qEn": "A NIM deployment must reason over images, audio, video, and text. Which capability does NIM for LLM and VLM provide for that?",
+      "qZh": "NIM 部署必須對影像、音訊、影片與文字進行推理。NIM for LLM and VLM 為此提供哪一項能力？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Multimodal inputs, including images, audio, video, and text",
+          "zh": "多模態輸入，包含影像、音訊、影片與文字"
+        },
+        {
+          "k": "B",
+          "en": "Text-only prompts, with images and audio unsupported",
+          "zh": "只接受文字提示，不支援影像與音訊"
+        },
+        {
+          "k": "C",
+          "en": "Image inputs only, with no audio, video, or text",
+          "zh": "只接受影像輸入，沒有音訊、影片或文字"
+        },
+        {
+          "k": "D",
+          "en": "Audio inputs only, with no image, video, or text reasoning",
+          "zh": "只接受音訊輸入，沒有影像、影片或文字推理"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 多模態輸入，包含影像、音訊、影片與文字】NIM LLM and VLM 支援對影像、音訊、影片與文字的多模態推理。[EN] NIM LLM and VLM supports multimodal reasoning over images, audio, video, and text.",
+      "rationales": {
+        "A": "【正確 (A)：多模態輸入，包含影像、音訊、影片與文字】NIM LLM and VLM 支援對影像、音訊、影片與文字的多模態推理。[EN] NIM LLM and VLM supports multimodal reasoning over images, audio, video, and text.",
+        "B": "【錯誤 (B)：只接受文字提示，不支援影像與音訊】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只接受影像輸入，沒有音訊、影片或文字】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只接受音訊輸入，沒有影像、影片或文字推理】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Understand Multimodal Inputs. Build applications that reason over images, audio, video, and text with supported multimodal models.\"【核心考點解析】NIM LLM and VLM 支援對影像、音訊、影片與文字的多模態推理。",
+      "source": "【官方文件名稱】NVIDIA NIM for LLM and VLM Overview【官方文件網址】https://docs.nvidia.com/nim/large-language-models/about-nim-llm/overview【題目資訊】認證代號：NCA-GENM ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/nim/large-language-models/about-nim-llm/overview",
+      "breakdown": "【題幹破題關鍵字】NIM LLM and VLM 可處理影像、音訊、影片與文字 (NIM LLM and VLM Can Handle Image, Audio, Video, and Text)【正確對應操作】(A) 多模態輸入，包含影像、音訊、影片與文字【誘答選項排除解析】• (B) 只接受文字提示，不支援影像與音訊：與引用來源不符。• (C) 只接受影像輸入，沒有音訊、影片或文字：與引用來源不符。• (D) 只接受音訊輸入，沒有影像、影片或文字推理：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}
