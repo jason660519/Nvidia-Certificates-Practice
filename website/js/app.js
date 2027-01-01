@@ -1,5 +1,5 @@
 // 應用入口：路由、頁首、語系、初始化
-import { APP, LOCALE, SYNC } from './config.js';
+import { APP, LOCALE, SYNC, findAccountById } from './config.js';
 import { Store } from './store.js';
 import { Data } from './data.js';
 import { Sync } from './sync.js';
@@ -125,7 +125,14 @@ async function render() {
 async function afterLogin() {
   applyLocale();
   if (Sync.enabled) {
-    const remote = await Sync.pull(Store.user.id);
+    let remote = await Sync.pull(Store.user.id);
+    if (!remote) {
+      const account = findAccountById(Store.user.id);
+      for (const legacyId of account?.legacyIds || []) {
+        remote = await Sync.pull(legacyId);
+        if (remote) break;
+      }
+    }
     const localAt = Store.state.updatedAt || 0;
     if (remote && (remote.updatedAt || 0) > localAt) {
       Store.replaceState(remote);

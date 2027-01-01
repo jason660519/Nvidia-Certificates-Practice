@@ -1,4 +1,4 @@
-// 登入頁
+// Login page. Quick sign-in labels come from ACCOUNTS display names (Danny / Ivan).
 import { ACCOUNTS } from '../config.js';
 import { Store } from '../store.js';
 import { t, userLabel } from '../i18n.js';

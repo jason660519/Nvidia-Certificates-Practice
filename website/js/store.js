@@ -1,10 +1,33 @@
 // 狀態管理：登入帳號、學習進度、本機持久化、雲端同步觸發
-import { ACCOUNTS, LEITNER_DAYS, LOCALE } from './config.js';
+import { LEITNER_DAYS, LOCALE, findAccountByCredentials, findAccountById } from './config.js';
 import { Sync } from './sync.js';
 
 const SESSION_KEY = 'ncp_session';
 const stateKey = (uid) => `ncp_state_${uid}`;
 const DAY = 86400000;
+
+function readStoredState(uid) {
+  try {
+    return JSON.parse(localStorage.getItem(stateKey(uid)) || 'null');
+  } catch (_) {
+    return null;
+  }
+}
+
+function migrateLegacyState(account) {
+  if (!account || localStorage.getItem(stateKey(account.id))) return;
+  for (const legacyId of account.legacyIds || []) {
+    const raw = localStorage.getItem(stateKey(legacyId));
+    if (raw) {
+      localStorage.setItem(stateKey(account.id), raw);
+      return;
+    }
+  }
+}
+
+function sessionUser(account) {
+  return { id: account.id, name: account.name, nameEn: account.nameEn, username: account.username };
+}
 
 const validMode = (m) => (LOCALE.modes.includes(m) ? m : LOCALE.default);
 
@@ -31,12 +54,11 @@ export const Store = {
 
   // ---------- 帳號 ----------
   login(username, password) {
-    const acc = ACCOUNTS.find(
-      (a) => a.username === username.trim() && a.password === password
-    );
+    const acc = findAccountByCredentials(username, password);
     if (!acc) return false;
-    this.user = { id: acc.id, name: acc.name, nameEn: acc.nameEn, username: acc.username };
+    this.user = sessionUser(acc);
     localStorage.setItem(SESSION_KEY, JSON.stringify(this.user));
+    migrateLegacyState(acc);
     this._loadState();
     return true;
   },
@@ -51,11 +73,12 @@ export const Store = {
   restoreSession() {
     try {
       const u = JSON.parse(localStorage.getItem(SESSION_KEY) || 'null');
-      const acc = u && ACCOUNTS.find((a) => a.id === u.id);
+      const acc = u && findAccountById(u.id);
       if (acc) {
-        // 以目前設定重建使用者資訊（名稱可能已更新）
-        this.user = { id: acc.id, name: acc.name, nameEn: acc.nameEn, username: acc.username };
+        // Rebuild from current config so renamed display names apply, including legacy son1/son2 sessions.
+        this.user = sessionUser(acc);
         localStorage.setItem(SESSION_KEY, JSON.stringify(this.user));
+        migrateLegacyState(acc);
         this._loadState();
         return true;
       }
@@ -66,10 +89,7 @@ export const Store = {
   // ---------- 持久化 ----------
   _loadState() {
     if (!this.user) return;
-    let local = null;
-    try {
-      local = JSON.parse(localStorage.getItem(stateKey(this.user.id)) || 'null');
-    } catch (_) { local = null; }
+    const local = readStoredState(this.user.id);
     this.state = Object.assign(emptyState(), local || {});
     this.state.settings = Object.assign({ mode: LOCALE.default }, this.state.settings || {});
     this.state.settings.mode = validMode(this.state.settings.mode);
