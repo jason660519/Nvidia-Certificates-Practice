@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCA-AMAD-1",
+  "track": "AMAD",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCA-AMAD-2027_001",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-001",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 Agentic AI (Agentic AI)",
+      "sub": "1.1 工具與 MCP (Tools and MCP)",
+      "topic": "整合工具與外部系統，包含 MCP (Integrate Tools and External Systems, Including MCP)",
+      "qEn": "Which integration topic is listed under NCA-AMAD Agentic AI?",
+      "qZh": "NCA-AMAD 的 Agentic AI 列出哪一項整合主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Integration with tools and external systems, including APIs, tool use, and Model Context Protocol (MCP)",
+          "zh": "與工具及外部系統整合，包括 API、工具使用與 Model Context Protocol（MCP）"
+        },
+        {
+          "k": "B",
+          "en": "Integration only with rack paint systems",
+          "zh": "僅與機架油漆系統整合"
+        },
+        {
+          "k": "C",
+          "en": "No tool integration is listed",
+          "zh": "沒有列出工具整合"
+        },
+        {
+          "k": "D",
+          "en": "Integration only with HDMI switches",
+          "zh": "僅與 HDMI 交換器整合"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 與工具及外部系統整合，包括 API、工具使用與 Model Context Protocol（MCP）】Agentic AI 主題包含 API、工具使用與 MCP。[EN] The Agentic AI topics include APIs, tool use, and MCP.",
+      "rationales": {
+        "A": "【正確 (A)：與工具及外部系統整合，包括 API、工具使用與 Model Context Protocol（MCP）】Agentic AI 主題包含 API、工具使用與 MCP。[EN] The Agentic AI topics include APIs, tool use, and MCP.",
+        "B": "【錯誤 (B)：僅與機架油漆系統整合】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：沒有列出工具整合】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅與 HDMI 交換器整合】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Integration with tools and external systems, including APIs, tool use, and Model Context Protocol (MCP).\"【核心考點解析】Agentic AI 主題包含 API、工具使用與 MCP。",
+      "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "breakdown": "【題幹破題關鍵字】整合工具與外部系統，包含 MCP (Integrate Tools and External Systems, Including MCP)【正確對應操作】(A) 與工具及外部系統整合，包括 API、工具使用與 Model Context Protocol（MCP）【誘答選項排除解析】• (B) 僅與機架油漆系統整合：與引用來源不符。• (C) 沒有列出工具整合：與引用來源不符。• (D) 僅與 HDMI 交換器整合：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_002",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-002",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 推論概念 (Inference Concepts)",
+      "sub": "3.1 Prefill 與 decode (Prefill and Decode)",
+      "topic": "推論流程階段包含 prefill 與 decode (Inference Phases Include Prefill and Decode)",
+      "qEn": "Which inference-pipeline phases are named on the NCA-AMAD page?",
+      "qZh": "NCA-AMAD 頁面點名哪些推論流程階段？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Prefill and decode",
+          "zh": "Prefill 與 decode"
+        },
+        {
+          "k": "B",
+          "en": "Only rack power-on and power-off",
+          "zh": "僅機架開機與關機"
+        },
+        {
+          "k": "C",
+          "en": "Only fiber cleaning and labeling",
+          "zh": "僅光纖清潔與標示"
+        },
+        {
+          "k": "D",
+          "en": "Only spreadsheet save and print",
+          "zh": "僅試算表儲存與列印"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Prefill 與 decode】推論主題點名 prefill 與 decode。[EN] The inference topics name prefill and decode.",
+      "rationales": {
+        "A": "【正確 (A)：Prefill 與 decode】推論主題點名 prefill 與 decode。[EN] The inference topics name prefill and decode.",
+        "B": "【錯誤 (B)：僅機架開機與關機】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅光纖清潔與標示】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅試算表儲存與列印】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Inference pipeline phases and modes, including prefill and decode and real-time versus batch inference.\"【核心考點解析】推論主題點名 prefill 與 decode。",
+      "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "breakdown": "【題幹破題關鍵字】推論流程階段包含 prefill 與 decode (Inference Phases Include Prefill and Decode)【正確對應操作】(A) Prefill 與 decode【誘答選項排除解析】• (B) 僅機架開機與關機：與引用來源不符。• (C) 僅光纖清潔與標示：與引用來源不符。• (D) 僅試算表儲存與列印：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_003",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-003",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 模型客製化與微調 (Model Customization and Fine-Tuning)",
+      "sub": "4.1 LoRA 與 QLoRA (LoRA and QLoRA)",
+      "topic": "微調方法包含 LoRA 與 QLoRA (Fine-Tuning Methods Include LoRA and QLoRA)",
+      "qEn": "Which parameter-efficient fine-tuning methods are named on the NCA-AMAD page?",
+      "qZh": "NCA-AMAD 頁面點名哪些參數高效微調方法？",
+      "options": [
+        {
+          "k": "A",
+          "en": "LoRA and QLoRA, among other listed methods such as SFT and PEFT",
+          "zh": "LoRA 與 QLoRA，以及其他列出的方法如 SFT 與 PEFT"
+        },
+        {
+          "k": "B",
+          "en": "Only rack firmware flashing",
+          "zh": "僅機架韌體刷新"
+        },
+        {
+          "k": "C",
+          "en": "Only cable continuity tests",
+          "zh": "僅纜線導通測試"
+        },
+        {
+          "k": "D",
+          "en": "No fine-tuning methods are listed",
+          "zh": "沒有列出微調方法"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — LoRA 與 QLoRA，以及其他列出的方法如 SFT 與 PEFT】該頁面在微調方法中列出 LoRA 與 QLoRA。[EN] The page lists LoRA and QLoRA among the fine-tuning methods.",
+      "rationales": {
+        "A": "【正確 (A)：LoRA 與 QLoRA，以及其他列出的方法如 SFT 與 PEFT】該頁面在微調方法中列出 LoRA 與 QLoRA。[EN] The page lists LoRA and QLoRA among the fine-tuning methods.",
+        "B": "【錯誤 (B)：僅機架韌體刷新】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅纜線導通測試】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有列出微調方法】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Fine-tuning methods: SFT, PEFT, LoRA, QLoRA, RLHF, preference optimization (DPO, KTO, GRPO), distillation, and instruction tuning.\"【核心考點解析】該頁面在微調方法中列出 LoRA 與 QLoRA。",
+      "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "breakdown": "【題幹破題關鍵字】微調方法包含 LoRA 與 QLoRA (Fine-Tuning Methods Include LoRA and QLoRA)【正確對應操作】(A) LoRA 與 QLoRA，以及其他列出的方法如 SFT 與 PEFT【誘答選項排除解析】• (B) 僅機架韌體刷新：與引用來源不符。• (C) 僅纜線導通測試：與引用來源不符。• (D) 沒有列出微調方法：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_004",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-004",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 模型客製化與微調 (Model Customization and Fine-Tuning)",
+      "sub": "4.2 RAG 流程 (RAG Pipeline)",
+      "topic": "RAG 包含切塊、嵌入、向量索引與重排序 (RAG Includes Chunking, Embeddings, Vector Indexing, and Reranking)",
+      "qEn": "Which RAG practices are listed on the NCA-AMAD page?",
+      "qZh": "NCA-AMAD 頁面列出哪些 RAG 實務？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Document ingestion, chunking, embeddings, vector indexing, query and retrieval workflows, hybrid search, and reranking",
+          "zh": "文件擷取、切塊、嵌入、向量索引、查詢與檢索流程、混合搜尋與重排序"
+        },
+        {
+          "k": "B",
+          "en": "Only rack inventory photos",
+          "zh": "僅機架盤點照片"
+        },
+        {
+          "k": "C",
+          "en": "Only GPU fan curves",
+          "zh": "僅 GPU 風扇曲線"
+        },
+        {
+          "k": "D",
+          "en": "Only HDMI EDID dumps",
+          "zh": "僅 HDMI EDID 傾印"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 文件擷取、切塊、嵌入、向量索引、查詢與檢索流程、混合搜尋與重排序】該頁面列出主要 RAG 流程實務。[EN] The page lists the main RAG pipeline practices.",
+      "rationales": {
+        "A": "【正確 (A)：文件擷取、切塊、嵌入、向量索引、查詢與檢索流程、混合搜尋與重排序】該頁面列出主要 RAG 流程實務。[EN] The page lists the main RAG pipeline practices.",
+        "B": "【錯誤 (B)：僅機架盤點照片】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅 GPU 風扇曲線】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 HDMI EDID 傾印】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"RAG and retrieval best practices: document ingestion, chunking, embeddings, vector indexing, query and retrieval workflows, hybrid search, and reranking.\"【核心考點解析】該頁面列出主要 RAG 流程實務。",
+      "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "breakdown": "【題幹破題關鍵字】RAG 包含切塊、嵌入、向量索引與重排序 (RAG Includes Chunking, Embeddings, Vector Indexing, and Reranking)【正確對應操作】(A) 文件擷取、切塊、嵌入、向量索引、查詢與檢索流程、混合搜尋與重排序【誘答選項排除解析】• (B) 僅機架盤點照片：與引用來源不符。• (C) 僅 GPU 風扇曲線：與引用來源不符。• (D) 僅 HDMI EDID 傾印：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_005",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-005",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "6.0 NVIDIA AI Enterprise 與 Blueprints (NVIDIA AI Enterprise and Blueprints)",
+      "sub": "6.1 NIM 微服務 (NIM Microservices)",
+      "topic": "NIM 包含模型封裝、加速推論與依運算能力選擇 (NIM Includes Packaging, Accelerated Inference, and Compute-Aware Selection)",
+      "qEn": "Which NIM topics are listed on the NCA-AMAD page?",
+      "qZh": "NCA-AMAD 頁面列出哪些 NIM 主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Model packaging, accelerated inference, compute-aware selection, and differences from traditional model serving",
+          "zh": "模型封裝、加速推論、依運算能力選擇，以及與傳統模型服務的差異"
+        },
+        {
+          "k": "B",
+          "en": "Only rack leveling",
+          "zh": "僅機架找平"
+        },
+        {
+          "k": "C",
+          "en": "Only fiber polishing",
+          "zh": "僅光纖拋光"
+        },
+        {
+          "k": "D",
+          "en": "Only spreadsheet macros",
+          "zh": "僅試算表巨集"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 模型封裝、加速推論、依運算能力選擇，以及與傳統模型服務的差異】該頁面列出 NIM 的封裝、加速推論與依運算能力選擇。[EN] The page lists NIM packaging, accelerated inference, and compute-aware selection.",
+      "rationales": {
+        "A": "【正確 (A)：模型封裝、加速推論、依運算能力選擇，以及與傳統模型服務的差異】該頁面列出 NIM 的封裝、加速推論與依運算能力選擇。[EN] The page lists NIM packaging, accelerated inference, and compute-aware selection.",
+        "B": "【錯誤 (B)：僅機架找平】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅光纖拋光】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅試算表巨集】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA NIM microservices: model packaging, accelerated inference, compute-aware selection, and differences from traditional model serving.\"【核心考點解析】該頁面列出 NIM 的封裝、加速推論與依運算能力選擇。",
+      "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "breakdown": "【題幹破題關鍵字】NIM 包含模型封裝、加速推論與依運算能力選擇 (NIM Includes Packaging, Accelerated Inference, and Compute-Aware Selection)【正確對應操作】(A) 模型封裝、加速推論、依運算能力選擇，以及與傳統模型服務的差異【誘答選項排除解析】• (B) 僅機架找平：與引用來源不符。• (C) 僅光纖拋光：與引用來源不符。• (D) 僅試算表巨集：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_006",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-006",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 推論概念 (Inference Concepts)",
+      "sub": "6.1 目前 NIM 推論引擎 (Current NIM Inference Engines)",
+      "topic": "NIM LLM 2.x 封裝 vLLM 與 SGLang (NIM LLM 2.x Packages vLLM and SGLang)",
+      "qEn": "Which open source inference engines does the current NIM for LLM and VLM overview say are packaged with NVIDIA optimizations?",
+      "qZh": "目前的 NIM for LLM and VLM 概述指出，哪些開源推論引擎與 NVIDIA 最佳化一起封裝？",
+      "options": [
+        {
+          "k": "A",
+          "en": "vLLM and SGLang, with each container image including one engine",
+          "zh": "vLLM 與 SGLang，且每個容器映像包含一個引擎"
+        },
+        {
+          "k": "B",
+          "en": "Only a spreadsheet formula engine",
+          "zh": "僅試算表公式引擎"
+        },
+        {
+          "k": "C",
+          "en": "Only an HDMI scaler engine",
+          "zh": "僅 HDMI 縮放引擎"
+        },
+        {
+          "k": "D",
+          "en": "Only a rack PDU controller",
+          "zh": "僅機架 PDU 控制器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — vLLM 與 SGLang，且每個容器映像包含一個引擎】目前的 NIM LLM 封裝 vLLM 或 SGLang，每個容器一個引擎。[EN] Current NIM LLM packages vLLM or SGLang, one engine per container.",
+      "rationales": {
+        "A": "【正確 (A)：vLLM 與 SGLang，且每個容器映像包含一個引擎】目前的 NIM LLM 封裝 vLLM 或 SGLang，每個容器一個引擎。[EN] Current NIM LLM packages vLLM or SGLang, one engine per container.",
+        "B": "【錯誤 (B)：僅試算表公式引擎】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅 HDMI 縮放引擎】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅機架 PDU 控制器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NIM LLM and VLM packages open source inference engines, vLLM and SGLang, with NVIDIA optimizations. Each container image includes one engine.\"【核心考點解析】目前的 NIM LLM 封裝 vLLM 或 SGLang，每個容器一個引擎。",
+      "source": "【官方文件名稱】NVIDIA NIM for LLM and VLM Overview【官方文件網址】https://docs.nvidia.com/nim/large-language-models/about-nim-llm/overview【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/nim/large-language-models/about-nim-llm/overview",
+      "breakdown": "【題幹破題關鍵字】NIM LLM 2.x 封裝 vLLM 與 SGLang (NIM LLM 2.x Packages vLLM and SGLang)【正確對應操作】(A) vLLM 與 SGLang，且每個容器映像包含一個引擎【誘答選項排除解析】• (B) 僅試算表公式引擎：與引用來源不符。• (C) 僅 HDMI 縮放引擎：與引用來源不符。• (D) 僅機架 PDU 控制器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_007",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-007",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 推論概念 (Inference Concepts)",
+      "sub": "7.1 延遲指標 (Latency Metrics)",
+      "topic": "效能衡量包含 TTFT (Performance Measures Include Time to First Token)",
+      "qEn": "Which latency measure is named on the NCA-AMAD inference topics?",
+      "qZh": "NCA-AMAD 推論主題點名哪一項延遲衡量？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Time to first token",
+          "zh": "Time to first token"
+        },
+        {
+          "k": "B",
+          "en": "Only rack door open time",
+          "zh": "僅機架門開啟時間"
+        },
+        {
+          "k": "C",
+          "en": "Only cable pull time",
+          "zh": "僅拉纜時間"
+        },
+        {
+          "k": "D",
+          "en": "Only printer warmup time",
+          "zh": "僅印表機暖機時間"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Time to first token】推論主題點名 time to first token。[EN] The inference topics name time to first token.",
+      "rationales": {
+        "A": "【正確 (A)：Time to first token】推論主題點名 time to first token。[EN] The inference topics name time to first token.",
+        "B": "【錯誤 (B)：僅機架門開啟時間】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅拉纜時間】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅印表機暖機時間】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Performance measures: latency, throughput, time to first token, and load testing.\"【核心考點解析】推論主題點名 time to first token。",
+      "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "breakdown": "【題幹破題關鍵字】效能衡量包含 TTFT (Performance Measures Include Time to First Token)【正確對應操作】(A) Time to first token【誘答選項排除解析】• (B) 僅機架門開啟時間：與引用來源不符。• (C) 僅拉纜時間：與引用來源不符。• (D) 僅印表機暖機時間：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_008",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-008",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 Agentic AI (Agentic AI)",
+      "sub": "8.1 安全控制 (Safety Controls)",
+      "topic": "安全控制包含 guardrails、輸出過濾與提示注入防禦 (Safety Controls Include Guardrails, Output Filters, and Prompt-Injection Defenses)",
+      "qEn": "Which safety controls are listed on the NCA-AMAD Agentic AI topics?",
+      "qZh": "NCA-AMAD 的 Agentic AI 主題列出哪些安全控制？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Guardrails, output filters, prompt-injection defenses, and hallucination reduction",
+          "zh": "Guardrails、輸出過濾、提示注入防禦與降低幻覺"
+        },
+        {
+          "k": "B",
+          "en": "Only rack door alarms",
+          "zh": "僅機架門警報"
+        },
+        {
+          "k": "C",
+          "en": "Only cable color codes",
+          "zh": "僅纜線色碼"
+        },
+        {
+          "k": "D",
+          "en": "No safety controls are listed",
+          "zh": "沒有列出安全控制"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Guardrails、輸出過濾、提示注入防禦與降低幻覺】該頁面列出 guardrails、輸出過濾、提示注入防禦與降低幻覺。[EN] The page lists guardrails, output filters, prompt-injection defenses, and hallucination reduction.",
+      "rationales": {
+        "A": "【正確 (A)：Guardrails、輸出過濾、提示注入防禦與降低幻覺】該頁面列出 guardrails、輸出過濾、提示注入防禦與降低幻覺。[EN] The page lists guardrails, output filters, prompt-injection defenses, and hallucination reduction.",
+        "B": "【錯誤 (B)：僅機架門警報】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅纜線色碼】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有列出安全控制】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Safety controls, including guardrails, output filters, prompt-injection defenses, and hallucination reduction.\"【核心考點解析】該頁面列出 guardrails、輸出過濾、提示注入防禦與降低幻覺。",
+      "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "breakdown": "【題幹破題關鍵字】安全控制包含 guardrails、輸出過濾與提示注入防禦 (Safety Controls Include Guardrails, Output Filters, and Prompt-Injection Defenses)【正確對應操作】(A) Guardrails、輸出過濾、提示注入防禦與降低幻覺【誘答選項排除解析】• (B) 僅機架門警報：與引用來源不符。• (C) 僅纜線色碼：與引用來源不符。• (D) 沒有列出安全控制：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_009",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-009",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 推論概念 (Inference Concepts)",
+      "sub": "9.1 Dynamo 相容性 (Dynamo Compatibility)",
+      "topic": "Dynamo v1.8.0 需要 CUDA 13.0 與驅動 580.xx+ (Dynamo v1.8.0 Needs CUDA 13.0 and Driver 580.xx+)",
+      "qEn": "What CUDA and driver requirement does the Dynamo v1.8.0 compatibility page list?",
+      "qZh": "Dynamo v1.8.0 相容性頁面列出哪一項 CUDA 與驅動需求？",
+      "options": [
+        {
+          "k": "A",
+          "en": "CUDA 13.0 Driver 580.xx+",
+          "zh": "CUDA 13.0 Driver 580.xx+"
+        },
+        {
+          "k": "B",
+          "en": "CUDA 8.0 Driver 375",
+          "zh": "CUDA 8.0 Driver 375"
+        },
+        {
+          "k": "C",
+          "en": "No CUDA driver",
+          "zh": "不需要 CUDA 驅動"
+        },
+        {
+          "k": "D",
+          "en": "Only a display driver with no CUDA",
+          "zh": "僅不含 CUDA 的顯示驅動"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — CUDA 13.0 Driver 580.xx+】Dynamo v1.8.0 相容性頁面列出 CUDA 13.0 與 580.xx 或更新的驅動。[EN] The Dynamo v1.8.0 compatibility page lists CUDA 13.0 and driver 580.xx or later.",
+      "rationales": {
+        "A": "【正確 (A)：CUDA 13.0 Driver 580.xx+】Dynamo v1.8.0 相容性頁面列出 CUDA 13.0 與 580.xx 或更新的驅動。[EN] The Dynamo v1.8.0 compatibility page lists CUDA 13.0 and driver 580.xx or later.",
+        "B": "【錯誤 (B)：CUDA 8.0 Driver 375】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：不需要 CUDA 驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅不含 CUDA 的顯示驅動】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"CUDA 13.0 Driver 580.xx+\"【核心考點解析】Dynamo v1.8.0 相容性頁面列出 CUDA 13.0 與 580.xx 或更新的驅動。",
+      "source": "【官方文件名稱】NVIDIA Dynamo Compatibility【官方文件網址】https://docs.nvidia.com/dynamo/reference/compatibility【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/dynamo/reference/compatibility",
+      "breakdown": "【題幹破題關鍵字】Dynamo v1.8.0 需要 CUDA 13.0 與驅動 580.xx+ (Dynamo v1.8.0 Needs CUDA 13.0 and Driver 580.xx+)【正確對應操作】(A) CUDA 13.0 Driver 580.xx+【誘答選項排除解析】• (B) CUDA 8.0 Driver 375：與引用來源不符。• (C) 不需要 CUDA 驅動：與引用來源不符。• (D) 僅不含 CUDA 的顯示驅動：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AMAD-2027_010",
+      "status": "pending",
+      "sheetId": "draft-nca-amad-010",
+      "track": "AMAD",
+      "group": "draft",
+      "test": 1,
+      "domain": "7.0 Physical AI (Physical AI)",
+      "sub": "10.1 Omniverse 與 Isaac Sim (Omniverse and Isaac Sim)",
+      "topic": "模擬與數位雙生包含 Omniverse 與 Isaac Sim (Simulation and Digital Twins Include Omniverse and Isaac Sim)",
+      "qEn": "Which simulation tools are named on the NCA-AMAD Physical AI topics?",
+      "qZh": "NCA-AMAD 的 Physical AI 主題點名哪些模擬工具？",
+      "options": [
+        {
+          "k": "A",
+          "en": "NVIDIA Omniverse and NVIDIA Isaac Sim",
+          "zh": "NVIDIA Omniverse 與 NVIDIA Isaac Sim"
+        },
+        {
+          "k": "B",
+          "en": "Only a paper floor plan",
+          "zh": "僅紙本地板平面圖"
+        },
+        {
+          "k": "C",
+          "en": "Only a rack torque wrench",
+          "zh": "僅機架扭力扳手"
+        },
+        {
+          "k": "D",
+          "en": "Only an HDMI splitter",
+          "zh": "僅 HDMI 分配器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — NVIDIA Omniverse 與 NVIDIA Isaac Sim】Physical AI 主題點名 Omniverse 與 Isaac Sim。[EN] The Physical AI topics name Omniverse and Isaac Sim.",
+      "rationales": {
+        "A": "【正確 (A)：NVIDIA Omniverse 與 NVIDIA Isaac Sim】Physical AI 主題點名 Omniverse 與 Isaac Sim。[EN] The Physical AI topics name Omniverse and Isaac Sim.",
+        "B": "【錯誤 (B)：僅紙本地板平面圖】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅機架扭力扳手】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 HDMI 分配器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Simulation and digital twins for robotics: NVIDIA Omniverse, NVIDIA Isaac Sim, synthetic data, domain randomization, the sim-to-real gap, and the sim-to-real flywheel.\"【核心考點解析】Physical AI 主題點名 Omniverse 與 Isaac Sim。",
+      "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "breakdown": "【題幹破題關鍵字】模擬與數位雙生包含 Omniverse 與 Isaac Sim (Simulation and Digital Twins Include Omniverse and Isaac Sim)【正確對應操作】(A) NVIDIA Omniverse 與 NVIDIA Isaac Sim【誘答選項排除解析】• (B) 僅紙本地板平面圖：與引用來源不符。• (C) 僅機架扭力扳手：與引用來源不符。• (D) 僅 HDMI 分配器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

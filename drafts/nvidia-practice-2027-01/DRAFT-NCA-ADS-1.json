@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCA-ADS-1",
+  "track": "NCA-ADS",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCA-ADS-2027_001",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-001",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 資料操作與準備 (Data Manipulation and Preparation)",
+      "sub": "1.1 cuDF 與 pandas 合併 (cuDF and pandas Joins)",
+      "topic": "以 cuDF 與 pandas 整合、合併與操作資料 (Integrate, Join, and Manipulate Data with cuDF and pandas)",
+      "qEn": "Which data-manipulation task is listed on the NCA-ADS blueprint?",
+      "qZh": "NCA-ADS 藍圖列出哪一項資料操作工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Data integration, joining, and manipulation using NVIDIA cuDF and pandas",
+          "zh": "使用 NVIDIA cuDF 與 pandas 進行資料整合、合併與操作"
+        },
+        {
+          "k": "B",
+          "en": "Joining only HDMI cables",
+          "zh": "僅連接 HDMI 線"
+        },
+        {
+          "k": "C",
+          "en": "Joining only rack doors",
+          "zh": "僅連接機架門"
+        },
+        {
+          "k": "D",
+          "en": "Avoiding all joins",
+          "zh": "避免所有合併"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 使用 NVIDIA cuDF 與 pandas 進行資料整合、合併與操作】NCA-ADS 藍圖列出以 cuDF 與 pandas 進行整合、合併與操作。[EN] The NCA-ADS blueprint lists cuDF and pandas for integration, joins, and manipulation.",
+      "rationales": {
+        "A": "【正確 (A)：使用 NVIDIA cuDF 與 pandas 進行資料整合、合併與操作】NCA-ADS 藍圖列出以 cuDF 與 pandas 進行整合、合併與操作。[EN] The NCA-ADS blueprint lists cuDF and pandas for integration, joins, and manipulation.",
+        "B": "【錯誤 (B)：僅連接 HDMI 線】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅連接機架門】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：避免所有合併】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Data integration, joining, and manipulation using NVIDIA cuDF and pandas.\"【核心考點解析】NCA-ADS 藍圖列出以 cuDF 與 pandas 進行整合、合併與操作。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 cuDF 與 pandas 整合、合併與操作資料 (Integrate, Join, and Manipulate Data with cuDF and pandas)【正確對應操作】(A) 使用 NVIDIA cuDF 與 pandas 進行資料整合、合併與操作【誘答選項排除解析】• (B) 僅連接 HDMI 線：與引用來源不符。• (C) 僅連接機架門：與引用來源不符。• (D) 避免所有合併：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_002",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-002",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 以 RAPIDS 進行機器學習 (Machine Learning with RAPIDS)",
+      "sub": "2.1 cuML 與 XGBoost (cuML and XGBoost)",
+      "topic": "以 cuML 與 XGBoost 進行 GPU 加速訓練 (GPU-Accelerated Training with cuML and XGBoost)",
+      "qEn": "Which model-training tools are named on the NCA-ADS RAPIDS topics?",
+      "qZh": "NCA-ADS 的 RAPIDS 主題點名哪些模型訓練工具？",
+      "options": [
+        {
+          "k": "A",
+          "en": "NVIDIA cuML and XGBoost",
+          "zh": "NVIDIA cuML 與 XGBoost"
+        },
+        {
+          "k": "B",
+          "en": "Only a paper scoring sheet",
+          "zh": "僅紙本評分表"
+        },
+        {
+          "k": "C",
+          "en": "Only a rack elevation tool",
+          "zh": "僅機架立面工具"
+        },
+        {
+          "k": "D",
+          "en": "Only an HDMI scaler",
+          "zh": "僅 HDMI 縮放器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — NVIDIA cuML 與 XGBoost】藍圖點名以 cuML 與 XGBoost 進行 GPU 加速訓練。[EN] The blueprint names cuML and XGBoost for GPU-accelerated training.",
+      "rationales": {
+        "A": "【正確 (A)：NVIDIA cuML 與 XGBoost】藍圖點名以 cuML 與 XGBoost 進行 GPU 加速訓練。[EN] The blueprint names cuML and XGBoost for GPU-accelerated training.",
+        "B": "【錯誤 (B)：僅紙本評分表】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅機架立面工具】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 HDMI 縮放器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"GPU-accelerated model training with NVIDIA cuML and XGBoost.\"【核心考點解析】藍圖點名以 cuML 與 XGBoost 進行 GPU 加速訓練。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 cuML 與 XGBoost 進行 GPU 加速訓練 (GPU-Accelerated Training with cuML and XGBoost)【正確對應操作】(A) NVIDIA cuML 與 XGBoost【誘答選項排除解析】• (B) 僅紙本評分表：與引用來源不符。• (C) 僅機架立面工具：與引用來源不符。• (D) 僅 HDMI 縮放器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_003",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-003",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "5.0 加速資料科學基礎 (Foundations of Accelerated Data Science)",
+      "sub": "5.1 CPU 與 GPU 工作負載 (CPU versus GPU Workloads)",
+      "topic": "CPU 與 GPU 工作負載及記憶體傳輸最佳化 (CPU versus GPU Workloads and Memory Transfer Optimization)",
+      "qEn": "Which foundations topic is listed on the NCA-ADS blueprint?",
+      "qZh": "NCA-ADS 藍圖列出哪一項基礎主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "CPU vs. GPU workloads and memory transfer optimization",
+          "zh": "CPU 與 GPU 工作負載，以及記憶體傳輸最佳化"
+        },
+        {
+          "k": "B",
+          "en": "CPU vs. printer workloads only",
+          "zh": "僅 CPU 與印表機工作負載"
+        },
+        {
+          "k": "C",
+          "en": "Ignoring memory transfers",
+          "zh": "忽略記憶體傳輸"
+        },
+        {
+          "k": "D",
+          "en": "Using only analog sensors",
+          "zh": "僅使用類比感測器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — CPU 與 GPU 工作負載，以及記憶體傳輸最佳化】基礎主題包含 CPU 與 GPU 工作負載及記憶體傳輸最佳化。[EN] The foundations topics include CPU versus GPU workloads and memory-transfer optimization.",
+      "rationales": {
+        "A": "【正確 (A)：CPU 與 GPU 工作負載，以及記憶體傳輸最佳化】基礎主題包含 CPU 與 GPU 工作負載及記憶體傳輸最佳化。[EN] The foundations topics include CPU versus GPU workloads and memory-transfer optimization.",
+        "B": "【錯誤 (B)：僅 CPU 與印表機工作負載】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：忽略記憶體傳輸】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅使用類比感測器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"CPU vs. GPU workloads and memory transfer optimization.\"【核心考點解析】基礎主題包含 CPU 與 GPU 工作負載及記憶體傳輸最佳化。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】CPU 與 GPU 工作負載及記憶體傳輸最佳化 (CPU versus GPU Workloads and Memory Transfer Optimization)【正確對應操作】(A) CPU 與 GPU 工作負載，以及記憶體傳輸最佳化【誘答選項排除解析】• (B) 僅 CPU 與印表機工作負載：與引用來源不符。• (C) 忽略記憶體傳輸：與引用來源不符。• (D) 僅使用類比感測器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_004",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-004",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "8.0 軟體與環境管理 (Software and Environment Management)",
+      "sub": "8.1 GPU 環境檢查 (GPU Environment Check)",
+      "topic": "檢查驅動、CUDA、RAPIDS 相容性與 nvidia-smi (Check Driver, CUDA, RAPIDS Compatibility, and nvidia-smi)",
+      "qEn": "Which environment check is listed on the NCA-ADS blueprint?",
+      "qZh": "NCA-ADS 藍圖列出哪一項環境檢查？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Performing GPU environment check (driver/CUDA/RAPIDS compatibility, nvidia-smi, device visibility)",
+          "zh": "執行 GPU 環境檢查（驅動/CUDA/RAPIDS 相容性、nvidia-smi、裝置可見性）"
+        },
+        {
+          "k": "B",
+          "en": "Checking only keyboard firmware",
+          "zh": "僅檢查鍵盤韌體"
+        },
+        {
+          "k": "C",
+          "en": "Checking only room paint",
+          "zh": "僅檢查房間油漆"
+        },
+        {
+          "k": "D",
+          "en": "Skipping nvidia-smi in every case",
+          "zh": "在所有情況下略過 nvidia-smi"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 執行 GPU 環境檢查（驅動/CUDA/RAPIDS 相容性、nvidia-smi、裝置可見性）】藍圖包含涵蓋驅動、CUDA、RAPIDS、nvidia-smi 與裝置可見性的 GPU 環境檢查。[EN] The blueprint includes a GPU environment check covering driver, CUDA, RAPIDS, nvidia-smi, and device visibility.",
+      "rationales": {
+        "A": "【正確 (A)：執行 GPU 環境檢查（驅動/CUDA/RAPIDS 相容性、nvidia-smi、裝置可見性）】藍圖包含涵蓋驅動、CUDA、RAPIDS、nvidia-smi 與裝置可見性的 GPU 環境檢查。[EN] The blueprint includes a GPU environment check covering driver, CUDA, RAPIDS, nvidia-smi, and device visibility.",
+        "B": "【錯誤 (B)：僅檢查鍵盤韌體】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅檢查房間油漆】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：在所有情況下略過 nvidia-smi】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Performing GPU environment check (driver/CUDA/RAPIDS compatibility, nvidia-smi, device visibility) and resolving a dependency conflict.\"【核心考點解析】藍圖包含涵蓋驅動、CUDA、RAPIDS、nvidia-smi 與裝置可見性的 GPU 環境檢查。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】檢查驅動、CUDA、RAPIDS 相容性與 nvidia-smi (Check Driver, CUDA, RAPIDS Compatibility, and nvidia-smi)【正確對應操作】(A) 執行 GPU 環境檢查（驅動/CUDA/RAPIDS 相容性、nvidia-smi、裝置可見性）【誘答選項排除解析】• (B) 僅檢查鍵盤韌體：與引用來源不符。• (C) 僅檢查房間油漆：與引用來源不符。• (D) 在所有情況下略過 nvidia-smi：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_005",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-005",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 資料操作與準備 (Data Manipulation and Preparation)",
+      "sub": "1.2 Parquet 與現代框架 (Parquet and Modern Frameworks)",
+      "topic": "以 Parquet 與現代框架有效處理與儲存 (Efficient Processing and Storage with Parquet)",
+      "qEn": "Which storage topic is listed on the NCA-ADS data-manipulation blueprint?",
+      "qZh": "NCA-ADS 資料操作藍圖列出哪一項儲存主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Efficient processing and storage with Parquet and modern frameworks",
+          "zh": "以 Parquet 與現代框架進行有效處理與儲存"
+        },
+        {
+          "k": "B",
+          "en": "Storage only on paper printouts",
+          "zh": "僅以紙本列印儲存"
+        },
+        {
+          "k": "C",
+          "en": "Storage only in GPU fan firmware",
+          "zh": "僅儲存在 GPU 風扇韌體"
+        },
+        {
+          "k": "D",
+          "en": "No storage topic is listed",
+          "zh": "沒有列出儲存主題"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 以 Parquet 與現代框架進行有效處理與儲存】藍圖列出以 Parquet 與現代框架進行有效儲存。[EN] The blueprint lists Parquet and modern frameworks for efficient storage.",
+      "rationales": {
+        "A": "【正確 (A)：以 Parquet 與現代框架進行有效處理與儲存】藍圖列出以 Parquet 與現代框架進行有效儲存。[EN] The blueprint lists Parquet and modern frameworks for efficient storage.",
+        "B": "【錯誤 (B)：僅以紙本列印儲存】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅儲存在 GPU 風扇韌體】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有列出儲存主題】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Efficient processing and storage with Parquet and modern frameworks.\"【核心考點解析】藍圖列出以 Parquet 與現代框架進行有效儲存。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 Parquet 與現代框架有效處理與儲存 (Efficient Processing and Storage with Parquet)【正確對應操作】(A) 以 Parquet 與現代框架進行有效處理與儲存【誘答選項排除解析】• (B) 僅以紙本列印儲存：與引用來源不符。• (C) 僅儲存在 GPU 風扇韌體：與引用來源不符。• (D) 沒有列出儲存主題：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_006",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-006",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "7.0 進階資料結構 (Advance Data Structures)",
+      "sub": "7.1 cuDF 時間插值 (cuDF Interpolation)",
+      "topic": "以 cuDF interpolation 處理缺失或不規則時間戳 (Handle Missing or Irregular Timestamps with cuDF Interpolation)",
+      "qEn": "Which time-series task is listed on the NCA-ADS advanced data-structures topics?",
+      "qZh": "NCA-ADS 進階資料結構主題列出哪一項時間序列工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Managing missing or irregular timestamps with cuDF interpolation",
+          "zh": "以 cuDF interpolation 處理缺失或不規則時間戳"
+        },
+        {
+          "k": "B",
+          "en": "Managing timestamps only by renaming racks",
+          "zh": "僅靠重新命名機架來處理時間戳"
+        },
+        {
+          "k": "C",
+          "en": "Deleting every timestamp column",
+          "zh": "刪除每一個時間戳欄位"
+        },
+        {
+          "k": "D",
+          "en": "Storing timestamps only as cable colors",
+          "zh": "僅以纜線顏色儲存時間戳"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 以 cuDF interpolation 處理缺失或不規則時間戳】藍圖列出以 cuDF interpolation 處理缺失或不規則時間戳。[EN] The blueprint lists cuDF interpolation for missing or irregular timestamps.",
+      "rationales": {
+        "A": "【正確 (A)：以 cuDF interpolation 處理缺失或不規則時間戳】藍圖列出以 cuDF interpolation 處理缺失或不規則時間戳。[EN] The blueprint lists cuDF interpolation for missing or irregular timestamps.",
+        "B": "【錯誤 (B)：僅靠重新命名機架來處理時間戳】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：刪除每一個時間戳欄位】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅以纜線顏色儲存時間戳】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Managing missing or irregular timestamps with cuDF interpolation.\"【核心考點解析】藍圖列出以 cuDF interpolation 處理缺失或不規則時間戳。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 cuDF interpolation 處理缺失或不規則時間戳 (Handle Missing or Irregular Timestamps with cuDF Interpolation)【正確對應操作】(A) 以 cuDF interpolation 處理缺失或不規則時間戳【誘答選項排除解析】• (B) 僅靠重新命名機架來處理時間戳：與引用來源不符。• (C) 刪除每一個時間戳欄位：與引用來源不符。• (D) 僅以纜線顏色儲存時間戳：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_007",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-007",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 資料科學流程與工作流程自動化 (Data Science Pipelines and Workflow Automation)",
+      "sub": "7.1 RAPIDS 與 Dask 可重現流程 (Reproducible Pipelines with RAPIDS and Dask)",
+      "topic": "以 RAPIDS 與 Dask 建置可重現流程 (Build Reproducible Pipelines with RAPIDS and Dask)",
+      "qEn": "Which pipeline task is listed on the NCA-ADS blueprint?",
+      "qZh": "NCA-ADS 藍圖列出哪一項流程工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Building reproducible pipelines with RAPIDS and Dask",
+          "zh": "以 RAPIDS 與 Dask 建置可重現流程"
+        },
+        {
+          "k": "B",
+          "en": "Building pipelines that cannot be rerun",
+          "zh": "建置無法重跑的流程"
+        },
+        {
+          "k": "C",
+          "en": "Building pipelines only in a paper notebook",
+          "zh": "僅在紙本筆記本建置流程"
+        },
+        {
+          "k": "D",
+          "en": "Avoiding all workflow automation",
+          "zh": "避免所有工作流程自動化"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 以 RAPIDS 與 Dask 建置可重現流程】藍圖列出以 RAPIDS 與 Dask 建置可重現流程。[EN] The blueprint lists reproducible pipelines with RAPIDS and Dask.",
+      "rationales": {
+        "A": "【正確 (A)：以 RAPIDS 與 Dask 建置可重現流程】藍圖列出以 RAPIDS 與 Dask 建置可重現流程。[EN] The blueprint lists reproducible pipelines with RAPIDS and Dask.",
+        "B": "【錯誤 (B)：建置無法重跑的流程】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅在紙本筆記本建置流程】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：避免所有工作流程自動化】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Building reproducible pipelines with RAPIDS and Dask.\"【核心考點解析】藍圖列出以 RAPIDS 與 Dask 建置可重現流程。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 RAPIDS 與 Dask 建置可重現流程 (Build Reproducible Pipelines with RAPIDS and Dask)【正確對應操作】(A) 以 RAPIDS 與 Dask 建置可重現流程【誘答選項排除解析】• (B) 建置無法重跑的流程：與引用來源不符。• (C) 僅在紙本筆記本建置流程：與引用來源不符。• (D) 避免所有工作流程自動化：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_008",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-008",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "6.0 初步 MLOps 實務 (Introductory MLOps Practices)",
+      "sub": "8.1 生產模型漂移 (Production Model Drift)",
+      "topic": "監控生產模型的漂移與效能下降 (Monitor Production Models for Drift and Performance Degradation)",
+      "qEn": "Which production-monitoring task is listed on the NCA-ADS MLOps topics?",
+      "qZh": "NCA-ADS 的 MLOps 主題列出哪一項生產監控工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Monitoring production models for drift and performance degradation",
+          "zh": "監控生產模型的漂移與效能下降"
+        },
+        {
+          "k": "B",
+          "en": "Monitoring only rack door locks",
+          "zh": "僅監控機架門鎖"
+        },
+        {
+          "k": "C",
+          "en": "Ignoring model performance after deployment",
+          "zh": "部署後忽略模型效能"
+        },
+        {
+          "k": "D",
+          "en": "Monitoring only HDMI signal strength",
+          "zh": "僅監控 HDMI 訊號強度"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 監控生產模型的漂移與效能下降】MLOps 主題包含監控生產模型的漂移與效能下降。[EN] The MLOps topics include monitoring production models for drift and degradation.",
+      "rationales": {
+        "A": "【正確 (A)：監控生產模型的漂移與效能下降】MLOps 主題包含監控生產模型的漂移與效能下降。[EN] The MLOps topics include monitoring production models for drift and degradation.",
+        "B": "【錯誤 (B)：僅監控機架門鎖】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：部署後忽略模型效能】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅監控 HDMI 訊號強度】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Monitoring production models for drift and performance degradation.\"【核心考點解析】MLOps 主題包含監控生產模型的漂移與效能下降。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】監控生產模型的漂移與效能下降 (Monitor Production Models for Drift and Performance Degradation)【正確對應操作】(A) 監控生產模型的漂移與效能下降【誘答選項排除解析】• (B) 僅監控機架門鎖：與引用來源不符。• (C) 部署後忽略模型效能：與引用來源不符。• (D) 僅監控 HDMI 訊號強度：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_009",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-009",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 資料操作與準備 (Data Manipulation and Preparation)",
+      "sub": "9.1 RAPIDS、Dask 或 Spark ETL (RAPIDS, Dask, or Spark ETL)",
+      "topic": "以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL (GPU-Accelerated ETL with RAPIDS, Dask, or Spark)",
+      "qEn": "Which ETL topic is listed on the NCA-ADS blueprint?",
+      "qZh": "NCA-ADS 藍圖列出哪一項 ETL 主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "GPU-accelerated ETL workflows with RAPIDS, Dask, or Spark",
+          "zh": "以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL 流程"
+        },
+        {
+          "k": "B",
+          "en": "ETL that copies files only to a floppy disk",
+          "zh": "只把檔案複製到軟碟的 ETL"
+        },
+        {
+          "k": "C",
+          "en": "ETL that never transforms data",
+          "zh": "從不轉換資料的 ETL"
+        },
+        {
+          "k": "D",
+          "en": "ETL used only to paint racks",
+          "zh": "僅用於粉刷機架的 ETL"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL 流程】藍圖列出以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL。[EN] The blueprint lists GPU-accelerated ETL with RAPIDS, Dask, or Spark.",
+      "rationales": {
+        "A": "【正確 (A)：以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL 流程】藍圖列出以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL。[EN] The blueprint lists GPU-accelerated ETL with RAPIDS, Dask, or Spark.",
+        "B": "【錯誤 (B)：只把檔案複製到軟碟的 ETL】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：從不轉換資料的 ETL】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅用於粉刷機架的 ETL】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"GPU-accelerated ETL workflows with RAPIDS, Dask, or Spark.\"【核心考點解析】藍圖列出以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL (GPU-Accelerated ETL with RAPIDS, Dask, or Spark)【正確對應操作】(A) 以 RAPIDS、Dask 或 Spark 進行 GPU 加速 ETL 流程【誘答選項排除解析】• (B) 只把檔案複製到軟碟的 ETL：與引用來源不符。• (C) 從不轉換資料的 ETL：與引用來源不符。• (D) 僅用於粉刷機架的 ETL：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-ADS-2027_010",
+      "status": "pending",
+      "sheetId": "draft-nca-ads-010",
+      "track": "NCA-ADS",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 描述性分析與視覺化 (Descriptive Analysis and Visualization)",
+      "sub": "10.1 EDA (EDA)",
+      "topic": "探索式資料分析與描述統計 (EDA and Descriptive Statistics)",
+      "qEn": "Which analysis topic is listed on the NCA-ADS visualization blueprint?",
+      "qZh": "NCA-ADS 視覺化藍圖列出哪一項分析主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Exploratory data analysis (EDA) and descriptive statistics",
+          "zh": "探索式資料分析（EDA）與描述統計"
+        },
+        {
+          "k": "B",
+          "en": "Exploratory analysis of only rack paint",
+          "zh": "僅對機架油漆做探索分析"
+        },
+        {
+          "k": "C",
+          "en": "Skipping all descriptive statistics",
+          "zh": "略過所有描述統計"
+        },
+        {
+          "k": "D",
+          "en": "Visualizing only cable tray loads",
+          "zh": "僅視覺化纜線橋架負載"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 探索式資料分析（EDA）與描述統計】藍圖列出 EDA 與描述統計。[EN] The blueprint lists EDA and descriptive statistics.",
+      "rationales": {
+        "A": "【正確 (A)：探索式資料分析（EDA）與描述統計】藍圖列出 EDA 與描述統計。[EN] The blueprint lists EDA and descriptive statistics.",
+        "B": "【錯誤 (B)：僅對機架油漆做探索分析】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：略過所有描述統計】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅視覺化纜線橋架負載】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Exploratory data analysis (EDA) and descriptive statistics.\"【核心考點解析】藍圖列出 EDA 與描述統計。",
+      "source": "【官方文件名稱】NVIDIA Accelerated Data Science Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md【題目資訊】認證代號：NCA-ADS ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate.md",
+      "breakdown": "【題幹破題關鍵字】探索式資料分析與描述統計 (EDA and Descriptive Statistics)【正確對應操作】(A) 探索式資料分析（EDA）與描述統計【誘答選項排除解析】• (B) 僅對機架油漆做探索分析：與引用來源不符。• (C) 略過所有描述統計：與引用來源不符。• (D) 僅視覺化纜線橋架負載：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

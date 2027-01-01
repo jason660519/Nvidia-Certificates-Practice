@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCP-AAI-1",
+  "track": "AAI",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCP-AAI-2027_001",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-001",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 代理架構與設計 (Agent Architecture and Design)",
+      "sub": "1.1 代理如何互動、推理與溝通 (How Agents Interact, Reason, and Communicate)",
+      "topic": "代理架構關注代理在環境中的互動、推理與溝通 (Agent Architecture Focuses on Interaction, Reasoning, and Communication)",
+      "qEn": "What does the NCP-AAI Agent Architecture and Design blueprint focus on?",
+      "qZh": "NCP-AAI 的 Agent Architecture and Design 藍圖聚焦什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "How agents interact, reason, and communicate within their environments",
+          "zh": "代理如何在其環境中互動、推理與溝通"
+        },
+        {
+          "k": "B",
+          "en": "How to paint a rack",
+          "zh": "如何粉刷機架"
+        },
+        {
+          "k": "C",
+          "en": "How to polish a fiber end face",
+          "zh": "如何拋光光纖端面"
+        },
+        {
+          "k": "D",
+          "en": "How to replace a CDU filter only",
+          "zh": "僅如何更換 CDU 濾網"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 代理如何在其環境中互動、推理與溝通】架構藍圖聚焦代理如何互動、推理與溝通。[EN] The architecture blueprint focuses on how agents interact, reason, and communicate.",
+      "rationales": {
+        "A": "【正確 (A)：代理如何在其環境中互動、推理與溝通】架構藍圖聚焦代理如何互動、推理與溝通。[EN] The architecture blueprint focuses on how agents interact, reason, and communicate.",
+        "B": "【錯誤 (B)：如何粉刷機架】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：如何拋光光纖端面】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅如何更換 CDU 濾網】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Foundational structuring and design of agentic AI systems, focusing on how agents interact, reason, and communicate within their environments.\"【核心考點解析】架構藍圖聚焦代理如何互動、推理與溝通。",
+      "source": "【官方文件名稱】NVIDIA Agentic AI Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md",
+      "breakdown": "【題幹破題關鍵字】代理架構關注代理在環境中的互動、推理與溝通 (Agent Architecture Focuses on Interaction, Reasoning, and Communication)【正確對應操作】(A) 代理如何在其環境中互動、推理與溝通【誘答選項排除解析】• (B) 如何粉刷機架：與引用來源不符。• (C) 如何拋光光纖端面：與引用來源不符。• (D) 僅如何更換 CDU 濾網：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_002",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-002",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "5.0 認知、規劃與記憶 (Cognition, Planning, and Memory)",
+      "sub": "5.1 推理策略與記憶管理 (Reasoning Strategies and Memory Management)",
+      "topic": "認知領域包含推理策略、決策與記憶管理 (Cognition Includes Reasoning, Decision-Making, and Memory)",
+      "qEn": "Which cognitive processes are named on the NCP-AAI blueprint?",
+      "qZh": "NCP-AAI 藍圖點名哪些認知過程？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Reasoning strategies, decision-making, and memory management",
+          "zh": "推理策略、決策與記憶管理"
+        },
+        {
+          "k": "B",
+          "en": "Only rack cable routing",
+          "zh": "僅機架纜線佈線"
+        },
+        {
+          "k": "C",
+          "en": "Only GPU fan replacement",
+          "zh": "僅 GPU 風扇更換"
+        },
+        {
+          "k": "D",
+          "en": "Only CDU water chemistry",
+          "zh": "僅 CDU 水質"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 推理策略、決策與記憶管理】認知藍圖點名推理、決策與記憶管理。[EN] The cognition blueprint names reasoning, decision-making, and memory management.",
+      "rationales": {
+        "A": "【正確 (A)：推理策略、決策與記憶管理】認知藍圖點名推理、決策與記憶管理。[EN] The cognition blueprint names reasoning, decision-making, and memory management.",
+        "B": "【錯誤 (B)：僅機架纜線佈線】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅 GPU 風扇更換】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 CDU 水質】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Core cognitive processes underlying intelligent agent behavior, including reasoning strategies, decision-making, and memory management.\"【核心考點解析】認知藍圖點名推理、決策與記憶管理。",
+      "source": "【官方文件名稱】NVIDIA Agentic AI Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md",
+      "breakdown": "【題幹破題關鍵字】認知領域包含推理策略、決策與記憶管理 (Cognition Includes Reasoning, Decision-Making, and Memory)【正確對應操作】(A) 推理策略、決策與記憶管理【誘答選項排除解析】• (B) 僅機架纜線佈線：與引用來源不符。• (C) 僅 GPU 風扇更換：與引用來源不符。• (D) 僅 CDU 水質：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_003",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-003",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "9.0 安全、倫理與合規 (Safety, Ethics, and Compliance)",
+      "sub": "9.1 安全與合規護欄 (Safety and Compliance Guardrails)",
+      "topic": "安全領域包含安全與合規護欄 (Safety Topics Include Safety and Compliance Guardrails)",
+      "qEn": "Which safety practice is named on the NCP-AAI blueprint?",
+      "qZh": "NCP-AAI 藍圖點名哪一項安全實務？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Enforce safety and compliance guardrails",
+          "zh": "強制執行安全與合規護欄"
+        },
+        {
+          "k": "B",
+          "en": "Disable all logging",
+          "zh": "停用所有日誌"
+        },
+        {
+          "k": "C",
+          "en": "Ignore unsafe tool calls",
+          "zh": "忽略不安全的工具呼叫"
+        },
+        {
+          "k": "D",
+          "en": "Remove human review in every case",
+          "zh": "在所有情況下移除人工審查"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 強制執行安全與合規護欄】認證概述包含強制執行安全與合規護欄。[EN] The certification overview includes enforcing safety and compliance guardrails.",
+      "rationales": {
+        "A": "【正確 (A)：強制執行安全與合規護欄】認證概述包含強制執行安全與合規護欄。[EN] The certification overview includes enforcing safety and compliance guardrails.",
+        "B": "【錯誤 (B)：停用所有日誌】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：忽略不安全的工具呼叫】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：在所有情況下移除人工審查】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Design human-in-the-loop systems, enforce safety and compliance guardrails, and uphold responsible AI practices.\"【核心考點解析】認證概述包含強制執行安全與合規護欄。",
+      "source": "【官方文件名稱】NVIDIA Agentic AI Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md",
+      "breakdown": "【題幹破題關鍵字】安全領域包含安全與合規護欄 (Safety Topics Include Safety and Compliance Guardrails)【正確對應操作】(A) 強制執行安全與合規護欄【誘答選項排除解析】• (B) 停用所有日誌：與引用來源不符。• (C) 忽略不安全的工具呼叫：與引用來源不符。• (D) 在所有情況下移除人工審查：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_004",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-004",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "10.0 人機互動與監督 (Human-AI Interaction and Oversight)",
+      "sub": "10.1 人工監督 (Human Oversight)",
+      "topic": "藍圖包含人工監督與互動系統設計 (Blueprint Includes Human Oversight and Interaction Design)",
+      "qEn": "What does the NCP-AAI Human-AI Interaction and Oversight topic cover?",
+      "qZh": "NCP-AAI 的 Human-AI Interaction and Oversight 主題涵蓋什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "The design and implementation of systems that facilitate effective human oversight and interaction with agents",
+          "zh": "設計並實作能促進有效人工監督以及與代理互動的系統"
+        },
+        {
+          "k": "B",
+          "en": "Removing every human from the loop",
+          "zh": "把每個人都從迴路中移除"
+        },
+        {
+          "k": "C",
+          "en": "Supervising only rack paint quality",
+          "zh": "僅監督機架油漆品質"
+        },
+        {
+          "k": "D",
+          "en": "Supervising only fiber labels",
+          "zh": "僅監督光纖標籤"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 設計並實作能促進有效人工監督以及與代理互動的系統】監督藍圖涵蓋人工監督以及與代理互動的系統。[EN] The oversight blueprint covers systems for human oversight and interaction with agents.",
+      "rationales": {
+        "A": "【正確 (A)：設計並實作能促進有效人工監督以及與代理互動的系統】監督藍圖涵蓋人工監督以及與代理互動的系統。[EN] The oversight blueprint covers systems for human oversight and interaction with agents.",
+        "B": "【錯誤 (B)：把每個人都從迴路中移除】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅監督機架油漆品質】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅監督光纖標籤】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The design and implementation of systems that facilitate effective human oversight and interaction with agents.\"【核心考點解析】監督藍圖涵蓋人工監督以及與代理互動的系統。",
+      "source": "【官方文件名稱】NVIDIA Agentic AI Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md",
+      "breakdown": "【題幹破題關鍵字】藍圖包含人工監督與互動系統設計 (Blueprint Includes Human Oversight and Interaction Design)【正確對應操作】(A) 設計並實作能促進有效人工監督以及與代理互動的系統【誘答選項排除解析】• (B) 把每個人都從迴路中移除：與引用來源不符。• (C) 僅監督機架油漆品質：與引用來源不符。• (D) 僅監督光纖標籤：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_005",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-005",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "6.0 知識整合與資料處理 (Knowledge Integration and Data Handling)",
+      "sub": "6.1 外部知識整合 (External Knowledge Integration)",
+      "topic": "知識整合包含外部知識與多樣資料類型 (Knowledge Integration Includes External Knowledge and Diverse Data Types)",
+      "qEn": "What does the NCP-AAI Knowledge Integration and Data Handling topic cover?",
+      "qZh": "NCP-AAI 的 Knowledge Integration and Data Handling 主題涵蓋什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Integration of external knowledge and the management of diverse data types",
+          "zh": "整合外部知識，並管理多樣的資料類型"
+        },
+        {
+          "k": "B",
+          "en": "Integration of only rack serial numbers",
+          "zh": "僅整合機架序號"
+        },
+        {
+          "k": "C",
+          "en": "Management of only HDMI cables",
+          "zh": "僅管理 HDMI 線"
+        },
+        {
+          "k": "D",
+          "en": "No knowledge topic is listed",
+          "zh": "沒有列出知識主題"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 整合外部知識，並管理多樣的資料類型】知識主題涵蓋外部知識與多樣資料類型。[EN] The knowledge topic covers external knowledge and diverse data types.",
+      "rationales": {
+        "A": "【正確 (A)：整合外部知識，並管理多樣的資料類型】知識主題涵蓋外部知識與多樣資料類型。[EN] The knowledge topic covers external knowledge and diverse data types.",
+        "B": "【錯誤 (B)：僅整合機架序號】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅管理 HDMI 線】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有列出知識主題】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Integration of external knowledge and the management of diverse data types.\"【核心考點解析】知識主題涵蓋外部知識與多樣資料類型。",
+      "source": "【官方文件名稱】NVIDIA Agentic AI Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md",
+      "breakdown": "【題幹破題關鍵字】知識整合包含外部知識與多樣資料類型 (Knowledge Integration Includes External Knowledge and Diverse Data Types)【正確對應操作】(A) 整合外部知識，並管理多樣的資料類型【誘答選項排除解析】• (B) 僅整合機架序號：與引用來源不符。• (C) 僅管理 HDMI 線：與引用來源不符。• (D) 沒有列出知識主題：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_006",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-006",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "7.0 NVIDIA 平台實作 (NVIDIA Platform Implementation)",
+      "sub": "7.1 使用 NVIDIA 平台 (Leveraging NVIDIA Platforms)",
+      "topic": "平台領域包含運用 NVIDIA AI 硬體與軟體 (Platform Topics Include NVIDIA AI Hardware and Software)",
+      "qEn": "What does the NCP-AAI NVIDIA Platform Implementation topic cover?",
+      "qZh": "NCP-AAI 的 NVIDIA Platform Implementation 主題涵蓋什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Leveraging NVIDIA’s AI hardware and software platforms for agentic AI systems",
+          "zh": "為代理式 AI 系統運用 NVIDIA 的 AI 硬體與軟體平台"
+        },
+        {
+          "k": "B",
+          "en": "Leveraging only office printers",
+          "zh": "僅運用辦公室印表機"
+        },
+        {
+          "k": "C",
+          "en": "Leveraging only rack paint",
+          "zh": "僅運用機架油漆"
+        },
+        {
+          "k": "D",
+          "en": "No NVIDIA platform topic is listed",
+          "zh": "沒有列出 NVIDIA 平台主題"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 為代理式 AI 系統運用 NVIDIA 的 AI 硬體與軟體平台】平台主題涵蓋用於代理系統的 NVIDIA AI 硬體與軟體。[EN] The platform topic covers NVIDIA AI hardware and software for agentic systems.",
+      "rationales": {
+        "A": "【正確 (A)：為代理式 AI 系統運用 NVIDIA 的 AI 硬體與軟體平台】平台主題涵蓋用於代理系統的 NVIDIA AI 硬體與軟體。[EN] The platform topic covers NVIDIA AI hardware and software for agentic systems.",
+        "B": "【錯誤 (B)：僅運用辦公室印表機】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅運用機架油漆】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有列出 NVIDIA 平台主題】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Leveraging NVIDIA’s AI hardware and software platforms for agentic AI systems.\"【核心考點解析】平台主題涵蓋用於代理系統的 NVIDIA AI 硬體與軟體。",
+      "source": "【官方文件名稱】NVIDIA Agentic AI Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md",
+      "breakdown": "【題幹破題關鍵字】平台領域包含運用 NVIDIA AI 硬體與軟體 (Platform Topics Include NVIDIA AI Hardware and Software)【正確對應操作】(A) 為代理式 AI 系統運用 NVIDIA 的 AI 硬體與軟體平台【誘答選項排除解析】• (B) 僅運用辦公室印表機：與引用來源不符。• (C) 僅運用機架油漆：與引用來源不符。• (D) 沒有列出 NVIDIA 平台主題：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_007",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-007",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 部署與擴展 (Deployment and Scaling)",
+      "sub": "7.1 維運與擴展代理系統 (Operationalizing and Scaling Agent Systems)",
+      "topic": "部署領域包含將代理系統投入維運並擴展 (Deployment Includes Operationalizing and Scaling Agent Systems)",
+      "qEn": "What does the NCP-AAI Deployment and Scaling topic cover?",
+      "qZh": "NCP-AAI 的 Deployment and Scaling 主題涵蓋什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Operationalizing and scaling agentic systems",
+          "zh": "將代理系統投入維運並加以擴展"
+        },
+        {
+          "k": "B",
+          "en": "Only labeling a single cable",
+          "zh": "僅標示單一纜線"
+        },
+        {
+          "k": "C",
+          "en": "Only photographing a rack",
+          "zh": "僅拍攝機架"
+        },
+        {
+          "k": "D",
+          "en": "Only disabling monitoring",
+          "zh": "僅停用監控"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 將代理系統投入維運並加以擴展】部署主題涵蓋將代理系統投入維運並擴展。[EN] The deployment topic covers operationalizing and scaling agentic systems.",
+      "rationales": {
+        "A": "【正確 (A)：將代理系統投入維運並加以擴展】部署主題涵蓋將代理系統投入維運並擴展。[EN] The deployment topic covers operationalizing and scaling agentic systems.",
+        "B": "【錯誤 (B)：僅標示單一纜線】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅拍攝機架】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅停用監控】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Operationalizing and scaling agentic systems.\"【核心考點解析】部署主題涵蓋將代理系統投入維運並擴展。",
+      "source": "【官方文件名稱】NVIDIA Agentic AI Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md",
+      "breakdown": "【題幹破題關鍵字】部署領域包含將代理系統投入維運並擴展 (Deployment Includes Operationalizing and Scaling Agent Systems)【正確對應操作】(A) 將代理系統投入維運並加以擴展【誘答選項排除解析】• (B) 僅標示單一纜線：與引用來源不符。• (C) 僅拍攝機架：與引用來源不符。• (D) 僅停用監控：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_008",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-008",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 評估與調校 (Evaluation and Tuning)",
+      "sub": "8.1 衡量、比較與最佳化代理效能 (Measure, Compare, and Optimize Agent Performance)",
+      "topic": "評估領域包含衡量、比較與最佳化代理效能 (Evaluation Includes Measuring, Comparing, and Optimizing Agent Performance)",
+      "qEn": "What does the NCP-AAI Evaluation and Tuning topic cover?",
+      "qZh": "NCP-AAI 的 Evaluation and Tuning 主題涵蓋什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Measuring, comparing, and optimizing agent performance",
+          "zh": "衡量、比較並最佳化代理效能"
+        },
+        {
+          "k": "B",
+          "en": "Measuring only rack temperature once",
+          "zh": "僅測量一次機架溫度"
+        },
+        {
+          "k": "C",
+          "en": "Comparing only cable colors",
+          "zh": "僅比較纜線顏色"
+        },
+        {
+          "k": "D",
+          "en": "Skipping all evaluation",
+          "zh": "略過所有評估"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 衡量、比較並最佳化代理效能】評估主題涵蓋衡量、比較並最佳化代理效能。[EN] The evaluation topic covers measuring, comparing, and optimizing agent performance.",
+      "rationales": {
+        "A": "【正確 (A)：衡量、比較並最佳化代理效能】評估主題涵蓋衡量、比較並最佳化代理效能。[EN] The evaluation topic covers measuring, comparing, and optimizing agent performance.",
+        "B": "【錯誤 (B)：僅測量一次機架溫度】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅比較纜線顏色】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：略過所有評估】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Measuring, comparing, and optimizing agent performance.\"【核心考點解析】評估主題涵蓋衡量、比較並最佳化代理效能。",
+      "source": "【官方文件名稱】NVIDIA Agentic AI Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md",
+      "breakdown": "【題幹破題關鍵字】評估領域包含衡量、比較與最佳化代理效能 (Evaluation Includes Measuring, Comparing, and Optimizing Agent Performance)【正確對應操作】(A) 衡量、比較並最佳化代理效能【誘答選項排除解析】• (B) 僅測量一次機架溫度：與引用來源不符。• (C) 僅比較纜線顏色：與引用來源不符。• (D) 略過所有評估：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_009",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-009",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "9.0 安全、倫理與合規 (Safety, Ethics, and Compliance)",
+      "sub": "9.2 NeMo Guardrails 的事件模型 (NeMo Guardrails Event Model)",
+      "topic": "Colang 以事件流實作護欄 (Colang Implements Guardrails over an Event Stream)",
+      "qEn": "How does the NeMo Guardrails Colang guide describe the interaction between an application and an LLM?",
+      "qZh": "NeMo Guardrails 的 Colang 指南如何描述應用與 LLM 之間的互動？",
+      "options": [
+        {
+          "k": "A",
+          "en": "As an event-driven interaction, with the guardrails layer recognizing and enforcing patterns in the event stream",
+          "zh": "作為事件驅動的互動，由 guardrails 層辨識並強制事件流中的模式"
+        },
+        {
+          "k": "B",
+          "en": "As a rack power sequence only",
+          "zh": "僅作為機架上電順序"
+        },
+        {
+          "k": "C",
+          "en": "As an InfiniBand credit loop only",
+          "zh": "僅作為 InfiniBand credit loop"
+        },
+        {
+          "k": "D",
+          "en": "As a CUDA driver install only",
+          "zh": "僅作為 CUDA 驅動安裝"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 作為事件驅動的互動，由 guardrails 層辨識並強制事件流中的模式】Colang 將應用與 LLM 的互動建模為事件，並由 guardrails 辨識與強制。[EN] Colang models the application-LLM interaction as events that guardrails recognize and enforce.",
+      "rationales": {
+        "A": "【正確 (A)：作為事件驅動的互動，由 guardrails 層辨識並強制事件流中的模式】Colang 將應用與 LLM 的互動建模為事件，並由 guardrails 辨識與強制。[EN] Colang models the application-LLM interaction as events that guardrails recognize and enforce.",
+        "B": "【錯誤 (B)：僅作為機架上電順序】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅作為 InfiniBand credit loop】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅作為 CUDA 驅動安裝】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"the evolution of a system is modeled as a series of events, with the guardrails layer responsible for recognizing and enforcing patterns within the stream.\"【核心考點解析】Colang 將應用與 LLM 的互動建模為事件，並由 guardrails 辨識與強制。",
+      "source": "【官方文件名稱】NVIDIA NeMo Guardrails Colang Guide【官方文件網址】https://docs.nvidia.com/nemo/guardrails/configure-guardrails/colang【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/nemo/guardrails/configure-guardrails/colang",
+      "breakdown": "【題幹破題關鍵字】Colang 以事件流實作護欄 (Colang Implements Guardrails over an Event Stream)【正確對應操作】(A) 作為事件驅動的互動，由 guardrails 層辨識並強制事件流中的模式【誘答選項排除解析】• (B) 僅作為機架上電順序：與引用來源不符。• (C) 僅作為 InfiniBand credit loop：與引用來源不符。• (D) 僅作為 CUDA 驅動安裝：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AAI-2027_010",
+      "status": "pending",
+      "sheetId": "draft-ncp-aai-010",
+      "track": "AAI",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 代理開發 (Agent Development)",
+      "sub": "10.1 目前 NIM 服務 (Current NIM Serving)",
+      "topic": "NIM LLM 可用於聊天機器人與虛擬助理 (NIM LLM Can Be Used for Chatbots and Virtual Assistants)",
+      "qEn": "Which deployment use case is listed on the current NIM for LLM and VLM overview?",
+      "qZh": "目前的 NIM for LLM and VLM 概述列出哪一項部署使用案例？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Build Chatbots and Virtual Assistants",
+          "zh": "建置聊天機器人與虛擬助理"
+        },
+        {
+          "k": "B",
+          "en": "Build only rack power shelves",
+          "zh": "僅建置機架電源架"
+        },
+        {
+          "k": "C",
+          "en": "Build only InfiniBand cables",
+          "zh": "僅建置 InfiniBand 纜線"
+        },
+        {
+          "k": "D",
+          "en": "Build only OpenUSD materials",
+          "zh": "僅建置 OpenUSD 材質"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 建置聊天機器人與虛擬助理】NIM 概述將聊天機器人與虛擬助理列為使用案例。[EN] The NIM overview lists chatbots and virtual assistants as a use case.",
+      "rationales": {
+        "A": "【正確 (A)：建置聊天機器人與虛擬助理】NIM 概述將聊天機器人與虛擬助理列為使用案例。[EN] The NIM overview lists chatbots and virtual assistants as a use case.",
+        "B": "【錯誤 (B)：僅建置機架電源架】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅建置 InfiniBand 纜線】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅建置 OpenUSD 材質】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Build Chatbots and Virtual Assistants. Deliver human-like language understanding and responsiveness in conversational applications.\"【核心考點解析】NIM 概述將聊天機器人與虛擬助理列為使用案例。",
+      "source": "【官方文件名稱】NVIDIA NIM for LLM and VLM Overview【官方文件網址】https://docs.nvidia.com/nim/large-language-models/about-nim-llm/overview【題目資訊】認證代號：NCP-AAI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/nim/large-language-models/about-nim-llm/overview",
+      "breakdown": "【題幹破題關鍵字】NIM LLM 可用於聊天機器人與虛擬助理 (NIM LLM Can Be Used for Chatbots and Virtual Assistants)【正確對應操作】(A) 建置聊天機器人與虛擬助理【誘答選項排除解析】• (B) 僅建置機架電源架：與引用來源不符。• (C) 僅建置 InfiniBand 纜線：與引用來源不符。• (D) 僅建置 OpenUSD 材質：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

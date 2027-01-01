@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCP-AIO-1",
+  "track": "AIO",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCP-AIO-2027_001",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-001",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 安裝與部署 (Installation and Deployment)",
+      "sub": "1.1 Mission Control 支援平台 (Mission Control Supported Platforms)",
+      "topic": "Mission Control 安裝於 DGX B200/B300 與 GB200/GB300 (Mission Control on DGX B200/B300 and GB200/GB300)",
+      "qEn": "On which systems does the Mission Control installation guide say the software is deployed, and what is the status of Vera Rubin NVL72 in that guide?",
+      "qZh": "Mission Control 安裝指南指出軟體部署在哪些系統上？該指南對 Vera Rubin NVL72 的狀態如何描述？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only DGX A100 systems",
+          "zh": "僅 DGX A100 系統"
+        },
+        {
+          "k": "B",
+          "en": "NVIDIA DGX B200/B300 and GB200/GB300 NVL72 systems, with early access support for Vera Rubin NVL72",
+          "zh": "NVIDIA DGX B200/B300 與 GB200/GB300 NVL72 系統，並對 Vera Rubin NVL72 提供早期存取支援"
+        },
+        {
+          "k": "C",
+          "en": "Only laptop GPUs",
+          "zh": "僅筆記型電腦 GPU"
+        },
+        {
+          "k": "D",
+          "en": "Only Ethernet switches with no GPU systems",
+          "zh": "僅乙太網路交換器，不含 GPU 系統"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — NVIDIA DGX B200/B300 與 GB200/GB300 NVL72 系統，並對 Vera Rubin NVL72 提供早期存取支援】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300，Vera Rubin NVL72 為早期存取。[EN] Mission Control 2.5 installs on DGX B200/B300 and GB200/GB300, with Vera Rubin NVL72 in early access.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅 DGX A100 系統】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：NVIDIA DGX B200/B300 與 GB200/GB300 NVL72 系統，並對 Vera Rubin NVL72 提供早期存取支援】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300，Vera Rubin NVL72 為早期存取。[EN] Mission Control 2.5 installs on DGX B200/B300 and GB200/GB300, with Vera Rubin NVL72 in early access.",
+        "C": "【錯誤 (C)：僅筆記型電腦 GPU】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅乙太網路交換器，不含 GPU 系統】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"This installation guide provides step-by-step instructions for deploying and configuring NVIDIA Mission Control software on NVIDIA DGX B200/B300 and GB200/GB300 NVL72 systems, with early access support for Vera Rubin NVL72.\"【核心考點解析】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300，Vera Rubin NVL72 為早期存取。",
+      "source": "【官方文件名稱】NVIDIA Mission Control Introduction【官方文件網址】https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction",
+      "breakdown": "【題幹破題關鍵字】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300 (Mission Control on DGX B200/B300 and GB200/GB300)【正確對應操作】(B) NVIDIA DGX B200/B300 與 GB200/GB300 NVL72 系統，並對 Vera Rubin NVL72 提供早期存取支援【誘答選項排除解析】• (A) 僅 DGX A100 系統：與引用來源不符。• (C) 僅筆記型電腦 GPU：與引用來源不符。• (D) 僅乙太網路交換器，不含 GPU 系統：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_002",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-002",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 管理 (Administration)",
+      "sub": "2.1 BCM 在 Mission Control 中的角色 (BCM Role in Mission Control)",
+      "topic": "BCM 提供 GUI、CLI 與 API (BCM Provides GUI, CLI, and API)",
+      "qEn": "According to the Mission Control introduction, which interfaces does Base Command Manager provide on the BCM head nodes?",
+      "qZh": "根據 Mission Control 簡介，BCM head node 上的 Base Command Manager 提供哪些介面？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only a serial console with no API",
+          "zh": "僅序列主控台，沒有 API"
+        },
+        {
+          "k": "B",
+          "en": "GUI (Base Command View), CLI (CMSH), and API interfaces",
+          "zh": "GUI（Base Command View）、CLI（CMSH）與 API 介面"
+        },
+        {
+          "k": "C",
+          "en": "Only a mobile game UI",
+          "zh": "僅行動遊戲介面"
+        },
+        {
+          "k": "D",
+          "en": "Only OpenUSD usdview",
+          "zh": "僅 OpenUSD usdview"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — GUI（Base Command View）、CLI（CMSH）與 API 介面】BCM head node 執行 Base Command Manager，提供 Base Command View、CMSH 與 API。[EN] BCM head nodes run Base Command Manager with Base Command View, CMSH, and API interfaces.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅序列主控台，沒有 API】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：GUI（Base Command View）、CLI（CMSH）與 API 介面】BCM head node 執行 Base Command Manager，提供 Base Command View、CMSH 與 API。[EN] BCM head nodes run Base Command Manager with Base Command View, CMSH, and API interfaces.",
+        "C": "【錯誤 (C)：僅行動遊戲介面】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 OpenUSD usdview】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"GUI (Base Command View), CLI (CMSH), and API interfaces\"【核心考點解析】BCM head node 執行 Base Command Manager，提供 Base Command View、CMSH 與 API。",
+      "source": "【官方文件名稱】NVIDIA Mission Control Introduction【官方文件網址】https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction",
+      "breakdown": "【題幹破題關鍵字】BCM 提供 GUI、CLI 與 API (BCM Provides GUI, CLI, and API)【正確對應操作】(B) GUI（Base Command View）、CLI（CMSH）與 API 介面【誘答選項排除解析】• (A) 僅序列主控台，沒有 API：與引用來源不符。• (C) 僅行動遊戲介面：與引用來源不符。• (D) 僅 OpenUSD usdview：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_003",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-003",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 工作負載管理 (Workload Management)",
+      "sub": "3.1 DCGM 監控 (DCGM Monitoring)",
+      "topic": "DCGM 用途 (Purpose of DCGM)",
+      "qEn": "What is NVIDIA DCGM designed to simplify, according to the DCGM overview?",
+      "qZh": "根據 DCGM 概述，NVIDIA DCGM 旨在簡化什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Compilation of CUDA kernels only",
+          "zh": "僅 CUDA kernel 編譯"
+        },
+        {
+          "k": "B",
+          "en": "Administration of NVIDIA datacenter GPUs in cluster and datacenter environments",
+          "zh": "叢集與資料中心環境中 NVIDIA 資料中心 GPU 的管理"
+        },
+        {
+          "k": "C",
+          "en": "Authoring of OpenUSD layers",
+          "zh": "OpenUSD layer 撰寫"
+        },
+        {
+          "k": "D",
+          "en": "Training of diffusion image models",
+          "zh": "擴散影像模型訓練"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 叢集與資料中心環境中 NVIDIA 資料中心 GPU 的管理】DCGM 簡化叢集與資料中心中 NVIDIA 資料中心 GPU 的管理。[EN] DCGM simplifies administration of NVIDIA datacenter GPUs in clusters and datacenters.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅 CUDA kernel 編譯】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：叢集與資料中心環境中 NVIDIA 資料中心 GPU 的管理】DCGM 簡化叢集與資料中心中 NVIDIA 資料中心 GPU 的管理。[EN] DCGM simplifies administration of NVIDIA datacenter GPUs in clusters and datacenters.",
+        "C": "【錯誤 (C)：OpenUSD layer 撰寫】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：擴散影像模型訓練】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The NVIDIA Data Center GPU Manager (DCGM) simplifies administration of NVIDIA Datacenter (previously Tesla) GPUs in cluster and datacenter environments.\"【核心考點解析】DCGM 簡化叢集與資料中心中 NVIDIA 資料中心 GPU 的管理。",
+      "source": "【官方文件名稱】NVIDIA DCGM Overview【官方文件網址】https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+      "breakdown": "【題幹破題關鍵字】DCGM 用途 (Purpose of DCGM)【正確對應操作】(B) 叢集與資料中心環境中 NVIDIA 資料中心 GPU 的管理【誘答選項排除解析】• (A) 僅 CUDA kernel 編譯：與引用來源不符。• (C) OpenUSD layer 撰寫：與引用來源不符。• (D) 擴散影像模型訓練：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_004",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-004",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 管理 (Administration)",
+      "sub": "2.2 MIG 設定 (MIG Configuration)",
+      "topic": "以 nvidia-smi 啟用 MIG (Enable MIG with nvidia-smi)",
+      "qEn": "Which command form does the MIG getting-started guide show for enabling MIG mode on a GPU?",
+      "qZh": "MIG 入門指南顯示用哪一種指令形式在 GPU 上啟用 MIG 模式？",
+      "options": [
+        {
+          "k": "A",
+          "en": "nvidia-smi -i <GPU IDs> -mig 1",
+          "zh": "nvidia-smi -i <GPU IDs> -mig 1"
+        },
+        {
+          "k": "B",
+          "en": "kubectl drain --all",
+          "zh": "kubectl drain --all"
+        },
+        {
+          "k": "C",
+          "en": "usdview --mig",
+          "zh": "usdview --mig"
+        },
+        {
+          "k": "D",
+          "en": "curl localhost:8000/v2/health/ready",
+          "zh": "curl localhost:8000/v2/health/ready"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — nvidia-smi -i <GPU IDs> -mig 1】MIG 指南顯示以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。[EN] The MIG guide shows nvidia-smi -i <GPU IDs> -mig 1 to enable MIG mode.",
+      "rationales": {
+        "A": "【正確 (A)：nvidia-smi -i <GPU IDs> -mig 1】MIG 指南顯示以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。[EN] The MIG guide shows nvidia-smi -i <GPU IDs> -mig 1 to enable MIG mode.",
+        "B": "【錯誤 (B)：kubectl drain --all】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：usdview --mig】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：curl localhost:8000/v2/health/ready】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"nvidia-smi -i <GPU IDs> -mig 1\"【核心考點解析】MIG 指南顯示以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。",
+      "source": "【官方文件名稱】Getting Started with MIG【官方文件網址】https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html",
+      "breakdown": "【題幹破題關鍵字】以 nvidia-smi 啟用 MIG (Enable MIG with nvidia-smi)【正確對應操作】(A) nvidia-smi -i <GPU IDs> -mig 1【誘答選項排除解析】• (B) kubectl drain --all：與引用來源不符。• (C) usdview --mig：與引用來源不符。• (D) curl localhost:8000/v2/health/ready：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_005",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-005",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 疑難排解與最佳化 (Troubleshooting and Optimization)",
+      "sub": "4.1 Fabric Manager 服務 (Fabric Manager Service)",
+      "topic": "Fabric Manager 以 nvidia-fabricmanager 服務執行 (Fabric Manager Runs as nvidia-fabricmanager)",
+      "qEn": "How is the Fabric Manager core component run on Linux, according to the Fabric Manager guide?",
+      "qZh": "根據 Fabric Manager 指南，Linux 上 Fabric Manager 核心元件如何執行？",
+      "options": [
+        {
+          "k": "A",
+          "en": "As a browser extension",
+          "zh": "作為瀏覽器擴充功能"
+        },
+        {
+          "k": "B",
+          "en": "As a standalone executable registered as the nvidia-fabricmanager system service",
+          "zh": "作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務"
+        },
+        {
+          "k": "C",
+          "en": "Only inside a TensorRT engine",
+          "zh": "僅在 TensorRT engine 內"
+        },
+        {
+          "k": "D",
+          "en": "As an OpenUSD plugin",
+          "zh": "作為 OpenUSD 外掛"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務】Fabric Manager 以守護行程執行，並註冊為 nvidia-fabricmanager 服務。[EN] Fabric Manager runs as a daemon registered as the nvidia-fabricmanager service.",
+      "rationales": {
+        "A": "【錯誤 (A)：作為瀏覽器擴充功能】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務】Fabric Manager 以守護行程執行，並註冊為 nvidia-fabricmanager 服務。[EN] Fabric Manager runs as a daemon registered as the nvidia-fabricmanager service.",
+        "C": "【錯誤 (C)：僅在 TensorRT engine 內】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：作為 OpenUSD 外掛】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The FM installation package installs the required core components and registers the daemon as the nvidia-fabricmanager system service.\"【核心考點解析】Fabric Manager 以守護行程執行，並註冊為 nvidia-fabricmanager 服務。",
+      "source": "【官方文件名稱】NVIDIA Fabric Manager User Guide【官方文件網址】https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html",
+      "breakdown": "【題幹破題關鍵字】Fabric Manager 以 nvidia-fabricmanager 服務執行 (Fabric Manager Runs as nvidia-fabricmanager)【正確對應操作】(B) 作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務【誘答選項排除解析】• (A) 作為瀏覽器擴充功能：與引用來源不符。• (C) 僅在 TensorRT engine 內：與引用來源不符。• (D) 作為 OpenUSD 外掛：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_006",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-006",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 工作負載管理 (Workload Management)",
+      "sub": "3.2 NCP-AIO 實作環境 (NCP-AIO Hands-on Environment)",
+      "topic": "實作需熟悉 Slurm、Kubernetes 與 BCM (Hands-on Requires Slurm, Kubernetes, and BCM)",
+      "qEn": "Which tools does the NCP-AIO exam page say a candidate should be comfortable using during the hands-on lab?",
+      "qZh": "NCP-AIO 考試頁面指出，考生在實作實驗中應能熟練使用哪些工具？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only spreadsheet macros",
+          "zh": "僅試算表巨集"
+        },
+        {
+          "k": "B",
+          "en": "Slurm, Kubernetes, and Base Command Manager",
+          "zh": "Slurm、Kubernetes 與 Base Command Manager"
+        },
+        {
+          "k": "C",
+          "en": "Only Photoshop",
+          "zh": "僅 Photoshop"
+        },
+        {
+          "k": "D",
+          "en": "Only a packet sniffer on a laptop",
+          "zh": "僅筆記型電腦上的封包擷取工具"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — Slurm、Kubernetes 與 Base Command Manager】NCP-AIO 實作要求熟悉 Slurm、Kubernetes 與 Base Command Manager。[EN] The NCP-AIO lab expects Slurm, Kubernetes, and Base Command Manager skills.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅試算表巨集】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：Slurm、Kubernetes 與 Base Command Manager】NCP-AIO 實作要求熟悉 Slurm、Kubernetes 與 Base Command Manager。[EN] The NCP-AIO lab expects Slurm, Kubernetes, and Base Command Manager skills.",
+        "C": "【錯誤 (C)：僅 Photoshop】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅筆記型電腦上的封包擷取工具】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"you should be comfortable using a Linux command-line interface operating on live clusters using Slurm, Kubernetes, and Base Command Manager.\"【核心考點解析】NCP-AIO 實作要求熟悉 Slurm、Kubernetes 與 Base Command Manager。",
+      "source": "【官方文件名稱】NVIDIA AI Operations Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
+      "breakdown": "【題幹破題關鍵字】實作需熟悉 Slurm、Kubernetes 與 BCM (Hands-on Requires Slurm, Kubernetes, and BCM)【正確對應操作】(B) Slurm、Kubernetes 與 Base Command Manager【誘答選項排除解析】• (A) 僅試算表巨集：與引用來源不符。• (C) 僅 Photoshop：與引用來源不符。• (D) 僅筆記型電腦上的封包擷取工具：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_007",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-007",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 安裝與部署 (Installation and Deployment)",
+      "sub": "1.2 Kubernetes 上的 GPU Operator (GPU Operator on Kubernetes)",
+      "topic": "Mission Control 使用者 Kubernetes 節點包含 GPU Operator (User Kubernetes Nodes Include GPU Operator)",
+      "qEn": "On the Mission Control B200/B300 architecture, which common Kubernetes service is listed on the user Kubernetes nodes together with DRA and Network Operator?",
+      "qZh": "在 Mission Control 的 B200/B300 架構中，使用者 Kubernetes 節點與 DRA、Network Operator 一起列出的常見 Kubernetes 服務是哪一項？",
+      "options": [
+        {
+          "k": "A",
+          "en": "GPU Operator",
+          "zh": "GPU Operator"
+        },
+        {
+          "k": "B",
+          "en": "OpenUSD Hydra",
+          "zh": "OpenUSD Hydra"
+        },
+        {
+          "k": "C",
+          "en": "Riva TTS only",
+          "zh": "僅 Riva TTS"
+        },
+        {
+          "k": "D",
+          "en": "A desktop display server",
+          "zh": "桌面顯示伺服器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — GPU Operator】使用者 Kubernetes 節點列出 GPU Operator、DRA 與 Network Operator。[EN] User Kubernetes nodes list GPU Operator, DRA, and Network Operator.",
+      "rationales": {
+        "A": "【正確 (A)：GPU Operator】使用者 Kubernetes 節點列出 GPU Operator、DRA 與 Network Operator。[EN] User Kubernetes nodes list GPU Operator, DRA, and Network Operator.",
+        "B": "【錯誤 (B)：OpenUSD Hydra】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅 Riva TTS】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：桌面顯示伺服器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Common Kubernetes services, including GPU Operator, DRA, and Network Operator\"【核心考點解析】使用者 Kubernetes 節點列出 GPU Operator、DRA 與 Network Operator。",
+      "source": "【官方文件名稱】NVIDIA Mission Control Introduction【官方文件網址】https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction",
+      "breakdown": "【題幹破題關鍵字】Mission Control 使用者 Kubernetes 節點包含 GPU Operator (User Kubernetes Nodes Include GPU Operator)【正確對應操作】(A) GPU Operator【誘答選項排除解析】• (B) OpenUSD Hydra：與引用來源不符。• (C) 僅 Riva TTS：與引用來源不符。• (D) 桌面顯示伺服器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_008",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-008",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 管理 (Administration)",
+      "sub": "2.3 Run:ai 與 Slurm (Run:ai and Slurm)",
+      "topic": "Mission Control 整合 Run:ai 與 Slurm (Mission Control Integrates Run:ai and Slurm)",
+      "qEn": "Which workload managers does the Mission Control key-features list say are integrated for GPU orchestration?",
+      "qZh": "Mission Control 主要功能列表指出，哪些工作負載管理器被整合用於 GPU 編排？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only cron jobs",
+          "zh": "僅 cron 工作"
+        },
+        {
+          "k": "B",
+          "en": "Run:ai and Slurm",
+          "zh": "Run:ai 與 Slurm"
+        },
+        {
+          "k": "C",
+          "en": "Only Hadoop YARN",
+          "zh": "僅 Hadoop YARN"
+        },
+        {
+          "k": "D",
+          "en": "Only a local Python script",
+          "zh": "僅本機 Python 指令稿"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — Run:ai 與 Slurm】Mission Control 整合 Run:ai 與 Slurm 以進行 GPU 編排。[EN] Mission Control integrates Run:ai and Slurm for GPU orchestration.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅 cron 工作】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：Run:ai 與 Slurm】Mission Control 整合 Run:ai 與 Slurm 以進行 GPU 編排。[EN] Mission Control integrates Run:ai and Slurm for GPU orchestration.",
+        "C": "【錯誤 (C)：僅 Hadoop YARN】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅本機 Python 指令稿】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Integrates Run:ai and Slurm workload managers for flexible GPU orchestration.\"【核心考點解析】Mission Control 整合 Run:ai 與 Slurm 以進行 GPU 編排。",
+      "source": "【官方文件名稱】NVIDIA Mission Control Introduction【官方文件網址】https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction",
+      "breakdown": "【題幹破題關鍵字】Mission Control 整合 Run:ai 與 Slurm (Mission Control Integrates Run:ai and Slurm)【正確對應操作】(B) Run:ai 與 Slurm【誘答選項排除解析】• (A) 僅 cron 工作：與引用來源不符。• (C) 僅 Hadoop YARN：與引用來源不符。• (D) 僅本機 Python 指令稿：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_009",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-009",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 安裝與部署 (Installation and Deployment)",
+      "sub": "1.3 GB300 機架前置條件 (GB300 Rack Prerequisites)",
+      "topic": "每個 GB200/GB300 NVL72 機架有 9 個 NVLink switch tray (Each GB200/GB300 NVL72 Rack Has 9 NVLink Switch Trays)",
+      "qEn": "Before installing Mission Control on GB200/GB300 systems, what does the guide require for each NVL72 rack?",
+      "qZh": "在 GB200/GB300 系統安裝 Mission Control 之前，指南對每個 NVL72 機架有何要求？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Each rack contains 2 NVLink switch trays",
+          "zh": "每個機架包含 2 個 NVLink switch tray"
+        },
+        {
+          "k": "B",
+          "en": "Each GB200/GB300 NVL72 rack contains 9 NVLink switch trays",
+          "zh": "每個 GB200/GB300 NVL72 機架包含 9 個 NVLink switch tray"
+        },
+        {
+          "k": "C",
+          "en": "NVLink switch trays are optional and unused",
+          "zh": "NVLink switch tray 為選配且不使用"
+        },
+        {
+          "k": "D",
+          "en": "Each rack contains 72 separate Ethernet switches",
+          "zh": "每個機架包含 72 台獨立乙太網路交換器"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 每個 GB200/GB300 NVL72 機架包含 9 個 NVLink switch tray】Mission Control 前置條件要求每個 GB200/GB300 NVL72 機架有 9 個 NVLink switch tray。[EN] The Mission Control prerequisites require 9 NVLink switch trays in each GB200/GB300 NVL72 rack.",
+      "rationales": {
+        "A": "【錯誤 (A)：每個機架包含 2 個 NVLink switch tray】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：每個 GB200/GB300 NVL72 機架包含 9 個 NVLink switch tray】Mission Control 前置條件要求每個 GB200/GB300 NVL72 機架有 9 個 NVLink switch tray。[EN] The Mission Control prerequisites require 9 NVLink switch trays in each GB200/GB300 NVL72 rack.",
+        "C": "【錯誤 (C)：NVLink switch tray 為選配且不使用】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：每個機架包含 72 台獨立乙太網路交換器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Each GB200/GB300 NVL72 rack contains 9 NVLink switch trays\"【核心考點解析】Mission Control 前置條件要求每個 GB200/GB300 NVL72 機架有 9 個 NVLink switch tray。",
+      "source": "【官方文件名稱】NVIDIA Mission Control Introduction【官方文件網址】https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction",
+      "breakdown": "【題幹破題關鍵字】每個 GB200/GB300 NVL72 機架有 9 個 NVLink switch tray (Each GB200/GB300 NVL72 Rack Has 9 NVLink Switch Trays)【正確對應操作】(B) 每個 GB200/GB300 NVL72 機架包含 9 個 NVLink switch tray【誘答選項排除解析】• (A) 每個機架包含 2 個 NVLink switch tray：與引用來源不符。• (C) NVLink switch tray 為選配且不使用：與引用來源不符。• (D) 每個機架包含 72 台獨立乙太網路交換器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIO-2027_010",
+      "status": "pending",
+      "sheetId": "draft-ncp-aio-010",
+      "track": "AIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 工作負載管理 (Workload Management)",
+      "sub": "3.3 DCGM 與 Fabric Manager 的關係 (DCGM and Fabric Manager)",
+      "topic": "DCGM 2.x 起 Fabric Manager 為獨立元件 (Fabric Manager Separate from DCGM 2.x)",
+      "qEn": "What does the current DCGM overview say about Fabric Manager as of DCGM v2.x?",
+      "qZh": "目前的 DCGM 概述如何說明 DCGM v2.x 之後的 Fabric Manager？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Fabric Manager is still bundled inside every DCGM package",
+          "zh": "Fabric Manager 仍內建於每一個 DCGM 套件"
+        },
+        {
+          "k": "B",
+          "en": "DCGM no longer includes Fabric Manager, which is a separate component that needs to be installed for NVSwitch based systems",
+          "zh": "DCGM 不再包含 Fabric Manager；在以 NVSwitch 為基礎的系統上需另外安裝此獨立元件"
+        },
+        {
+          "k": "C",
+          "en": "Fabric Manager was renamed to nvidia-smi",
+          "zh": "Fabric Manager 已更名為 nvidia-smi"
+        },
+        {
+          "k": "D",
+          "en": "Fabric Manager is only a Grafana dashboard",
+          "zh": "Fabric Manager 只是 Grafana 儀表板"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — DCGM 不再包含 Fabric Manager；在以 NVSwitch 為基礎的系統上需另外安裝此獨立元件】從 DCGM v2.x 起，NVSwitch 系統需另外安裝 Fabric Manager。[EN] From DCGM v2.x, Fabric Manager is a separate install for NVSwitch systems.",
+      "rationales": {
+        "A": "【錯誤 (A)：Fabric Manager 仍內建於每一個 DCGM 套件】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：DCGM 不再包含 Fabric Manager；在以 NVSwitch 為基礎的系統上需另外安裝此獨立元件】從 DCGM v2.x 起，NVSwitch 系統需另外安裝 Fabric Manager。[EN] From DCGM v2.x, Fabric Manager is a separate install for NVSwitch systems.",
+        "C": "【錯誤 (C)：Fabric Manager 已更名為 nvidia-smi】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：Fabric Manager 只是 Grafana 儀表板】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"As of v2.x, DCGM no longer includes the Fabric Manager, which is a separate component that needs to be installed for NVSwitch based systems.\"【核心考點解析】從 DCGM v2.x 起，NVSwitch 系統需另外安裝 Fabric Manager。",
+      "source": "【官方文件名稱】NVIDIA DCGM Overview【官方文件網址】https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+      "breakdown": "【題幹破題關鍵字】DCGM 2.x 起 Fabric Manager 為獨立元件 (Fabric Manager Separate from DCGM 2.x)【正確對應操作】(B) DCGM 不再包含 Fabric Manager；在以 NVSwitch 為基礎的系統上需另外安裝此獨立元件【誘答選項排除解析】• (A) Fabric Manager 仍內建於每一個 DCGM 套件：與引用來源不符。• (C) Fabric Manager 已更名為 nvidia-smi：與引用來源不符。• (D) Fabric Manager 只是 Grafana 儀表板：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

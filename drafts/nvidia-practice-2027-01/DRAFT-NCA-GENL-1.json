@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCA-GENL-1",
+  "track": "NCA-GENL",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCA-GENL-2027_001",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-001",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
+      "sub": "1.1 RAG 使用案例 (RAG Use Cases)",
+      "topic": "建立 RAG、聊天機器人與摘要器 (Build RAG, Chatbots, and Summarizers)",
+      "qEn": "Which LLM use cases are named on the NCA-GENL exam page?",
+      "qZh": "NCA-GENL 考試頁面點名哪些 LLM 使用案例？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only printer spooling",
+          "zh": "僅印表機佇列"
+        },
+        {
+          "k": "B",
+          "en": "Retrieval-augmented generation (RAG), chatbots, and summarizers",
+          "zh": "檢索增強生成（RAG）、聊天機器人與摘要器"
+        },
+        {
+          "k": "C",
+          "en": "Only InfiniBand subnet management",
+          "zh": "僅 InfiniBand 子網管理"
+        },
+        {
+          "k": "D",
+          "en": "Only rack busbar installation",
+          "zh": "僅機架匯流排安裝"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 檢索增強生成（RAG）、聊天機器人與摘要器】NCA-GENL 主題點名 RAG、聊天機器人與摘要器。[EN] The NCA-GENL topics name RAG, chatbots, and summarizers.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅印表機佇列】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：檢索增強生成（RAG）、聊天機器人與摘要器】NCA-GENL 主題點名 RAG、聊天機器人與摘要器。[EN] The NCA-GENL topics name RAG, chatbots, and summarizers.",
+        "C": "【錯誤 (C)：僅 InfiniBand 子網管理】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅機架匯流排安裝】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Build LLM use cases such as retrieval-augmented generation (RAG), chatbots, and summarizers.\"【核心考點解析】NCA-GENL 主題點名 RAG、聊天機器人與摘要器。",
+      "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "breakdown": "【題幹破題關鍵字】建立 RAG、聊天機器人與摘要器 (Build RAG, Chatbots, and Summarizers)【正確對應操作】(B) 檢索增強生成（RAG）、聊天機器人與摘要器【誘答選項排除解析】• (A) 僅印表機佇列：與引用來源不符。• (C) 僅 InfiniBand 子網管理：與引用來源不符。• (D) 僅機架匯流排安裝：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_002",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-002",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
+      "sub": "1.2 文字嵌入 (Text Embeddings)",
+      "topic": "選擇並使用模型建立文字嵌入 (Select and Use Models to Create Text Embeddings)",
+      "qEn": "Which embedding task is listed on the NCA-GENL page?",
+      "qZh": "NCA-GENL 頁面列出哪一項嵌入工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Select and use models to create text embeddings",
+          "zh": "選擇並使用模型建立文字嵌入"
+        },
+        {
+          "k": "B",
+          "en": "Create embeddings only from rack temperatures",
+          "zh": "僅從機架溫度建立嵌入"
+        },
+        {
+          "k": "C",
+          "en": "Avoid embeddings in every RAG pipeline",
+          "zh": "在每個 RAG 流程中避免使用嵌入"
+        },
+        {
+          "k": "D",
+          "en": "Store embeddings only as HDMI signals",
+          "zh": "僅以 HDMI 訊號儲存嵌入"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 選擇並使用模型建立文字嵌入】考試主題包含選擇模型以建立文字嵌入。[EN] The exam topics include selecting models to create text embeddings.",
+      "rationales": {
+        "A": "【正確 (A)：選擇並使用模型建立文字嵌入】考試主題包含選擇模型以建立文字嵌入。[EN] The exam topics include selecting models to create text embeddings.",
+        "B": "【錯誤 (B)：僅從機架溫度建立嵌入】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：在每個 RAG 流程中避免使用嵌入】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅以 HDMI 訊號儲存嵌入】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Select and use models to create text embeddings.\"【核心考點解析】考試主題包含選擇模型以建立文字嵌入。",
+      "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "breakdown": "【題幹破題關鍵字】選擇並使用模型建立文字嵌入 (Select and Use Models to Create Text Embeddings)【正確對應操作】(A) 選擇並使用模型建立文字嵌入【誘答選項排除解析】• (B) 僅從機架溫度建立嵌入：與引用來源不符。• (C) 在每個 RAG 流程中避免使用嵌入：與引用來源不符。• (D) 僅以 HDMI 訊號儲存嵌入：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_003",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-003",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
+      "sub": "1.3 提示工程 (Prompt Engineering)",
+      "topic": "使用提示工程原則撰寫提示 (Use Prompt Engineering Principles)",
+      "qEn": "Which prompting task is listed on the NCA-GENL page?",
+      "qZh": "NCA-GENL 頁面列出哪一項提示工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Use prompt engineering principles to create prompts to achieve desired results",
+          "zh": "使用提示工程原則撰寫提示，以達成預期結果"
+        },
+        {
+          "k": "B",
+          "en": "Never change a prompt after the first attempt",
+          "zh": "第一次嘗試後絕不修改提示"
+        },
+        {
+          "k": "C",
+          "en": "Use prompts only to configure rPDUs",
+          "zh": "僅用提示設定 rPDU"
+        },
+        {
+          "k": "D",
+          "en": "Replace all prompts with cable labels",
+          "zh": "以纜線標籤取代所有提示"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 使用提示工程原則撰寫提示，以達成預期結果】NCA-GENL 包含使用提示工程原則撰寫提示。[EN] NCA-GENL includes using prompt engineering principles to create prompts.",
+      "rationales": {
+        "A": "【正確 (A)：使用提示工程原則撰寫提示，以達成預期結果】NCA-GENL 包含使用提示工程原則撰寫提示。[EN] NCA-GENL includes using prompt engineering principles to create prompts.",
+        "B": "【錯誤 (B)：第一次嘗試後絕不修改提示】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅用提示設定 rPDU】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：以纜線標籤取代所有提示】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Use prompt engineering principles to create prompts to achieve desired results.\"【核心考點解析】NCA-GENL 包含使用提示工程原則撰寫提示。",
+      "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "breakdown": "【題幹破題關鍵字】使用提示工程原則撰寫提示 (Use Prompt Engineering Principles)【正確對應操作】(A) 使用提示工程原則撰寫提示，以達成預期結果【誘答選項排除解析】• (B) 第一次嘗試後絕不修改提示：與引用來源不符。• (C) 僅用提示設定 rPDU：與引用來源不符。• (D) 以纜線標籤取代所有提示：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_004",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-004",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 實驗 (Experimentation)",
+      "sub": "3.1 資料準備 (Data Preparation)",
+      "topic": "為預訓練、微調與 RLHF 準備資料集 (Prepare Datasets for Pretraining, Fine-Tuning, and RLHF)",
+      "qEn": "Which dataset-preparation task is listed under NCA-GENL Experimentation?",
+      "qZh": "NCA-GENL 的 Experimentation 列出哪一項資料準備工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Assist in preparing large datasets for pretraining, fine-tuning, and RLHF",
+          "zh": "協助為預訓練、微調與 RLHF 準備大型資料集"
+        },
+        {
+          "k": "B",
+          "en": "Prepare only cooling-loop water samples",
+          "zh": "僅準備冷卻迴路水樣"
+        },
+        {
+          "k": "C",
+          "en": "Prepare only fiber end-face photos",
+          "zh": "僅準備光纖端面照片"
+        },
+        {
+          "k": "D",
+          "en": "Skip all dataset preparation",
+          "zh": "略過所有資料集準備"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 協助為預訓練、微調與 RLHF 準備大型資料集】實驗主題包含為預訓練、微調與 RLHF 準備資料集。[EN] The experimentation topics include preparing datasets for pretraining, fine-tuning, and RLHF.",
+      "rationales": {
+        "A": "【正確 (A)：協助為預訓練、微調與 RLHF 準備大型資料集】實驗主題包含為預訓練、微調與 RLHF 準備資料集。[EN] The experimentation topics include preparing datasets for pretraining, fine-tuning, and RLHF.",
+        "B": "【錯誤 (B)：僅準備冷卻迴路水樣】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅準備光纖端面照片】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：略過所有資料集準備】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Assist in preparing (e.g., scraping, tokenization) large datasets for pretraining, fine-tuning, and RLHF.\"【核心考點解析】實驗主題包含為預訓練、微調與 RLHF 準備資料集。",
+      "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "breakdown": "【題幹破題關鍵字】為預訓練、微調與 RLHF 準備資料集 (Prepare Datasets for Pretraining, Fine-Tuning, and RLHF)【正確對應操作】(A) 協助為預訓練、微調與 RLHF 準備大型資料集【誘答選項排除解析】• (B) 僅準備冷卻迴路水樣：與引用來源不符。• (C) 僅準備光纖端面照片：與引用來源不符。• (D) 略過所有資料集準備：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_005",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-005",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "5.0 可信賴 AI (Trustworthy AI)",
+      "sub": "5.1 倫理原則 (Ethical Principles)",
+      "topic": "描述可信賴 AI 的倫理原則 (Describe the Ethical Principles of Trustworthy AI)",
+      "qEn": "Which trustworthy-AI task is listed on the NCA-GENL page?",
+      "qZh": "NCA-GENL 頁面列出哪一項可信賴 AI 工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Describe the ethical principles of trustworthy AI",
+          "zh": "描述可信賴 AI 的倫理原則"
+        },
+        {
+          "k": "B",
+          "en": "Ignore bias in every evaluation",
+          "zh": "在每次評估中忽略偏誤"
+        },
+        {
+          "k": "C",
+          "en": "Publish private user data without consent",
+          "zh": "未經同意公開私人使用者資料"
+        },
+        {
+          "k": "D",
+          "en": "Disable all evaluation",
+          "zh": "停用所有評估"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 描述可信賴 AI 的倫理原則】NCA-GENL 可信賴 AI 主題包含描述倫理原則。[EN] NCA-GENL trustworthy AI topics include describing ethical principles.",
+      "rationales": {
+        "A": "【正確 (A)：描述可信賴 AI 的倫理原則】NCA-GENL 可信賴 AI 主題包含描述倫理原則。[EN] NCA-GENL trustworthy AI topics include describing ethical principles.",
+        "B": "【錯誤 (B)：在每次評估中忽略偏誤】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：未經同意公開私人使用者資料】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：停用所有評估】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Describe the ethical principles of trustworthy AI.\"【核心考點解析】NCA-GENL 可信賴 AI 主題包含描述倫理原則。",
+      "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "breakdown": "【題幹破題關鍵字】描述可信賴 AI 的倫理原則 (Describe the Ethical Principles of Trustworthy AI)【正確對應操作】(A) 描述可信賴 AI 的倫理原則【誘答選項排除解析】• (B) 在每次評估中忽略偏誤：與引用來源不符。• (C) 未經同意公開私人使用者資料：與引用來源不符。• (D) 停用所有評估：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_006",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-006",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 軟體開發 (Software Development)",
+      "sub": "4.1 Triton 就緒檢查 (Triton Ready Check)",
+      "topic": "以 /v2/health/ready 確認 Triton 就緒 (Confirm Triton Readiness with /v2/health/ready)",
+      "qEn": "Which HTTP endpoint does the Triton quickstart use to verify that the server is ready?",
+      "qZh": "Triton 快速入門使用哪一個 HTTP 端點確認伺服器已就緒？",
+      "options": [
+        {
+          "k": "A",
+          "en": "localhost:8000/v2/health/ready",
+          "zh": "localhost:8000/v2/health/ready"
+        },
+        {
+          "k": "B",
+          "en": "localhost:22/ssh",
+          "zh": "localhost:22/ssh"
+        },
+        {
+          "k": "C",
+          "en": "localhost:53/dns",
+          "zh": "localhost:53/dns"
+        },
+        {
+          "k": "D",
+          "en": "localhost:25/smtp",
+          "zh": "localhost:25/smtp"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — localhost:8000/v2/health/ready】快速入門以 localhost:8000/v2/health/ready 檢查就緒狀態。[EN] The quickstart checks readiness at localhost:8000/v2/health/ready.",
+      "rationales": {
+        "A": "【正確 (A)：localhost:8000/v2/health/ready】快速入門以 localhost:8000/v2/health/ready 檢查就緒狀態。[EN] The quickstart checks readiness at localhost:8000/v2/health/ready.",
+        "B": "【錯誤 (B)：localhost:22/ssh】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：localhost:53/dns】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：localhost:25/smtp】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"curl -v localhost:8000/v2/health/ready. The HTTP request returns status 200 if Triton is ready.\"【核心考點解析】快速入門以 localhost:8000/v2/health/ready 檢查就緒狀態。",
+      "source": "【官方文件名稱】Triton Inference Server Quickstart【官方文件網址】https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/quickstart.html【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/quickstart.html",
+      "breakdown": "【題幹破題關鍵字】以 /v2/health/ready 確認 Triton 就緒 (Confirm Triton Readiness with /v2/health/ready)【正確對應操作】(A) localhost:8000/v2/health/ready【誘答選項排除解析】• (B) localhost:22/ssh：與引用來源不符。• (C) localhost:53/dns：與引用來源不符。• (D) localhost:25/smtp：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_007",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-007",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "5.0 可信賴 AI (Trustworthy AI)",
+      "sub": "5.2 NVIDIA 技術提升可信度 (NVIDIA Technologies for Trustworthiness)",
+      "topic": "說明如何用 NVIDIA 技術提升 AI 可信度 (Describe How NVIDIA Technologies Improve Trustworthiness)",
+      "qEn": "Which NVIDIA-related trustworthy-AI topic is listed on the NCA-GENL page?",
+      "qZh": "NCA-GENL 頁面列出哪一項與 NVIDIA 相關的可信賴 AI 主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Describe how to use NVIDIA and other technologies to improve AI trustworthiness",
+          "zh": "說明如何使用 NVIDIA 與其他技術提升 AI 可信度"
+        },
+        {
+          "k": "B",
+          "en": "Describe how to hide all model errors",
+          "zh": "說明如何隱藏所有模型錯誤"
+        },
+        {
+          "k": "C",
+          "en": "Describe how to disable logging",
+          "zh": "說明如何停用日誌"
+        },
+        {
+          "k": "D",
+          "en": "Describe how to skip human review in every case",
+          "zh": "說明如何在所有情況下略過人工審查"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 說明如何使用 NVIDIA 與其他技術提升 AI 可信度】該頁面包含使用 NVIDIA 技術提升可信度。[EN] The page includes using NVIDIA technologies to improve trustworthiness.",
+      "rationales": {
+        "A": "【正確 (A)：說明如何使用 NVIDIA 與其他技術提升 AI 可信度】該頁面包含使用 NVIDIA 技術提升可信度。[EN] The page includes using NVIDIA technologies to improve trustworthiness.",
+        "B": "【錯誤 (B)：說明如何隱藏所有模型錯誤】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：說明如何停用日誌】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：說明如何在所有情況下略過人工審查】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Describe how to use NVIDIA and other technologies to improve AI trustworthiness.\"【核心考點解析】該頁面包含使用 NVIDIA 技術提升可信度。",
+      "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "breakdown": "【題幹破題關鍵字】說明如何用 NVIDIA 技術提升 AI 可信度 (Describe How NVIDIA Technologies Improve Trustworthiness)【正確對應操作】(A) 說明如何使用 NVIDIA 與其他技術提升 AI 可信度【誘答選項排除解析】• (B) 說明如何隱藏所有模型錯誤：與引用來源不符。• (C) 說明如何停用日誌：與引用來源不符。• (D) 說明如何在所有情況下略過人工審查：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_008",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-008",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 軟體開發 (Software Development)",
+      "sub": "4.2 目前 LLM 服務 (Current LLM Serving)",
+      "topic": "目前 Triton 指南使用 LLM API / PyTorch backend (Current Triton Guide Uses the LLM API / PyTorch Backend)",
+      "qEn": "Which serving path does the current Triton LLM guide use instead of the deprecated engine-build workflow?",
+      "qZh": "目前的 Triton LLM 指南改用哪一種服務路徑，而不使用已棄用的 engine 建置流程？",
+      "options": [
+        {
+          "k": "A",
+          "en": "The modern LLM API / PyTorch backend",
+          "zh": "現代的 LLM API / PyTorch backend"
+        },
+        {
+          "k": "B",
+          "en": "Only the deprecated trtllm-build path",
+          "zh": "僅已棄用的 trtllm-build 路徑"
+        },
+        {
+          "k": "C",
+          "en": "A spreadsheet import",
+          "zh": "試算表匯入"
+        },
+        {
+          "k": "D",
+          "en": "An OpenUSD payload unload",
+          "zh": "OpenUSD payload 卸載"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 現代的 LLM API / PyTorch backend】目前指南使用 LLM API / PyTorch backend。[EN] The current guide uses the LLM API / PyTorch backend.",
+      "rationales": {
+        "A": "【正確 (A)：現代的 LLM API / PyTorch backend】目前指南使用 LLM API / PyTorch backend。[EN] The current guide uses the LLM API / PyTorch backend.",
+        "B": "【錯誤 (B)：僅已棄用的 trtllm-build 路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：試算表匯入】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：OpenUSD payload 卸載】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"This guide uses the modern LLM API / PyTorch backend instead.\"【核心考點解析】目前指南使用 LLM API / PyTorch backend。",
+      "source": "【官方文件名稱】Deploying an LLM with Triton and TRT-LLM【官方文件網址】https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html",
+      "breakdown": "【題幹破題關鍵字】目前 Triton 指南使用 LLM API / PyTorch backend (Current Triton Guide Uses the LLM API / PyTorch Backend)【正確對應操作】(A) 現代的 LLM API / PyTorch backend【誘答選項排除解析】• (B) 僅已棄用的 trtllm-build 路徑：與引用來源不符。• (C) 試算表匯入：與引用來源不符。• (D) OpenUSD payload 卸載：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_009",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-009",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 實驗 (Experimentation)",
+      "sub": "3.2 RLHF 資料蒐集 (RLHF Data Collection)",
+      "topic": "可能參與人類受試者的 RLHF 資料蒐集 (May Participate in RLHF Data Collection from Human Subjects)",
+      "qEn": "Which human-subject topic is listed under NCA-GENL Experimentation?",
+      "qZh": "NCA-GENL 的 Experimentation 列出哪一項人類受試者主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Awareness of, and/or participation in, data collection from human subjects (e.g., RLHF)",
+          "zh": "知悉並/或參與來自人類受試者的資料蒐集（例如 RLHF）"
+        },
+        {
+          "k": "B",
+          "en": "Collect only GPU fan speeds from human subjects",
+          "zh": "僅向人類受試者蒐集 GPU 風扇轉速"
+        },
+        {
+          "k": "C",
+          "en": "Avoid all evaluation with people",
+          "zh": "避免所有與人相關的評估"
+        },
+        {
+          "k": "D",
+          "en": "Replace RLHF with rack labeling",
+          "zh": "以機架標示取代 RLHF"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 知悉並/或參與來自人類受試者的資料蒐集（例如 RLHF）】實驗主題包含來自人類受試者的 RLHF 資料蒐集。[EN] The experimentation topics include RLHF data collection from human subjects.",
+      "rationales": {
+        "A": "【正確 (A)：知悉並/或參與來自人類受試者的資料蒐集（例如 RLHF）】實驗主題包含來自人類受試者的 RLHF 資料蒐集。[EN] The experimentation topics include RLHF data collection from human subjects.",
+        "B": "【錯誤 (B)：僅向人類受試者蒐集 GPU 風扇轉速】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：避免所有與人相關的評估】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：以機架標示取代 RLHF】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Awareness of, and/or participation in, data collection from human subjects (e.g., RLHF).\"【核心考點解析】實驗主題包含來自人類受試者的 RLHF 資料蒐集。",
+      "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "breakdown": "【題幹破題關鍵字】可能參與人類受試者的 RLHF 資料蒐集 (May Participate in RLHF Data Collection from Human Subjects)【正確對應操作】(A) 知悉並/或參與來自人類受試者的資料蒐集（例如 RLHF）【誘答選項排除解析】• (B) 僅向人類受試者蒐集 GPU 風扇轉速：與引用來源不符。• (C) 避免所有與人相關的評估：與引用來源不符。• (D) 以機架標示取代 RLHF：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-GENL-2027_010",
+      "status": "pending",
+      "sheetId": "draft-nca-genl-010",
+      "track": "NCA-GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
+      "sub": "1.4 RAG 內容資料集 (RAG Content Datasets)",
+      "topic": "為 RAG 策劃並嵌入內容資料集 (Curate and Embed Content Datasets for RAG)",
+      "qEn": "Which RAG data task is listed on the NCA-GENL page?",
+      "qZh": "NCA-GENL 頁面列出哪一項 RAG 資料工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Curate and embed content datasets for RAGs",
+          "zh": "為 RAG 策劃並嵌入內容資料集"
+        },
+        {
+          "k": "B",
+          "en": "Delete all source documents before retrieval",
+          "zh": "檢索前刪除所有來源文件"
+        },
+        {
+          "k": "C",
+          "en": "Use RAG only for cooling-loop control",
+          "zh": "僅將 RAG 用於冷卻迴路控制"
+        },
+        {
+          "k": "D",
+          "en": "Store RAG documents only as rack photos",
+          "zh": "僅以機架照片儲存 RAG 文件"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 為 RAG 策劃並嵌入內容資料集】該頁面包含為 RAG 策劃並嵌入內容資料集。[EN] The page includes curating and embedding content datasets for RAG.",
+      "rationales": {
+        "A": "【正確 (A)：為 RAG 策劃並嵌入內容資料集】該頁面包含為 RAG 策劃並嵌入內容資料集。[EN] The page includes curating and embedding content datasets for RAG.",
+        "B": "【錯誤 (B)：檢索前刪除所有來源文件】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅將 RAG 用於冷卻迴路控制】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅以機架照片儲存 RAG 文件】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Curate and embed content datasets for RAGs.\"【核心考點解析】該頁面包含為 RAG 策劃並嵌入內容資料集。",
+      "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "breakdown": "【題幹破題關鍵字】為 RAG 策劃並嵌入內容資料集 (Curate and Embed Content Datasets for RAG)【正確對應操作】(A) 為 RAG 策劃並嵌入內容資料集【誘答選項排除解析】• (B) 檢索前刪除所有來源文件：與引用來源不符。• (C) 僅將 RAG 用於冷卻迴路控制：與引用來源不符。• (D) 僅以機架照片儲存 RAG 文件：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

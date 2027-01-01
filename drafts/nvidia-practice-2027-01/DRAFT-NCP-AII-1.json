@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCP-AII-1",
+  "track": "AII",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCP-AII-2027_001",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-001",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 系統與伺服器上線 (System and Server Bring-Up)",
+      "sub": "1.1 目前機架級系統規格 (Current Rack-Scale System Specification)",
+      "topic": "DGX GB300 GPU 與 CPU 數量 (DGX GB300 GPU and CPU Count)",
+      "qEn": "According to the NVIDIA DGX GB300 specifications, how many Blackwell Ultra GPUs and Grace CPUs are listed for one DGX GB300 system?",
+      "qZh": "根據 NVIDIA DGX GB300 規格，一套 DGX GB300 系統列出多少顆 Blackwell Ultra GPU 與 Grace CPU？",
+      "options": [
+        {
+          "k": "A",
+          "en": "8 Blackwell Ultra GPUs and 2 Grace CPUs",
+          "zh": "8 顆 Blackwell Ultra GPU 與 2 顆 Grace CPU"
+        },
+        {
+          "k": "B",
+          "en": "72 NVIDIA Blackwell Ultra GPUs and 36 NVIDIA Grace CPUs",
+          "zh": "72 顆 NVIDIA Blackwell Ultra GPU 與 36 顆 NVIDIA Grace CPU"
+        },
+        {
+          "k": "C",
+          "en": "16 Hopper GPUs and 2 x86 CPUs",
+          "zh": "16 顆 Hopper GPU 與 2 顆 x86 CPU"
+        },
+        {
+          "k": "D",
+          "en": "36 Blackwell Ultra GPUs and 72 Grace CPUs",
+          "zh": "36 顆 Blackwell Ultra GPU 與 72 顆 Grace CPU"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 72 顆 NVIDIA Blackwell Ultra GPU 與 36 顆 NVIDIA Grace CPU】DGX GB300 規格表列出 72 顆 Blackwell Ultra GPU 與 36 顆 Grace CPU。[EN] The DGX GB300 specification table lists 72 Blackwell Ultra GPUs and 36 Grace CPUs.",
+      "rationales": {
+        "A": "【錯誤 (A)：8 顆 Blackwell Ultra GPU 與 2 顆 Grace CPU】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：72 顆 NVIDIA Blackwell Ultra GPU 與 36 顆 NVIDIA Grace CPU】DGX GB300 規格表列出 72 顆 Blackwell Ultra GPU 與 36 顆 Grace CPU。[EN] The DGX GB300 specification table lists 72 Blackwell Ultra GPUs and 36 Grace CPUs.",
+        "C": "【錯誤 (C)：16 顆 Hopper GPU 與 2 顆 x86 CPU】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：36 顆 Blackwell Ultra GPU 與 72 顆 Grace CPU】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"72x NVIDIA Blackwell Ultra GPUs, 36x NVIDIA Grace CPUs\"【核心考點解析】DGX GB300 規格表列出 72 顆 Blackwell Ultra GPU 與 36 顆 Grace CPU。",
+      "source": "【官方文件名稱】NVIDIA DGX GB300【官方文件網址】https://www.nvidia.com/en-us/data-center/dgx-gb300/【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/data-center/dgx-gb300/",
+      "breakdown": "【題幹破題關鍵字】DGX GB300 GPU 與 CPU 數量 (DGX GB300 GPU and CPU Count)【正確對應操作】(B) 72 顆 NVIDIA Blackwell Ultra GPU 與 36 顆 NVIDIA Grace CPU【誘答選項排除解析】• (A) 8 顆 Blackwell Ultra GPU 與 2 顆 Grace CPU：與引用來源不符。• (C) 16 顆 Hopper GPU 與 2 顆 x86 CPU：與引用來源不符。• (D) 36 顆 Blackwell Ultra GPU 與 72 顆 Grace CPU：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_002",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-002",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 系統與伺服器上線 (System and Server Bring-Up)",
+      "sub": "1.2 計算網路介面 (Compute Network Interfaces)",
+      "topic": "GB300 NVL72 ConnectX-8 (GB300 NVL72 ConnectX-8)",
+      "qEn": "On a GB300 NVL72 compute tray, which network adapters does the NVIDIA reference architecture list for GPU compute connectivity, and at what speed?",
+      "qZh": "在 GB300 NVL72 計算托盤上，NVIDIA 參考架構為 GPU 計算連線列出哪一種網路介面卡，速率是多少？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Four ConnectX-8 Host Channel Adapters, each ConnectX-8 offering up to 800 Gb/s",
+          "zh": "四個 ConnectX-8 Host Channel Adapter，每個 ConnectX-8 最高 800 Gb/s"
+        },
+        {
+          "k": "B",
+          "en": "Two ConnectX-6 adapters at 200 Gb/s",
+          "zh": "兩個 200 Gb/s 的 ConnectX-6 介面卡"
+        },
+        {
+          "k": "C",
+          "en": "One BlueField-2 DPU as the only compute NIC",
+          "zh": "僅以一張 BlueField-2 DPU 作為計算網路卡"
+        },
+        {
+          "k": "D",
+          "en": "Eight Quantum-2 switch ports built into the tray",
+          "zh": "托盤內建八個 Quantum-2 交換器連接埠"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 四個 ConnectX-8 Host Channel Adapter，每個 ConnectX-8 最高 800 Gb/s】GB300 NVL72 計算托盤有四個 ConnectX-8 HCA，且 ConnectX-8 最高提供 800 Gb/s。[EN] The GB300 NVL72 compute tray has four ConnectX-8 HCAs, and ConnectX-8 offers up to 800 Gb/s.",
+      "rationales": {
+        "A": "【正確 (A)：四個 ConnectX-8 Host Channel Adapter，每個 ConnectX-8 最高 800 Gb/s】GB300 NVL72 計算托盤有四個 ConnectX-8 HCA，且 ConnectX-8 最高提供 800 Gb/s。[EN] The GB300 NVL72 compute tray has four ConnectX-8 HCAs, and ConnectX-8 offers up to 800 Gb/s.",
+        "B": "【錯誤 (B)：兩個 200 Gb/s 的 ConnectX-6 介面卡】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅以一張 BlueField-2 DPU 作為計算網路卡】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：托盤內建八個 Quantum-2 交換器連接埠】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Each compute tray includes 2 Mezzanine Network Boards with 2 ConnectX-8 silicon chips in each, for a total of 4 ConnectX-8 Host Channel Adapters (HCA).\"【核心考點解析】GB300 NVL72 計算托盤有四個 ConnectX-8 HCA，且 ConnectX-8 最高提供 800 Gb/s。",
+      "source": "【官方文件名稱】NVIDIA GB300 NVL72 System Hardware and Components【官方文件網址】https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components",
+      "breakdown": "【題幹破題關鍵字】GB300 NVL72 ConnectX-8 (GB300 NVL72 ConnectX-8)【正確對應操作】(A) 四個 ConnectX-8 Host Channel Adapter，每個 ConnectX-8 最高 800 Gb/s【誘答選項排除解析】• (B) 兩個 200 Gb/s 的 ConnectX-6 介面卡：與引用來源不符。• (C) 僅以一張 BlueField-2 DPU 作為計算網路卡：與引用來源不符。• (D) 托盤內建八個 Quantum-2 交換器連接埠：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_003",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-003",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 實體層管理 (Physical Layer Management)",
+      "sub": "2.1 BlueField 網路平台 (BlueField Network Platform)",
+      "topic": "BlueField-3 NIC Mode (BlueField-3 NIC Mode)",
+      "qEn": "When a BlueField-3 device operates in NIC Mode, what does the NVIDIA modes-of-operation page say about the Arm cores?",
+      "qZh": "當 BlueField-3 裝置以 NIC Mode 運作時，NVIDIA 運作模式文件如何描述 Arm 核心？",
+      "options": [
+        {
+          "k": "A",
+          "en": "The Arm cores run the subnet manager for the host",
+          "zh": "Arm 核心為主機執行子網管理器"
+        },
+        {
+          "k": "B",
+          "en": "The Arm cores are inactive, and the device functions as a ConnectX network adapter",
+          "zh": "Arm 核心處於非作用狀態，裝置作為 ConnectX 網路介面卡運作"
+        },
+        {
+          "k": "C",
+          "en": "The Arm cores isolate the host in Zero Trust mode by default",
+          "zh": "Arm 核心預設以 Zero Trust 模式隔離主機"
+        },
+        {
+          "k": "D",
+          "en": "The Arm cores replace the host CPU for CUDA kernels",
+          "zh": "Arm 核心取代主機 CPU 執行 CUDA kernel"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — Arm 核心處於非作用狀態，裝置作為 ConnectX 網路介面卡運作】在 NIC Mode 下，BlueField-3 的 Arm 核心不作用，裝置作為 ConnectX 介面卡運作。[EN] In NIC Mode, BlueField-3 Arm cores are inactive and the device acts as a ConnectX adapter.",
+      "rationales": {
+        "A": "【錯誤 (A)：Arm 核心為主機執行子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：Arm 核心處於非作用狀態，裝置作為 ConnectX 網路介面卡運作】在 NIC Mode 下，BlueField-3 的 Arm 核心不作用，裝置作為 ConnectX 介面卡運作。[EN] In NIC Mode, BlueField-3 Arm cores are inactive and the device acts as a ConnectX adapter.",
+        "C": "【錯誤 (C)：Arm 核心預設以 Zero Trust 模式隔離主機】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：Arm 核心取代主機 CPU 執行 CUDA kernel】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"For BlueField-3, the Arm cores are inactive, while for BlueField-2, the Arm cores are active but non-functional.\"【核心考點解析】在 NIC Mode 下，BlueField-3 的 Arm 核心不作用，裝置作為 ConnectX 介面卡運作。",
+      "source": "【官方文件名稱】NVIDIA BlueField Modes of Operation【官方文件網址】https://docs.nvidia.com/networking/display/bluefielddpuos/modes+of+operation【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/networking/display/bluefielddpuos/modes+of+operation",
+      "breakdown": "【題幹破題關鍵字】BlueField-3 NIC Mode (BlueField-3 NIC Mode)【正確對應操作】(B) Arm 核心處於非作用狀態，裝置作為 ConnectX 網路介面卡運作【誘答選項排除解析】• (A) Arm 核心為主機執行子網管理器：與引用來源不符。• (C) Arm 核心預設以 Zero Trust 模式隔離主機：與引用來源不符。• (D) Arm 核心取代主機 CPU 執行 CUDA kernel：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_004",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-004",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 控制平面安裝與設定 (Control Plane Installation and Configuration)",
+      "sub": "3.1 CUDA 與驅動相容性 (CUDA and Driver Compatibility)",
+      "topic": "CUDA 13.5 對應驅動分支 (CUDA 13.5 Driver Branch)",
+      "qEn": "According to the CUDA Toolkit 13.5 Update 1 release notes, which NVIDIA driver branch corresponds to CUDA Toolkit 13.5?",
+      "qZh": "根據 CUDA Toolkit 13.5 Update 1 發行說明，哪一個 NVIDIA 驅動分支對應 CUDA Toolkit 13.5？",
+      "options": [
+        {
+          "k": "A",
+          "en": "R525",
+          "zh": "R525"
+        },
+        {
+          "k": "B",
+          "en": "R580",
+          "zh": "R580"
+        },
+        {
+          "k": "C",
+          "en": "R620",
+          "zh": "R620"
+        },
+        {
+          "k": "D",
+          "en": "R450",
+          "zh": "R450"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：C — R620】發行說明對照表將 CUDA 13.5 對應到驅動分支 R620。[EN] The release-notes table maps CUDA 13.5 to driver branch R620.",
+      "rationales": {
+        "A": "【錯誤 (A)：R525】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：R580】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【正確 (C)：R620】發行說明對照表將 CUDA 13.5 對應到驅動分支 R620。[EN] The release-notes table maps CUDA 13.5 to driver branch R620.",
+        "D": "【錯誤 (D)：R450】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"CUDA 13.5 R620\"【核心考點解析】發行說明對照表將 CUDA 13.5 對應到驅動分支 R620。",
+      "source": "【官方文件名稱】CUDA Toolkit 13.5 Update 1 Release Notes【官方文件網址】https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/",
+      "breakdown": "【題幹破題關鍵字】CUDA 13.5 對應驅動分支 (CUDA 13.5 Driver Branch)【正確對應操作】(C) R620【誘答選項排除解析】• (A) R525：與引用來源不符。• (B) R580：與引用來源不符。• (D) R450：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_005",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-005",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 控制平面安裝與設定 (Control Plane Installation and Configuration)",
+      "sub": "3.1 CUDA 與驅動相容性 (CUDA and Driver Compatibility)",
+      "topic": "Linux 上 CUDA 13.4 起不再內附驅動 (Driver No Longer Bundled on Linux)",
+      "qEn": "Starting with which CUDA Toolkit release do the CUDA 13.5 Update 1 notes say the NVIDIA driver is no longer bundled on Linux?",
+      "qZh": "CUDA Toolkit 13.5 Update 1 說明指出，從哪一個版本開始，Linux 上的 NVIDIA 驅動不再隨 CUDA Toolkit 一併提供？",
+      "options": [
+        {
+          "k": "A",
+          "en": "CUDA 11.0",
+          "zh": "CUDA 11.0"
+        },
+        {
+          "k": "B",
+          "en": "CUDA 12.0",
+          "zh": "CUDA 12.0"
+        },
+        {
+          "k": "C",
+          "en": "CUDA 13.0",
+          "zh": "CUDA 13.0"
+        },
+        {
+          "k": "D",
+          "en": "CUDA 13.4",
+          "zh": "CUDA 13.4"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：D — CUDA 13.4】在 Linux 上，從 CUDA 13.4 開始驅動不再隨 Toolkit 提供。[EN] On Linux, the driver is no longer bundled starting with CUDA 13.4.",
+      "rationales": {
+        "A": "【錯誤 (A)：CUDA 11.0】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：CUDA 12.0】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：CUDA 13.0】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【正確 (D)：CUDA 13.4】在 Linux 上，從 CUDA 13.4 開始驅動不再隨 Toolkit 提供。[EN] On Linux, the driver is no longer bundled starting with CUDA 13.4."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The NVIDIA driver is no longer bundled with the CUDA Toolkit – on Windows starting with CUDA 13.1, and on Linux starting with CUDA 13.4.\"【核心考點解析】在 Linux 上，從 CUDA 13.4 開始驅動不再隨 Toolkit 提供。",
+      "source": "【官方文件名稱】CUDA Toolkit 13.5 Update 1 Release Notes【官方文件網址】https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/",
+      "breakdown": "【題幹破題關鍵字】Linux 上 CUDA 13.4 起不再內附驅動 (Driver No Longer Bundled on Linux)【正確對應操作】(D) CUDA 13.4【誘答選項排除解析】• (A) CUDA 11.0：與引用來源不符。• (B) CUDA 12.0：與引用來源不符。• (C) CUDA 13.0：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_006",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-006",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 叢集測試與驗證 (Cluster Test and Verification)",
+      "sub": "4.1 NVSwitch 與 Fabric Manager (NVSwitch and Fabric Manager)",
+      "topic": "驅動 620 起 Fabric Manager 獨立版本 (Standalone Fabric Manager from Driver 620)",
+      "qEn": "For NVIDIA GPU driver releases earlier than 620, what does the Fabric Manager guide require, and what changes starting with driver release 620?",
+      "qZh": "對於早於 620 的 NVIDIA GPU 驅動版本，Fabric Manager 指南要求什麼？從驅動版本 620 開始有何改變？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Fabric Manager must always be newer than the driver on every release",
+          "zh": "每一版 Fabric Manager 都必須比驅動更新"
+        },
+        {
+          "k": "B",
+          "en": "Fabric Manager is not used on any NVSwitch system",
+          "zh": "任何 NVSwitch 系統都不使用 Fabric Manager"
+        },
+        {
+          "k": "C",
+          "en": "Before driver 620 the Fabric Manager package version must match the driver package version; starting with driver 620, Fabric Manager is versioned standalone",
+          "zh": "驅動 620 之前，Fabric Manager 套件版本必須與驅動套件版本一致；從驅動 620 開始，Fabric Manager 改為獨立版本編號"
+        },
+        {
+          "k": "D",
+          "en": "Fabric Manager version must match the CUDA Toolkit minor version only",
+          "zh": "Fabric Manager 版本只需與 CUDA Toolkit 次版本一致"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：C — 驅動 620 之前，Fabric Manager 套件版本必須與驅動套件版本一致；從驅動 620 開始，Fabric Manager 改為獨立版本編號】版本必須一致的規則適用於早於 620 的驅動。驅動 620 及之後使用獨立編號的 Fabric Manager。[EN] The version-match rule applies to driver releases earlier than 620. Driver 620 and later use standalone Fabric Manager versions.",
+      "rationales": {
+        "A": "【錯誤 (A)：每一版 Fabric Manager 都必須比驅動更新】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：任何 NVSwitch 系統都不使用 Fabric Manager】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【正確 (C)：驅動 620 之前，Fabric Manager 套件版本必須與驅動套件版本一致；從驅動 620 開始，Fabric Manager 改為獨立版本編號】版本必須一致的規則適用於早於 620 的驅動。驅動 620 及之後使用獨立編號的 Fabric Manager。[EN] The version-match rule applies to driver releases earlier than 620. Driver 620 and later use standalone Fabric Manager versions.",
+        "D": "【錯誤 (D)：Fabric Manager 版本只需與 CUDA Toolkit 次版本一致】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"For NVIDIA GPU driver releases earlier than 620, the Fabric Manager package version must match the driver package version. Starting with NVIDIA GPU driver release 620, Fabric Manager is versioned standalone.\"【核心考點解析】版本必須一致的規則適用於早於 620 的驅動。驅動 620 及之後使用獨立編號的 Fabric Manager。",
+      "source": "【官方文件名稱】NVIDIA Fabric Manager User Guide【官方文件網址】https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html",
+      "breakdown": "【題幹破題關鍵字】驅動 620 起 Fabric Manager 獨立版本 (Standalone Fabric Manager from Driver 620)【正確對應操作】(C) 驅動 620 之前，Fabric Manager 套件版本必須與驅動套件版本一致；從驅動 620 開始，Fabric Manager 改為獨立版本編號【誘答選項排除解析】• (A) 每一版 Fabric Manager 都必須比驅動更新：與引用來源不符。• (B) 任何 NVSwitch 系統都不使用 Fabric Manager：與引用來源不符。• (D) Fabric Manager 版本只需與 CUDA Toolkit 次版本一致：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_007",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-007",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 叢集測試與驗證 (Cluster Test and Verification)",
+      "sub": "4.1 NVSwitch 與 Fabric Manager (NVSwitch and Fabric Manager)",
+      "topic": "DGX B200/B300 需要 NVLSM (DGX B200/B300 Requires NVLSM)",
+      "qEn": "On DGX B200/B300 systems with fourth-generation NVSwitches, which additional service does the Fabric Manager package need for proper operation?",
+      "qZh": "在採用第四代 NVSwitch 的 DGX B200/B300 系統上，Fabric Manager 套件還需要哪一項服務才能正常運作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "NVIDIA NGC CLI",
+          "zh": "NVIDIA NGC CLI"
+        },
+        {
+          "k": "B",
+          "en": "NVLink Subnet Manager (NVLSM)",
+          "zh": "NVLink Subnet Manager (NVLSM)"
+        },
+        {
+          "k": "C",
+          "en": "CUDA samples only",
+          "zh": "僅 CUDA samples"
+        },
+        {
+          "k": "D",
+          "en": "An OpenUSD Hydra render delegate",
+          "zh": "OpenUSD Hydra render delegate"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — NVLink Subnet Manager (NVLSM)】第四代 NVSwitch 系統除了 Fabric Manager 之外還需要 NVLSM。[EN] Fourth-generation NVSwitch systems need NVLSM in addition to Fabric Manager.",
+      "rationales": {
+        "A": "【錯誤 (A)：NVIDIA NGC CLI】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：NVLink Subnet Manager (NVLSM)】第四代 NVSwitch 系統除了 Fabric Manager 之外還需要 NVLSM。[EN] Fourth-generation NVSwitch systems need NVLSM in addition to Fabric Manager.",
+        "C": "【錯誤 (C)：僅 CUDA samples】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：OpenUSD Hydra render delegate】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"On DGX-B200/B300, NVIDIA HGX-B200/B300, NVIDIA HGX-B100 systems and later, the FM package needs an additional NVLSM dependency to get the SM package for proper operation.\"【核心考點解析】第四代 NVSwitch 系統除了 Fabric Manager 之外還需要 NVLSM。",
+      "source": "【官方文件名稱】NVIDIA Fabric Manager User Guide【官方文件網址】https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html",
+      "breakdown": "【題幹破題關鍵字】DGX B200/B300 需要 NVLSM (DGX B200/B300 Requires NVLSM)【正確對應操作】(B) NVLink Subnet Manager (NVLSM)【誘答選項排除解析】• (A) NVIDIA NGC CLI：與引用來源不符。• (C) 僅 CUDA samples：與引用來源不符。• (D) OpenUSD Hydra render delegate：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_008",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-008",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 實體層管理 (Physical Layer Management)",
+      "sub": "2.2 MIG GPU 分割 (MIG GPU Partitioning)",
+      "topic": "MIG 隔離執行個體 (MIG Isolated Instances)",
+      "qEn": "What does the NVIDIA MIG User Guide say Multi-Instance GPU does on supported GPUs?",
+      "qZh": "NVIDIA MIG 使用者指南如何描述 Multi-Instance GPU 在支援的 GPU 上的作用？",
+      "options": [
+        {
+          "k": "A",
+          "en": "It combines all GPUs in a rack into one CUDA device",
+          "zh": "將機架中所有 GPU 合併成一個 CUDA 裝置"
+        },
+        {
+          "k": "B",
+          "en": "It replaces the NVIDIA driver with a container runtime",
+          "zh": "以容器執行環境取代 NVIDIA 驅動"
+        },
+        {
+          "k": "C",
+          "en": "It partitions supported GPUs into multiple isolated instances, each with dedicated compute and memory resources",
+          "zh": "將支援的 GPU 分割成多個隔離執行個體，各自擁有專用的運算與記憶體資源"
+        },
+        {
+          "k": "D",
+          "en": "It only changes the GPU fan curve",
+          "zh": "只變更 GPU 風扇曲線"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：C — 將支援的 GPU 分割成多個隔離執行個體，各自擁有專用的運算與記憶體資源】MIG 將支援的 GPU 分割成隔離執行個體，各自擁有專用運算與記憶體。[EN] MIG partitions a supported GPU into isolated instances with dedicated compute and memory.",
+      "rationales": {
+        "A": "【錯誤 (A)：將機架中所有 GPU 合併成一個 CUDA 裝置】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：以容器執行環境取代 NVIDIA 驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【正確 (C)：將支援的 GPU 分割成多個隔離執行個體，各自擁有專用的運算與記憶體資源】MIG 將支援的 GPU 分割成隔離執行個體，各自擁有專用運算與記憶體。[EN] MIG partitions a supported GPU into isolated instances with dedicated compute and memory.",
+        "D": "【錯誤 (D)：只變更 GPU 風扇曲線】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The Multi-Instance GPU (MIG) User Guide explains how to partition supported NVIDIA GPUs into multiple isolated instances, each with dedicated compute and memory resources.\"【核心考點解析】MIG 將支援的 GPU 分割成隔離執行個體，各自擁有專用運算與記憶體。",
+      "source": "【官方文件名稱】NVIDIA MIG User Guide【官方文件網址】https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html",
+      "breakdown": "【題幹破題關鍵字】MIG 隔離執行個體 (MIG Isolated Instances)【正確對應操作】(C) 將支援的 GPU 分割成多個隔離執行個體，各自擁有專用的運算與記憶體資源【誘答選項排除解析】• (A) 將機架中所有 GPU 合併成一個 CUDA 裝置：與引用來源不符。• (B) 以容器執行環境取代 NVIDIA 驅動：與引用來源不符。• (D) 只變更 GPU 風扇曲線：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_009",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-009",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 控制平面安裝與設定 (Control Plane Installation and Configuration)",
+      "sub": "3.2 Kubernetes GPU 軟體堆疊 (Kubernetes GPU Software Stack)",
+      "topic": "GPU Operator 自動化元件 (GPU Operator Automated Components)",
+      "qEn": "Which components does the NVIDIA GPU Operator automate for provisioning GPUs in Kubernetes?",
+      "qZh": "NVIDIA GPU Operator 在 Kubernetes 中為 GPU 佈建自動化哪些元件？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only the InfiniBand subnet manager",
+          "zh": "僅 InfiniBand 子網管理器"
+        },
+        {
+          "k": "B",
+          "en": "NVIDIA drivers, the Kubernetes device plugin for GPUs, the NVIDIA Container Toolkit, node labeling with GFD, and DCGM-based monitoring",
+          "zh": "NVIDIA 驅動、GPU 的 Kubernetes device plugin、NVIDIA Container Toolkit、以 GFD 進行節點標記，以及以 DCGM 為基礎的監控"
+        },
+        {
+          "k": "C",
+          "en": "Only Base Command Manager licenses",
+          "zh": "僅 Base Command Manager 授權"
+        },
+        {
+          "k": "D",
+          "en": "Only OpenUSD stage composition",
+          "zh": "僅 OpenUSD stage 組合"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — NVIDIA 驅動、GPU 的 Kubernetes device plugin、NVIDIA Container Toolkit、以 GFD 進行節點標記，以及以 DCGM 為基礎的監控】GPU Operator 自動化驅動、device plugin、Container Toolkit、GFD 標記與 DCGM 監控。[EN] The GPU Operator automates drivers, the device plugin, the Container Toolkit, GFD labeling, and DCGM monitoring.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅 InfiniBand 子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：NVIDIA 驅動、GPU 的 Kubernetes device plugin、NVIDIA Container Toolkit、以 GFD 進行節點標記，以及以 DCGM 為基礎的監控】GPU Operator 自動化驅動、device plugin、Container Toolkit、GFD 標記與 DCGM 監控。[EN] The GPU Operator automates drivers, the device plugin, the Container Toolkit, GFD labeling, and DCGM monitoring.",
+        "C": "【錯誤 (C)：僅 Base Command Manager 授權】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 OpenUSD stage 組合】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The NVIDIA GPU Operator uses the operator framework within Kubernetes to automate the management of all NVIDIA software components needed to provision GPU. These components include the NVIDIA drivers (to enable CUDA), Kubernetes device plugin for GPUs, the NVIDIA Container Toolkit, automatic node labeling using GFD, DCGM based monitoring and others.\"【核心考點解析】GPU Operator 自動化驅動、device plugin、Container Toolkit、GFD 標記與 DCGM 監控。",
+      "source": "【官方文件名稱】About the NVIDIA GPU Operator【官方文件網址】https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/overview.html【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/overview.html",
+      "breakdown": "【題幹破題關鍵字】GPU Operator 自動化元件 (GPU Operator Automated Components)【正確對應操作】(B) NVIDIA 驅動、GPU 的 Kubernetes device plugin、NVIDIA Container Toolkit、以 GFD 進行節點標記，以及以 DCGM 為基礎的監控【誘答選項排除解析】• (A) 僅 InfiniBand 子網管理器：與引用來源不符。• (C) 僅 Base Command Manager 授權：與引用來源不符。• (D) 僅 OpenUSD stage 組合：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AII-2027_010",
+      "status": "pending",
+      "sheetId": "draft-ncp-aii-010",
+      "track": "AII",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 叢集測試與驗證 (Cluster Test and Verification)",
+      "sub": "4.2 NCCL 與 NVLink 驗證 (NCCL and NVLink Verification)",
+      "topic": "NCCL AllReduce 與多 GPU 訓練 (NCCL AllReduce and Multi-GPU Training)",
+      "qEn": "According to the NCCL overview, which collective is heavily used for neural network training, and what interconnects can NCCL use?",
+      "qZh": "根據 NCCL 概述，哪一種集合通訊在神經網路訓練中被大量使用？NCCL 可使用哪些互連？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only MPI Barrier over Ethernet management ports",
+          "zh": "僅透過乙太網路管理埠的 MPI Barrier"
+        },
+        {
+          "k": "B",
+          "en": "AllReduce, over interconnects including PCIe, NVLink, InfiniBand Verbs, and IP sockets",
+          "zh": "AllReduce，可透過 PCIe、NVLink、InfiniBand Verbs 與 IP sockets 等互連"
+        },
+        {
+          "k": "C",
+          "en": "Only GPUDirect Storage copies to local NVMe",
+          "zh": "僅將 GPUDirect Storage 複製到本機 NVMe"
+        },
+        {
+          "k": "D",
+          "en": "Only CUDA memcpy inside one GPU",
+          "zh": "僅在單一 GPU 內做 CUDA memcpy"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — AllReduce，可透過 PCIe、NVLink、InfiniBand Verbs 與 IP sockets 等互連】NCCL AllReduce 在訓練中被大量使用，且 NCCL 支援 PCIe、NVLink、InfiniBand 與 IP sockets。[EN] NCCL AllReduce is heavily used in training, and NCCL supports PCIe, NVLink, InfiniBand, and IP sockets.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅透過乙太網路管理埠的 MPI Barrier】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：AllReduce，可透過 PCIe、NVLink、InfiniBand Verbs 與 IP sockets 等互連】NCCL AllReduce 在訓練中被大量使用，且 NCCL 支援 PCIe、NVLink、InfiniBand 與 IP sockets。[EN] NCCL AllReduce is heavily used in training, and NCCL supports PCIe, NVLink, InfiniBand, and IP sockets.",
+        "C": "【錯誤 (C)：僅將 GPUDirect Storage 複製到本機 NVMe】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅在單一 GPU 內做 CUDA memcpy】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NCCL has found great application in Deep Learning Frameworks, where the AllReduce collective is heavily used for neural network training. It supports a variety of interconnect technologies including PCIe, NVLINK, InfiniBand Verbs, and IP sockets.\"【核心考點解析】NCCL AllReduce 在訓練中被大量使用，且 NCCL 支援 PCIe、NVLink、InfiniBand 與 IP sockets。",
+      "source": "【官方文件名稱】Overview of NCCL【官方文件網址】https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html【題目資訊】認證代號：NCP-AII ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html",
+      "breakdown": "【題幹破題關鍵字】NCCL AllReduce 與多 GPU 訓練 (NCCL AllReduce and Multi-GPU Training)【正確對應操作】(B) AllReduce，可透過 PCIe、NVLink、InfiniBand Verbs 與 IP sockets 等互連【誘答選項排除解析】• (A) 僅透過乙太網路管理埠的 MPI Barrier：與引用來源不符。• (C) 僅將 GPUDirect Storage 複製到本機 NVMe：與引用來源不符。• (D) 僅在單一 GPU 內做 CUDA memcpy：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

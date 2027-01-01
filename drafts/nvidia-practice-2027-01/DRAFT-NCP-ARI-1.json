@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCP-ARI-1",
+  "track": "ARI",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCP-ARI-2027_001",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-001",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 AI 基礎設施基礎 (AI Infrastructure Basics)",
+      "sub": "1.1 液冷機架與 CDU (Liquid-Cooled Racks and CDUs)",
+      "topic": "NCP-ARI 要求說明液冷機架的 CDU (NCP-ARI CDU Topic)",
+      "qEn": "Which cooling task is named on the current NCP-ARI exam page for liquid-cooled racks?",
+      "qZh": "目前 NCP-ARI 考試頁面針對液冷機架列出哪一項冷卻工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Describe CDUs for liquid-cooled racks",
+          "zh": "說明液冷機架的 CDU"
+        },
+        {
+          "k": "B",
+          "en": "Replace GPU HBM modules in the field",
+          "zh": "在現場更換 GPU HBM 模組"
+        },
+        {
+          "k": "C",
+          "en": "Compile TensorRT engines",
+          "zh": "編譯 TensorRT engine"
+        },
+        {
+          "k": "D",
+          "en": "Author OpenUSD variant sets",
+          "zh": "撰寫 OpenUSD variant set"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 說明液冷機架的 CDU】NCP-ARI 的 AI Infrastructure 主題包含說明液冷機架的 CDU。[EN] The NCP-ARI AI Infrastructure topics include describing CDUs for liquid-cooled racks.",
+      "rationales": {
+        "A": "【正確 (A)：說明液冷機架的 CDU】NCP-ARI 的 AI Infrastructure 主題包含說明液冷機架的 CDU。[EN] The NCP-ARI AI Infrastructure topics include describing CDUs for liquid-cooled racks.",
+        "B": "【錯誤 (B)：在現場更換 GPU HBM 模組】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：編譯 TensorRT engine】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：撰寫 OpenUSD variant set】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Describe CDUs for liquid-cooled racks.\"【核心考點解析】NCP-ARI 的 AI Infrastructure 主題包含說明液冷機架的 CDU。",
+      "source": "【官方文件名稱】NVIDIA AI Rack and Interconnect Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+      "breakdown": "【題幹破題關鍵字】NCP-ARI 要求說明液冷機架的 CDU (NCP-ARI CDU Topic)【正確對應操作】(A) 說明液冷機架的 CDU【誘答選項排除解析】• (B) 在現場更換 GPU HBM 模組：與引用來源不符。• (C) 編譯 TensorRT engine：與引用來源不符。• (D) 撰寫 OpenUSD variant set：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_002",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-002",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 高密度佈線安裝 (High-Density Cabling Installation)",
+      "sub": "4.1 InfiniBand NDR/XDR 銅纜 (InfiniBand NDR/XDR Copper)",
+      "topic": "部署 InfiniBand NDR/XDR 銅纜 (Deploy InfiniBand NDR/XDR Copper)",
+      "qEn": "Which InfiniBand copper-cable task is listed on the current NCP-ARI high-density cabling topics?",
+      "qZh": "目前 NCP-ARI 高密度佈線主題列出哪一項 InfiniBand 銅纜工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Deploy InfiniBand FDR copper cables only",
+          "zh": "僅部署 InfiniBand FDR 銅纜"
+        },
+        {
+          "k": "B",
+          "en": "Deploy InfiniBand NDR/XDR copper cables",
+          "zh": "部署 InfiniBand NDR/XDR 銅纜"
+        },
+        {
+          "k": "C",
+          "en": "Deploy only Fibre Channel storage cables",
+          "zh": "僅部署 Fibre Channel 儲存纜線"
+        },
+        {
+          "k": "D",
+          "en": "Deploy only HDMI display cables",
+          "zh": "僅部署 HDMI 顯示纜線"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 部署 InfiniBand NDR/XDR 銅纜】目前 NCP-ARI 佈線主題點名 InfiniBand NDR/XDR 銅纜。[EN] The current NCP-ARI cabling topics name InfiniBand NDR/XDR copper cables.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅部署 InfiniBand FDR 銅纜】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：部署 InfiniBand NDR/XDR 銅纜】目前 NCP-ARI 佈線主題點名 InfiniBand NDR/XDR 銅纜。[EN] The current NCP-ARI cabling topics name InfiniBand NDR/XDR copper cables.",
+        "C": "【錯誤 (C)：僅部署 Fibre Channel 儲存纜線】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅部署 HDMI 顯示纜線】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Deploy InfiniBand NDR/XDR copper cables.\"【核心考點解析】目前 NCP-ARI 佈線主題點名 InfiniBand NDR/XDR 銅纜。",
+      "source": "【官方文件名稱】NVIDIA AI Rack and Interconnect Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+      "breakdown": "【題幹破題關鍵字】部署 InfiniBand NDR/XDR 銅纜 (Deploy InfiniBand NDR/XDR Copper)【正確對應操作】(B) 部署 InfiniBand NDR/XDR 銅纜【誘答選項排除解析】• (A) 僅部署 InfiniBand FDR 銅纜：與引用來源不符。• (C) 僅部署 Fibre Channel 儲存纜線：與引用來源不符。• (D) 僅部署 HDMI 顯示纜線：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_003",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-003",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 AI 基礎設施基礎 (AI Infrastructure Basics)",
+      "sub": "1.2 目前 XDR 交換器速率 (Current XDR Switch Speed)",
+      "topic": "Quantum-X800 提供 800 Gb/s (Quantum-X800 Delivers 800 Gb/s)",
+      "qEn": "What throughput do NVIDIA Quantum-X800 InfiniBand switches deliver, according to the Quantum InfiniBand switching page?",
+      "qZh": "根據 Quantum InfiniBand 交換器頁面，NVIDIA Quantum-X800 InfiniBand 交換器提供多少吞吐量？",
+      "options": [
+        {
+          "k": "A",
+          "en": "100 Gb/s",
+          "zh": "100 Gb/s"
+        },
+        {
+          "k": "B",
+          "en": "200 Gb/s",
+          "zh": "200 Gb/s"
+        },
+        {
+          "k": "C",
+          "en": "400 Gb/s",
+          "zh": "400 Gb/s"
+        },
+        {
+          "k": "D",
+          "en": "800 Gb/s",
+          "zh": "800 Gb/s"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：D — 800 Gb/s】Quantum-X800 交換器提供 800 Gb/s。[EN] Quantum-X800 switches deliver 800 Gb/s.",
+      "rationales": {
+        "A": "【錯誤 (A)：100 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：200 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：400 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【正確 (D)：800 Gb/s】Quantum-X800 交換器提供 800 Gb/s。[EN] Quantum-X800 switches deliver 800 Gb/s."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA Quantum-X800 InfiniBand switches deliver 800 gigabits per second (Gb/s) of throughput\"【核心考點解析】Quantum-X800 交換器提供 800 Gb/s。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】Quantum-X800 提供 800 Gb/s (Quantum-X800 Delivers 800 Gb/s)【正確對應操作】(D) 800 Gb/s【誘答選項排除解析】• (A) 100 Gb/s：與引用來源不符。• (B) 200 Gb/s：與引用來源不符。• (C) 400 Gb/s：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_004",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-004",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 AI 基礎設施基礎 (AI Infrastructure Basics)",
+      "sub": "1.2 目前 XDR 交換器速率 (Current XDR Switch Speed)",
+      "topic": "Quantum-2 提供 400 Gb/s (Quantum-2 Delivers 400 Gb/s)",
+      "qEn": "What throughput do NVIDIA Quantum-2 InfiniBand switches deliver, according to the same Quantum switching page?",
+      "qZh": "根據同一份 Quantum 交換器頁面，NVIDIA Quantum-2 InfiniBand 交換器提供多少吞吐量？",
+      "options": [
+        {
+          "k": "A",
+          "en": "800 Gb/s XDR",
+          "zh": "800 Gb/s XDR"
+        },
+        {
+          "k": "B",
+          "en": "400 Gb/s",
+          "zh": "400 Gb/s"
+        },
+        {
+          "k": "C",
+          "en": "56 Gb/s",
+          "zh": "56 Gb/s"
+        },
+        {
+          "k": "D",
+          "en": "1.6 Tb/s per port",
+          "zh": "每埠 1.6 Tb/s"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 400 Gb/s】Quantum-2 交換器提供 400 Gb/s。[EN] Quantum-2 switches deliver 400 Gb/s.",
+      "rationales": {
+        "A": "【錯誤 (A)：800 Gb/s XDR】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：400 Gb/s】Quantum-2 交換器提供 400 Gb/s。[EN] Quantum-2 switches deliver 400 Gb/s.",
+        "C": "【錯誤 (C)：56 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：每埠 1.6 Tb/s】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA Quantum-2 InfiniBand switches deliver 400 Gb/s throughput\"【核心考點解析】Quantum-2 交換器提供 400 Gb/s。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】Quantum-2 提供 400 Gb/s (Quantum-2 Delivers 400 Gb/s)【正確對應操作】(B) 400 Gb/s【誘答選項排除解析】• (A) 800 Gb/s XDR：與引用來源不符。• (C) 56 Gb/s：與引用來源不符。• (D) 每埠 1.6 Tb/s：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_005",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-005",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 機架基礎設施準備 (Rack Infrastructure Preparation)",
+      "sub": "3.1 GB300 NVL72 液冷機架 (GB300 NVL72 Liquid-Cooled Rack)",
+      "topic": "GB300 NVL72 採用液冷 MGX 機架 (GB300 NVL72 Liquid-Cooled MGX Rack)",
+      "qEn": "How does the GB300 NVL72 components page describe the rack cooling and architecture?",
+      "qZh": "GB300 NVL72 元件頁面如何描述機架冷卻與架構？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Air-cooled only, using a 1U pizza-box chassis",
+          "zh": "僅氣冷，使用 1U 薄型機箱"
+        },
+        {
+          "k": "B",
+          "en": "Liquid cooled, based on the MGX architecture",
+          "zh": "採用液冷，並以 MGX 架構為基礎"
+        },
+        {
+          "k": "C",
+          "en": "Immersion-only, with no rack manifold",
+          "zh": "僅浸沒式冷卻，沒有機架歧管"
+        },
+        {
+          "k": "D",
+          "en": "Passive cooling with no fans or liquid loop",
+          "zh": "被動冷卻，沒有風扇或液冷迴路"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 採用液冷，並以 MGX 架構為基礎】GB300 NVL72 機架採用液冷，並以 MGX 架構為基礎。[EN] The GB300 NVL72 rack is liquid cooled and based on MGX.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅氣冷，使用 1U 薄型機箱】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：採用液冷，並以 MGX 架構為基礎】GB300 NVL72 機架採用液冷，並以 MGX 架構為基礎。[EN] The GB300 NVL72 rack is liquid cooled and based on MGX.",
+        "C": "【錯誤 (C)：僅浸沒式冷卻，沒有機架歧管】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：被動冷卻，沒有風扇或液冷迴路】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"the GB300 NVL72 rack is liquid cooled, based on the MGX architecture.\"【核心考點解析】GB300 NVL72 機架採用液冷，並以 MGX 架構為基礎。",
+      "source": "【官方文件名稱】NVIDIA GB300 NVL72 System Hardware and Components【官方文件網址】https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components",
+      "breakdown": "【題幹破題關鍵字】GB300 NVL72 採用液冷 MGX 機架 (GB300 NVL72 Liquid-Cooled MGX Rack)【正確對應操作】(B) 採用液冷，並以 MGX 架構為基礎【誘答選項排除解析】• (A) 僅氣冷，使用 1U 薄型機箱：與引用來源不符。• (C) 僅浸沒式冷卻，沒有機架歧管：與引用來源不符。• (D) 被動冷卻，沒有風扇或液冷迴路：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_006",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-006",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 AI 基礎設施基礎 (AI Infrastructure Basics)",
+      "sub": "1.3 高功率機架 (High-Power Racks)",
+      "topic": "GB300 NVL72 機架最高 142 kW (GB300 NVL72 Rack Up to 142 kW)",
+      "qEn": "What full-rack power figure does the GB300 NVL72 components page list?",
+      "qZh": "GB300 NVL72 元件頁面列出的整機架功率是多少？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Up to 15 kW",
+          "zh": "最高 15 kW"
+        },
+        {
+          "k": "B",
+          "en": "Up to 40 kW",
+          "zh": "最高 40 kW"
+        },
+        {
+          "k": "C",
+          "en": "Up to 142 kW",
+          "zh": "最高 142 kW"
+        },
+        {
+          "k": "D",
+          "en": "Up to 5 kW",
+          "zh": "最高 5 kW"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：C — 最高 142 kW】元件頁面寫明整機架最高需要 142 kW。[EN] The components page says the full rack requires up to 142 kW.",
+      "rationales": {
+        "A": "【錯誤 (A)：最高 15 kW】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：最高 40 kW】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【正確 (C)：最高 142 kW】元件頁面寫明整機架最高需要 142 kW。[EN] The components page says the full rack requires up to 142 kW.",
+        "D": "【錯誤 (D)：最高 5 kW】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Full rack requiring up to 142 kW\"【核心考點解析】元件頁面寫明整機架最高需要 142 kW。",
+      "source": "【官方文件名稱】NVIDIA GB300 NVL72 System Hardware and Components【官方文件網址】https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components",
+      "breakdown": "【題幹破題關鍵字】GB300 NVL72 機架最高 142 kW (GB300 NVL72 Rack Up to 142 kW)【正確對應操作】(C) 最高 142 kW【誘答選項排除解析】• (A) 最高 15 kW：與引用來源不符。• (B) 最高 40 kW：與引用來源不符。• (D) 最高 5 kW：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_007",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-007",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "7.0 安全、標準與合規 (Safety, Standards, and Compliance)",
+      "sub": "7.1 高功率環境安全 (High-Power Environment Safety)",
+      "topic": "120 kW+ 環境的 LOTO 與 PPE (LOTO and PPE in 120 kW+ Environments)",
+      "qEn": "Which safety practice does the NCP-ARI page name for demanding 120 kW+ environments?",
+      "qZh": "NCP-ARI 頁面針對嚴苛的 120 kW+ 環境點名哪一項安全作法？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Skip lockout/tagout if the rack is liquid cooled",
+          "zh": "若機架為液冷即可省略上鎖掛牌"
+        },
+        {
+          "k": "B",
+          "en": "Adhere to electrical safety protocols, including lockout/tagout (LOTO) and appropriate personal protective equipment",
+          "zh": "遵守電氣安全規範，包括上鎖掛牌（LOTO）與適當的個人防護裝備"
+        },
+        {
+          "k": "C",
+          "en": "Disable all rack sensors before cabling",
+          "zh": "佈線前停用所有機架感測器"
+        },
+        {
+          "k": "D",
+          "en": "Work only from the hot aisle without PPE",
+          "zh": "僅在未穿戴 PPE 的情況下於熱通道作業"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 遵守電氣安全規範，包括上鎖掛牌（LOTO）與適當的個人防護裝備】考試頁面要求在 120 kW+ 環境遵守 LOTO 與適當 PPE。[EN] The exam page requires LOTO and appropriate PPE in 120 kW+ environments.",
+      "rationales": {
+        "A": "【錯誤 (A)：若機架為液冷即可省略上鎖掛牌】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：遵守電氣安全規範，包括上鎖掛牌（LOTO）與適當的個人防護裝備】考試頁面要求在 120 kW+ 環境遵守 LOTO 與適當 PPE。[EN] The exam page requires LOTO and appropriate PPE in 120 kW+ environments.",
+        "C": "【錯誤 (C)：佈線前停用所有機架感測器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅在未穿戴 PPE 的情況下於熱通道作業】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Adhere strictly to electrical safety protocols, including lockout/tagout (LOTO) and appropriate personal protective equipment inside demanding 120 kW+ environments.\"【核心考點解析】考試頁面要求在 120 kW+ 環境遵守 LOTO 與適當 PPE。",
+      "source": "【官方文件名稱】NVIDIA AI Rack and Interconnect Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+      "breakdown": "【題幹破題關鍵字】120 kW+ 環境的 LOTO 與 PPE (LOTO and PPE in 120 kW+ Environments)【正確對應操作】(B) 遵守電氣安全規範，包括上鎖掛牌（LOTO）與適當的個人防護裝備【誘答選項排除解析】• (A) 若機架為液冷即可省略上鎖掛牌：與引用來源不符。• (C) 佈線前停用所有機架感測器：與引用來源不符。• (D) 僅在未穿戴 PPE 的情況下於熱通道作業：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_008",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-008",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 高密度佈線安裝 (High-Density Cabling Installation)",
+      "sub": "4.2 彎曲半徑與左右分流 (Bend Radius and Left-Right Routing)",
+      "topic": "30 mm 彎曲半徑與 50/50 左右佈線 (30 mm Bend Radius and 50/50 Routing)",
+      "qEn": "Which cabling constraints does the NCP-ARI page require while installing high-density InfiniBand and fiber cables?",
+      "qZh": "NCP-ARI 頁面在安裝高密度 InfiniBand 與光纖纜線時要求哪些限制？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A 50/50 left-right routing strategy and 30 mm bend radius constraints",
+          "zh": "50/50 左右分流佈線策略與 30 mm 彎曲半徑限制"
+        },
+        {
+          "k": "B",
+          "en": "A single cable bundle with no bend-radius limit",
+          "zh": "單一纜線束且沒有彎曲半徑限制"
+        },
+        {
+          "k": "C",
+          "en": "Random routing with no labeling",
+          "zh": "不標示的任意佈線"
+        },
+        {
+          "k": "D",
+          "en": "Only vertical copper with a 5 mm bend radius",
+          "zh": "僅垂直銅纜且彎曲半徑 5 mm"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 50/50 左右分流佈線策略與 30 mm 彎曲半徑限制】考試頁面要求 50/50 左右分流與 30 mm 彎曲半徑。[EN] The exam page requires 50/50 left-right routing and a 30 mm bend radius.",
+      "rationales": {
+        "A": "【正確 (A)：50/50 左右分流佈線策略與 30 mm 彎曲半徑限制】考試頁面要求 50/50 左右分流與 30 mm 彎曲半徑。[EN] The exam page requires 50/50 left-right routing and a 30 mm bend radius.",
+        "B": "【錯誤 (B)：單一纜線束且沒有彎曲半徑限制】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：不標示的任意佈線】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅垂直銅纜且彎曲半徑 5 mm】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"strictly adhering to a 50/50 left-right routing strategy and 30 mm bend radius constraints.\"【核心考點解析】考試頁面要求 50/50 左右分流與 30 mm 彎曲半徑。",
+      "source": "【官方文件名稱】NVIDIA AI Rack and Interconnect Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+      "breakdown": "【題幹破題關鍵字】30 mm 彎曲半徑與 50/50 左右佈線 (30 mm Bend Radius and 50/50 Routing)【正確對應操作】(A) 50/50 左右分流佈線策略與 30 mm 彎曲半徑限制【誘答選項排除解析】• (B) 單一纜線束且沒有彎曲半徑限制：與引用來源不符。• (C) 不標示的任意佈線：與引用來源不符。• (D) 僅垂直銅纜且彎曲半徑 5 mm：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_009",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-009",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 高密度佈線安裝 (High-Density Cabling Installation)",
+      "sub": "4.3 收發器外形 (Transceiver Form Factors)",
+      "topic": "OSFP 與 QSFP (OSFP versus QSFP)",
+      "qEn": "Which transceiver form-factor comparison is named on the NCP-ARI cabling topics?",
+      "qZh": "NCP-ARI 佈線主題點名哪一組收發器外形比較？",
+      "options": [
+        {
+          "k": "A",
+          "en": "SFP+ versus XFP only",
+          "zh": "僅 SFP+ 與 XFP"
+        },
+        {
+          "k": "B",
+          "en": "OSFP versus QSFP",
+          "zh": "OSFP 與 QSFP"
+        },
+        {
+          "k": "C",
+          "en": "RJ45 versus USB-C",
+          "zh": "RJ45 與 USB-C"
+        },
+        {
+          "k": "D",
+          "en": "DisplayPort versus HDMI",
+          "zh": "DisplayPort 與 HDMI"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — OSFP 與 QSFP】佈線主題要求說明 OSFP 與 QSFP 的差異。[EN] The cabling topics ask candidates to describe OSFP versus QSFP.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅 SFP+ 與 XFP】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：OSFP 與 QSFP】佈線主題要求說明 OSFP 與 QSFP 的差異。[EN] The cabling topics ask candidates to describe OSFP versus QSFP.",
+        "C": "【錯誤 (C)：RJ45 與 USB-C】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：DisplayPort 與 HDMI】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Describe the different transceiver form factors (OSFP vs. QSFP).\"【核心考點解析】佈線主題要求說明 OSFP 與 QSFP 的差異。",
+      "source": "【官方文件名稱】NVIDIA AI Rack and Interconnect Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+      "breakdown": "【題幹破題關鍵字】OSFP 與 QSFP (OSFP versus QSFP)【正確對應操作】(B) OSFP 與 QSFP【誘答選項排除解析】• (A) 僅 SFP+ 與 XFP：與引用來源不符。• (C) RJ45 與 USB-C：與引用來源不符。• (D) DisplayPort 與 HDMI：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-ARI-2027_010",
+      "status": "pending",
+      "sheetId": "draft-ncp-ari-010",
+      "track": "ARI",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 AI 基礎設施基礎 (AI Infrastructure Basics)",
+      "sub": "1.4 GB300 計算網路 (GB300 Compute Network)",
+      "topic": "GB300 計算托盤以 ConnectX-8 連接 Quantum-X800 (GB300 Compute Tray Uses ConnectX-8 for Quantum-X800)",
+      "qEn": "According to the DGX GB300 SuperPOD reference architecture, what does each compute tray integrate for the inter-rack compute network?",
+      "qZh": "根據 DGX GB300 SuperPOD 參考架構，每個計算托盤為機架間計算網路整合了什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Four ConnectX-8 NICs for InfiniBand Quantum-X800 800 Gb/s connectivity",
+          "zh": "四個 ConnectX-8 NIC，用於 InfiniBand Quantum-X800 800 Gb/s 連線"
+        },
+        {
+          "k": "B",
+          "en": "Only one 1 Gb/s management NIC for GPU traffic",
+          "zh": "GPU 流量僅使用一個 1 Gb/s 管理 NIC"
+        },
+        {
+          "k": "C",
+          "en": "Only HDMI ports",
+          "zh": "僅 HDMI 連接埠"
+        },
+        {
+          "k": "D",
+          "en": "Only SAS storage ports",
+          "zh": "僅 SAS 儲存連接埠"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 四個 ConnectX-8 NIC，用於 InfiniBand Quantum-X800 800 Gb/s 連線】GB300 SuperPOD 參考架構指出每個計算托盤整合四個 ConnectX-8 NIC，用於 Quantum-X800 800 Gb/s。[EN] The GB300 SuperPOD RA says each compute tray integrates four ConnectX-8 NICs for Quantum-X800 800 Gb/s.",
+      "rationales": {
+        "A": "【正確 (A)：四個 ConnectX-8 NIC，用於 InfiniBand Quantum-X800 800 Gb/s 連線】GB300 SuperPOD 參考架構指出每個計算托盤整合四個 ConnectX-8 NIC，用於 Quantum-X800 800 Gb/s。[EN] The GB300 SuperPOD RA says each compute tray integrates four ConnectX-8 NICs for Quantum-X800 800 Gb/s.",
+        "B": "【錯誤 (B)：GPU 流量僅使用一個 1 Gb/s 管理 NIC】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅 HDMI 連接埠】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 SAS 儲存連接埠】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The compute tray integrates four ConnectX-8 NICs to support InfiniBand QUANTUM-X800 (800Gbps) connectivity for the inter-racks Compute network\"【核心考點解析】GB300 SuperPOD 參考架構指出每個計算托盤整合四個 ConnectX-8 NIC，用於 Quantum-X800 800 Gb/s。",
+      "source": "【官方文件名稱】NVIDIA DGX SuperPOD Reference Architecture Featuring DGX GB300【官方文件網址】https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf",
+      "breakdown": "【題幹破題關鍵字】GB300 計算托盤以 ConnectX-8 連接 Quantum-X800 (GB300 Compute Tray Uses ConnectX-8 for Quantum-X800)【正確對應操作】(A) 四個 ConnectX-8 NIC，用於 InfiniBand Quantum-X800 800 Gb/s 連線【誘答選項排除解析】• (B) GPU 流量僅使用一個 1 Gb/s 管理 NIC：與引用來源不符。• (C) 僅 HDMI 連接埠：與引用來源不符。• (D) 僅 SAS 儲存連接埠：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

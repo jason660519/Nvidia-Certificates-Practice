@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCP-AIN-1",
+  "track": "AIN",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCP-AIN-2027_001",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-001",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.1 Quantum-X800 XDR (Quantum-X800 XDR)",
+      "topic": "新大型 AI 部署建議 Quantum-X800 (Quantum-X800 for New Large AI Deployments)",
+      "qEn": "For new large-scale AI deployments, which InfiniBand switch family does the Quantum switching FAQ recommend, and at what XDR speed?",
+      "qZh": "針對新的大規模 AI 部署，Quantum 交換器 FAQ 建議哪一系列 InfiniBand 交換器？其 XDR 速率是多少？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Quantum-2 at 200 Gb/s HDR",
+          "zh": "Quantum-2，200 Gb/s HDR"
+        },
+        {
+          "k": "B",
+          "en": "Quantum-X800, delivering 800 Gb/s XDR connectivity",
+          "zh": "Quantum-X800，提供 800 Gb/s XDR 連線"
+        },
+        {
+          "k": "C",
+          "en": "A 1 Gb/s management switch only",
+          "zh": "僅 1 Gb/s 管理交換器"
+        },
+        {
+          "k": "D",
+          "en": "Spectrum Ethernet only, with no InfiniBand option",
+          "zh": "僅 Spectrum 乙太網路，沒有 InfiniBand 選項"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — Quantum-X800，提供 800 Gb/s XDR 連線】FAQ 建議新的大規模 AI 部署使用提供 800 Gb/s XDR 的 Quantum-X800。[EN] The FAQ recommends Quantum-X800 with 800 Gb/s XDR for new large-scale AI deployments.",
+      "rationales": {
+        "A": "【錯誤 (A)：Quantum-2，200 Gb/s HDR】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：Quantum-X800，提供 800 Gb/s XDR 連線】FAQ 建議新的大規模 AI 部署使用提供 800 Gb/s XDR 的 Quantum-X800。[EN] The FAQ recommends Quantum-X800 with 800 Gb/s XDR for new large-scale AI deployments.",
+        "C": "【錯誤 (C)：僅 1 Gb/s 管理交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 Spectrum 乙太網路，沒有 InfiniBand 選項】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"For new large-scale AI deployments, the best choice is NVIDIA Quantum-X800 InfiniBand. It delivers 800Gb/s XDR connectivity\"【核心考點解析】FAQ 建議新的大規模 AI 部署使用提供 800 Gb/s XDR 的 Quantum-X800。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches FAQ【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】新大型 AI 部署建議 Quantum-X800 (Quantum-X800 for New Large AI Deployments)【正確對應操作】(B) Quantum-X800，提供 800 Gb/s XDR 連線【誘答選項排除解析】• (A) Quantum-2，200 Gb/s HDR：與引用來源不符。• (C) 僅 1 Gb/s 管理交換器：與引用來源不符。• (D) 僅 Spectrum 乙太網路，沒有 InfiniBand 選項：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_002",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-002",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.2 UFM 光纖管理 (UFM Fabric Management)",
+      "topic": "UFM 用於佈建、監控與疑難排解 InfiniBand (UFM Provisions, Monitors, and Troubleshoots InfiniBand)",
+      "qEn": "What does the Quantum switching page say the NVIDIA UFM platform does?",
+      "qZh": "Quantum 交換器頁面如何描述 NVIDIA UFM 平台的用途？",
+      "options": [
+        {
+          "k": "A",
+          "en": "It trains LLMs on a single GPU",
+          "zh": "在單一 GPU 上訓練 LLM"
+        },
+        {
+          "k": "B",
+          "en": "It empowers administrators to provision, monitor, manage, and proactively troubleshoot InfiniBand network infrastructure",
+          "zh": "讓管理員能夠佈建、監控、管理並主動疑難排解 InfiniBand 網路基礎設施"
+        },
+        {
+          "k": "C",
+          "en": "It replaces CUDA drivers",
+          "zh": "取代 CUDA 驅動"
+        },
+        {
+          "k": "D",
+          "en": "It renders OpenUSD stages",
+          "zh": "渲染 OpenUSD stage"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 讓管理員能夠佈建、監控、管理並主動疑難排解 InfiniBand 網路基礎設施】UFM 是用於佈建、監控與疑難排解的 InfiniBand 光纖管理平台。[EN] UFM is the InfiniBand fabric management platform for provisioning, monitoring, and troubleshooting.",
+      "rationales": {
+        "A": "【錯誤 (A)：在單一 GPU 上訓練 LLM】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：讓管理員能夠佈建、監控、管理並主動疑難排解 InfiniBand 網路基礎設施】UFM 是用於佈建、監控與疑難排解的 InfiniBand 光纖管理平台。[EN] UFM is the InfiniBand fabric management platform for provisioning, monitoring, and troubleshooting.",
+        "C": "【錯誤 (C)：取代 CUDA 驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：渲染 OpenUSD stage】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The NVIDIA UFM platform empowers data center administrators to efficiently provision, monitor, manage, and proactively troubleshoot their InfiniBand network infrastructure.\"【核心考點解析】UFM 是用於佈建、監控與疑難排解的 InfiniBand 光纖管理平台。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】UFM 用於佈建、監控與疑難排解 InfiniBand (UFM Provisions, Monitors, and Troubleshoots InfiniBand)【正確對應操作】(B) 讓管理員能夠佈建、監控、管理並主動疑難排解 InfiniBand 網路基礎設施【誘答選項排除解析】• (A) 在單一 GPU 上訓練 LLM：與引用來源不符。• (C) 取代 CUDA 驅動：與引用來源不符。• (D) 渲染 OpenUSD stage：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_003",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-003",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.3 跨世代橋接 (Cross-Generation Bridging)",
+      "topic": "Q3200 橋接 Quantum-X800 與 Quantum-2 (Q3200 Bridges Quantum-X800 and Quantum-2)",
+      "qEn": "Which switch does NVIDIA recommend to bridge Quantum-X800 (XDR, 800 Gb/s) and Quantum-2 (NDR, 400 Gb/s) environments?",
+      "qZh": "NVIDIA 建議用哪一台交換器橋接 Quantum-X800（XDR，800 Gb/s）與 Quantum-2（NDR，400 Gb/s）環境？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Q3200",
+          "zh": "Q3200"
+        },
+        {
+          "k": "B",
+          "en": "A consumer Wi-Fi router",
+          "zh": "消費級 Wi-Fi 路由器"
+        },
+        {
+          "k": "C",
+          "en": "Only a BlueField-2 BMC",
+          "zh": "僅 BlueField-2 BMC"
+        },
+        {
+          "k": "D",
+          "en": "An HDMI matrix switch",
+          "zh": "HDMI 矩陣交換器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — Q3200】FAQ 建議以 Q3200 橋接 Quantum-X800 XDR 與 Quantum-2 NDR。[EN] The FAQ recommends the Q3200 to bridge Quantum-X800 XDR and Quantum-2 NDR.",
+      "rationales": {
+        "A": "【正確 (A)：Q3200】FAQ 建議以 Q3200 橋接 Quantum-X800 XDR 與 Quantum-2 NDR。[EN] The FAQ recommends the Q3200 to bridge Quantum-X800 XDR and Quantum-2 NDR.",
+        "B": "【錯誤 (B)：消費級 Wi-Fi 路由器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅 BlueField-2 BMC】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：HDMI 矩陣交換器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA recommends the Q3200, a multi-speed switch purpose-built to bridge these two generations.\"【核心考點解析】FAQ 建議以 Q3200 橋接 Quantum-X800 XDR 與 Quantum-2 NDR。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches FAQ【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】Q3200 橋接 Quantum-X800 與 Quantum-2 (Q3200 Bridges Quantum-X800 and Quantum-2)【正確對應操作】(A) Q3200【誘答選項排除解析】• (B) 消費級 Wi-Fi 路由器：與引用來源不符。• (C) 僅 BlueField-2 BMC：與引用來源不符。• (D) HDMI 矩陣交換器：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_004",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-004",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 NVIDIA Spectrum 網路 (NVIDIA Spectrum Networking)",
+      "sub": "2.1 Spectrum-X 與 ConnectX-8 (Spectrum-X and ConnectX-8)",
+      "topic": "Spectrum-X 結合 Spectrum-4 與 ConnectX-8 (Spectrum-X Couples Spectrum-4 and ConnectX-8)",
+      "qEn": "According to the DGX B300 SuperPOD Spectrum-X reference architecture, which switch and NIC does Spectrum-X tightly couple?",
+      "qZh": "根據 DGX B300 SuperPOD Spectrum-X 參考架構，Spectrum-X 緊密結合哪一種交換器與網路卡？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A 1 Gb/s office switch and a USB NIC",
+          "zh": "1 Gb/s 辦公室交換器與 USB 網卡"
+        },
+        {
+          "k": "B",
+          "en": "NVIDIA Spectrum-4 Ethernet switch and NVIDIA ConnectX-8 Smart NIC",
+          "zh": "NVIDIA Spectrum-4 乙太網路交換器與 NVIDIA ConnectX-8 Smart NIC"
+        },
+        {
+          "k": "C",
+          "en": "Only InfiniBand Quantum-2 and ConnectX-5",
+          "zh": "僅 InfiniBand Quantum-2 與 ConnectX-5"
+        },
+        {
+          "k": "D",
+          "en": "A Wi-Fi access point and a laptop NIC",
+          "zh": "Wi-Fi 存取點與筆記型電腦網卡"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — NVIDIA Spectrum-4 乙太網路交換器與 NVIDIA ConnectX-8 Smart NIC】B300 SuperPOD 參考架構指出 Spectrum-X 緊密結合 Spectrum-4 與 ConnectX-8。[EN] The B300 SuperPOD RA says Spectrum-X tightly couples Spectrum-4 and ConnectX-8.",
+      "rationales": {
+        "A": "【錯誤 (A)：1 Gb/s 辦公室交換器與 USB 網卡】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：NVIDIA Spectrum-4 乙太網路交換器與 NVIDIA ConnectX-8 Smart NIC】B300 SuperPOD 參考架構指出 Spectrum-X 緊密結合 Spectrum-4 與 ConnectX-8。[EN] The B300 SuperPOD RA says Spectrum-X tightly couples Spectrum-4 and ConnectX-8.",
+        "C": "【錯誤 (C)：僅 InfiniBand Quantum-2 與 ConnectX-5】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：Wi-Fi 存取點與筆記型電腦網卡】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Spectrum-X is built on network innovations powered by the tight coupling of the NVIDIA Spectrum-4 Ethernet switch and NVIDIA ConnectX-8 Smart NIC.\"【核心考點解析】B300 SuperPOD 參考架構指出 Spectrum-X 緊密結合 Spectrum-4 與 ConnectX-8。",
+      "source": "【官方文件名稱】NVIDIA SuperPOD DGX B300 Spectrum-4 Reference Architecture【官方文件網址】https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf",
+      "breakdown": "【題幹破題關鍵字】Spectrum-X 結合 Spectrum-4 與 ConnectX-8 (Spectrum-X Couples Spectrum-4 and ConnectX-8)【正確對應操作】(B) NVIDIA Spectrum-4 乙太網路交換器與 NVIDIA ConnectX-8 Smart NIC【誘答選項排除解析】• (A) 1 Gb/s 辦公室交換器與 USB 網卡：與引用來源不符。• (C) 僅 InfiniBand Quantum-2 與 ConnectX-5：與引用來源不符。• (D) Wi-Fi 存取點與筆記型電腦網卡：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_005",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-005",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "5.0 疑難排解工具 (Troubleshooting Tools)",
+      "sub": "5.1 NetQ 監控 Spectrum-X (NetQ Monitoring Spectrum-X)",
+      "topic": "NetQ 提供 Spectrum-X 即時遙測 (NetQ Provides Real-Time Spectrum-X Telemetry)",
+      "qEn": "What role does the B300 SuperPOD reference architecture assign to NVIDIA NetQ on a Spectrum-X compute fabric?",
+      "qZh": "B300 SuperPOD 參考架構為 Spectrum-X 計算光纖上的 NVIDIA NetQ 指定什麼角色？",
+      "options": [
+        {
+          "k": "A",
+          "en": "It compiles TensorRT-LLM engines",
+          "zh": "編譯 TensorRT-LLM engine"
+        },
+        {
+          "k": "B",
+          "en": "It delivers real-time network telemetry and monitoring for Spectrum-X",
+          "zh": "為 Spectrum-X 提供即時網路遙測與監控"
+        },
+        {
+          "k": "C",
+          "en": "It replaces the GPU driver",
+          "zh": "取代 GPU 驅動"
+        },
+        {
+          "k": "D",
+          "en": "It is only a cable label printer",
+          "zh": "只是纜線標籤印表機"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 為 Spectrum-X 提供即時網路遙測與監控】NetQ 為 Spectrum-X 提供即時遙測與監控。[EN] NetQ provides real-time telemetry and monitoring for Spectrum-X.",
+      "rationales": {
+        "A": "【錯誤 (A)：編譯 TensorRT-LLM engine】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：為 Spectrum-X 提供即時網路遙測與監控】NetQ 為 Spectrum-X 提供即時遙測與監控。[EN] NetQ provides real-time telemetry and monitoring for Spectrum-X.",
+        "C": "【錯誤 (C)：取代 GPU 驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只是纜線標籤印表機】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA NetQ delivers real-time network telemetry and monitoring for Spectrum-X\"【核心考點解析】NetQ 為 Spectrum-X 提供即時遙測與監控。",
+      "source": "【官方文件名稱】NVIDIA SuperPOD DGX B300 Spectrum-4 Reference Architecture【官方文件網址】https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf",
+      "breakdown": "【題幹破題關鍵字】NetQ 提供 Spectrum-X 即時遙測 (NetQ Provides Real-Time Spectrum-X Telemetry)【正確對應操作】(B) 為 Spectrum-X 提供即時網路遙測與監控【誘答選項排除解析】• (A) 編譯 TensorRT-LLM engine：與引用來源不符。• (C) 取代 GPU 驅動：與引用來源不符。• (D) 只是纜線標籤印表機：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_006",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-006",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 NVIDIA Spectrum 網路 (NVIDIA Spectrum Networking)",
+      "sub": "2.2 自適應路由監控條件 (Adaptive Routing Monitoring Requirements)",
+      "topic": "NetQ 顯示自適應路由資料需要 RoCE lossless (NetQ Adaptive Routing Data Requires RoCE Lossless)",
+      "qEn": "According to the Cumulus NetQ adaptive-routing documentation, which RoCE mode must be enabled to display adaptive routing data?",
+      "qZh": "根據 Cumulus NetQ 自適應路由文件，要顯示自適應路由資料必須啟用哪一種 RoCE 模式？",
+      "options": [
+        {
+          "k": "A",
+          "en": "RoCE lossy mode only",
+          "zh": "僅 RoCE lossy 模式"
+        },
+        {
+          "k": "B",
+          "en": "RoCE lossless mode",
+          "zh": "RoCE lossless 模式"
+        },
+        {
+          "k": "C",
+          "en": "Wi-Fi roaming mode",
+          "zh": "Wi-Fi 漫遊模式"
+        },
+        {
+          "k": "D",
+          "en": "Fibre Channel mode",
+          "zh": "Fibre Channel 模式"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — RoCE lossless 模式】只有啟用 RoCE lossless 模式時，NetQ 才會顯示自適應路由資料。[EN] NetQ displays adaptive routing data only when RoCE lossless mode is enabled.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅 RoCE lossy 模式】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：RoCE lossless 模式】只有啟用 RoCE lossless 模式時，NetQ 才會顯示自適應路由資料。[EN] NetQ displays adaptive routing data only when RoCE lossless mode is enabled.",
+        "C": "【錯誤 (C)：Wi-Fi 漫遊模式】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：Fibre Channel 模式】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"RoCE lossless mode must be enabled to display adaptive routing data.\"【核心考點解析】只有啟用 RoCE lossless 模式時，NetQ 才會顯示自適應路由資料。",
+      "source": "【官方文件名稱】Cumulus NetQ Adaptive Routing【官方文件網址】https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-53/Monitor-Operations/Monitor-ECMP/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-53/Monitor-Operations/Monitor-ECMP/",
+      "breakdown": "【題幹破題關鍵字】NetQ 顯示自適應路由資料需要 RoCE lossless (NetQ Adaptive Routing Data Requires RoCE Lossless)【正確對應操作】(B) RoCE lossless 模式【誘答選項排除解析】• (A) 僅 RoCE lossy 模式：與引用來源不符。• (C) Wi-Fi 漫遊模式：與引用來源不符。• (D) Fibre Channel 模式：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_007",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-007",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.4 SHARP 網內運算 (SHARP In-Network Computing)",
+      "topic": "SHARP 將 AllReduce 等集合運算卸載到交換器 (SHARP Offloads Collectives Such as AllReduce)",
+      "qEn": "What does the Quantum switching FAQ say NVIDIA SHARP does for collective operations?",
+      "qZh": "Quantum 交換器 FAQ 如何描述 NVIDIA SHARP 對集合運算的作用？",
+      "options": [
+        {
+          "k": "A",
+          "en": "It disables all GPU communication",
+          "zh": "停用所有 GPU 通訊"
+        },
+        {
+          "k": "B",
+          "en": "It offloads collective operations like AllReduce directly onto the switches",
+          "zh": "將 AllReduce 等集合運算直接卸載到交換器上執行"
+        },
+        {
+          "k": "C",
+          "en": "It converts InfiniBand to HDMI",
+          "zh": "將 InfiniBand 轉成 HDMI"
+        },
+        {
+          "k": "D",
+          "en": "It only labels cables",
+          "zh": "僅標示纜線"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 將 AllReduce 等集合運算直接卸載到交換器上執行】SHARP 將 AllReduce 等集合運算卸載到交換器光纖上執行。[EN] SHARP offloads collectives such as AllReduce onto the switch fabric.",
+      "rationales": {
+        "A": "【錯誤 (A)：停用所有 GPU 通訊】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：將 AllReduce 等集合運算直接卸載到交換器上執行】SHARP 將 AllReduce 等集合運算卸載到交換器光纖上執行。[EN] SHARP offloads collectives such as AllReduce onto the switch fabric.",
+        "C": "【錯誤 (C)：將 InfiniBand 轉成 HDMI】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅標示纜線】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The key capability is NVIDIA SHARP, which offloads collective operations like AllReduce directly onto the switches.\"【核心考點解析】SHARP 將 AllReduce 等集合運算卸載到交換器光纖上執行。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches FAQ【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】SHARP 將 AllReduce 等集合運算卸載到交換器 (SHARP Offloads Collectives Such as AllReduce)【正確對應操作】(B) 將 AllReduce 等集合運算直接卸載到交換器上執行【誘答選項排除解析】• (A) 停用所有 GPU 通訊：與引用來源不符。• (C) 將 InfiniBand 轉成 HDMI：與引用來源不符。• (D) 僅標示纜線：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_008",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-008",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 Kubernetes 整合 (Kubernetes Integration)",
+      "sub": "4.1 Network Operator (Network Operator)",
+      "topic": "NCP-AIN 要求部署 Network Operator (NCP-AIN Requires Deploying Network Operator)",
+      "qEn": "Which Kubernetes task is named on the NCP-AIN exam page for RDMA and InfiniBand?",
+      "qZh": "NCP-AIN 考試頁面針對 RDMA 與 InfiniBand 點名哪一項 Kubernetes 工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Deploy the NVIDIA Network Operator to manage RDMA interfaces and InfiniBand networks within Kubernetes clusters",
+          "zh": "部署 NVIDIA Network Operator，以管理 Kubernetes 叢集中的 RDMA 介面與 InfiniBand 網路"
+        },
+        {
+          "k": "B",
+          "en": "Disable all device plugins",
+          "zh": "停用所有 device plugin"
+        },
+        {
+          "k": "C",
+          "en": "Replace Kubernetes with a single spreadsheet",
+          "zh": "以單一試算表取代 Kubernetes"
+        },
+        {
+          "k": "D",
+          "en": "Install only a desktop window manager",
+          "zh": "僅安裝桌面視窗管理員"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 部署 NVIDIA Network Operator，以管理 Kubernetes 叢集中的 RDMA 介面與 InfiniBand 網路】NCP-AIN 的 Kubernetes 主題點名部署 NVIDIA Network Operator。[EN] The NCP-AIN Kubernetes topics name deployment of the NVIDIA Network Operator.",
+      "rationales": {
+        "A": "【正確 (A)：部署 NVIDIA Network Operator，以管理 Kubernetes 叢集中的 RDMA 介面與 InfiniBand 網路】NCP-AIN 的 Kubernetes 主題點名部署 NVIDIA Network Operator。[EN] The NCP-AIN Kubernetes topics name deployment of the NVIDIA Network Operator.",
+        "B": "【錯誤 (B)：停用所有 device plugin】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：以單一試算表取代 Kubernetes】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅安裝桌面視窗管理員】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Deploy the NVIDIA Network Operator to manage RDMA interfaces and InfiniBand networks within Kubernetes clusters.\"【核心考點解析】NCP-AIN 的 Kubernetes 主題點名部署 NVIDIA Network Operator。",
+      "source": "【官方文件名稱】NVIDIA AI Networking Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
+      "breakdown": "【題幹破題關鍵字】NCP-AIN 要求部署 Network Operator (NCP-AIN Requires Deploying Network Operator)【正確對應操作】(A) 部署 NVIDIA Network Operator，以管理 Kubernetes 叢集中的 RDMA 介面與 InfiniBand 網路【誘答選項排除解析】• (B) 停用所有 device plugin：與引用來源不符。• (C) 以單一試算表取代 Kubernetes：與引用來源不符。• (D) 僅安裝桌面視窗管理員：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_009",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-009",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 NVIDIA InfiniBand 網路 (NVIDIA InfiniBand Networking)",
+      "sub": "3.5 PKey 多租戶 (PKey Multi-Tenancy)",
+      "topic": "以 PKey 確保 InfiniBand 多租戶安全 (Use PKeys for Secure InfiniBand Multi-Tenancy)",
+      "qEn": "Which InfiniBand configuration task does the NCP-AIN page list for secure multi-tenancy?",
+      "qZh": "NCP-AIN 頁面為安全多租戶列出哪一項 InfiniBand 設定工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Configure partition keys (PKeys)",
+          "zh": "設定分割區金鑰（PKeys）"
+        },
+        {
+          "k": "B",
+          "en": "Disable the subnet manager permanently",
+          "zh": "永久停用子網管理器"
+        },
+        {
+          "k": "C",
+          "en": "Use only unmanaged consumer switches",
+          "zh": "僅使用未受管的消費級交換器"
+        },
+        {
+          "k": "D",
+          "en": "Replace InfiniBand with USB hubs",
+          "zh": "以 USB 集線器取代 InfiniBand"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 設定分割區金鑰（PKeys）】考試頁面列出以 PKey 設定確保 InfiniBand 多租戶安全。[EN] The exam page lists PKey configuration for secure InfiniBand multi-tenancy.",
+      "rationales": {
+        "A": "【正確 (A)：設定分割區金鑰（PKeys）】考試頁面列出以 PKey 設定確保 InfiniBand 多租戶安全。[EN] The exam page lists PKey configuration for secure InfiniBand multi-tenancy.",
+        "B": "【錯誤 (B)：永久停用子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅使用未受管的消費級交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：以 USB 集線器取代 InfiniBand】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Configure partition keys (PKeys) to ensure secure multi-tenancy in InfiniBand networks.\"【核心考點解析】考試頁面列出以 PKey 設定確保 InfiniBand 多租戶安全。",
+      "source": "【官方文件名稱】NVIDIA AI Networking Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
+      "breakdown": "【題幹破題關鍵字】以 PKey 確保 InfiniBand 多租戶安全 (Use PKeys for Secure InfiniBand Multi-Tenancy)【正確對應操作】(A) 設定分割區金鑰（PKeys）【誘答選項排除解析】• (B) 永久停用子網管理器：與引用來源不符。• (C) 僅使用未受管的消費級交換器：與引用來源不符。• (D) 以 USB 集線器取代 InfiniBand：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-AIN-2027_010",
+      "status": "pending",
+      "sheetId": "draft-ncp-ain-010",
+      "track": "AIN",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 NVIDIA Spectrum 網路 (NVIDIA Spectrum Networking)",
+      "sub": "2.3 ConnectX-8 速率 (ConnectX-8 Speed)",
+      "topic": "GB300 上的 ConnectX-8 提供 800 Gb/s (ConnectX-8 on GB300 Delivers 800 Gb/s)",
+      "qEn": "On the GB300 NVL72 networking section, what speed do the ConnectX-8 NICs deliver?",
+      "qZh": "在 GB300 NVL72 網路章節中，ConnectX-8 NIC 提供多少速率？",
+      "options": [
+        {
+          "k": "A",
+          "en": "10 Gb/s",
+          "zh": "10 Gb/s"
+        },
+        {
+          "k": "B",
+          "en": "100 Gb/s",
+          "zh": "100 Gb/s"
+        },
+        {
+          "k": "C",
+          "en": "800 Gb/s",
+          "zh": "800 Gb/s"
+        },
+        {
+          "k": "D",
+          "en": "1 Gb/s",
+          "zh": "1 Gb/s"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：C — 800 Gb/s】GB300 NVL72 頁面寫明 ConnectX-8 NIC 提供 800 Gb/s。[EN] The GB300 NVL72 page says ConnectX-8 NICs deliver 800 Gb/s.",
+      "rationales": {
+        "A": "【錯誤 (A)：10 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：100 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【正確 (C)：800 Gb/s】GB300 NVL72 頁面寫明 ConnectX-8 NIC 提供 800 Gb/s。[EN] The GB300 NVL72 page says ConnectX-8 NICs deliver 800 Gb/s.",
+        "D": "【錯誤 (D)：1 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Each compute tray is equipped with ConnectX-8 network interface cards (NICs) delivering 800 Gb/s\"【核心考點解析】GB300 NVL72 頁面寫明 ConnectX-8 NIC 提供 800 Gb/s。",
+      "source": "【官方文件名稱】NVIDIA GB300 NVL72 System Hardware and Components【官方文件網址】https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components",
+      "breakdown": "【題幹破題關鍵字】GB300 上的 ConnectX-8 提供 800 Gb/s (ConnectX-8 on GB300 Delivers 800 Gb/s)【正確對應操作】(C) 800 Gb/s【誘答選項排除解析】• (A) 10 Gb/s：與引用來源不符。• (B) 100 Gb/s：與引用來源不符。• (D) 1 Gb/s：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

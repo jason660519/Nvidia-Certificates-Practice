@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCA-APC-1",
+  "track": "APC",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCA-APC-2027_001",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-001",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 AI Factory 基礎 (AI Factory Fundamentals)",
+      "sub": "1.1 AI factory 定義 (AI Factory Definition)",
+      "topic": "NVIDIA 對 AI factory 的定義 (NVIDIA Definition of an AI Factory)",
+      "qEn": "How does the NCA-APC exam page define an AI factory?",
+      "qZh": "NCA-APC 考試頁面如何定義 AI factory？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A factory that only assembles laptop batteries",
+          "zh": "僅組裝筆記型電腦電池的工廠"
+        },
+        {
+          "k": "B",
+          "en": "Specialized computing infrastructure that creates value from data across ingestion, training, fine-tuning, and high-volume inference",
+          "zh": "在資料擷取、訓練、微調與高流量推論過程中，從資料創造價值的專用運算基礎設施"
+        },
+        {
+          "k": "C",
+          "en": "A warehouse that stores unused cables only",
+          "zh": "僅存放未使用纜線的倉庫"
+        },
+        {
+          "k": "D",
+          "en": "A consumer photo-printing shop",
+          "zh": "消費型相片沖印店"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 在資料擷取、訓練、微調與高流量推論過程中，從資料創造價值的專用運算基礎設施】考試頁面將 AI factory 定義為涵蓋資料擷取到高流量推論的專用基礎設施。[EN] The exam page defines an AI factory as specialized infrastructure spanning ingestion through high-volume inference.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅組裝筆記型電腦電池的工廠】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：在資料擷取、訓練、微調與高流量推論過程中，從資料創造價值的專用運算基礎設施】考試頁面將 AI factory 定義為涵蓋資料擷取到高流量推論的專用基礎設施。[EN] The exam page defines an AI factory as specialized infrastructure spanning ingestion through high-volume inference.",
+        "C": "【錯誤 (C)：僅存放未使用纜線的倉庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：消費型相片沖印店】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA defines an AI factory as specialized computing infrastructure that creates value from data across ingestion, training, fine-tuning, and high-volume inference.\"【核心考點解析】考試頁面將 AI factory 定義為涵蓋資料擷取到高流量推論的專用基礎設施。",
+      "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "breakdown": "【題幹破題關鍵字】NVIDIA 對 AI factory 的定義 (NVIDIA Definition of an AI Factory)【正確對應操作】(B) 在資料擷取、訓練、微調與高流量推論過程中，從資料創造價值的專用運算基礎設施【誘答選項排除解析】• (A) 僅組裝筆記型電腦電池的工廠：與引用來源不符。• (C) 僅存放未使用纜線的倉庫：與引用來源不符。• (D) 消費型相片沖印店：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_002",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-002",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 電力基礎設施認知 (Power Infrastructure Awareness)",
+      "sub": "2.1 UPS 角色 (UPS Role)",
+      "topic": "UPS 提供短時間電力延續 (UPS Provides Short-Duration Ride-Through)",
+      "qEn": "What role does the NCA-APC page assign to a UPS?",
+      "qZh": "NCA-APC 頁面為 UPS 指定什麼角色？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Long-term replacement for the utility for many days with no other source",
+          "zh": "在沒有其他電源時連續多日完全取代市電"
+        },
+        {
+          "k": "B",
+          "en": "Short-duration ride-through and conditioned power for designated loads while upstream supply changes or recovers",
+          "zh": "在上游電源切換或恢復期間，為指定負載提供短時間電力延續與穩壓電力"
+        },
+        {
+          "k": "C",
+          "en": "Cooling of GPU cold plates",
+          "zh": "冷卻 GPU 冷板"
+        },
+        {
+          "k": "D",
+          "en": "Labeling of fiber cables",
+          "zh": "標示光纖纜線"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 在上游電源切換或恢復期間，為指定負載提供短時間電力延續與穩壓電力】UPS 提供短時間電力延續與穩壓電力。[EN] A UPS provides short-duration ride-through and conditioned power.",
+      "rationales": {
+        "A": "【錯誤 (A)：在沒有其他電源時連續多日完全取代市電】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：在上游電源切換或恢復期間，為指定負載提供短時間電力延續與穩壓電力】UPS 提供短時間電力延續與穩壓電力。[EN] A UPS provides short-duration ride-through and conditioned power.",
+        "C": "【錯誤 (C)：冷卻 GPU 冷板】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：標示光纖纜線】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"UPS: short-duration ride-through and conditioned power for designated loads while upstream supply changes or recovers.\"【核心考點解析】UPS 提供短時間電力延續與穩壓電力。",
+      "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "breakdown": "【題幹破題關鍵字】UPS 提供短時間電力延續 (UPS Provides Short-Duration Ride-Through)【正確對應操作】(B) 在上游電源切換或恢復期間，為指定負載提供短時間電力延續與穩壓電力【誘答選項排除解析】• (A) 在沒有其他電源時連續多日完全取代市電：與引用來源不符。• (C) 冷卻 GPU 冷板：與引用來源不符。• (D) 標示光纖纜線：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_003",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-003",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 冷卻與機械基礎設施認知 (Cooling and Mechanical Infrastructure Awareness)",
+      "sub": "3.1 直接液冷路徑 (Direct-Liquid Path)",
+      "topic": "熱從冷板經 CDU 到戶外排熱 (Heat Path from Cold Plate Through CDU to Outdoors)",
+      "qEn": "Which direct-liquid heat path is described on the NCA-APC page?",
+      "qZh": "NCA-APC 頁面描述哪一條直接液冷熱路徑？",
+      "options": [
+        {
+          "k": "A",
+          "en": "GPU/CPU to cold plate to rack manifold to technical cooling loop to CDU/heat exchanger to facility-water loop to outdoor heat rejection",
+          "zh": "GPU/CPU 到冷板、機架歧管、技術冷卻迴路、CDU/熱交換器、設施水迴路，再到戶外排熱"
+        },
+        {
+          "k": "B",
+          "en": "GPU heat stays only inside the GPU package and never leaves the rack",
+          "zh": "GPU 熱只留在 GPU 封裝內，永不離開機架"
+        },
+        {
+          "k": "C",
+          "en": "Heat is removed only by painting the rack white",
+          "zh": "僅靠把機架漆成白色來排熱"
+        },
+        {
+          "k": "D",
+          "en": "Heat is stored permanently in the CDU with no rejection path",
+          "zh": "熱永久儲存在 CDU 中，沒有排熱路徑"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — GPU/CPU 到冷板、機架歧管、技術冷卻迴路、CDU/熱交換器、設施水迴路，再到戶外排熱】考試頁面描述直接液冷熱量從冷板經 CDU 到戶外排熱。[EN] The exam page traces direct-liquid heat from the cold plate through the CDU to outdoor rejection.",
+      "rationales": {
+        "A": "【正確 (A)：GPU/CPU 到冷板、機架歧管、技術冷卻迴路、CDU/熱交換器、設施水迴路，再到戶外排熱】考試頁面描述直接液冷熱量從冷板經 CDU 到戶外排熱。[EN] The exam page traces direct-liquid heat from the cold plate through the CDU to outdoor rejection.",
+        "B": "【錯誤 (B)：GPU 熱只留在 GPU 封裝內，永不離開機架】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅靠把機架漆成白色來排熱】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：熱永久儲存在 CDU 中，沒有排熱路徑】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Direct-liquid path: GPU/CPU → cold plate → rack manifold → technical cooling loop → CDU/heat exchanger → facility-water loop → chiller, dry cooler, or cooling tower → outdoors.\"【核心考點解析】考試頁面描述直接液冷熱量從冷板經 CDU 到戶外排熱。",
+      "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "breakdown": "【題幹破題關鍵字】熱從冷板經 CDU 到戶外排熱 (Heat Path from Cold Plate Through CDU to Outdoors)【正確對應操作】(A) GPU/CPU 到冷板、機架歧管、技術冷卻迴路、CDU/熱交換器、設施水迴路，再到戶外排熱【誘答選項排除解析】• (B) GPU 熱只留在 GPU 封裝內，永不離開機架：與引用來源不符。• (C) 僅靠把機架漆成白色來排熱：與引用來源不符。• (D) 熱永久儲存在 CDU 中，沒有排熱路徑：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_004",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-004",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 冷卻與機械基礎設施認知 (Cooling and Mechanical Infrastructure Awareness)",
+      "sub": "3.2 混合冷卻 (Hybrid Cooling)",
+      "topic": "液冷處理高密度元件，氣冷處理其餘元件 (Liquid Cools Highest-Density Parts; Air Cools the Rest)",
+      "qEn": "How does the NCA-APC page describe a hybrid cooling system?",
+      "qZh": "NCA-APC 頁面如何描述混合冷卻系統？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Liquid removes heat from the highest-density components while air continues cooling networking, storage, power, and other components",
+          "zh": "液體帶走最高密度元件的熱，空氣則繼續冷卻網路、儲存、電力與其他元件"
+        },
+        {
+          "k": "B",
+          "en": "Only air is used, and liquid cooling is never combined",
+          "zh": "只使用空氣，液冷從不併用"
+        },
+        {
+          "k": "C",
+          "en": "Only immersion oil is used, with no air path",
+          "zh": "只使用浸沒油，沒有空氣路徑"
+        },
+        {
+          "k": "D",
+          "en": "Cooling is unnecessary above 100 kW",
+          "zh": "超過 100 kW 就不需要冷卻"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 液體帶走最高密度元件的熱，空氣則繼續冷卻網路、儲存、電力與其他元件】混合冷卻以液體處理最高密度元件，並以空氣冷卻其餘元件。[EN] Hybrid cooling uses liquid for the densest parts and air for remaining components.",
+      "rationales": {
+        "A": "【正確 (A)：液體帶走最高密度元件的熱，空氣則繼續冷卻網路、儲存、電力與其他元件】混合冷卻以液體處理最高密度元件，並以空氣冷卻其餘元件。[EN] Hybrid cooling uses liquid for the densest parts and air for remaining components.",
+        "B": "【錯誤 (B)：只使用空氣，液冷從不併用】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只使用浸沒油，沒有空氣路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：超過 100 kW 就不需要冷卻】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Hybrid system: liquid removes heat from the highest-density components while air continues cooling networking, storage, power, and other components.\"【核心考點解析】混合冷卻以液體處理最高密度元件，並以空氣冷卻其餘元件。",
+      "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "breakdown": "【題幹破題關鍵字】液冷處理高密度元件，氣冷處理其餘元件 (Liquid Cools Highest-Density Parts; Air Cools the Rest)【正確對應操作】(A) 液體帶走最高密度元件的熱，空氣則繼續冷卻網路、儲存、電力與其他元件【誘答選項排除解析】• (B) 只使用空氣，液冷從不併用：與引用來源不符。• (C) 只使用浸沒油，沒有空氣路徑：與引用來源不符。• (D) 超過 100 kW 就不需要冷卻：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_005",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-005",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 冷卻與機械基礎設施認知 (Cooling and Mechanical Infrastructure Awareness)",
+      "sub": "3.3 漏液偵測層級 (Leak Detection Levels)",
+      "topic": "漏液偵測可存在於托盤、機架與設施層級 (Leak Detection Can Exist at Tray, Rack, and Facility Levels)",
+      "qEn": "At which levels does the NCA-APC page say leak detection can exist?",
+      "qZh": "NCA-APC 頁面指出漏液偵測可存在於哪些層級？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Only on the building roof",
+          "zh": "僅在建築物屋頂"
+        },
+        {
+          "k": "B",
+          "en": "Tray, rack, and facility/CDU levels",
+          "zh": "托盤、機架與設施/CDU 層級"
+        },
+        {
+          "k": "C",
+          "en": "Only inside GPU registers",
+          "zh": "僅在 GPU 暫存器內"
+        },
+        {
+          "k": "D",
+          "en": "Only in the public internet",
+          "zh": "僅在公共網際網路"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 托盤、機架與設施/CDU 層級】漏液偵測可存在於托盤、機架與設施/CDU 層級。[EN] Leak detection can be present at tray, rack, and facility/CDU levels.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅在建築物屋頂】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：托盤、機架與設施/CDU 層級】漏液偵測可存在於托盤、機架與設施/CDU 層級。[EN] Leak detection can be present at tray, rack, and facility/CDU levels.",
+        "C": "【錯誤 (C)：僅在 GPU 暫存器內】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅在公共網際網路】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Leak detection: can exist at tray, rack, and facility/CDU levels.\"【核心考點解析】漏液偵測可存在於托盤、機架與設施/CDU 層級。",
+      "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "breakdown": "【題幹破題關鍵字】漏液偵測可存在於托盤、機架與設施層級 (Leak Detection Can Exist at Tray, Rack, and Facility Levels)【正確對應操作】(B) 托盤、機架與設施/CDU 層級【誘答選項排除解析】• (A) 僅在建築物屋頂：與引用來源不符。• (C) 僅在 GPU 暫存器內：與引用來源不符。• (D) 僅在公共網際網路：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_006",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-006",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 電力基礎設施認知 (Power Infrastructure Awareness)",
+      "sub": "2.2 單線圖 (One-Line Diagram)",
+      "topic": "單線圖是三相電力系統的簡化表示 (A One-Line Diagram Is a Simplified Three-Phase Representation)",
+      "qEn": "How does the NCA-APC page describe a one-line diagram, citing NVIDIA Dynamic Power Software documentation?",
+      "qZh": "NCA-APC 頁面引用 NVIDIA Dynamic Power Software 文件時，如何描述單線圖？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A full 3D model of every cable in the building",
+          "zh": "建築物中每一條纜線的完整 3D 模型"
+        },
+        {
+          "k": "B",
+          "en": "A simplified representation of a three-phase power system",
+          "zh": "三相電力系統的簡化表示"
+        },
+        {
+          "k": "C",
+          "en": "A CUDA kernel launch graph",
+          "zh": "CUDA kernel 啟動圖"
+        },
+        {
+          "k": "D",
+          "en": "An OpenUSD material network",
+          "zh": "OpenUSD 材質網路"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 三相電力系統的簡化表示】單線圖是三相電力系統的簡化表示。[EN] A one-line diagram is a simplified representation of a three-phase power system.",
+      "rationales": {
+        "A": "【錯誤 (A)：建築物中每一條纜線的完整 3D 模型】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：三相電力系統的簡化表示】單線圖是三相電力系統的簡化表示。[EN] A one-line diagram is a simplified representation of a three-phase power system.",
+        "C": "【錯誤 (C)：CUDA kernel 啟動圖】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：OpenUSD 材質網路】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA’s Dynamic Power Software documentation describes a one-line diagram as a simplified representation of a three-phase power system.\"【核心考點解析】單線圖是三相電力系統的簡化表示。",
+      "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "breakdown": "【題幹破題關鍵字】單線圖是三相電力系統的簡化表示 (A One-Line Diagram Is a Simplified Three-Phase Representation)【正確對應操作】(B) 三相電力系統的簡化表示【誘答選項排除解析】• (A) 建築物中每一條纜線的完整 3D 模型：與引用來源不符。• (C) CUDA kernel 啟動圖：與引用來源不符。• (D) OpenUSD 材質網路：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_007",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-007",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 冷卻與機械基礎設施認知 (Cooling and Mechanical Infrastructure Awareness)",
+      "sub": "3.4 CDU 用途 (Purpose of a CDU)",
+      "topic": "辨識 CDU 等冷卻元件的基本用途 (Identify the Basic Purpose of CDUs)",
+      "qEn": "Which cooling-component task is listed on the NCA-APC page?",
+      "qZh": "NCA-APC 頁面列出哪一項冷卻元件工作？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Identify the basic purpose of common mechanical and cooling components such as fans, pumps, piping, valves, manifolds, cooling distribution units, heat exchangers, chillers, and cooling towers",
+          "zh": "辨識風扇、幫浦、管路、閥件、歧管、冷卻分配單元、熱交換器、冰水機與冷卻水塔等常見機械與冷卻元件的基本用途"
+        },
+        {
+          "k": "B",
+          "en": "Design a new GPU microarchitecture",
+          "zh": "設計新的 GPU 微架構"
+        },
+        {
+          "k": "C",
+          "en": "Write CUDA kernels for FFT",
+          "zh": "撰寫 FFT 的 CUDA kernel"
+        },
+        {
+          "k": "D",
+          "en": "Author Colang flows",
+          "zh": "撰寫 Colang flow"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 辨識風扇、幫浦、管路、閥件、歧管、冷卻分配單元、熱交換器、冰水機與冷卻水塔等常見機械與冷卻元件的基本用途】考生需能辨識 CDU 與相關冷卻元件的基本用途。[EN] Candidates are expected to identify the basic purpose of CDUs and related cooling parts.",
+      "rationales": {
+        "A": "【正確 (A)：辨識風扇、幫浦、管路、閥件、歧管、冷卻分配單元、熱交換器、冰水機與冷卻水塔等常見機械與冷卻元件的基本用途】考生需能辨識 CDU 與相關冷卻元件的基本用途。[EN] Candidates are expected to identify the basic purpose of CDUs and related cooling parts.",
+        "B": "【錯誤 (B)：設計新的 GPU 微架構】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：撰寫 FFT 的 CUDA kernel】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：撰寫 Colang flow】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Identify the basic purpose of common mechanical and cooling components such as fans, pumps, piping, valves, manifolds, cooling distribution units, heat exchangers, chillers, and cooling towers when shown in context.\"【核心考點解析】考生需能辨識 CDU 與相關冷卻元件的基本用途。",
+      "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "breakdown": "【題幹破題關鍵字】辨識 CDU 等冷卻元件的基本用途 (Identify the Basic Purpose of CDUs)【正確對應操作】(A) 辨識風扇、幫浦、管路、閥件、歧管、冷卻分配單元、熱交換器、冰水機與冷卻水塔等常見機械與冷卻元件的基本用途【誘答選項排除解析】• (B) 設計新的 GPU 微架構：與引用來源不符。• (C) 撰寫 FFT 的 CUDA kernel：與引用來源不符。• (D) 撰寫 Colang flow：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_008",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-008",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 AI Factory 基礎 (AI Factory Fundamentals)",
+      "sub": "1.2 電力路徑與熱路徑 (Power Path and Heat Path)",
+      "topic": "AI factory 有電力路徑與熱路徑 (An AI Factory Has a Power Path and a Heat Path)",
+      "qEn": "Which two facility paths does the NCA-APC page say an AI factory depends on?",
+      "qZh": "NCA-APC 頁面指出 AI factory 依賴哪兩條設施路徑？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A power path and a heat path",
+          "zh": "電力路徑與熱路徑"
+        },
+        {
+          "k": "B",
+          "en": "Only a software update path",
+          "zh": "僅軟體更新路徑"
+        },
+        {
+          "k": "C",
+          "en": "Only a marketing path",
+          "zh": "僅行銷路徑"
+        },
+        {
+          "k": "D",
+          "en": "Only a display-cable path",
+          "zh": "僅顯示線路徑"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 電力路徑與熱路徑】該頁面將電力與熱描述為兩條必要設施路徑。[EN] The page describes power and heat as the two essential facility paths.",
+      "rationales": {
+        "A": "【正確 (A)：電力路徑與熱路徑】該頁面將電力與熱描述為兩條必要設施路徑。[EN] The page describes power and heat as the two essential facility paths.",
+        "B": "【錯誤 (B)：僅軟體更新路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅行銷路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅顯示線路徑】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Think of the AI factory as one production system with two essential facility paths: Power path: sources and backup systems move electrical energy through protection and distribution to the racks. Heat path: air and/or liquid collect heat from equipment, move it through facility loops, and reject it outdoors.\"【核心考點解析】該頁面將電力與熱描述為兩條必要設施路徑。",
+      "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "breakdown": "【題幹破題關鍵字】AI factory 有電力路徑與熱路徑 (An AI Factory Has a Power Path and a Heat Path)【正確對應操作】(A) 電力路徑與熱路徑【誘答選項排除解析】• (B) 僅軟體更新路徑：與引用來源不符。• (C) 僅行銷路徑：與引用來源不符。• (D) 僅顯示線路徑：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_009",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-009",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 AI Factory 基礎 (AI Factory Fundamentals)",
+      "sub": "1.3 GB300 混合冷卻 (GB300 Hybrid Cooling)",
+      "topic": "DGX GB300 同時使用直接液冷與氣冷 (DGX GB300 Uses Direct Liquid Cooling and Air Cooling)",
+      "qEn": "How does the DGX GB300 SuperPOD reference architecture describe cooling for each DGX GB300?",
+      "qZh": "DGX GB300 SuperPOD 參考架構如何描述每套 DGX GB300 的冷卻？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Air cooling only, with no liquid loop",
+          "zh": "僅氣冷，沒有液冷迴路"
+        },
+        {
+          "k": "B",
+          "en": "Hybrid cooling with both direct liquid cooling and air cooling",
+          "zh": "同時使用直接液冷與氣冷的混合冷卻"
+        },
+        {
+          "k": "C",
+          "en": "No cooling, because the rack is sealed in vacuum",
+          "zh": "沒有冷卻，因為機架密封在真空中"
+        },
+        {
+          "k": "D",
+          "en": "Cooling by submerging the rack in seawater",
+          "zh": "把機架浸入海水來冷卻"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 同時使用直接液冷與氣冷的混合冷卻】GB300 SuperPOD 參考架構指出每套 DGX GB300 使用液冷與氣冷的混合冷卻。[EN] The GB300 SuperPOD RA says each DGX GB300 uses hybrid liquid and air cooling.",
+      "rationales": {
+        "A": "【錯誤 (A)：僅氣冷，沒有液冷迴路】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：同時使用直接液冷與氣冷的混合冷卻】GB300 SuperPOD 參考架構指出每套 DGX GB300 使用液冷與氣冷的混合冷卻。[EN] The GB300 SuperPOD RA says each DGX GB300 uses hybrid liquid and air cooling.",
+        "C": "【錯誤 (C)：沒有冷卻，因為機架密封在真空中】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：把機架浸入海水來冷卻】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Each DGX GB300 leverages hybrid cooling with both direct liquid cooling and air cooling to manage the amount of heat produced by each rack.\"【核心考點解析】GB300 SuperPOD 參考架構指出每套 DGX GB300 使用液冷與氣冷的混合冷卻。",
+      "source": "【官方文件名稱】NVIDIA DGX SuperPOD Reference Architecture Featuring DGX GB300【官方文件網址】https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf",
+      "breakdown": "【題幹破題關鍵字】DGX GB300 同時使用直接液冷與氣冷 (DGX GB300 Uses Direct Liquid Cooling and Air Cooling)【正確對應操作】(B) 同時使用直接液冷與氣冷的混合冷卻【誘答選項排除解析】• (A) 僅氣冷，沒有液冷迴路：與引用來源不符。• (C) 沒有冷卻，因為機架密封在真空中：與引用來源不符。• (D) 把機架浸入海水來冷卻：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-APC-2027_010",
+      "status": "pending",
+      "sheetId": "draft-nca-apc-010",
+      "track": "APC",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 電力基礎設施認知 (Power Infrastructure Awareness)",
+      "sub": "2.3 GB300 NVL72 機架電力 (GB300 NVL72 Rack Power)",
+      "topic": "整機架最高 142 kW 與 8 個 33 kW 電源架 (Full Rack Up to 142 kW and Eight 33 kW Power Shelves)",
+      "qEn": "Which power details does the GB300 NVL72 components page list for the rack?",
+      "qZh": "GB300 NVL72 元件頁面為機架列出哪些電力細節？",
+      "options": [
+        {
+          "k": "A",
+          "en": "One 1 kW desktop power supply for the whole rack",
+          "zh": "整機架僅一個 1 kW 桌上型電源"
+        },
+        {
+          "k": "B",
+          "en": "8 power shelves of 33 kW, and a full rack requiring up to 142 kW",
+          "zh": "8 個 33 kW 電源架，整機架最高需要 142 kW"
+        },
+        {
+          "k": "C",
+          "en": "No power shelves, because the rack is battery only",
+          "zh": "沒有電源架，因為機架只靠電池"
+        },
+        {
+          "k": "D",
+          "en": "A single USB power bank",
+          "zh": "單一 USB 行動電源"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 8 個 33 kW 電源架，整機架最高需要 142 kW】元件頁面列出 8 個 33 kW 電源架，以及整機架最高 142 kW。[EN] The components page lists eight 33 kW power shelves and up to 142 kW for the full rack.",
+      "rationales": {
+        "A": "【錯誤 (A)：整機架僅一個 1 kW 桌上型電源】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：8 個 33 kW 電源架，整機架最高需要 142 kW】元件頁面列出 8 個 33 kW 電源架，以及整機架最高 142 kW。[EN] The components page lists eight 33 kW power shelves and up to 142 kW for the full rack.",
+        "C": "【錯誤 (C)：沒有電源架，因為機架只靠電池】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：單一 USB 行動電源】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"8 power shelves of 33 kW, with each shelf having six 5.5 kW PSUs. Full rack requiring up to 142 kW.\"【核心考點解析】元件頁面列出 8 個 33 kW 電源架，以及整機架最高 142 kW。",
+      "source": "【官方文件名稱】NVIDIA GB300 NVL72 System Hardware and Components【官方文件網址】https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components",
+      "breakdown": "【題幹破題關鍵字】整機架最高 142 kW 與 8 個 33 kW 電源架 (Full Rack Up to 142 kW and Eight 33 kW Power Shelves)【正確對應操作】(B) 8 個 33 kW 電源架，整機架最高需要 142 kW【誘答選項排除解析】• (A) 整機架僅一個 1 kW 桌上型電源：與引用來源不符。• (C) 沒有電源架，因為機架只靠電池：與引用來源不符。• (D) 單一 USB 行動電源：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}

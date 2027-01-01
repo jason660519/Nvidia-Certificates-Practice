@@ -1,0 +1,538 @@
+{
+  "id": "DRAFT-NCA-AIIO-1",
+  "track": "AIIO",
+  "group": "draft",
+  "test": 1,
+  "items": [
+    {
+      "id": "DRAFT-NCA-AIIO-2027_001",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-001",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 基本 AI 知識 (Essential AI Knowledge)",
+      "sub": "1.1 GPU 與 CPU 架構 (GPU and CPU Architectures)",
+      "topic": "比較 GPU 與 CPU 架構 (Compare GPU and CPU Architectures)",
+      "qEn": "Which comparison is listed in the NCA-AIIO Essential AI Knowledge blueprint?",
+      "qZh": "NCA-AIIO 的 Essential AI Knowledge 藍圖列出哪一項比較？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Compare and contrast GPU and CPU architectures",
+          "zh": "比較並對照 GPU 與 CPU 架構"
+        },
+        {
+          "k": "B",
+          "en": "Compare only printer models",
+          "zh": "僅比較印表機型號"
+        },
+        {
+          "k": "C",
+          "en": "Compare only spreadsheet formulas",
+          "zh": "僅比較試算表公式"
+        },
+        {
+          "k": "D",
+          "en": "Compare only HDMI cable colors",
+          "zh": "僅比較 HDMI 線顏色"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 比較並對照 GPU 與 CPU 架構】NCA-AIIO 藍圖包含比較 GPU 與 CPU 架構。[EN] The NCA-AIIO blueprint includes comparing GPU and CPU architectures.",
+      "rationales": {
+        "A": "【正確 (A)：比較並對照 GPU 與 CPU 架構】NCA-AIIO 藍圖包含比較 GPU 與 CPU 架構。[EN] The NCA-AIIO blueprint includes comparing GPU and CPU architectures.",
+        "B": "【錯誤 (B)：僅比較印表機型號】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅比較試算表公式】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅比較 HDMI 線顏色】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Compare and contrast GPU and CPU architectures.\"【核心考點解析】NCA-AIIO 藍圖包含比較 GPU 與 CPU 架構。",
+      "source": "【官方文件名稱】NVIDIA AI Infrastructure and Operations Associate Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md",
+      "breakdown": "【題幹破題關鍵字】比較 GPU 與 CPU 架構 (Compare GPU and CPU Architectures)【正確對應操作】(A) 比較並對照 GPU 與 CPU 架構【誘答選項排除解析】• (B) 僅比較印表機型號：與引用來源不符。• (C) 僅比較試算表公式：與引用來源不符。• (D) 僅比較 HDMI 線顏色：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_002",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-002",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 AI 基礎設施 (AI Infrastructure)",
+      "sub": "2.1 DPU 在資料中心的用途 (Purpose of a DPU)",
+      "topic": "說明資料中心 DPU 的目的與效益 (Explain the Purpose and Benefits of a DPU)",
+      "qEn": "Which DPU topic is listed under NCA-AIIO AI Infrastructure?",
+      "qZh": "NCA-AIIO 的 AI Infrastructure 列出哪一項 DPU 主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Explain the purpose and benefits of a DPU in a datacenter",
+          "zh": "說明資料中心中 DPU 的目的與效益"
+        },
+        {
+          "k": "B",
+          "en": "Explain how to solder a DPU onto a motherboard",
+          "zh": "說明如何把 DPU 焊接到主機板"
+        },
+        {
+          "k": "C",
+          "en": "Explain only CRT monitor refresh rates",
+          "zh": "僅說明 CRT 螢幕更新率"
+        },
+        {
+          "k": "D",
+          "en": "Explain only analog phone wiring",
+          "zh": "僅說明類比電話配線"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 說明資料中心中 DPU 的目的與效益】藍圖要求說明 DPU 在資料中心的目的與效益。[EN] The blueprint asks candidates to explain the purpose and benefits of a DPU.",
+      "rationales": {
+        "A": "【正確 (A)：說明資料中心中 DPU 的目的與效益】藍圖要求說明 DPU 在資料中心的目的與效益。[EN] The blueprint asks candidates to explain the purpose and benefits of a DPU.",
+        "B": "【錯誤 (B)：說明如何把 DPU 焊接到主機板】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅說明 CRT 螢幕更新率】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅說明類比電話配線】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Explain the purpose and benefits of a DPU in a datacenter.\"【核心考點解析】藍圖要求說明 DPU 在資料中心的目的與效益。",
+      "source": "【官方文件名稱】NVIDIA AI Infrastructure and Operations Associate Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md",
+      "breakdown": "【題幹破題關鍵字】說明資料中心 DPU 的目的與效益 (Explain the Purpose and Benefits of a DPU)【正確對應操作】(A) 說明資料中心中 DPU 的目的與效益【誘答選項排除解析】• (B) 說明如何把 DPU 焊接到主機板：與引用來源不符。• (C) 僅說明 CRT 螢幕更新率：與引用來源不符。• (D) 僅說明類比電話配線：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_003",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-003",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 AI 基礎設施 (AI Infrastructure)",
+      "sub": "2.2 目前 DGX 系統 (Current DGX Systems)",
+      "topic": "DGX GB300 是液冷機架級系統 (DGX GB300 Is a Liquid-Cooled Rack-Scale System)",
+      "qEn": "How does the NVIDIA DGX GB300 page describe the system form factor?",
+      "qZh": "NVIDIA DGX GB300 頁面如何描述系統外形？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A single desktop workstation GPU",
+          "zh": "單一桌上型工作站 GPU"
+        },
+        {
+          "k": "B",
+          "en": "A rack-scale, liquid-cooled system designed to fit into modern data centers using NVIDIA MGX racks",
+          "zh": "採用 NVIDIA MGX 機架、可放入現代資料中心的機架級液冷系統"
+        },
+        {
+          "k": "C",
+          "en": "A USB accelerator stick",
+          "zh": "USB 加速棒"
+        },
+        {
+          "k": "D",
+          "en": "An air-cooled laptop dock",
+          "zh": "氣冷筆記型電腦擴充座"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 採用 NVIDIA MGX 機架、可放入現代資料中心的機架級液冷系統】DGX GB300 被描述為採用 MGX 機架的機架級液冷系統。[EN] DGX GB300 is described as a rack-scale, liquid-cooled MGX system.",
+      "rationales": {
+        "A": "【錯誤 (A)：單一桌上型工作站 GPU】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：採用 NVIDIA MGX 機架、可放入現代資料中心的機架級液冷系統】DGX GB300 被描述為採用 MGX 機架的機架級液冷系統。[EN] DGX GB300 is described as a rack-scale, liquid-cooled MGX system.",
+        "C": "【錯誤 (C)：USB 加速棒】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：氣冷筆記型電腦擴充座】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"DGX GB300 is a rack-scale, liquid-cooled system designed to fit into modern data centers using NVIDIA MGX racks.\"【核心考點解析】DGX GB300 被描述為採用 MGX 機架的機架級液冷系統。",
+      "source": "【官方文件名稱】NVIDIA DGX GB300【官方文件網址】https://www.nvidia.com/en-us/data-center/dgx-gb300/【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/data-center/dgx-gb300/",
+      "breakdown": "【題幹破題關鍵字】DGX GB300 是液冷機架級系統 (DGX GB300 Is a Liquid-Cooled Rack-Scale System)【正確對應操作】(B) 採用 NVIDIA MGX 機架、可放入現代資料中心的機架級液冷系統【誘答選項排除解析】• (A) 單一桌上型工作站 GPU：與引用來源不符。• (C) USB 加速棒：與引用來源不符。• (D) 氣冷筆記型電腦擴充座：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_004",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-004",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 AI 維運 (AI Operations)",
+      "sub": "3.1 叢集軟體 (Cluster Software)",
+      "topic": "Mission Control 用於管理 DGX GB300 SuperPOD (Mission Control Manages DGX GB300 SuperPOD)",
+      "qEn": "According to the DGX GB300 SuperPOD reference architecture, which software is used to manage all DGX GB300 SuperPOD deployments?",
+      "qZh": "根據 DGX GB300 SuperPOD 參考架構，哪一套軟體用於管理所有 DGX GB300 SuperPOD 部署？",
+      "options": [
+        {
+          "k": "A",
+          "en": "NVIDIA Mission Control",
+          "zh": "NVIDIA Mission Control"
+        },
+        {
+          "k": "B",
+          "en": "A local text editor only",
+          "zh": "僅本機文字編輯器"
+        },
+        {
+          "k": "C",
+          "en": "An HDMI switch controller",
+          "zh": "HDMI 交換控制器"
+        },
+        {
+          "k": "D",
+          "en": "A spreadsheet pivot table",
+          "zh": "試算表樞紐分析表"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — NVIDIA Mission Control】GB300 SuperPOD 參考架構指出 Mission Control 管理所有 DGX GB300 SuperPOD 部署。[EN] The GB300 SuperPOD RA says Mission Control manages all DGX GB300 SuperPOD deployments.",
+      "rationales": {
+        "A": "【正確 (A)：NVIDIA Mission Control】GB300 SuperPOD 參考架構指出 Mission Control 管理所有 DGX GB300 SuperPOD 部署。[EN] The GB300 SuperPOD RA says Mission Control manages all DGX GB300 SuperPOD deployments.",
+        "B": "【錯誤 (B)：僅本機文字編輯器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：HDMI 交換控制器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：試算表樞紐分析表】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA Mission Control software is used to manage all DGX GB300 SuperPOD deployments.\"【核心考點解析】GB300 SuperPOD 參考架構指出 Mission Control 管理所有 DGX GB300 SuperPOD 部署。",
+      "source": "【官方文件名稱】NVIDIA DGX SuperPOD Reference Architecture Featuring DGX GB300【官方文件網址】https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf",
+      "breakdown": "【題幹破題關鍵字】Mission Control 用於管理 DGX GB300 SuperPOD (Mission Control Manages DGX GB300 SuperPOD)【正確對應操作】(A) NVIDIA Mission Control【誘答選項排除解析】• (B) 僅本機文字編輯器：與引用來源不符。• (C) HDMI 交換控制器：與引用來源不符。• (D) 試算表樞紐分析表：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_005",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-005",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 AI 基礎設施 (AI Infrastructure)",
+      "sub": "2.3 高速資料中心網路 (High-Speed Data Center Networks)",
+      "topic": "Quantum-X800 為 800 Gb/s XDR (Quantum-X800 Is 800 Gb/s XDR)",
+      "qEn": "Which current InfiniBand generation and speed are stated for Quantum-X800 on the Quantum switching FAQ?",
+      "qZh": "Quantum 交換器 FAQ 為 Quantum-X800 寫明哪一個目前的 InfiniBand 世代與速率？",
+      "options": [
+        {
+          "k": "A",
+          "en": "NDR 400 Gb/s",
+          "zh": "NDR 400 Gb/s"
+        },
+        {
+          "k": "B",
+          "en": "XDR 800 Gb/s",
+          "zh": "XDR 800 Gb/s"
+        },
+        {
+          "k": "C",
+          "en": "FDR 56 Gb/s",
+          "zh": "FDR 56 Gb/s"
+        },
+        {
+          "k": "D",
+          "en": "EDR 100 Gb/s",
+          "zh": "EDR 100 Gb/s"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — XDR 800 Gb/s】Quantum-X800 提供 800 Gb/s XDR 連線。[EN] Quantum-X800 delivers 800 Gb/s XDR connectivity.",
+      "rationales": {
+        "A": "【錯誤 (A)：NDR 400 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：XDR 800 Gb/s】Quantum-X800 提供 800 Gb/s XDR 連線。[EN] Quantum-X800 delivers 800 Gb/s XDR connectivity.",
+        "C": "【錯誤 (C)：FDR 56 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：EDR 100 Gb/s】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"It delivers 800Gb/s XDR connectivity\"【核心考點解析】Quantum-X800 提供 800 Gb/s XDR 連線。",
+      "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switches FAQ【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
+      "breakdown": "【題幹破題關鍵字】Quantum-X800 為 800 Gb/s XDR (Quantum-X800 Is 800 Gb/s XDR)【正確對應操作】(B) XDR 800 Gb/s【誘答選項排除解析】• (A) NDR 400 Gb/s：與引用來源不符。• (C) FDR 56 Gb/s：與引用來源不符。• (D) EDR 100 Gb/s：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_006",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-006",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 AI 維運 (AI Operations)",
+      "sub": "3.2 GPU 虛擬化考量 (GPU Virtualization Considerations)",
+      "topic": "MIG 提供隔離執行個體 (MIG Provides Isolated Instances)",
+      "qEn": "For virtualizing a supported GPU, what does MIG provide according to the MIG User Guide?",
+      "qZh": "若要虛擬化支援的 GPU，根據 MIG 使用者指南，MIG 提供什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "One shared context with no isolation",
+          "zh": "沒有隔離的單一共享內容"
+        },
+        {
+          "k": "B",
+          "en": "Multiple isolated instances, each with dedicated compute and memory resources",
+          "zh": "多個隔離執行個體，各自擁有專用運算與記憶體資源"
+        },
+        {
+          "k": "C",
+          "en": "Only a change to the display resolution",
+          "zh": "僅變更顯示解析度"
+        },
+        {
+          "k": "D",
+          "en": "Removal of all GPU memory",
+          "zh": "移除全部 GPU 記憶體"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — 多個隔離執行個體，各自擁有專用運算與記憶體資源】MIG 建立隔離的 GPU 執行個體，各自擁有專用運算與記憶體。[EN] MIG creates isolated GPU instances with dedicated compute and memory.",
+      "rationales": {
+        "A": "【錯誤 (A)：沒有隔離的單一共享內容】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：多個隔離執行個體，各自擁有專用運算與記憶體資源】MIG 建立隔離的 GPU 執行個體，各自擁有專用運算與記憶體。[EN] MIG creates isolated GPU instances with dedicated compute and memory.",
+        "C": "【錯誤 (C)：僅變更顯示解析度】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：移除全部 GPU 記憶體】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"partition supported NVIDIA GPUs into multiple isolated instances, each with dedicated compute and memory resources.\"【核心考點解析】MIG 建立隔離的 GPU 執行個體，各自擁有專用運算與記憶體。",
+      "source": "【官方文件名稱】NVIDIA MIG User Guide【官方文件網址】https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html",
+      "breakdown": "【題幹破題關鍵字】MIG 提供隔離執行個體 (MIG Provides Isolated Instances)【正確對應操作】(B) 多個隔離執行個體，各自擁有專用運算與記憶體資源【誘答選項排除解析】• (A) 沒有隔離的單一共享內容：與引用來源不符。• (C) 僅變更顯示解析度：與引用來源不符。• (D) 移除全部 GPU 記憶體：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_007",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-007",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 基本 AI 知識 (Essential AI Knowledge)",
+      "sub": "1.2 訓練與推論架構 (Training and Inference Architecture)",
+      "topic": "比較訓練與推論的架構需求 (Compare Training and Inference Architecture Requirements)",
+      "qEn": "Which training-versus-inference topic is listed on the NCA-AIIO blueprint?",
+      "qZh": "NCA-AIIO 藍圖列出哪一項訓練與推論主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Compare and contrast training and inference architecture requirements and considerations",
+          "zh": "比較並對照訓練與推論的架構需求與考量"
+        },
+        {
+          "k": "B",
+          "en": "Ignore inference completely",
+          "zh": "完全忽略推論"
+        },
+        {
+          "k": "C",
+          "en": "Treat training and inference as identical in every case",
+          "zh": "在所有情況下把訓練與推論視為完全相同"
+        },
+        {
+          "k": "D",
+          "en": "Study only printer drivers",
+          "zh": "僅研讀印表機驅動"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 比較並對照訓練與推論的架構需求與考量】藍圖包含比較訓練與推論的架構需求。[EN] The blueprint includes comparing training and inference architecture requirements.",
+      "rationales": {
+        "A": "【正確 (A)：比較並對照訓練與推論的架構需求與考量】藍圖包含比較訓練與推論的架構需求。[EN] The blueprint includes comparing training and inference architecture requirements.",
+        "B": "【錯誤 (B)：完全忽略推論】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：在所有情況下把訓練與推論視為完全相同】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅研讀印表機驅動】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Compare and contrast training and inference architecture requirements and considerations.\"【核心考點解析】藍圖包含比較訓練與推論的架構需求。",
+      "source": "【官方文件名稱】NVIDIA AI Infrastructure and Operations Associate Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md",
+      "breakdown": "【題幹破題關鍵字】比較訓練與推論的架構需求 (Compare Training and Inference Architecture Requirements)【正確對應操作】(A) 比較並對照訓練與推論的架構需求與考量【誘答選項排除解析】• (B) 完全忽略推論：與引用來源不符。• (C) 在所有情況下把訓練與推論視為完全相同：與引用來源不符。• (D) 僅研讀印表機驅動：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_008",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-008",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 AI 基礎設施 (AI Infrastructure)",
+      "sub": "2.4 BlueField-3 預設模式 (BlueField-3 Default Modes)",
+      "topic": "BlueField-3 DPU SKU 預設為 DPU Mode (BlueField-3 DPU SKUs Default to DPU Mode)",
+      "qEn": "What is the default mode for BlueField-3 DPU SKUs, according to the BlueField modes page?",
+      "qZh": "根據 BlueField 運作模式頁面，BlueField-3 DPU SKU 的預設模式是什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "NIC Mode, with Arm cores inactive",
+          "zh": "NIC Mode，Arm 核心不作用"
+        },
+        {
+          "k": "B",
+          "en": "DPU Mode, with Arm cores active",
+          "zh": "DPU Mode，Arm 核心作用中"
+        },
+        {
+          "k": "C",
+          "en": "A display-only graphics mode",
+          "zh": "僅顯示的圖形模式"
+        },
+        {
+          "k": "D",
+          "en": "A powered-off shipping mode with no network function",
+          "zh": "無網路功能的關機出貨模式"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：B — DPU Mode，Arm 核心作用中】BlueField-3 DPU SKU 預設以 DPU Mode 出貨。[EN] BlueField-3 DPU SKUs ship in DPU Mode by default.",
+      "rationales": {
+        "A": "【錯誤 (A)：NIC Mode，Arm 核心不作用】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：DPU Mode，Arm 核心作用中】BlueField-3 DPU SKU 預設以 DPU Mode 出貨。[EN] BlueField-3 DPU SKUs ship in DPU Mode by default.",
+        "C": "【錯誤 (C)：僅顯示的圖形模式】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：無網路功能的關機出貨模式】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"BlueField-2 DPU and BlueField-3 DPU SKUs are shipped in DPU Mode by default.\"【核心考點解析】BlueField-3 DPU SKU 預設以 DPU Mode 出貨。",
+      "source": "【官方文件名稱】NVIDIA BlueField Modes of Operation【官方文件網址】https://docs.nvidia.com/networking/display/bluefielddpuos/modes+of+operation【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/networking/display/bluefielddpuos/modes+of+operation",
+      "breakdown": "【題幹破題關鍵字】BlueField-3 DPU SKU 預設為 DPU Mode (BlueField-3 DPU SKUs Default to DPU Mode)【正確對應操作】(B) DPU Mode，Arm 核心作用中【誘答選項排除解析】• (A) NIC Mode，Arm 核心不作用：與引用來源不符。• (C) 僅顯示的圖形模式：與引用來源不符。• (D) 無網路功能的關機出貨模式：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_009",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-009",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 AI 維運 (AI Operations)",
+      "sub": "3.3 GPU 監控指標 (GPU Monitoring Measures)",
+      "topic": "說明監控 GPU 的關鍵衡量項目 (Articulate Key Measures for Monitoring GPUs)",
+      "qEn": "Which operations topic is listed on the NCA-AIIO blueprint?",
+      "qZh": "NCA-AIIO 藍圖列出哪一項維運主題？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Articulate the key measures and criteria related to monitoring GPUs",
+          "zh": "說明與監控 GPU 相關的關鍵衡量項目與準則"
+        },
+        {
+          "k": "B",
+          "en": "Disable all telemetry",
+          "zh": "停用所有遙測"
+        },
+        {
+          "k": "C",
+          "en": "Monitor only room lighting",
+          "zh": "僅監控室內照明"
+        },
+        {
+          "k": "D",
+          "en": "Track only keyboard firmware",
+          "zh": "僅追蹤鍵盤韌體"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 說明與監控 GPU 相關的關鍵衡量項目與準則】維運章節包含 GPU 監控的衡量項目。[EN] The operations section includes monitoring measures for GPUs.",
+      "rationales": {
+        "A": "【正確 (A)：說明與監控 GPU 相關的關鍵衡量項目與準則】維運章節包含 GPU 監控的衡量項目。[EN] The operations section includes monitoring measures for GPUs.",
+        "B": "【錯誤 (B)：停用所有遙測】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅監控室內照明】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅追蹤鍵盤韌體】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Articulate the key measures and criteria related to monitoring GPUs.\"【核心考點解析】維運章節包含 GPU 監控的衡量項目。",
+      "source": "【官方文件名稱】NVIDIA AI Infrastructure and Operations Associate Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md",
+      "breakdown": "【題幹破題關鍵字】說明監控 GPU 的關鍵衡量項目 (Articulate Key Measures for Monitoring GPUs)【正確對應操作】(A) 說明與監控 GPU 相關的關鍵衡量項目與準則【誘答選項排除解析】• (B) 停用所有遙測：與引用來源不符。• (C) 僅監控室內照明：與引用來源不符。• (D) 僅追蹤鍵盤韌體：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCA-AIIO-2027_010",
+      "status": "pending",
+      "sheetId": "draft-nca-aiio-010",
+      "track": "AIIO",
+      "group": "draft",
+      "test": 1,
+      "domain": "2.0 AI 基礎設施 (AI Infrastructure)",
+      "sub": "2.5 GB300 網路元件 (GB300 Networking Components)",
+      "topic": "DGX GB300 規格列出 ConnectX-8 與 BlueField-3 (DGX GB300 Specs List ConnectX-8 and BlueField-3)",
+      "qEn": "Which networking adapters are listed in the DGX GB300 specifications?",
+      "qZh": "DGX GB300 規格列出哪些網路介面卡？",
+      "options": [
+        {
+          "k": "A",
+          "en": "72 ConnectX-8 VPI adapters and 18 dual-port BlueField-3 VPI adapters",
+          "zh": "72 個 ConnectX-8 VPI 介面卡與 18 個雙埠 BlueField-3 VPI 介面卡"
+        },
+        {
+          "k": "B",
+          "en": "Only 1 Gb/s management NICs",
+          "zh": "僅 1 Gb/s 管理網卡"
+        },
+        {
+          "k": "C",
+          "en": "Only Wi-Fi adapters",
+          "zh": "僅 Wi-Fi 介面卡"
+        },
+        {
+          "k": "D",
+          "en": "Only Fibre Channel HBAs and no NVIDIA NICs",
+          "zh": "僅 Fibre Channel HBA，沒有 NVIDIA 網卡"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 72 個 ConnectX-8 VPI 介面卡與 18 個雙埠 BlueField-3 VPI 介面卡】DGX GB300 規格列出 72 個 ConnectX-8 與 18 個 BlueField-3 介面卡。[EN] The DGX GB300 specification lists 72 ConnectX-8 adapters and 18 BlueField-3 adapters.",
+      "rationales": {
+        "A": "【正確 (A)：72 個 ConnectX-8 VPI 介面卡與 18 個雙埠 BlueField-3 VPI 介面卡】DGX GB300 規格列出 72 個 ConnectX-8 與 18 個 BlueField-3 介面卡。[EN] The DGX GB300 specification lists 72 ConnectX-8 adapters and 18 BlueField-3 adapters.",
+        "B": "【錯誤 (B)：僅 1 Gb/s 管理網卡】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：僅 Wi-Fi 介面卡】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅 Fibre Channel HBA，沒有 NVIDIA 網卡】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"72x OSFP single-port NVIDIA ConnectX-8 VPI with 800 Gb/s NVIDIA InfiniBand. 18x dual-port NVIDIA BlueField-3 VPI\"【核心考點解析】DGX GB300 規格列出 72 個 ConnectX-8 與 18 個 BlueField-3 介面卡。",
+      "source": "【官方文件名稱】NVIDIA DGX GB300【官方文件網址】https://www.nvidia.com/en-us/data-center/dgx-gb300/【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://www.nvidia.com/en-us/data-center/dgx-gb300/",
+      "breakdown": "【題幹破題關鍵字】DGX GB300 規格列出 ConnectX-8 與 BlueField-3 (DGX GB300 Specs List ConnectX-8 and BlueField-3)【正確對應操作】(A) 72 個 ConnectX-8 VPI 介面卡與 18 個雙埠 BlueField-3 VPI 介面卡【誘答選項排除解析】• (B) 僅 1 Gb/s 管理網卡：與引用來源不符。• (C) 僅 Wi-Fi 介面卡：與引用來源不符。• (D) 僅 Fibre Channel HBA，沒有 NVIDIA 網卡：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    }
+  ]
+}
