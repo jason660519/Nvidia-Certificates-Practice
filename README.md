@@ -47,6 +47,7 @@ See `PROJECT-STRUCTURE.md` for file layout and `GLOSSARY-REDESIGN-PLAN.md` for t
 
 ```bash
 node website/tools/data.test.mjs
+node website/tools/account-rename.test.mjs
 ```
 
 ## Still unfinished

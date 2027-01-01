@@ -74,7 +74,7 @@ const DICT = {
   // 登入
   login_prompt: ['Choose or enter your account to load your personal progress', '請選擇或輸入您的帳號以載入個人學習進度'],
   login_user: ['Username', '帳號'],
-  login_user_ph: ['e.g. dad / son1 / son2', '例如 dad / son1 / son2'],
+  login_user_ph: ['e.g. dad / danny / ivan', '例如 dad / danny / ivan'],
   login_pass: ['Password', '密碼'],
   login_pass_ph: ['Enter your password', '請輸入密碼'],
   login_submit: ['Sign in', '登入'],

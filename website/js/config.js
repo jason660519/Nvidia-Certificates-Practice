@@ -13,10 +13,42 @@ export const APP = {
 // 注意：本站為純靜態網站（GitHub Pages），帳號僅用於「區分三人各自的學習進度」，
 //       並非高強度安全機制。請務必修改下方預設密碼後再上線。
 export const ACCOUNTS = [
-  { id: 'dad',  name: '爸爸',  nameEn: 'Dad',   username: 'dad',  password: 'nvidia-dad' },
-  { id: 'son1', name: '兒子A', nameEn: 'Son A', username: 'son1', password: 'nvidia-son1' },
-  { id: 'son2', name: '兒子B', nameEn: 'Son B', username: 'son2', password: 'nvidia-son2' },
+  { id: 'dad', name: '爸爸', nameEn: 'Dad', username: 'dad', password: 'nvidia-dad' },
+  {
+    id: 'danny',
+    name: 'Danny',
+    nameEn: 'Danny',
+    username: 'danny',
+    password: 'nvidia-son1',
+    legacyIds: ['son1'],
+    legacyUsernames: ['son1'],
+  },
+  {
+    id: 'ivan',
+    name: 'Ivan',
+    nameEn: 'Ivan',
+    username: 'ivan',
+    password: 'nvidia-son2',
+    legacyIds: ['son2'],
+    legacyUsernames: ['son2'],
+  },
 ];
+
+export function accountMatchesUsername(account, username) {
+  const typed = String(username || '').trim();
+  if (!typed) return false;
+  if (account.username === typed) return true;
+  return (account.legacyUsernames || []).includes(typed);
+}
+
+export function findAccountById(id) {
+  if (!id) return null;
+  return ACCOUNTS.find((account) => account.id === id || (account.legacyIds || []).includes(id)) || null;
+}
+
+export function findAccountByCredentials(username, password) {
+  return ACCOUNTS.find((account) => accountMatchesUsername(account, username) && account.password === password) || null;
+}
 
 // 雲端同步設定（選填）。
 // 保持 enabled=false 時：進度只存在瀏覽器本機（localStorage），三人各自裝置獨立。
