@@ -763,20 +763,21 @@ o("DRAFT-NCA-OFW-2027_009",
   why_zh="IsA schema 定義 prim 在 stage 上的角色或用途。")
 
 o("DRAFT-NCA-OFW-2027_010",
-  qEn="A studio scene contains millions of prims and must still open interactively. Which OpenUSD concern is that?",
-  qZh="工作室場景包含數百萬個 prim，但仍須能互動開啟。這是哪一項 OpenUSD 考量？",
+  topic="大型場景以 unloaded 開啟後，Model Hierarchy 通常可在一秒內或數秒內開啟 (An Unloaded Large Scene Can Open Its Model Hierarchy Quickly)",
+  qEn="A very large USD scene can take seconds or minutes to open. If assets are packaged with payloads and the stage is opened unloaded, about how quickly can the Model Hierarchy view typically be opened?",
+  qZh="非常大的 USD 場景可能需要數秒或數分鐘才能開啟。若資產以 payload 封裝，且 stage 以 unloaded 方式開啟，Model Hierarchy 檢視通常多快可以開啟？",
   options=[
-    ("Large-scene scalability", "大型場景擴展性"),
-    ("Authoring one prim and ignoring composition", "只撰寫一個 prim，忽略組合"),
-    ("Choosing a single variant and discarding the rest of the stage", "只選一個 variant，捨棄 stage 其餘部分"),
-    ("Replacing the stage with one flattened render image", "用一張扁平化渲染圖取代 stage"),
+    ("In under a second, or a small number of seconds", "不到一秒，或幾秒之內"),
+    ("In the same seconds or minutes required to open the fully loaded scene", "仍需與完整載入場景相同的數秒或數分鐘"),
+    ("Only after every payload has been loaded", "必須先載入每一個 payload"),
+    ("Only after the scene has been flattened into one layer", "必須先把場景扁平化成單一 layer"),
   ],
   answer="A",
-  evidence="Large-scene scalability.",
-  source="NVIDIA OpenUSD Foundations and Workflows Certification",
-  sourceUrl="https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-  why_en="Large scenes need scalable composition and loading.",
-  why_zh="大型場景需要可擴展的組合與載入。")
+  evidence="Large scenes can take seconds or minutes to open, but typically the Model Hierarchy view can be opened in under a second, or a small number of seconds.",
+  source="Maximizing USD Performance",
+  sourceUrl="https://openusd.org/release/maxperf.html",
+  why_en="The USD performance page says large scenes can take seconds or minutes to open, but the Model Hierarchy view can typically be opened in under a second, or a small number of seconds.",
+  why_zh="USD 效能頁指出，大型場景可能需要數秒或數分鐘才能開啟，但 Model Hierarchy 檢視通常可在一秒內或數秒內開啟。")
 
 o("DRAFT-NCP-AAI-2027_001",
   qEn="When designing an agentic system, which behavior must the architecture specify?",

@@ -490,46 +490,46 @@
       "test": 1,
       "domain": "4.0 OpenUSD 價值與生態系 (OpenUSD Value and Ecosystem)",
       "sub": "4.2 大型場景擴展性 (Large-Scene Scalability)",
-      "topic": "生態系主題包含大型場景擴展性 (Ecosystem Topics Include Large-Scene Scalability)",
-      "qEn": "A studio scene contains millions of prims and must still open interactively. Which OpenUSD concern is that?",
-      "qZh": "工作室場景包含數百萬個 prim，但仍須能互動開啟。這是哪一項 OpenUSD 考量？",
+      "topic": "大型場景以 unloaded 開啟後，Model Hierarchy 通常可在一秒內或數秒內開啟 (An Unloaded Large Scene Can Open Its Model Hierarchy Quickly)",
+      "qEn": "A very large USD scene can take seconds or minutes to open. If assets are packaged with payloads and the stage is opened unloaded, about how quickly can the Model Hierarchy view typically be opened?",
+      "qZh": "非常大的 USD 場景可能需要數秒或數分鐘才能開啟。若資產以 payload 封裝，且 stage 以 unloaded 方式開啟，Model Hierarchy 檢視通常多快可以開啟？",
       "options": [
         {
           "k": "A",
-          "en": "Large-scene scalability",
-          "zh": "大型場景擴展性"
+          "en": "In under a second, or a small number of seconds",
+          "zh": "不到一秒，或幾秒之內"
         },
         {
           "k": "B",
-          "en": "Authoring one prim and ignoring composition",
-          "zh": "只撰寫一個 prim，忽略組合"
+          "en": "In the same seconds or minutes required to open the fully loaded scene",
+          "zh": "仍需與完整載入場景相同的數秒或數分鐘"
         },
         {
           "k": "C",
-          "en": "Choosing a single variant and discarding the rest of the stage",
-          "zh": "只選一個 variant，捨棄 stage 其餘部分"
+          "en": "Only after every payload has been loaded",
+          "zh": "必須先載入每一個 payload"
         },
         {
           "k": "D",
-          "en": "Replacing the stage with one flattened render image",
-          "zh": "用一張扁平化渲染圖取代 stage"
+          "en": "Only after the scene has been flattened into one layer",
+          "zh": "必須先把場景扁平化成單一 layer"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 大型場景擴展性】大型場景需要可擴展的組合與載入。[EN] Large scenes need scalable composition and loading.",
+      "explanation": "【正確答案：A — 不到一秒，或幾秒之內】USD 效能頁指出，大型場景可能需要數秒或數分鐘才能開啟，但 Model Hierarchy 檢視通常可在一秒內或數秒內開啟。[EN] The USD performance page says large scenes can take seconds or minutes to open, but the Model Hierarchy view can typically be opened in under a second, or a small number of seconds.",
       "rationales": {
-        "A": "【正確 (A)：大型場景擴展性】大型場景需要可擴展的組合與載入。[EN] Large scenes need scalable composition and loading.",
-        "B": "【錯誤 (B)：只撰寫一個 prim，忽略組合】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只選一個 variant，捨棄 stage 其餘部分】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：用一張扁平化渲染圖取代 stage】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：不到一秒，或幾秒之內】USD 效能頁指出，大型場景可能需要數秒或數分鐘才能開啟，但 Model Hierarchy 檢視通常可在一秒內或數秒內開啟。[EN] The USD performance page says large scenes can take seconds or minutes to open, but the Model Hierarchy view can typically be opened in under a second, or a small number of seconds.",
+        "B": "【錯誤 (B)：仍需與完整載入場景相同的數秒或數分鐘】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：必須先載入每一個 payload】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：必須先把場景扁平化成單一 layer】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Large-scene scalability.\"【核心考點解析】大型場景需要可擴展的組合與載入。",
-      "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
-      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】生態系主題包含大型場景擴展性 (Ecosystem Topics Include Large-Scene Scalability)【正確對應操作】(A) 大型場景擴展性【誘答選項排除解析】• (B) 只撰寫一個 prim，忽略組合：與引用來源不符。• (C) 只選一個 variant，捨棄 stage 其餘部分：與引用來源不符。• (D) 用一張扁平化渲染圖取代 stage：與引用來源不符。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Large scenes can take seconds or minutes to open, but typically the Model Hierarchy view can be opened in under a second, or a small number of seconds.\"【核心考點解析】USD 效能頁指出，大型場景可能需要數秒或數分鐘才能開啟，但 Model Hierarchy 檢視通常可在一秒內或數秒內開啟。",
+      "source": "【官方文件名稱】Maximizing USD Performance【官方文件網址】https://openusd.org/release/maxperf.html【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://openusd.org/release/maxperf.html",
+      "breakdown": "【題幹破題關鍵字】大型場景以 unloaded 開啟後，Model Hierarchy 通常可在一秒內或數秒內開啟 (An Unloaded Large Scene Can Open Its Model Hierarchy Quickly)【正確對應操作】(A) 不到一秒，或幾秒之內【誘答選項排除解析】• (B) 仍需與完整載入場景相同的數秒或數分鐘：與引用來源不符。• (C) 必須先載入每一個 payload：與引用來源不符。• (D) 必須先把場景扁平化成單一 layer：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
