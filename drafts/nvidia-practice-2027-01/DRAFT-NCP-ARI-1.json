@@ -24,18 +24,18 @@
         },
         {
           "k": "B",
-          "en": "Only the hostname of the login node",
-          "zh": "僅登入節點的主機名稱"
+          "en": "Only the CDU asset tag, with no temperature or flow readings",
+          "zh": "只有 CDU 資產標籤，沒有溫度或流量讀值"
         },
         {
           "k": "C",
-          "en": "Only GPU SM clock and CUDA occupancy",
-          "zh": "僅 GPU SM 時脈與 CUDA occupancy"
+          "en": "Only the rack inlet air temperature, with no liquid readings",
+          "zh": "只有機架進氣溫度，沒有液體讀值"
         },
         {
           "k": "D",
-          "en": "Only InfiniBand LID assignments",
-          "zh": "僅 InfiniBand LID 指派"
+          "en": "Only the pump model number for each CDU",
+          "zh": "只有每台 CDU 的泵型號"
         }
       ],
       "answer": [
@@ -45,14 +45,14 @@
       "explanation": "【正確答案：A — 供回水溫度、差壓與系統壓力、液體流量，以及每台 CDU 服務的機架】BCM 手冊指出 cduoverview 會顯示 CDU 供回水溫度、壓力、流量與所服務機架。[EN] The BCM manual says cduoverview reports CDU supply and return temperatures, pressure, flow, and served racks.",
       "rationales": {
         "A": "【正確 (A)：供回水溫度、差壓與系統壓力、液體流量，以及每台 CDU 服務的機架】BCM 手冊指出 cduoverview 會顯示 CDU 供回水溫度、壓力、流量與所服務機架。[EN] The BCM manual says cduoverview reports CDU supply and return temperatures, pressure, flow, and served racks.",
-        "B": "【錯誤 (B)：僅登入節點的主機名稱】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 GPU SM 時脈與 CUDA occupancy】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅 InfiniBand LID 指派】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有 CDU 資產標籤，沒有溫度或流量讀值】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有機架進氣溫度，沒有液體讀值】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有每台 CDU 的泵型號】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"The cduoverview command displays an overview of Cooling Distribution Units (CDUs) for liquid-cooled systems. It shows supply and return temperatures, differential and system pressure, liquid flow rate, and the racks served by each CDU\"【核心考點解析】BCM 手冊指出 cduoverview 會顯示 CDU 供回水溫度、壓力、流量與所服務機架。",
       "source": "【官方文件名稱】NVIDIA Base Command Manager Administrator Manual【官方文件網址】https://docs.nvidia.com/base-command-manager/manuals/11/admin-manual.pdf【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/base-command-manager/manuals/11/admin-manual.pdf",
-      "breakdown": "【題幹破題關鍵字】NCP-ARI 要求說明液冷機架的 CDU (NCP-ARI CDU Topic)【正確對應操作】(A) 供回水溫度、差壓與系統壓力、液體流量，以及每台 CDU 服務的機架【誘答選項排除解析】• (B) 僅登入節點的主機名稱：與引用來源不符。• (C) 僅 GPU SM 時脈與 CUDA occupancy：與引用來源不符。• (D) 僅 InfiniBand LID 指派：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NCP-ARI 要求說明液冷機架的 CDU (NCP-ARI CDU Topic)【正確對應操作】(A) 供回水溫度、差壓與系統壓力、液體流量，以及每台 CDU 服務的機架【誘答選項排除解析】• (B) 只有 CDU 資產標籤，沒有溫度或流量讀值：與引用來源不符。• (C) 只有機架進氣溫度，沒有液體讀值：與引用來源不符。• (D) 只有每台 CDU 的泵型號：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -67,8 +67,8 @@
       "domain": "4.0 高密度佈線安裝 (High-Density Cabling Installation)",
       "sub": "4.1 InfiniBand NDR/XDR 銅纜 (InfiniBand NDR/XDR Copper)",
       "topic": "部署 InfiniBand NDR/XDR 銅纜 (Deploy InfiniBand NDR/XDR Copper)",
-      "qEn": "An installer is cabling the compute fabric of a new AI rack and is asked to use the current InfiniBand copper generation named for that work. Which generation should be deployed?",
-      "qZh": "安裝人員正在為新的 AI 機架佈建計算網路，並被要求使用這項工作所點名的現行 InfiniBand 銅纜世代。應部署哪一個世代？",
+      "qEn": "An installer is cabling the compute fabric of a new AI rack with InfiniBand copper links. Which copper generation should be deployed?",
+      "qZh": "安裝人員正在用 InfiniBand 銅纜佈建新 AI 機架的計算網路。應部署哪一個銅纜世代？",
       "options": [
         {
           "k": "A",
@@ -120,8 +120,8 @@
       "domain": "1.0 AI 基礎設施基礎 (AI Infrastructure Basics)",
       "sub": "1.2 目前 XDR 交換器速率 (Current XDR Switch Speed)",
       "topic": "Quantum-X800 提供 800 Gb/s (Quantum-X800 Delivers 800 Gb/s)",
-      "qEn": "What throughput do NVIDIA Quantum-X800 InfiniBand switches deliver, according to the Quantum InfiniBand switching page?",
-      "qZh": "根據 Quantum InfiniBand 交換器頁面，NVIDIA Quantum-X800 InfiniBand 交換器提供多少吞吐量？",
+      "qEn": "What throughput do NVIDIA Quantum-X800 InfiniBand switches deliver?",
+      "qZh": "NVIDIA Quantum-X800 InfiniBand 交換器提供多少吞吐量？",
       "options": [
         {
           "k": "A",
@@ -173,8 +173,8 @@
       "domain": "1.0 AI 基礎設施基礎 (AI Infrastructure Basics)",
       "sub": "1.2 目前 XDR 交換器速率 (Current XDR Switch Speed)",
       "topic": "Quantum-2 提供 400 Gb/s (Quantum-2 Delivers 400 Gb/s)",
-      "qEn": "What throughput do NVIDIA Quantum-2 InfiniBand switches deliver, according to the same Quantum switching page?",
-      "qZh": "根據同一份 Quantum 交換器頁面，NVIDIA Quantum-2 InfiniBand 交換器提供多少吞吐量？",
+      "qEn": "What throughput do NVIDIA Quantum-2 InfiniBand switches deliver?",
+      "qZh": "NVIDIA Quantum-2 InfiniBand 交換器提供多少吞吐量？",
       "options": [
         {
           "k": "A",
@@ -554,18 +554,18 @@
         },
         {
           "k": "B",
-          "en": "Each GPU is powered only by a separate 1 Gb/s management cable",
-          "zh": "每顆 GPU 只靠另一條 1 Gb/s 管理纜線供電"
+          "en": "Each compute tray is powered only by its own AC cord, with no bus bar",
+          "zh": "每個計算托盤只靠自己的 AC 電源線供電，沒有匯流排"
         },
         {
           "k": "C",
-          "en": "The rack uses only the compute-tray BMC battery",
-          "zh": "機架只使用計算托盤 BMC 電池"
+          "en": "The power shelves pass facility AC straight through, with no DC conversion",
+          "zh": "電源架直接輸出設施 AC，不做 DC 轉換"
         },
         {
           "k": "D",
-          "en": "Power is distributed only through the InfiniBand cables",
-          "zh": "電力只經由 InfiniBand 纜線分配"
+          "en": "Power reaches the trays only through the NVLink switch trays",
+          "zh": "電力只經 NVLink 交換器托盤送到運算托盤"
         }
       ],
       "answer": [
@@ -575,14 +575,14 @@
       "explanation": "【正確答案：A — 電源架把 AC 轉成標稱 50V-51V DC，並經匯流排分配】機架匯流排傳送電源架輸出的標稱 50V-51V DC。[EN] The rack bus bar carries nominal 50V-51V DC from the power shelves.",
       "rationales": {
         "A": "【正確 (A)：電源架把 AC 轉成標稱 50V-51V DC，並經匯流排分配】機架匯流排傳送電源架輸出的標稱 50V-51V DC。[EN] The rack bus bar carries nominal 50V-51V DC from the power shelves.",
-        "B": "【錯誤 (B)：每顆 GPU 只靠另一條 1 Gb/s 管理纜線供電】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：機架只使用計算托盤 BMC 電池】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：電力只經由 InfiniBand 纜線分配】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：每個計算托盤只靠自己的 AC 電源線供電，沒有匯流排】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：電源架直接輸出設施 AC，不做 DC 轉換】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：電力只經 NVLink 交換器托盤送到運算托盤】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"The DGX GB rack system uses a bus bar structure to distribute power in the rack. Power whips energize power shelves from a remote power panel. The power shelves convert AC power into nominal 50V-51V DC output and distribute it through the bus bar to the rack components.\"【核心考點解析】機架匯流排傳送電源架輸出的標稱 50V-51V DC。",
       "source": "【官方文件名稱】NVIDIA DGX GB Rack Scale Systems User Guide【官方文件網址】https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html【題目資訊】認證代號：NCP-ARI ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html",
-      "breakdown": "【題幹破題關鍵字】GB300 電源架經匯流排分配 50V DC (GB300 Power Shelves Feed the Bus Bar at 50V DC)【正確對應操作】(A) 電源架把 AC 轉成標稱 50V-51V DC，並經匯流排分配【誘答選項排除解析】• (B) 每顆 GPU 只靠另一條 1 Gb/s 管理纜線供電：與引用來源不符。• (C) 機架只使用計算托盤 BMC 電池：與引用來源不符。• (D) 電力只經由 InfiniBand 纜線分配：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】GB300 電源架經匯流排分配 50V DC (GB300 Power Shelves Feed the Bus Bar at 50V DC)【正確對應操作】(A) 電源架把 AC 轉成標稱 50V-51V DC，並經匯流排分配【誘答選項排除解析】• (B) 每個計算托盤只靠自己的 AC 電源線供電，沒有匯流排：與引用來源不符。• (C) 電源架直接輸出設施 AC，不做 DC 轉換：與引用來源不符。• (D) 電力只經 NVLink 交換器托盤送到運算托盤：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

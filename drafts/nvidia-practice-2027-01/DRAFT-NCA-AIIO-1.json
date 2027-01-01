@@ -14,8 +14,8 @@
       "domain": "1.0 基本 AI 知識 (Essential AI Knowledge)",
       "sub": "1.1 GPU 與 CPU 架構 (GPU and CPU Architectures)",
       "topic": "比較 GPU 與 CPU 架構 (Compare GPU and CPU Architectures)",
-      "qEn": "A workload is a long serial control loop with little parallelism. Another workload launches thousands of similar threads. According to the CUDA programming guide, which processor is designed for which case?",
-      "qZh": "一個工作是平行度很低的長序列控制迴圈。另一個工作會啟動數千個相似執行緒。根據 CUDA 程式設計指南，哪一種處理器適合哪一種情況？",
+      "qEn": "A workload is a long serial control loop with little parallelism. Another workload launches thousands of similar threads. Which processor is designed for which case?",
+      "qZh": "一個工作負載是平行度很低的長串列控制迴圈。另一個工作負載會啟動數千個相似執行緒。哪一種處理器是為哪一種情況設計的？",
       "options": [
         {
           "k": "A",
@@ -77,18 +77,18 @@
         },
         {
           "k": "B",
-          "en": "BlueField-3 replaces every GPU and carries no network traffic",
-          "zh": "BlueField-3 取代每顆 GPU，且不承載網路流量"
+          "en": "BlueField-3 carries the east/west GPU fabric, and ConnectX-8 is unused",
+          "zh": "BlueField-3 承載東西向 GPU 網路，ConnectX-8 不用"
         },
         {
           "k": "C",
-          "en": "ConnectX-8 is used only for BMC management, and BlueField-3 is unused",
-          "zh": "ConnectX-8 只用於 BMC 管理，BlueField-3 不使用"
+          "en": "ConnectX-8 carries only north/south storage traffic, and BlueField-3 handles GPU-to-GPU traffic",
+          "zh": "ConnectX-8 只承載南北向儲存流量，BlueField-3 處理 GPU 對 GPU 流量"
         },
         {
           "k": "D",
-          "en": "Both adapters are used only as display outputs",
-          "zh": "兩種介面卡都只作為顯示輸出"
+          "en": "Both adapters carry only out-of-band BMC traffic",
+          "zh": "兩種介面卡都只承載帶外 BMC 流量"
         }
       ],
       "answer": [
@@ -98,14 +98,14 @@
       "explanation": "【正確答案：A — BlueField-3 處理南北向流量；ConnectX-8 處理東西向 GPU 流量】在 GB300 NVL72 上，BlueField-3 是南北向 DPU，ConnectX-8 是東西向計算 NIC。[EN] On GB300 NVL72, BlueField-3 is the north/south DPU and ConnectX-8 is the east/west compute NIC.",
       "rationales": {
         "A": "【正確 (A)：BlueField-3 處理南北向流量；ConnectX-8 處理東西向 GPU 流量】在 GB300 NVL72 上，BlueField-3 是南北向 DPU，ConnectX-8 是東西向計算 NIC。[EN] On GB300 NVL72, BlueField-3 is the north/south DPU and ConnectX-8 is the east/west compute NIC.",
-        "B": "【錯誤 (B)：BlueField-3 取代每顆 GPU，且不承載網路流量】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：ConnectX-8 只用於 BMC 管理，BlueField-3 不使用】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：兩種介面卡都只作為顯示輸出】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：BlueField-3 承載東西向 GPU 網路，ConnectX-8 不用】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：ConnectX-8 只承載南北向儲存流量，BlueField-3 處理 GPU 對 GPU 流量】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：兩種介面卡都只承載帶外 BMC 流量】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Each tray within the GB300 NVL72 rack has one dual-port NVIDIA BlueField-3 B3240 DPUs for North/South traffic. Each tray within the GB300 NVL72 rack has four dual-port ConnectX-8 SuperNICs for GPU to GPU (East/West) traffic.\"【核心考點解析】在 GB300 NVL72 上，BlueField-3 是南北向 DPU，ConnectX-8 是東西向計算 NIC。",
       "source": "【官方文件名稱】NVIDIA GB300 NVL72 System Hardware and Components【官方文件網址】https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/reference-architectures/nvl72-ai-factory/components",
-      "breakdown": "【題幹破題關鍵字】說明資料中心 DPU 的目的與效益 (Explain the Purpose and Benefits of a DPU)【正確對應操作】(A) BlueField-3 處理南北向流量；ConnectX-8 處理東西向 GPU 流量【誘答選項排除解析】• (B) BlueField-3 取代每顆 GPU，且不承載網路流量：與引用來源不符。• (C) ConnectX-8 只用於 BMC 管理，BlueField-3 不使用：與引用來源不符。• (D) 兩種介面卡都只作為顯示輸出：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】說明資料中心 DPU 的目的與效益 (Explain the Purpose and Benefits of a DPU)【正確對應操作】(A) BlueField-3 處理南北向流量；ConnectX-8 處理東西向 GPU 流量【誘答選項排除解析】• (B) BlueField-3 承載東西向 GPU 網路，ConnectX-8 不用：與引用來源不符。• (C) ConnectX-8 只承載南北向儲存流量，BlueField-3 處理 GPU 對 GPU 流量：與引用來源不符。• (D) 兩種介面卡都只承載帶外 BMC 流量：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -173,8 +173,8 @@
       "domain": "3.0 AI 維運 (AI Operations)",
       "sub": "3.1 叢集軟體 (Cluster Software)",
       "topic": "Mission Control 用於管理 DGX GB300 SuperPOD (Mission Control Manages DGX GB300 SuperPOD)",
-      "qEn": "Which software manages DGX GB300 SuperPOD deployments, according to the GB300 SuperPOD reference architecture?",
-      "qZh": "根據 GB300 SuperPOD 參考架構，哪一套軟體管理 DGX GB300 SuperPOD 部署？",
+      "qEn": "Which software manages DGX GB300 SuperPOD deployments?",
+      "qZh": "哪一套軟體管理 DGX GB300 SuperPOD 部署？",
       "options": [
         {
           "k": "A",
@@ -183,18 +183,18 @@
         },
         {
           "k": "B",
-          "en": "A local text editor used only for node hostnames",
-          "zh": "僅用於節點主機名稱的本機文字編輯器"
+          "en": "Only the DGX OS installer, with no cluster manager",
+          "zh": "只有 DGX OS 安裝程式，沒有叢集管理器"
         },
         {
           "k": "C",
-          "en": "An unmanaged rack PDU web page only",
-          "zh": "僅未受管的機架 PDU 網頁"
+          "en": "Only nvidia-smi on each node, with no SuperPOD manager",
+          "zh": "每個節點只用 nvidia-smi，沒有 SuperPOD 管理器"
         },
         {
           "k": "D",
-          "en": "The GPU display driver with no cluster manager",
-          "zh": "沒有叢集管理器的 GPU 顯示驅動"
+          "en": "Only a Slurm client, with no Mission Control services",
+          "zh": "只有 Slurm client，沒有 Mission Control 服務"
         }
       ],
       "answer": [
@@ -204,14 +204,14 @@
       "explanation": "【正確答案：A — NVIDIA Mission Control】Mission Control 管理 DGX GB300 SuperPOD 部署。[EN] Mission Control manages DGX GB300 SuperPOD deployments.",
       "rationales": {
         "A": "【正確 (A)：NVIDIA Mission Control】Mission Control 管理 DGX GB300 SuperPOD 部署。[EN] Mission Control manages DGX GB300 SuperPOD deployments.",
-        "B": "【錯誤 (B)：僅用於節點主機名稱的本機文字編輯器】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅未受管的機架 PDU 網頁】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：沒有叢集管理器的 GPU 顯示驅動】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有 DGX OS 安裝程式，沒有叢集管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：每個節點只用 nvidia-smi，沒有 SuperPOD 管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有 Slurm client，沒有 Mission Control 服務】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA Mission Control software is used to manage all DGX GB300 SuperPOD deployments.\"【核心考點解析】Mission Control 管理 DGX GB300 SuperPOD 部署。",
       "source": "【官方文件名稱】NVIDIA DGX SuperPOD Reference Architecture Featuring DGX GB300【官方文件網址】https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf",
-      "breakdown": "【題幹破題關鍵字】Mission Control 用於管理 DGX GB300 SuperPOD (Mission Control Manages DGX GB300 SuperPOD)【正確對應操作】(A) NVIDIA Mission Control【誘答選項排除解析】• (B) 僅用於節點主機名稱的本機文字編輯器：與引用來源不符。• (C) 僅未受管的機架 PDU 網頁：與引用來源不符。• (D) 沒有叢集管理器的 GPU 顯示驅動：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Mission Control 用於管理 DGX GB300 SuperPOD (Mission Control Manages DGX GB300 SuperPOD)【正確對應操作】(A) NVIDIA Mission Control【誘答選項排除解析】• (B) 只有 DGX OS 安裝程式，沒有叢集管理器：與引用來源不符。• (C) 每個節點只用 nvidia-smi，沒有 SuperPOD 管理器：與引用來源不符。• (D) 只有 Slurm client，沒有 Mission Control 服務：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -279,45 +279,45 @@
       "domain": "3.0 AI 維運 (AI Operations)",
       "sub": "3.2 GPU 虛擬化考量 (GPU Virtualization Considerations)",
       "topic": "MIG 提供隔離執行個體 (MIG Provides Isolated Instances)",
-      "qEn": "For virtualizing a supported GPU, what does MIG provide according to the MIG User Guide?",
-      "qZh": "若要虛擬化支援的 GPU，根據 MIG 使用者指南，MIG 提供什麼？",
+      "qEn": "For virtualizing a supported GPU, what does MIG provide?",
+      "qZh": "要把受支援的 GPU 虛擬化時，MIG 提供什麼？",
       "options": [
         {
           "k": "A",
           "en": "One shared context with no isolation",
-          "zh": "沒有隔離的單一共享內容"
+          "zh": "一個沒有隔離的共用 context"
         },
         {
           "k": "B",
           "en": "Multiple isolated instances, each with dedicated compute and memory resources",
-          "zh": "多個隔離執行個體，各自擁有專用運算與記憶體資源"
+          "zh": "多個隔離實例，每個都有專用的運算與記憶體資源"
         },
         {
           "k": "C",
-          "en": "Only a change to the display resolution",
-          "zh": "僅變更顯示解析度"
+          "en": "A time-sliced share of one context, with no dedicated memory",
+          "zh": "一個 context 的時間切片，沒有專用記憶體"
         },
         {
           "k": "D",
-          "en": "Removal of all GPU memory",
-          "zh": "移除全部 GPU 記憶體"
+          "en": "A software multiplexer that leaves the GPU unpartitioned",
+          "zh": "讓 GPU 保持未分割的軟體多工器"
         }
       ],
       "answer": [
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — 多個隔離執行個體，各自擁有專用運算與記憶體資源】MIG 建立隔離的 GPU 執行個體，各自擁有專用運算與記憶體。[EN] MIG creates isolated GPU instances with dedicated compute and memory.",
+      "explanation": "【正確答案：B — 多個隔離實例，每個都有專用的運算與記憶體資源】MIG 建立隔離的 GPU 執行個體，各自擁有專用運算與記憶體。[EN] MIG creates isolated GPU instances with dedicated compute and memory.",
       "rationales": {
-        "A": "【錯誤 (A)：沒有隔離的單一共享內容】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：多個隔離執行個體，各自擁有專用運算與記憶體資源】MIG 建立隔離的 GPU 執行個體，各自擁有專用運算與記憶體。[EN] MIG creates isolated GPU instances with dedicated compute and memory.",
-        "C": "【錯誤 (C)：僅變更顯示解析度】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：移除全部 GPU 記憶體】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【錯誤 (A)：一個沒有隔離的共用 context】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：多個隔離實例，每個都有專用的運算與記憶體資源】MIG 建立隔離的 GPU 執行個體，各自擁有專用運算與記憶體。[EN] MIG creates isolated GPU instances with dedicated compute and memory.",
+        "C": "【錯誤 (C)：一個 context 的時間切片，沒有專用記憶體】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：讓 GPU 保持未分割的軟體多工器】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"partition supported NVIDIA GPUs into multiple isolated instances, each with dedicated compute and memory resources.\"【核心考點解析】MIG 建立隔離的 GPU 執行個體，各自擁有專用運算與記憶體。",
       "source": "【官方文件名稱】NVIDIA MIG User Guide【官方文件網址】https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html",
-      "breakdown": "【題幹破題關鍵字】MIG 提供隔離執行個體 (MIG Provides Isolated Instances)【正確對應操作】(B) 多個隔離執行個體，各自擁有專用運算與記憶體資源【誘答選項排除解析】• (A) 沒有隔離的單一共享內容：與引用來源不符。• (C) 僅變更顯示解析度：與引用來源不符。• (D) 移除全部 GPU 記憶體：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】MIG 提供隔離執行個體 (MIG Provides Isolated Instances)【正確對應操作】(B) 多個隔離實例，每個都有專用的運算與記憶體資源【誘答選項排除解析】• (A) 一個沒有隔離的共用 context：與引用來源不符。• (C) 一個 context 的時間切片，沒有專用記憶體：與引用來源不符。• (D) 讓 GPU 保持未分割的軟體多工器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -338,39 +338,39 @@
         {
           "k": "A",
           "en": "Training and inference architecture requirements and considerations",
-          "zh": "訓練與推論的架構需求與考量"
+          "zh": "訓練與推論架構的需求與考量"
         },
         {
           "k": "B",
           "en": "Only the training job, because inference uses the same batch size and latency target",
-          "zh": "只考慮訓練工作，因為推論使用相同的批次大小與延遲目標"
+          "zh": "只看訓練工作，因為推論使用相同的批次大小與延遲目標"
         },
         {
           "k": "C",
           "en": "Only the inference service, because training never needs a network fabric",
-          "zh": "只考慮推論服務，因為訓練從不需要網路"
+          "zh": "只看推論服務，因為訓練從不需要網路"
         },
         {
           "k": "D",
-          "en": "Only the rack elevation drawing",
-          "zh": "只考慮機架立面圖"
+          "en": "Only the GPU count, because training and inference have the same memory and latency needs",
+          "zh": "只看 GPU 數量，因為訓練與推論有相同的記憶體與延遲需求"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 訓練與推論的架構需求與考量】訓練與推論的架構需求不同，NCA-AIIO 藍圖要求比較兩者。[EN] Training and inference have different architecture requirements, and the NCA-AIIO blueprint asks candidates to compare them.",
+      "explanation": "【正確答案：A — 訓練與推論架構的需求與考量】訓練與推論的架構需求不同，NCA-AIIO 藍圖要求比較兩者。[EN] Training and inference have different architecture requirements, and the NCA-AIIO blueprint asks candidates to compare them.",
       "rationales": {
-        "A": "【正確 (A)：訓練與推論的架構需求與考量】訓練與推論的架構需求不同，NCA-AIIO 藍圖要求比較兩者。[EN] Training and inference have different architecture requirements, and the NCA-AIIO blueprint asks candidates to compare them.",
-        "B": "【錯誤 (B)：只考慮訓練工作，因為推論使用相同的批次大小與延遲目標】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只考慮推論服務，因為訓練從不需要網路】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只考慮機架立面圖】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：訓練與推論架構的需求與考量】訓練與推論的架構需求不同，NCA-AIIO 藍圖要求比較兩者。[EN] Training and inference have different architecture requirements, and the NCA-AIIO blueprint asks candidates to compare them.",
+        "B": "【錯誤 (B)：只看訓練工作，因為推論使用相同的批次大小與延遲目標】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只看推論服務，因為訓練從不需要網路】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只看 GPU 數量，因為訓練與推論有相同的記憶體與延遲需求】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Compare and contrast training and inference architecture requirements and considerations.\"【核心考點解析】訓練與推論的架構需求不同，NCA-AIIO 藍圖要求比較兩者。",
       "source": "【官方文件名稱】NVIDIA AI Infrastructure and Operations Associate Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md",
-      "breakdown": "【題幹破題關鍵字】比較訓練與推論的架構需求 (Compare Training and Inference Architecture Requirements)【正確對應操作】(A) 訓練與推論的架構需求與考量【誘答選項排除解析】• (B) 只考慮訓練工作，因為推論使用相同的批次大小與延遲目標：與引用來源不符。• (C) 只考慮推論服務，因為訓練從不需要網路：與引用來源不符。• (D) 只考慮機架立面圖：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】比較訓練與推論的架構需求 (Compare Training and Inference Architecture Requirements)【正確對應操作】(A) 訓練與推論架構的需求與考量【誘答選項排除解析】• (B) 只看訓練工作，因為推論使用相同的批次大小與延遲目標：與引用來源不符。• (C) 只看推論服務，因為訓練從不需要網路：與引用來源不符。• (D) 只看 GPU 數量，因為訓練與推論有相同的記憶體與延遲需求：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -385,45 +385,45 @@
       "domain": "2.0 AI 基礎設施 (AI Infrastructure)",
       "sub": "2.4 BlueField-3 預設模式 (BlueField-3 Default Modes)",
       "topic": "BlueField-3 DPU SKU 預設為 DPU Mode (BlueField-3 DPU SKUs Default to DPU Mode)",
-      "qEn": "What is the default mode for BlueField-3 DPU SKUs, according to the BlueField modes page?",
-      "qZh": "根據 BlueField 運作模式頁面，BlueField-3 DPU SKU 的預設模式是什麼？",
+      "qEn": "What is the default shipped mode for BlueField-3 DPU SKUs?",
+      "qZh": "BlueField-3 DPU SKU 出貨時的預設模式是什麼？",
       "options": [
         {
           "k": "A",
           "en": "NIC Mode, with Arm cores inactive",
-          "zh": "NIC Mode，Arm 核心不作用"
+          "zh": "NIC Mode，Arm 核心未啟用"
         },
         {
           "k": "B",
           "en": "DPU Mode, with Arm cores active",
-          "zh": "DPU Mode，Arm 核心作用中"
+          "zh": "DPU Mode，Arm 核心啟用"
         },
         {
           "k": "C",
-          "en": "A display-only graphics mode",
-          "zh": "僅顯示的圖形模式"
+          "en": "Zero Trust mode, with the host isolated by default",
+          "zh": "Zero Trust 模式，主機預設被隔離"
         },
         {
           "k": "D",
-          "en": "A powered-off shipping mode with no network function",
-          "zh": "無網路功能的關機出貨模式"
+          "en": "Separated Host Mode, with the Arm OS as the only CPU",
+          "zh": "Separated Host Mode，Arm OS 是唯一的 CPU"
         }
       ],
       "answer": [
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — DPU Mode，Arm 核心作用中】BlueField-3 DPU SKU 預設以 DPU Mode 出貨。[EN] BlueField-3 DPU SKUs ship in DPU Mode by default.",
+      "explanation": "【正確答案：B — DPU Mode，Arm 核心啟用】BlueField-3 DPU SKU 預設以 DPU Mode 出貨。[EN] BlueField-3 DPU SKUs ship in DPU Mode by default.",
       "rationales": {
-        "A": "【錯誤 (A)：NIC Mode，Arm 核心不作用】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：DPU Mode，Arm 核心作用中】BlueField-3 DPU SKU 預設以 DPU Mode 出貨。[EN] BlueField-3 DPU SKUs ship in DPU Mode by default.",
-        "C": "【錯誤 (C)：僅顯示的圖形模式】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：無網路功能的關機出貨模式】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【錯誤 (A)：NIC Mode，Arm 核心未啟用】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：DPU Mode，Arm 核心啟用】BlueField-3 DPU SKU 預設以 DPU Mode 出貨。[EN] BlueField-3 DPU SKUs ship in DPU Mode by default.",
+        "C": "【錯誤 (C)：Zero Trust 模式，主機預設被隔離】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：Separated Host Mode，Arm OS 是唯一的 CPU】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"BlueField-2 DPU and BlueField-3 DPU SKUs are shipped in DPU Mode by default.\"【核心考點解析】BlueField-3 DPU SKU 預設以 DPU Mode 出貨。",
       "source": "【官方文件名稱】NVIDIA BlueField Modes of Operation【官方文件網址】https://docs.nvidia.com/networking/display/bluefielddpuos/modes+of+operation【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/networking/display/bluefielddpuos/modes+of+operation",
-      "breakdown": "【題幹破題關鍵字】BlueField-3 DPU SKU 預設為 DPU Mode (BlueField-3 DPU SKUs Default to DPU Mode)【正確對應操作】(B) DPU Mode，Arm 核心作用中【誘答選項排除解析】• (A) NIC Mode，Arm 核心不作用：與引用來源不符。• (C) 僅顯示的圖形模式：與引用來源不符。• (D) 無網路功能的關機出貨模式：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】BlueField-3 DPU SKU 預設為 DPU Mode (BlueField-3 DPU SKUs Default to DPU Mode)【正確對應操作】(B) DPU Mode，Arm 核心啟用【誘答選項排除解析】• (A) NIC Mode，Arm 核心未啟用：與引用來源不符。• (C) Zero Trust 模式，主機預設被隔離：與引用來源不符。• (D) Separated Host Mode，Arm OS 是唯一的 CPU：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -438,23 +438,23 @@
       "domain": "3.0 AI 維運 (AI Operations)",
       "sub": "3.3 GPU 監控指標 (GPU Monitoring Measures)",
       "topic": "說明監控 GPU 的關鍵衡量項目 (Articulate Key Measures for Monitoring GPUs)",
-      "qEn": "An operations team is defining GPU health dashboards. Which monitoring concern is part of NCA-AIIO operations practice?",
-      "qZh": "維運團隊正在定義 GPU 健康儀表板。哪一項監控重點屬於 NCA-AIIO 維運實務？",
+      "qEn": "An operations team is defining GPU health dashboards. Which monitoring concern should those dashboards cover?",
+      "qZh": "營運團隊正在定義 GPU 健康儀表板。這些儀表板應涵蓋哪一項監控重點？",
       "options": [
         {
           "k": "A",
           "en": "The key measures and criteria used to monitor GPUs",
-          "zh": "用來監控 GPU 的關鍵衡量項目與準則"
+          "zh": "用來監控 GPU 的關鍵指標與準則"
         },
         {
           "k": "B",
-          "en": "Only the color of the rack doors",
-          "zh": "只看機架門顏色"
+          "en": "Only whether the GPU driver package is installed",
+          "zh": "只看 GPU 驅動套件是否已安裝"
         },
         {
           "k": "C",
           "en": "Only the container runtime version",
-          "zh": "只看容器執行環境版本"
+          "zh": "只看容器 runtime 版本"
         },
         {
           "k": "D",
@@ -466,17 +466,17 @@
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 用來監控 GPU 的關鍵衡量項目與準則】GPU 監控的衡量項目與準則是 NCA-AIIO 維運主題。[EN] GPU monitoring measures and criteria are an NCA-AIIO operations topic.",
+      "explanation": "【正確答案：A — 用來監控 GPU 的關鍵指標與準則】GPU 監控的衡量項目與準則是 NCA-AIIO 維運主題。[EN] GPU monitoring measures and criteria are an NCA-AIIO operations topic.",
       "rationales": {
-        "A": "【正確 (A)：用來監控 GPU 的關鍵衡量項目與準則】GPU 監控的衡量項目與準則是 NCA-AIIO 維運主題。[EN] GPU monitoring measures and criteria are an NCA-AIIO operations topic.",
-        "B": "【錯誤 (B)：只看機架門顏色】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只看容器執行環境版本】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【正確 (A)：用來監控 GPU 的關鍵指標與準則】GPU 監控的衡量項目與準則是 NCA-AIIO 維運主題。[EN] GPU monitoring measures and criteria are an NCA-AIIO operations topic.",
+        "B": "【錯誤 (B)：只看 GPU 驅動套件是否已安裝】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只看容器 runtime 版本】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：第一個工作結束後停用遙測】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Articulate the key measures and criteria related to monitoring GPUs.\"【核心考點解析】GPU 監控的衡量項目與準則是 NCA-AIIO 維運主題。",
       "source": "【官方文件名稱】NVIDIA AI Infrastructure and Operations Associate Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate.md",
-      "breakdown": "【題幹破題關鍵字】說明監控 GPU 的關鍵衡量項目 (Articulate Key Measures for Monitoring GPUs)【正確對應操作】(A) 用來監控 GPU 的關鍵衡量項目與準則【誘答選項排除解析】• (B) 只看機架門顏色：與引用來源不符。• (C) 只看容器執行環境版本：與引用來源不符。• (D) 第一個工作結束後停用遙測：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】說明監控 GPU 的關鍵衡量項目 (Articulate Key Measures for Monitoring GPUs)【正確對應操作】(A) 用來監控 GPU 的關鍵指標與準則【誘答選項排除解析】• (B) 只看 GPU 驅動套件是否已安裝：與引用來源不符。• (C) 只看容器 runtime 版本：與引用來源不符。• (D) 第一個工作結束後停用遙測：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -492,7 +492,7 @@
       "sub": "2.5 GB300 網路元件 (GB300 Networking Components)",
       "topic": "DGX GB300 規格列出 ConnectX-8 與 BlueField-3 (DGX GB300 Specs List ConnectX-8 and BlueField-3)",
       "qEn": "A DGX GB300 system is being inventoried for its compute and storage network adapters. Which adapter set does one system include?",
-      "qZh": "正在盤點一套 DGX GB300 的計算與儲存網路介面卡。一套系統包含哪一組介面卡？",
+      "qZh": "正在盤點一套 DGX GB300 系統的運算與儲存網路介面卡。一套系統包含哪一組介面卡？",
       "options": [
         {
           "k": "A",
@@ -544,8 +544,8 @@
       "domain": "2.0 AI 基礎設施 (AI Infrastructure)",
       "sub": "2.6 Vera Rubin NVL72 (Vera Rubin NVL72)",
       "topic": "Vera Rubin NVL72 記憶體為 HBM4 (Vera Rubin NVL72 Memory Is HBM4)",
-      "qEn": "What GPU memory type does the Vera Rubin NVL72 specification list?",
-      "qZh": "Vera Rubin NVL72 規格列出哪一種 GPU 記憶體類型？",
+      "qEn": "What GPU memory type does one Vera Rubin NVL72 use?",
+      "qZh": "一套 Vera Rubin NVL72 使用哪一種 GPU 記憶體類型？",
       "options": [
         {
           "k": "A",
@@ -564,25 +564,25 @@
         },
         {
           "k": "D",
-          "en": "Only host DDR4 with no GPU memory",
-          "zh": "只有主機 DDR4，沒有 GPU 記憶體"
+          "en": "LPDDR5X, the same memory used by the Vera CPU",
+          "zh": "LPDDR5X，與 Vera CPU 相同的記憶體"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — HBM4】Vera Rubin NVL72 規格列出 HBM4。[EN] The Vera Rubin NVL72 specification lists HBM4.",
+      "explanation": "【正確答案：A — HBM4】Vera Rubin NVL72 使用 HBM4 GPU 記憶體。[EN] Vera Rubin NVL72 uses HBM4 GPU memory.",
       "rationales": {
-        "A": "【正確 (A)：HBM4】Vera Rubin NVL72 規格列出 HBM4。[EN] The Vera Rubin NVL72 specification lists HBM4.",
+        "A": "【正確 (A)：HBM4】Vera Rubin NVL72 使用 HBM4 GPU 記憶體。[EN] Vera Rubin NVL72 uses HBM4 GPU memory.",
         "B": "【錯誤 (B)：HBM2】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "C": "【錯誤 (C)：GDDR5】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有主機 DDR4，沒有 GPU 記憶體】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "D": "【錯誤 (D)：LPDDR5X，與 Vera CPU 相同的記憶體】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"12 PB HBM4\"【核心考點解析】Vera Rubin NVL72 規格列出 HBM4。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"20.7 TB HBM4\"【核心考點解析】Vera Rubin NVL72 使用 HBM4 GPU 記憶體。",
       "source": "【官方文件名稱】NVIDIA Vera Rubin NVL72【官方文件網址】https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/",
-      "breakdown": "【題幹破題關鍵字】Vera Rubin NVL72 記憶體為 HBM4 (Vera Rubin NVL72 Memory Is HBM4)【正確對應操作】(A) HBM4【誘答選項排除解析】• (B) HBM2：與引用來源不符。• (C) GDDR5：與引用來源不符。• (D) 只有主機 DDR4，沒有 GPU 記憶體：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Vera Rubin NVL72 記憶體為 HBM4 (Vera Rubin NVL72 Memory Is HBM4)【正確對應操作】(A) HBM4【誘答選項排除解析】• (B) HBM2：與引用來源不符。• (C) GDDR5：與引用來源不符。• (D) LPDDR5X，與 Vera CPU 相同的記憶體：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -596,9 +596,9 @@
       "test": 1,
       "domain": "2.0 AI 基礎設施 (AI Infrastructure)",
       "sub": "2.7 GB300 FP4 (GB300 FP4)",
-      "topic": "DGX GB300 規格列出 FP4 Tensor Core 效能 (DGX GB300 Specs List FP4 Tensor Core Performance)",
-      "qEn": "Which Tensor Core precision does the DGX GB300 specification list alongside FP8/FP6?",
-      "qZh": "DGX GB300 規格在 FP8/FP6 之外還列出哪一種 Tensor Core 精度？",
+      "topic": "DGX GB300 提供 FP4 Tensor Core 效能 (DGX GB300 Provides FP4 Tensor Core Performance)",
+      "qEn": "Which Tensor Core precision does DGX GB300 provide alongside FP8/FP6?",
+      "qZh": "DGX GB300 在 FP8/FP6 之外還提供哪一種 Tensor Core 精度？",
       "options": [
         {
           "k": "A",
@@ -607,17 +607,17 @@
         },
         {
           "k": "B",
-          "en": "Only FP64",
+          "en": "FP64 only",
           "zh": "只有 FP64"
         },
         {
           "k": "C",
-          "en": "Only INT4 without Tensor Cores",
-          "zh": "只有沒有 Tensor Core 的 INT4"
+          "en": "INT8 Tensor Core only",
+          "zh": "只有 INT8 Tensor Core"
         },
         {
           "k": "D",
-          "en": "Only TF32",
+          "en": "TF32 only",
           "zh": "只有 TF32"
         }
       ],
@@ -625,17 +625,17 @@
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — FP4 Tensor Core】DGX GB300 規格列出 FP4 Tensor Core 效能。[EN] The DGX GB300 specification lists FP4 Tensor Core performance.",
+      "explanation": "【正確答案：A — FP4 Tensor Core】DGX GB300 在 FP8/FP6 之外提供 FP4 Tensor Core 效能。[EN] DGX GB300 provides FP4 Tensor Core performance alongside FP8/FP6.",
       "rationales": {
-        "A": "【正確 (A)：FP4 Tensor Core】DGX GB300 規格列出 FP4 Tensor Core 效能。[EN] The DGX GB300 specification lists FP4 Tensor Core performance.",
+        "A": "【正確 (A)：FP4 Tensor Core】DGX GB300 在 FP8/FP6 之外提供 FP4 Tensor Core 效能。[EN] DGX GB300 provides FP4 Tensor Core performance alongside FP8/FP6.",
         "B": "【錯誤 (B)：只有 FP64】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有沒有 Tensor Core 的 INT4】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 INT8 Tensor Core】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：只有 TF32】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"FP4 Tensor Core: 1440 PFLOPS | 1080 PFLOPS\"【核心考點解析】DGX GB300 規格列出 FP4 Tensor Core 效能。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"FP4 Tensor Core: 1440 PFLOPS | 1080 PFLOPS\"【核心考點解析】DGX GB300 在 FP8/FP6 之外提供 FP4 Tensor Core 效能。",
       "source": "【官方文件名稱】NVIDIA DGX GB300【官方文件網址】https://www.nvidia.com/en-us/data-center/dgx-gb300/【題目資訊】認證代號：NCA-AIIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/data-center/dgx-gb300/",
-      "breakdown": "【題幹破題關鍵字】DGX GB300 規格列出 FP4 Tensor Core 效能 (DGX GB300 Specs List FP4 Tensor Core Performance)【正確對應操作】(A) FP4 Tensor Core【誘答選項排除解析】• (B) 只有 FP64：與引用來源不符。• (C) 只有沒有 Tensor Core 的 INT4：與引用來源不符。• (D) 只有 TF32：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】DGX GB300 提供 FP4 Tensor Core 效能 (DGX GB300 Provides FP4 Tensor Core Performance)【正確對應操作】(A) FP4 Tensor Core【誘答選項排除解析】• (B) 只有 FP64：與引用來源不符。• (C) 只有 INT8 Tensor Core：與引用來源不符。• (D) 只有 TF32：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

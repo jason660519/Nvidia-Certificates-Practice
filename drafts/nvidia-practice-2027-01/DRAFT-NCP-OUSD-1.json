@@ -14,13 +14,13 @@
       "domain": "5.0 資料建模 (Data Modeling)",
       "sub": "5.1 Prim、屬性與關係 (Prims, Attributes, and Relationships)",
       "topic": "USD 以 Prim 階層組織資料 (USD Organizes Data as Prim Hierarchies)",
-      "qEn": "How does the OpenUSD introduction say USD organizes data?",
-      "qZh": "OpenUSD 簡介如何說明 USD 組織資料的方式？",
+      "qEn": "How does USD organize scene data?",
+      "qZh": "USD 如何組織場景資料？",
       "options": [
         {
           "k": "A",
-          "en": "As unordered GPU kernels only",
-          "zh": "僅作為無序 GPU kernel"
+          "en": "As an unordered list of layers with no prim namespace",
+          "zh": "沒有 prim 命名空間的無序 layer 清單"
         },
         {
           "k": "B",
@@ -29,13 +29,13 @@
         },
         {
           "k": "C",
-          "en": "As InfiniBand routing tables",
-          "zh": "作為 InfiniBand 路由表"
+          "en": "As one global prim that holds every attribute",
+          "zh": "一個容納所有 attribute 的全域 prim"
         },
         {
           "k": "D",
-          "en": "As rack power one-line diagrams only",
-          "zh": "僅作為機架電力單線圖"
+          "en": "As a flat table of render delegates",
+          "zh": "render delegate 的平面表"
         }
       ],
       "answer": [
@@ -44,15 +44,15 @@
       "type": "single",
       "explanation": "【正確答案：B — 組織成 Prim 的階層命名空間】USD 將資料組織成 Prim 的階層命名空間。[EN] USD organizes data into hierarchical namespaces of prims.",
       "rationales": {
-        "A": "【錯誤 (A)：僅作為無序 GPU kernel】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【錯誤 (A)：沒有 prim 命名空間的無序 layer 清單】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "B": "【正確 (B)：組織成 Prim 的階層命名空間】USD 將資料組織成 Prim 的階層命名空間。[EN] USD organizes data into hierarchical namespaces of prims.",
-        "C": "【錯誤 (C)：作為 InfiniBand 路由表】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅作為機架電力單線圖】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：一個容納所有 attribute 的全域 prim】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：render delegate 的平面表】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"USD organizes data into hierarchical namespaces of Prims (short for primitive).\"【核心考點解析】USD 將資料組織成 Prim 的階層命名空間。",
       "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://openusd.org/release/intro.html",
-      "breakdown": "【題幹破題關鍵字】USD 以 Prim 階層組織資料 (USD Organizes Data as Prim Hierarchies)【正確對應操作】(B) 組織成 Prim 的階層命名空間【誘答選項排除解析】• (A) 僅作為無序 GPU kernel：與引用來源不符。• (C) 作為 InfiniBand 路由表：與引用來源不符。• (D) 僅作為機架電力單線圖：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】USD 以 Prim 階層組織資料 (USD Organizes Data as Prim Hierarchies)【正確對應操作】(B) 組織成 Prim 的階層命名空間【誘答選項排除解析】• (A) 沒有 prim 命名空間的無序 layer 清單：與引用來源不符。• (C) 一個容納所有 attribute 的全域 prim：與引用來源不符。• (D) render delegate 的平面表：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -67,8 +67,8 @@
       "domain": "5.0 資料建模 (Data Modeling)",
       "sub": "5.2 Layer (Layer)",
       "topic": "Prim 及其內容組織成 Layer (Prims and Their Contents Are Organized into a Layer)",
-      "qEn": "What file abstraction does the OpenUSD introduction use for prims and their contents?",
-      "qZh": "OpenUSD 簡介用哪一種檔案抽象來組織 Prim 及其內容？",
+      "qEn": "What file abstraction does USD use for prims and their contents?",
+      "qZh": "USD 用哪一種檔案抽象來組織 prim 及其內容？",
       "options": [
         {
           "k": "A",
@@ -77,18 +77,18 @@
         },
         {
           "k": "B",
-          "en": "A CUDA stream",
-          "zh": "CUDA stream"
+          "en": "A Stage, which is only a composed view and not a file",
+          "zh": "Stage，它只是組合後的視圖，不是檔案"
         },
         {
           "k": "C",
-          "en": "An InfiniBand PKey",
-          "zh": "InfiniBand PKey"
+          "en": "A render delegate",
+          "zh": "Render delegate"
         },
         {
           "k": "D",
-          "en": "A rack PDU",
-          "zh": "機架 PDU"
+          "en": "A variant selector",
+          "zh": "Variant selector"
         }
       ],
       "answer": [
@@ -98,14 +98,14 @@
       "explanation": "【正確答案：A — Layer】Prim 及其內容組織成 Layer。[EN] Prims and their contents are organized into a Layer.",
       "rationales": {
         "A": "【正確 (A)：Layer】Prim 及其內容組織成 Layer。[EN] Prims and their contents are organized into a Layer.",
-        "B": "【錯誤 (B)：CUDA stream】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：InfiniBand PKey】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：機架 PDU】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：Stage，它只是組合後的視圖，不是檔案】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：Render delegate】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：Variant selector】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Prims and their contents are organized into a file abstraction known as a Layer.\"【核心考點解析】Prim 及其內容組織成 Layer。",
       "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://openusd.org/release/intro.html",
-      "breakdown": "【題幹破題關鍵字】Prim 及其內容組織成 Layer (Prims and Their Contents Are Organized into a Layer)【正確對應操作】(A) Layer【誘答選項排除解析】• (B) CUDA stream：與引用來源不符。• (C) InfiniBand PKey：與引用來源不符。• (D) 機架 PDU：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Prim 及其內容組織成 Layer (Prims and Their Contents Are Organized into a Layer)【正確對應操作】(A) Layer【誘答選項排除解析】• (B) Stage，它只是組合後的視圖，不是檔案：與引用來源不符。• (C) Render delegate：與引用來源不符。• (D) Variant selector：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -120,8 +120,8 @@
       "domain": "1.0 組合 (Composition)",
       "sub": "1.1 subLayers (subLayers)",
       "topic": "subLayers 可堆疊 Layer (subLayers Can Stack Layers)",
-      "qEn": "Which composition arc does the OpenUSD introduction describe as stacking USD layers?",
-      "qZh": "OpenUSD 簡介將哪一種組合弧描述為堆疊 USD layer？",
+      "qEn": "Which composition arc stacks USD layers together?",
+      "qZh": "哪一種組合弧會把 USD layer 堆疊在一起？",
       "options": [
         {
           "k": "A",
@@ -130,18 +130,18 @@
         },
         {
           "k": "B",
-          "en": "CUDA malloc",
-          "zh": "CUDA malloc"
+          "en": "references",
+          "zh": "references"
         },
         {
           "k": "C",
-          "en": "InfiniBand ibping",
-          "zh": "InfiniBand ibping"
+          "en": "payloads",
+          "zh": "payloads"
         },
         {
           "k": "D",
-          "en": "nvidia-smi -mig",
-          "zh": "nvidia-smi -mig"
+          "en": "inherits",
+          "zh": "inherits"
         }
       ],
       "answer": [
@@ -151,14 +151,14 @@
       "explanation": "【正確答案：A — subLayers】subLayers 用來堆疊 USD layer。[EN] subLayers stacks USD layers.",
       "rationales": {
         "A": "【正確 (A)：subLayers】subLayers 用來堆疊 USD layer。[EN] subLayers stacks USD layers.",
-        "B": "【錯誤 (B)：CUDA malloc】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：InfiniBand ibping】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：nvidia-smi -mig】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：references】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：payloads】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：inherits】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"You can “stack” USD layers together using the subLayers composition arc.\"【核心考點解析】subLayers 用來堆疊 USD layer。",
       "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://openusd.org/release/intro.html",
-      "breakdown": "【題幹破題關鍵字】subLayers 可堆疊 Layer (subLayers Can Stack Layers)【正確對應操作】(A) subLayers【誘答選項排除解析】• (B) CUDA malloc：與引用來源不符。• (C) InfiniBand ibping：與引用來源不符。• (D) nvidia-smi -mig：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】subLayers 可堆疊 Layer (subLayers Can Stack Layers)【正確對應操作】(A) subLayers【誘答選項排除解析】• (B) references：與引用來源不符。• (C) payloads：與引用來源不符。• (D) inherits：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -173,45 +173,45 @@
       "domain": "1.0 組合 (Composition)",
       "sub": "1.2 Payload (Payload)",
       "topic": "Payload 是可延後載入的 reference (A Payload Is a Deferred Reference)",
-      "qEn": "How does the OpenUSD introduction describe a payload?",
-      "qZh": "OpenUSD 簡介如何描述 payload？",
+      "qEn": "How does USD describe a payload?",
+      "qZh": "USD 如何描述 payload？",
       "options": [
         {
           "k": "A",
           "en": "A deferred reference that can be loaded or unloaded from a Stage after the stage was opened",
-          "zh": "一種延後的 reference，可在 Stage 開啟後再載入或卸載"
+          "zh": "可在 Stage 開啟後載入或卸載的延後 reference"
         },
         {
           "k": "B",
-          "en": "A GPU power cable",
-          "zh": "一條 GPU 電源線"
+          "en": "A reference that is always loaded when the stage opens",
+          "zh": "stage 開啟時一定載入的 reference"
         },
         {
           "k": "C",
-          "en": "An InfiniBand credit",
-          "zh": "一個 InfiniBand credit"
+          "en": "A sublayer that replaces the root layer",
+          "zh": "取代 root layer 的 sublayer"
         },
         {
           "k": "D",
-          "en": "A CUDA driver package",
-          "zh": "一個 CUDA 驅動套件"
+          "en": "A variant selector that chooses a shading network",
+          "zh": "選擇著色網路的 variant selector"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 一種延後的 reference，可在 Stage 開啟後再載入或卸載】Payload 是延後的 reference，可在 stage 開啟後載入或卸載。[EN] A payload is a deferred reference that can be loaded or unloaded after the stage opens.",
+      "explanation": "【正確答案：A — 可在 Stage 開啟後載入或卸載的延後 reference】Payload 是延後的 reference，可在 stage 開啟後載入或卸載。[EN] A payload is a deferred reference that can be loaded or unloaded after the stage opens.",
       "rationales": {
-        "A": "【正確 (A)：一種延後的 reference，可在 Stage 開啟後再載入或卸載】Payload 是延後的 reference，可在 stage 開啟後載入或卸載。[EN] A payload is a deferred reference that can be loaded or unloaded after the stage opens.",
-        "B": "【錯誤 (B)：一條 GPU 電源線】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：一個 InfiniBand credit】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：一個 CUDA 驅動套件】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：可在 Stage 開啟後載入或卸載的延後 reference】Payload 是延後的 reference，可在 stage 開啟後載入或卸載。[EN] A payload is a deferred reference that can be loaded or unloaded after the stage opens.",
+        "B": "【錯誤 (B)：stage 開啟時一定載入的 reference】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：取代 root layer 的 sublayer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：選擇著色網路的 variant selector】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"The payload arc provides a “deferred reference” that can be selectively “loaded” (or unloaded) from a Stage after the stage was initially opened.\"【核心考點解析】Payload 是延後的 reference，可在 stage 開啟後載入或卸載。",
       "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://openusd.org/release/intro.html",
-      "breakdown": "【題幹破題關鍵字】Payload 是可延後載入的 reference (A Payload Is a Deferred Reference)【正確對應操作】(A) 一種延後的 reference，可在 Stage 開啟後再載入或卸載【誘答選項排除解析】• (B) 一條 GPU 電源線：與引用來源不符。• (C) 一個 InfiniBand credit：與引用來源不符。• (D) 一個 CUDA 驅動套件：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Payload 是可延後載入的 reference (A Payload Is a Deferred Reference)【正確對應操作】(A) 可在 Stage 開啟後載入或卸載的延後 reference【誘答選項排除解析】• (B) stage 開啟時一定載入的 reference：與引用來源不符。• (C) 取代 root layer 的 sublayer：與引用來源不符。• (D) 選擇著色網路的 variant selector：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -226,8 +226,8 @@
       "domain": "5.0 資料建模 (Data Modeling)",
       "sub": "5.3 屬性與關係 (Attributes and Relationships)",
       "topic": "Prim 可包含 Attributes 與 Relationships (A Prim Can Contain Attributes and Relationships)",
-      "qEn": "What does the OpenUSD introduction call the properties that a prim can contain besides child prims?",
-      "qZh": "除了子 Prim 之外，OpenUSD 簡介把 Prim 可包含的屬性稱為什麼？",
+      "qEn": "Besides child prims, what properties can a prim contain?",
+      "qZh": "除了子 prim，prim 還能包含哪些 properties？",
       "options": [
         {
           "k": "A",
@@ -236,18 +236,18 @@
         },
         {
           "k": "B",
-          "en": "Only CUDA thread blocks",
-          "zh": "僅 CUDA thread block"
+          "en": "Only child prims",
+          "zh": "只有子 prim"
         },
         {
           "k": "C",
-          "en": "Only InfiniBand LIDs",
-          "zh": "僅 InfiniBand LID"
+          "en": "Only layer offsets",
+          "zh": "只有 layer offset"
         },
         {
           "k": "D",
-          "en": "Only rack serial numbers",
-          "zh": "僅機架序號"
+          "en": "Only render-delegate names",
+          "zh": "只有 render delegate 名稱"
         }
       ],
       "answer": [
@@ -257,14 +257,14 @@
       "explanation": "【正確答案：A — Attributes 與 Relationships，合稱為 Properties】Prim 的 properties 是 attributes 與 relationships。[EN] Prim properties are attributes and relationships.",
       "rationales": {
         "A": "【正確 (A)：Attributes 與 Relationships，合稱為 Properties】Prim 的 properties 是 attributes 與 relationships。[EN] Prim properties are attributes and relationships.",
-        "B": "【錯誤 (B)：僅 CUDA thread block】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 InfiniBand LID】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅機架序號】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有子 prim】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 layer offset】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有 render delegate 名稱】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"In addition to child prims, each prim can contain Attributes and Relationships, collectively known as Properties.\"【核心考點解析】Prim 的 properties 是 attributes 與 relationships。",
       "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://openusd.org/release/intro.html",
-      "breakdown": "【題幹破題關鍵字】Prim 可包含 Attributes 與 Relationships (A Prim Can Contain Attributes and Relationships)【正確對應操作】(A) Attributes 與 Relationships，合稱為 Properties【誘答選項排除解析】• (B) 僅 CUDA thread block：與引用來源不符。• (C) 僅 InfiniBand LID：與引用來源不符。• (D) 僅機架序號：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Prim 可包含 Attributes 與 Relationships (A Prim Can Contain Attributes and Relationships)【正確對應操作】(A) Attributes 與 Relationships，合稱為 Properties【誘答選項排除解析】• (B) 只有子 prim：與引用來源不符。• (C) 只有 layer offset：與引用來源不符。• (D) 只有 render delegate 名稱：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -279,8 +279,8 @@
       "domain": "8.0 視覺化 (Visualization)",
       "sub": "6.1 Hydra (Hydra)",
       "topic": "Hydra 是 USD 發行版中的成像框架 (Hydra Is the Imaging Framework in the USD Distribution)",
-      "qEn": "What is Hydra, according to the OpenUSD introduction?",
-      "qZh": "根據 OpenUSD 簡介，Hydra 是什麼？",
+      "qEn": "What is Hydra in the USD distribution?",
+      "qZh": "在 USD 發行版中，Hydra 是什麼？",
       "options": [
         {
           "k": "A",
@@ -289,18 +289,18 @@
         },
         {
           "k": "B",
-          "en": "An InfiniBand subnet manager",
-          "zh": "InfiniBand 子網管理器"
+          "en": "The composition engine that resolves sublayers",
+          "zh": "解析 sublayer 的組合引擎"
         },
         {
           "k": "C",
-          "en": "A CUDA driver",
-          "zh": "CUDA 驅動"
+          "en": "The schema generator for typed prims",
+          "zh": "用於具型別 prim 的 schema 產生器"
         },
         {
           "k": "D",
-          "en": "A rack cooling distribution unit",
-          "zh": "機架冷卻分配單元"
+          "en": "The asset resolver for cloud storage",
+          "zh": "雲端儲存的資產解析器"
         }
       ],
       "answer": [
@@ -310,14 +310,14 @@
       "explanation": "【正確答案：A — 隨 USD 發行版提供的成像框架】Hydra 是 USD 的成像框架。[EN] Hydra is the USD imaging framework.",
       "rationales": {
         "A": "【正確 (A)：隨 USD 發行版提供的成像框架】Hydra 是 USD 的成像框架。[EN] Hydra is the USD imaging framework.",
-        "B": "【錯誤 (B)：InfiniBand 子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：CUDA 驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：機架冷卻分配單元】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：解析 sublayer 的組合引擎】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：用於具型別 prim 的 schema 產生器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：雲端儲存的資產解析器】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Hydra is the imaging framework that ships as part of the USD distribution.\"【核心考點解析】Hydra 是 USD 的成像框架。",
       "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://openusd.org/release/intro.html",
-      "breakdown": "【題幹破題關鍵字】Hydra 是 USD 發行版中的成像框架 (Hydra Is the Imaging Framework in the USD Distribution)【正確對應操作】(A) 隨 USD 發行版提供的成像框架【誘答選項排除解析】• (B) InfiniBand 子網管理器：與引用來源不符。• (C) CUDA 驅動：與引用來源不符。• (D) 機架冷卻分配單元：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Hydra 是 USD 發行版中的成像框架 (Hydra Is the Imaging Framework in the USD Distribution)【正確對應操作】(A) 隨 USD 發行版提供的成像框架【誘答選項排除解析】• (B) 解析 sublayer 的組合引擎：與引用來源不符。• (C) 用於具型別 prim 的 schema 產生器：與引用來源不符。• (D) 雲端儲存的資產解析器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -332,45 +332,45 @@
       "domain": "1.0 組合 (Composition)",
       "sub": "7.1 VariantSet (VariantSet)",
       "topic": "VariantSet 讓消費者非破壞性地切換資產變化 (VariantSets Let Consumers Switch Variations Non-Destructively)",
-      "qEn": "What do VariantSets allow, according to the OpenUSD introduction?",
-      "qZh": "根據 OpenUSD 簡介，VariantSet 允許什麼？",
+      "qEn": "What do VariantSets allow an asset creator to do?",
+      "qZh": "VariantSet 讓資產建立者可以做什麼？",
       "options": [
         {
           "k": "A",
-          "en": "An asset creator to bundle multiple variations, which consumers can switch non-destructively in stronger layers",
-          "zh": "資產建立者打包多種變化，消費者可在較強的 layer 中非破壞性地切換"
+          "en": "Bundle multiple variations of an asset, which consumers can switch non-destructively in stronger layers",
+          "zh": "把資產的多個變體包在一起，消費者可在較強的 layer 中非破壞性地切換"
         },
         {
           "k": "B",
-          "en": "A GPU to change its PCI ID",
-          "zh": "GPU 變更其 PCI ID"
+          "en": "Replace every reference with a payload",
+          "zh": "把每個 reference 換成 payload"
         },
         {
           "k": "C",
-          "en": "An InfiniBand switch to become Ethernet",
-          "zh": "InfiniBand 交換器變成乙太網路"
+          "en": "Flatten the stage so variants can no longer be switched",
+          "zh": "扁平化 stage，使 variant 無法再切換"
         },
         {
           "k": "D",
-          "en": "A rack to change its floor tile",
-          "zh": "機架變更地板磚"
+          "en": "Delete weaker layers when a variant is selected",
+          "zh": "選取 variant 時刪除較弱的 layer"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 資產建立者打包多種變化，消費者可在較強的 layer 中非破壞性地切換】VariantSet 打包多種變化，消費者可非破壞性地切換。[EN] VariantSets package variations that consumers can switch non-destructively.",
+      "explanation": "【正確答案：A — 把資產的多個變體包在一起，消費者可在較強的 layer 中非破壞性地切換】VariantSet 打包多種變化，消費者可非破壞性地切換。[EN] VariantSets package variations that consumers can switch non-destructively.",
       "rationales": {
-        "A": "【正確 (A)：資產建立者打包多種變化，消費者可在較強的 layer 中非破壞性地切換】VariantSet 打包多種變化，消費者可非破壞性地切換。[EN] VariantSets package variations that consumers can switch non-destructively.",
-        "B": "【錯誤 (B)：GPU 變更其 PCI ID】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：InfiniBand 交換器變成乙太網路】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：機架變更地板磚】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：把資產的多個變體包在一起，消費者可在較強的 layer 中非破壞性地切換】VariantSet 打包多種變化，消費者可非破壞性地切換。[EN] VariantSets package variations that consumers can switch non-destructively.",
+        "B": "【錯誤 (B)：把每個 reference 換成 payload】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：扁平化 stage，使 variant 無法再切換】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：選取 variant 時刪除較弱的 layer】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"VariantSets allow an asset creator to bundle different multiple variations of an asset all into a single package with a “variant selector” that downstream asset consumers can switch, non-destructively, in stronger layers to change the variation they desire.\"【核心考點解析】VariantSet 打包多種變化，消費者可非破壞性地切換。",
       "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://openusd.org/release/intro.html",
-      "breakdown": "【題幹破題關鍵字】VariantSet 讓消費者非破壞性地切換資產變化 (VariantSets Let Consumers Switch Variations Non-Destructively)【正確對應操作】(A) 資產建立者打包多種變化，消費者可在較強的 layer 中非破壞性地切換【誘答選項排除解析】• (B) GPU 變更其 PCI ID：與引用來源不符。• (C) InfiniBand 交換器變成乙太網路：與引用來源不符。• (D) 機架變更地板磚：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】VariantSet 讓消費者非破壞性地切換資產變化 (VariantSets Let Consumers Switch Variations Non-Destructively)【正確對應操作】(A) 把資產的多個變體包在一起，消費者可在較強的 layer 中非破壞性地切換【誘答選項排除解析】• (B) 把每個 reference 換成 payload：與引用來源不符。• (C) 扁平化 stage，使 variant 無法再切換：與引用來源不符。• (D) 選取 variant 時刪除較弱的 layer：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -395,18 +395,18 @@
         },
         {
           "k": "B",
-          "en": "Only the InfiniBand verbs API",
-          "zh": "只有 InfiniBand verbs API"
+          "en": "UsdSkel only",
+          "zh": "只有 UsdSkel"
         },
         {
           "k": "C",
-          "en": "Only the CUDA driver API",
-          "zh": "只有 CUDA 驅動 API"
+          "en": "UsdVol only",
+          "zh": "只有 UsdVol"
         },
         {
           "k": "D",
-          "en": "Only the rack PDU MIB",
-          "zh": "只有機架 PDU MIB"
+          "en": "Asset resolution only, with no geometry or shading schemas",
+          "zh": "只有資產解析，沒有幾何或著色 schema"
         }
       ],
       "answer": [
@@ -416,14 +416,14 @@
       "explanation": "【正確答案：A — UsdGeom、UsdShade 與 UsdLux】視覺化工作涵蓋 UsdGeom、UsdShade 與 UsdLux。[EN] Visualization work covers UsdGeom, UsdShade, and UsdLux.",
       "rationales": {
         "A": "【正確 (A)：UsdGeom、UsdShade 與 UsdLux】視覺化工作涵蓋 UsdGeom、UsdShade 與 UsdLux。[EN] Visualization work covers UsdGeom, UsdShade, and UsdLux.",
-        "B": "【錯誤 (B)：只有 InfiniBand verbs API】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有 CUDA 驅動 API】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有機架 PDU MIB】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有 UsdSkel】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 UsdVol】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有資產解析，沒有幾何或著色 schema】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Execute tasks related to UsdGeom, UsdShade, and UsdLux USD domains.\"【核心考點解析】視覺化工作涵蓋 UsdGeom、UsdShade 與 UsdLux。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Development Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-development-professional.md【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional.md",
-      "breakdown": "【題幹破題關鍵字】NCP-OUSD 視覺化涵蓋 UsdGeom、UsdShade 與 UsdLux (NCP-OUSD Visualization Covers UsdGeom, UsdShade, and UsdLux)【正確對應操作】(A) UsdGeom、UsdShade 與 UsdLux【誘答選項排除解析】• (B) 只有 InfiniBand verbs API：與引用來源不符。• (C) 只有 CUDA 驅動 API：與引用來源不符。• (D) 只有機架 PDU MIB：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NCP-OUSD 視覺化涵蓋 UsdGeom、UsdShade 與 UsdLux (NCP-OUSD Visualization Covers UsdGeom, UsdShade, and UsdLux)【正確對應操作】(A) UsdGeom、UsdShade 與 UsdLux【誘答選項排除解析】• (B) 只有 UsdSkel：與引用來源不符。• (C) 只有 UsdVol：與引用來源不符。• (D) 只有資產解析，沒有幾何或著色 schema：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -491,45 +491,45 @@
       "domain": "2.0 內容聚合 (Content Aggregation)",
       "sub": "10.1 Instancing (Instancing)",
       "topic": "原生 instancing 可緊湊編碼大量複本 (Native Instancing Compactly Encodes Many Copies)",
-      "qEn": "What does the OpenUSD introduction say native prim instancing is for?",
-      "qZh": "OpenUSD 簡介指出原生 prim instancing 的用途是什麼？",
+      "qEn": "When is native prim instancing used?",
+      "qZh": "何時使用原生 prim instancing？",
       "options": [
         {
           "k": "A",
-          "en": "Compactly encoding large numbers of instances of a referenced asset when the copies do not need to be deeply edited",
-          "zh": "在複本不需深度編輯時，緊湊地編碼被引用資產的大量實例"
+          "en": "To compactly encode many instances of a referenced asset when the copies do not need to be deeply edited",
+          "zh": "在複本不需深度編輯時，緊湊編碼被 reference 資產的大量實例"
         },
         {
           "k": "B",
-          "en": "Replacing all GPUs in a rack",
-          "zh": "取代機架中的所有 GPU"
+          "en": "To load a payload only after the stage opens",
+          "zh": "只在 stage 開啟後載入 payload"
         },
         {
           "k": "C",
-          "en": "Assigning InfiniBand LIDs",
-          "zh": "指派 InfiniBand LID"
+          "en": "To stack department layers with subLayers",
+          "zh": "用 subLayers 堆疊部門 layer"
         },
         {
           "k": "D",
-          "en": "Cooling a liquid-cooled rack",
-          "zh": "冷卻液冷機架"
+          "en": "To switch a VariantSet in a stronger layer",
+          "zh": "在較強的 layer 切換 VariantSet"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 在複本不需深度編輯時，緊湊地編碼被引用資產的大量實例】原生 instancing 可緊湊編碼不需深度編輯的大量複本。[EN] Native instancing compactly encodes many copies that do not need deep edits.",
+      "explanation": "【正確答案：A — 在複本不需深度編輯時，緊湊編碼被 reference 資產的大量實例】原生 instancing 可緊湊編碼不需深度編輯的大量複本。[EN] Native instancing compactly encodes many copies that do not need deep edits.",
       "rationales": {
-        "A": "【正確 (A)：在複本不需深度編輯時，緊湊地編碼被引用資產的大量實例】原生 instancing 可緊湊編碼不需深度編輯的大量複本。[EN] Native instancing compactly encodes many copies that do not need deep edits.",
-        "B": "【錯誤 (B)：取代機架中的所有 GPU】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：指派 InfiniBand LID】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：冷卻液冷機架】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：在複本不需深度編輯時，緊湊編碼被 reference 資產的大量實例】原生 instancing 可緊湊編碼不需深度編輯的大量複本。[EN] Native instancing compactly encodes many copies that do not need deep edits.",
+        "B": "【錯誤 (B)：只在 stage 開啟後載入 payload】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：用 subLayers 堆疊部門 layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：在較強的 layer 切換 VariantSet】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"native prim Instancing for very compactly encoding (and processing) large numbers of instances/copies of a referenced asset or prim, applicable when the copies do not need to be deeply edited\"【核心考點解析】原生 instancing 可緊湊編碼不需深度編輯的大量複本。",
       "source": "【官方文件名稱】Introduction to USD【官方文件網址】https://openusd.org/release/intro.html【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://openusd.org/release/intro.html",
-      "breakdown": "【題幹破題關鍵字】原生 instancing 可緊湊編碼大量複本 (Native Instancing Compactly Encodes Many Copies)【正確對應操作】(A) 在複本不需深度編輯時，緊湊地編碼被引用資產的大量實例【誘答選項排除解析】• (B) 取代機架中的所有 GPU：與引用來源不符。• (C) 指派 InfiniBand LID：與引用來源不符。• (D) 冷卻液冷機架：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】原生 instancing 可緊湊編碼大量複本 (Native Instancing Compactly Encodes Many Copies)【正確對應操作】(A) 在複本不需深度編輯時，緊湊編碼被 reference 資產的大量實例【誘答選項排除解析】• (B) 只在 stage 開啟後載入 payload：與引用來源不符。• (C) 用 subLayers 堆疊部門 layer：與引用來源不符。• (D) 在較強的 layer 切換 VariantSet：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

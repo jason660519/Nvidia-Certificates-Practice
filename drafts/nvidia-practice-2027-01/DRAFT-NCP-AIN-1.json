@@ -72,8 +72,8 @@
       "options": [
         {
           "k": "A",
-          "en": "A single-GPU LLM training job",
-          "zh": "單一 GPU 的 LLM 訓練工作"
+          "en": "A single unmanaged leaf switch with no fabric manager",
+          "zh": "一台沒有 fabric manager 的未受管 leaf 交換器"
         },
         {
           "k": "B",
@@ -82,13 +82,13 @@
         },
         {
           "k": "C",
-          "en": "The CUDA driver installer",
-          "zh": "CUDA 驅動安裝程式"
+          "en": "Only ibstat on one host, with no fabric-wide manager",
+          "zh": "只在一台主機上執行 ibstat，沒有整個 fabric 的管理器"
         },
         {
           "k": "D",
-          "en": "An OpenUSD stage renderer",
-          "zh": "OpenUSD stage 渲染器"
+          "en": "Only the subnet manager command line, with no monitoring platform",
+          "zh": "只有子網管理器命令列，沒有監控平台"
         }
       ],
       "answer": [
@@ -97,15 +97,15 @@
       "type": "single",
       "explanation": "【正確答案：B — NVIDIA UFM 平台】UFM 用於佈建、監控、管理與排除 InfiniBand 基礎設施故障。[EN] UFM is used to provision, monitor, manage, and troubleshoot InfiniBand infrastructure.",
       "rationales": {
-        "A": "【錯誤 (A)：單一 GPU 的 LLM 訓練工作】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【錯誤 (A)：一台沒有 fabric manager 的未受管 leaf 交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "B": "【正確 (B)：NVIDIA UFM 平台】UFM 用於佈建、監控、管理與排除 InfiniBand 基礎設施故障。[EN] UFM is used to provision, monitor, manage, and troubleshoot InfiniBand infrastructure.",
-        "C": "【錯誤 (C)：CUDA 驅動安裝程式】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：OpenUSD stage 渲染器】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：只在一台主機上執行 ibstat，沒有整個 fabric 的管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有子網管理器命令列，沒有監控平台】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"The NVIDIA UFM platform empowers data center administrators to efficiently provision, monitor, manage, and proactively troubleshoot their InfiniBand network infrastructure.\"【核心考點解析】UFM 用於佈建、監控、管理與排除 InfiniBand 基礎設施故障。",
       "source": "【官方文件名稱】NVIDIA Quantum InfiniBand Switching【官方文件網址】https://www.nvidia.com/en-us/networking/infiniband-switching/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/networking/infiniband-switching/",
-      "breakdown": "【題幹破題關鍵字】UFM 用於佈建、監控與疑難排解 InfiniBand (UFM Provisions, Monitors, and Troubleshoots InfiniBand)【正確對應操作】(B) NVIDIA UFM 平台【誘答選項排除解析】• (A) 單一 GPU 的 LLM 訓練工作：與引用來源不符。• (C) CUDA 驅動安裝程式：與引用來源不符。• (D) OpenUSD stage 渲染器：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】UFM 用於佈建、監控與疑難排解 InfiniBand (UFM Provisions, Monitors, and Troubleshoots InfiniBand)【正確對應操作】(B) NVIDIA UFM 平台【誘答選項排除解析】• (A) 一台沒有 fabric manager 的未受管 leaf 交換器：與引用來源不符。• (C) 只在一台主機上執行 ibstat，沒有整個 fabric 的管理器：與引用來源不符。• (D) 只有子網管理器命令列，沒有監控平台：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -231,8 +231,8 @@
       "options": [
         {
           "k": "A",
-          "en": "TensorRT-LLM engine builder",
-          "zh": "TensorRT-LLM engine 建置工具"
+          "en": "Only a local syslog collector on one switch",
+          "zh": "只有一台交換器上的本機 syslog 收集器"
         },
         {
           "k": "B",
@@ -241,13 +241,13 @@
         },
         {
           "k": "C",
-          "en": "The GPU driver installer only",
-          "zh": "僅 GPU 驅動安裝程式"
+          "en": "Only NVUE show commands, with no telemetry service",
+          "zh": "只有 NVUE show 指令，沒有遙測服務"
         },
         {
           "k": "D",
-          "en": "The CUDA toolkit installer",
-          "zh": "CUDA toolkit 安裝程式"
+          "en": "Only interface counters copied by hand",
+          "zh": "只手動複製介面計數器"
         }
       ],
       "answer": [
@@ -256,15 +256,15 @@
       "type": "single",
       "explanation": "【正確答案：B — NVIDIA NetQ】NetQ 為 Spectrum-X 提供即時遙測與監控。[EN] NetQ provides real-time telemetry and monitoring for Spectrum-X.",
       "rationales": {
-        "A": "【錯誤 (A)：TensorRT-LLM engine 建置工具】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【錯誤 (A)：只有一台交換器上的本機 syslog 收集器】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "B": "【正確 (B)：NVIDIA NetQ】NetQ 為 Spectrum-X 提供即時遙測與監控。[EN] NetQ provides real-time telemetry and monitoring for Spectrum-X.",
-        "C": "【錯誤 (C)：僅 GPU 驅動安裝程式】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：CUDA toolkit 安裝程式】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：只有 NVUE show 指令，沒有遙測服務】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只手動複製介面計數器】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA NetQ delivers real-time network telemetry and monitoring for Spectrum-X\"【核心考點解析】NetQ 為 Spectrum-X 提供即時遙測與監控。",
       "source": "【官方文件名稱】NVIDIA SuperPOD DGX B300 Spectrum-4 Reference Architecture【官方文件網址】https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-b300/latest/_downloads/5fe4960ce43a21f33d6a5919d57bd583/RA11337001-DSPB300-ReferenceArch.pdf",
-      "breakdown": "【題幹破題關鍵字】NetQ 提供 Spectrum-X 即時遙測 (NetQ Provides Real-Time Spectrum-X Telemetry)【正確對應操作】(B) NVIDIA NetQ【誘答選項排除解析】• (A) TensorRT-LLM engine 建置工具：與引用來源不符。• (C) 僅 GPU 驅動安裝程式：與引用來源不符。• (D) CUDA toolkit 安裝程式：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NetQ 提供 Spectrum-X 即時遙測 (NetQ Provides Real-Time Spectrum-X Telemetry)【正確對應操作】(B) NVIDIA NetQ【誘答選項排除解析】• (A) 只有一台交換器上的本機 syslog 收集器：與引用來源不符。• (C) 只有 NVUE show 指令，沒有遙測服務：與引用來源不符。• (D) 只手動複製介面計數器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -396,7 +396,7 @@
         {
           "k": "B",
           "en": "The GPU device plugin alone, with no network device plugin",
-          "zh": "僅 GPU device plugin，不安裝網路 device plugin"
+          "zh": "只有 GPU device plugin，沒有網路 device plugin"
         },
         {
           "k": "C",
@@ -405,8 +405,8 @@
         },
         {
           "k": "D",
-          "en": "Only the desktop display driver",
-          "zh": "僅桌面顯示驅動"
+          "en": "A hostNetwork pod with no RDMA device plugin",
+          "zh": "沒有 RDMA device plugin 的 hostNetwork pod"
         }
       ],
       "answer": [
@@ -416,14 +416,14 @@
       "explanation": "【正確答案：A — NVIDIA Network Operator】Network Operator 管理 Kubernetes 中的 RDMA 介面與 InfiniBand 網路。[EN] Network Operator manages RDMA interfaces and InfiniBand networks in Kubernetes.",
       "rationales": {
         "A": "【正確 (A)：NVIDIA Network Operator】Network Operator 管理 Kubernetes 中的 RDMA 介面與 InfiniBand 網路。[EN] Network Operator manages RDMA interfaces and InfiniBand networks in Kubernetes.",
-        "B": "【錯誤 (B)：僅 GPU device plugin，不安裝網路 device plugin】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：只有 GPU device plugin，沒有網路 device plugin】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "C": "【錯誤 (C)：只有 Kubernetes dashboard，沒有網路 device plugin】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅桌面顯示驅動】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "D": "【錯誤 (D)：沒有 RDMA device plugin 的 hostNetwork pod】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Deploy the NVIDIA Network Operator to manage RDMA interfaces and InfiniBand networks within Kubernetes clusters.\"【核心考點解析】Network Operator 管理 Kubernetes 中的 RDMA 介面與 InfiniBand 網路。",
       "source": "【官方文件名稱】NVIDIA AI Networking Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
-      "breakdown": "【題幹破題關鍵字】NCP-AIN 要求部署 Network Operator (NCP-AIN Requires Deploying Network Operator)【正確對應操作】(A) NVIDIA Network Operator【誘答選項排除解析】• (B) 僅 GPU device plugin，不安裝網路 device plugin：與引用來源不符。• (C) 只有 Kubernetes dashboard，沒有網路 device plugin：與引用來源不符。• (D) 僅桌面顯示驅動：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NCP-AIN 要求部署 Network Operator (NCP-AIN Requires Deploying Network Operator)【正確對應操作】(A) NVIDIA Network Operator【誘答選項排除解析】• (B) 只有 GPU device plugin，沒有網路 device plugin：與引用來源不符。• (C) 只有 Kubernetes dashboard，沒有網路 device plugin：與引用來源不符。• (D) 沒有 RDMA device plugin 的 hostNetwork pod：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -554,18 +554,18 @@
         },
         {
           "k": "B",
-          "en": "Commands begin with kubectl, and nv set drains a node",
-          "zh": "指令以 kubectl 開頭，nv set 用來排空節點"
+          "en": "Commands begin with net, and nv set only shows interface counters",
+          "zh": "指令以 net 開頭，nv set 只顯示介面計數器"
         },
         {
           "k": "C",
-          "en": "Commands begin with nvidia-smi, and nv set enables MIG",
-          "zh": "指令以 nvidia-smi 開頭，nv set 用來啟用 MIG"
+          "en": "Commands begin with clag, and nv set restarts the switch",
+          "zh": "指令以 clag 開頭，nv set 用來重啟交換器"
         },
         {
           "k": "D",
-          "en": "Commands begin with sbatch, and nv set submits a job",
-          "zh": "指令以 sbatch 開頭，nv set 用來提交工作"
+          "en": "Commands begin with nv, and nv set only displays the running config",
+          "zh": "指令以 nv 開頭，但 nv set 只顯示執行中設定"
         }
       ],
       "answer": [
@@ -575,14 +575,14 @@
       "explanation": "【正確答案：A — 指令以 nv 開頭，nv set 用來設定交換器】NVUE 指令以 nv 開頭，nv set 屬於設定類別。[EN] NVUE commands begin with nv, and nv set is the configuration category.",
       "rationales": {
         "A": "【正確 (A)：指令以 nv 開頭，nv set 用來設定交換器】NVUE 指令以 nv 開頭，nv set 屬於設定類別。[EN] NVUE commands begin with nv, and nv set is the configuration category.",
-        "B": "【錯誤 (B)：指令以 kubectl 開頭，nv set 用來排空節點】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：指令以 nvidia-smi 開頭，nv set 用來啟用 MIG】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：指令以 sbatch 開頭，nv set 用來提交工作】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：指令以 net 開頭，nv set 只顯示介面計數器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：指令以 clag 開頭，nv set 用來重啟交換器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：指令以 nv 開頭，但 nv set 只顯示執行中設定】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"NVUE commands all begin with nv and fall into one of four syntax categories: Configuration (nv set and nv unset)\"【核心考點解析】NVUE 指令以 nv 開頭，nv set 屬於設定類別。",
       "source": "【官方文件名稱】NVIDIA NVUE CLI【官方文件網址】https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/System-Configuration/NVIDIA-User-Experience-NVUE/NVUE-CLI/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/System-Configuration/NVIDIA-User-Experience-NVUE/NVUE-CLI/",
-      "breakdown": "【題幹破題關鍵字】NVUE 指令以 nv 開頭 (NVUE Commands Begin with nv)【正確對應操作】(A) 指令以 nv 開頭，nv set 用來設定交換器【誘答選項排除解析】• (B) 指令以 kubectl 開頭，nv set 用來排空節點：與引用來源不符。• (C) 指令以 nvidia-smi 開頭，nv set 用來啟用 MIG：與引用來源不符。• (D) 指令以 sbatch 開頭，nv set 用來提交工作：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NVUE 指令以 nv 開頭 (NVUE Commands Begin with nv)【正確對應操作】(A) 指令以 nv 開頭，nv set 用來設定交換器【誘答選項排除解析】• (B) 指令以 net 開頭，nv set 只顯示介面計數器：與引用來源不符。• (C) 指令以 clag 開頭，nv set 用來重啟交換器：與引用來源不符。• (D) 指令以 nv 開頭，但 nv set 只顯示執行中設定：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -607,18 +607,18 @@
         },
         {
           "k": "B",
-          "en": "Only GPU ECC counters",
-          "zh": "只看 GPU ECC 計數器"
+          "en": "Only successful packets, with no drop reason",
+          "zh": "只看成功轉送的封包，不提供丟棄原因"
         },
         {
           "k": "C",
-          "en": "Only Slurm job exit codes",
-          "zh": "只看 Slurm 工作結束碼"
+          "en": "Only BGP session state, with no packet-drop categories",
+          "zh": "只看 BGP session 狀態，沒有封包丟棄類別"
         },
         {
           "k": "D",
-          "en": "Only CDU supply temperature",
-          "zh": "只看 CDU 供水溫度"
+          "en": "Only interface up/down status, with no layer 1 through ACL detail",
+          "zh": "只看介面 up/down，沒有 layer 1 到 ACL 的細節"
         }
       ],
       "answer": [
@@ -628,14 +628,14 @@
       "explanation": "【正確答案：A — 丟棄的封包，包含 layer 1、layer 2、layer 3、tunnel、buffer 與 ACL 問題】WJH 從這些類別的丟棄封包診斷網路問題。[EN] WJH diagnoses network problems from dropped packets across those categories.",
       "rationales": {
         "A": "【正確 (A)：丟棄的封包，包含 layer 1、layer 2、layer 3、tunnel、buffer 與 ACL 問題】WJH 從這些類別的丟棄封包診斷網路問題。[EN] WJH diagnoses network problems from dropped packets across those categories.",
-        "B": "【錯誤 (B)：只看 GPU ECC 計數器】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只看 Slurm 工作結束碼】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只看 CDU 供水溫度】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只看成功轉送的封包，不提供丟棄原因】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只看 BGP session 狀態，沒有封包丟棄類別】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只看介面 up/down，沒有 layer 1 到 ACL 的細節】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"The WJH service (`what-just-happened`) enables you to diagnose network problems by looking at dropped packets. WJH can monitor layer 1, layer 2, layer 3, tunnel, buffer and ACL related issues.\"【核心考點解析】WJH 從這些類別的丟棄封包診斷網路問題。",
       "source": "【官方文件名稱】NVIDIA What Just Happened【官方文件網址】https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/Monitoring-and-Troubleshooting/Network-Troubleshooting/Mellanox-WJH/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/Monitoring-and-Troubleshooting/Network-Troubleshooting/Mellanox-WJH/",
-      "breakdown": "【題幹破題關鍵字】WJH 以丟棄封包診斷網路問題 (WJH Diagnoses Network Problems from Dropped Packets)【正確對應操作】(A) 丟棄的封包，包含 layer 1、layer 2、layer 3、tunnel、buffer 與 ACL 問題【誘答選項排除解析】• (B) 只看 GPU ECC 計數器：與引用來源不符。• (C) 只看 Slurm 工作結束碼：與引用來源不符。• (D) 只看 CDU 供水溫度：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】WJH 以丟棄封包診斷網路問題 (WJH Diagnoses Network Problems from Dropped Packets)【正確對應操作】(A) 丟棄的封包，包含 layer 1、layer 2、layer 3、tunnel、buffer 與 ACL 問題【誘答選項排除解析】• (B) 只看成功轉送的封包，不提供丟棄原因：與引用來源不符。• (C) 只看 BGP session 狀態，沒有封包丟棄類別：與引用來源不符。• (D) 只看介面 up/down，沒有 layer 1 到 ACL 的細節：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -660,18 +660,18 @@
         },
         {
           "k": "B",
-          "en": "nvidia-smi",
-          "zh": "nvidia-smi"
+          "en": "nv show interface",
+          "zh": "nv show interface"
         },
         {
           "k": "C",
-          "en": "dcgmi diag -r 1",
-          "zh": "dcgmi diag -r 1"
+          "en": "net show bgp summary",
+          "zh": "net show bgp summary"
         },
         {
           "k": "D",
-          "en": "squeue",
-          "zh": "squeue"
+          "en": "clagctl status",
+          "zh": "clagctl status"
         }
       ],
       "answer": [
@@ -681,14 +681,14 @@
       "explanation": "【正確答案：A — cl-resource-query】cl-resource-query 回報已使用的硬體轉送資源。[EN] cl-resource-query reports hardware forwarding resources in use.",
       "rationales": {
         "A": "【正確 (A)：cl-resource-query】cl-resource-query 回報已使用的硬體轉送資源。[EN] cl-resource-query reports hardware forwarding resources in use.",
-        "B": "【錯誤 (B)：nvidia-smi】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：dcgmi diag -r 1】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：squeue】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：nv show interface】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：net show bgp summary】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：clagctl status】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"You can use the `cl-resource-query` command to retrieve information about host entries, MAC entries, layer 2 and layer 3 routes, and ECMP routes that are in use.\"【核心考點解析】cl-resource-query 回報已使用的硬體轉送資源。",
       "source": "【官方文件名稱】Cumulus Linux Resource Diagnostics【官方文件網址】https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-510/Monitoring-and-Troubleshooting/Resource-Diagnostics-Using-cl-resource-query/【題目資訊】認證代號：NCP-AIN ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-510/Monitoring-and-Troubleshooting/Resource-Diagnostics-Using-cl-resource-query/",
-      "breakdown": "【題幹破題關鍵字】cl-resource-query 檢查硬體路由與 MAC 資源 (cl-resource-query Checks Hardware Route and MAC Resources)【正確對應操作】(A) cl-resource-query【誘答選項排除解析】• (B) nvidia-smi：與引用來源不符。• (C) dcgmi diag -r 1：與引用來源不符。• (D) squeue：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】cl-resource-query 檢查硬體路由與 MAC 資源 (cl-resource-query Checks Hardware Route and MAC Resources)【正確對應操作】(A) cl-resource-query【誘答選項排除解析】• (B) nv show interface：與引用來源不符。• (C) net show bgp summary：與引用來源不符。• (D) clagctl status：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

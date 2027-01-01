@@ -289,18 +289,18 @@
         },
         {
           "k": "B",
-          "en": "A full 3D model of every cable in the building",
-          "zh": "建築中每條纜線的完整 3D 模型"
+          "en": "A full cable schedule for every circuit in the building",
+          "zh": "建築中每條電路的完整電纜清冊"
         },
         {
           "k": "C",
-          "en": "A CUDA kernel launch graph",
-          "zh": "CUDA kernel 啟動圖"
+          "en": "A panel schedule that lists breaker ratings only",
+          "zh": "只列出斷路器額定的配電盤清冊"
         },
         {
           "k": "D",
-          "en": "An OpenUSD material network",
-          "zh": "OpenUSD 材質網路"
+          "en": "A cooling P&ID with no electrical representation",
+          "zh": "沒有電力表示的冷卻管路儀表圖"
         }
       ],
       "answer": [
@@ -310,14 +310,14 @@
       "explanation": "【正確答案：A — 單線圖，三相電力系統的簡化表示】單線圖是三相電力系統的簡化表示。[EN] A one-line diagram is a simplified representation of a three-phase power system.",
       "rationales": {
         "A": "【正確 (A)：單線圖，三相電力系統的簡化表示】單線圖是三相電力系統的簡化表示。[EN] A one-line diagram is a simplified representation of a three-phase power system.",
-        "B": "【錯誤 (B)：建築中每條纜線的完整 3D 模型】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：CUDA kernel 啟動圖】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：OpenUSD 材質網路】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：建築中每條電路的完整電纜清冊】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只列出斷路器額定的配電盤清冊】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有電力表示的冷卻管路儀表圖】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA’s Dynamic Power Software documentation describes a one-line diagram as a simplified representation of a three-phase power system.\"【核心考點解析】單線圖是三相電力系統的簡化表示。",
       "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
-      "breakdown": "【題幹破題關鍵字】單線圖是三相電力系統的簡化表示 (A One-Line Diagram Is a Simplified Three-Phase Representation)【正確對應操作】(A) 單線圖，三相電力系統的簡化表示【誘答選項排除解析】• (B) 建築中每條纜線的完整 3D 模型：與引用來源不符。• (C) CUDA kernel 啟動圖：與引用來源不符。• (D) OpenUSD 材質網路：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】單線圖是三相電力系統的簡化表示 (A One-Line Diagram Is a Simplified Three-Phase Representation)【正確對應操作】(A) 單線圖，三相電力系統的簡化表示【誘答選項排除解析】• (B) 建築中每條電路的完整電纜清冊：與引用來源不符。• (C) 只列出斷路器額定的配電盤清冊：與引用來源不符。• (D) 沒有電力表示的冷卻管路儀表圖：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -342,18 +342,18 @@
         },
         {
           "k": "B",
-          "en": "Redesign the GPU microarchitecture on site",
-          "zh": "在現場重新設計 GPU 微架構"
+          "en": "Treat every fan as a CDU and every pump as a power shelf",
+          "zh": "把每台風扇當成 CDU，把每台泵當成電源架"
         },
         {
           "k": "C",
-          "en": "Rewrite the CUDA driver for the CDU controller",
-          "zh": "為 CDU 控制器重寫 CUDA 驅動"
+          "en": "Assume manifolds only carry electrical power",
+          "zh": "假設歧管只輸送電力"
         },
         {
           "k": "D",
-          "en": "Treat every manifold as a spare power shelf",
-          "zh": "把每個歧管都當成備用電源架"
+          "en": "Replace each CDU with an unmanaged rack fan",
+          "zh": "用無管理的機架風扇取代每台 CDU"
         }
       ],
       "answer": [
@@ -363,14 +363,14 @@
       "explanation": "【正確答案：A — 辨識每個常見冷卻元件的基本用途】操作人員應能辨識 CDU、歧管與相關冷卻元件的基本用途。[EN] Operators should identify the basic purpose of CDUs, manifolds, and related cooling parts.",
       "rationales": {
         "A": "【正確 (A)：辨識每個常見冷卻元件的基本用途】操作人員應能辨識 CDU、歧管與相關冷卻元件的基本用途。[EN] Operators should identify the basic purpose of CDUs, manifolds, and related cooling parts.",
-        "B": "【錯誤 (B)：在現場重新設計 GPU 微架構】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：為 CDU 控制器重寫 CUDA 驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：把每個歧管都當成備用電源架】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：把每台風扇當成 CDU，把每台泵當成電源架】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：假設歧管只輸送電力】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：用無管理的機架風扇取代每台 CDU】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Identify the basic purpose of common mechanical and cooling components such as fans, pumps, piping, valves, manifolds, cooling distribution units, heat exchangers, chillers, and cooling towers when shown in context.\"【核心考點解析】操作人員應能辨識 CDU、歧管與相關冷卻元件的基本用途。",
       "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
-      "breakdown": "【題幹破題關鍵字】辨識 CDU 等冷卻元件的基本用途 (Identify the Basic Purpose of CDUs)【正確對應操作】(A) 辨識每個常見冷卻元件的基本用途【誘答選項排除解析】• (B) 在現場重新設計 GPU 微架構：與引用來源不符。• (C) 為 CDU 控制器重寫 CUDA 驅動：與引用來源不符。• (D) 把每個歧管都當成備用電源架：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】辨識 CDU 等冷卻元件的基本用途 (Identify the Basic Purpose of CDUs)【正確對應操作】(A) 辨識每個常見冷卻元件的基本用途【誘答選項排除解析】• (B) 把每台風扇當成 CDU，把每台泵當成電源架：與引用來源不符。• (C) 假設歧管只輸送電力：與引用來源不符。• (D) 用無管理的機架風扇取代每台 CDU：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -395,18 +395,18 @@
         },
         {
           "k": "B",
-          "en": "A software update path and a model registry path",
-          "zh": "軟體更新路徑與模型登錄路徑"
+          "en": "A power path only, because heat leaves the rack without a facility loop",
+          "zh": "只有電力路徑，因為熱不經設施迴路就離開機架"
         },
         {
           "k": "C",
-          "en": "A management VLAN and a DNS path",
-          "zh": "管理 VLAN 與 DNS 路徑"
+          "en": "A heat path only, because the racks need no electrical feed",
+          "zh": "只有熱路徑，因為機架不需要供電"
         },
         {
           "k": "D",
-          "en": "A display path and a console path",
-          "zh": "顯示路徑與主控台路徑"
+          "en": "A management-network path only, with no power or cooling path",
+          "zh": "只有管理網路路徑，沒有電力或冷卻路徑"
         }
       ],
       "answer": [
@@ -416,14 +416,14 @@
       "explanation": "【正確答案：A — 電力路徑與熱路徑】AI factory 依賴電力路徑與熱路徑。[EN] An AI factory depends on a power path and a heat path.",
       "rationales": {
         "A": "【正確 (A)：電力路徑與熱路徑】AI factory 依賴電力路徑與熱路徑。[EN] An AI factory depends on a power path and a heat path.",
-        "B": "【錯誤 (B)：軟體更新路徑與模型登錄路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：管理 VLAN 與 DNS 路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：顯示路徑與主控台路徑】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有電力路徑，因為熱不經設施迴路就離開機架】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有熱路徑，因為機架不需要供電】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有管理網路路徑，沒有電力或冷卻路徑】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Think of the AI factory as one production system with two essential facility paths: Power path: sources and backup systems move electrical energy through protection and distribution to the racks. Heat path: air and/or liquid collect heat from equipment, move it through facility loops, and reject it outdoors.\"【核心考點解析】AI factory 依賴電力路徑與熱路徑。",
       "source": "【官方文件名稱】NVIDIA AI Power and Cooling Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/【題目資訊】認證代號：NCA-APC ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
-      "breakdown": "【題幹破題關鍵字】AI factory 有電力路徑與熱路徑 (An AI Factory Has a Power Path and a Heat Path)【正確對應操作】(A) 電力路徑與熱路徑【誘答選項排除解析】• (B) 軟體更新路徑與模型登錄路徑：與引用來源不符。• (C) 管理 VLAN 與 DNS 路徑：與引用來源不符。• (D) 顯示路徑與主控台路徑：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】AI factory 有電力路徑與熱路徑 (An AI Factory Has a Power Path and a Heat Path)【正確對應操作】(A) 電力路徑與熱路徑【誘答選項排除解析】• (B) 只有電力路徑，因為熱不經設施迴路就離開機架：與引用來源不符。• (C) 只有熱路徑，因為機架不需要供電：與引用來源不符。• (D) 只有管理網路路徑，沒有電力或冷卻路徑：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -491,8 +491,8 @@
       "domain": "2.0 電力基礎設施認知 (Power Infrastructure Awareness)",
       "sub": "2.3 GB300 NVL72 機架電力 (GB300 NVL72 Rack Power)",
       "topic": "整機架最高 142 kW 與 8 個 33 kW 電源架 (Full Rack Up to 142 kW and Eight 33 kW Power Shelves)",
-      "qEn": "What rack power hardware and full-rack draw does the GB300 NVL72 components description list?",
-      "qZh": "GB300 NVL72 元件說明列出哪些機架電力硬體與整機架功耗？",
+      "qEn": "What rack power hardware and full-rack draw does one GB300 NVL72 rack use?",
+      "qZh": "一套 GB300 NVL72 機架使用哪些機架電力硬體，整機架功耗是多少？",
       "options": [
         {
           "k": "A",

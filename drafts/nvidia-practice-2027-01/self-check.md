@@ -3,8 +3,8 @@
 Checked: 2027-01-01 (Australia/Sydney).
 Practice drafts only. Not official exam items. Not loaded by the website.
 Each kept item was checked against the cited public URL before it was written.
-This revision rewrote exam-page lookup stems, replaced implausible distractors, fixed the Dynamo item, and added coverage questions. Every kept item remains pending.
-The original unscoped DRAFT-NCA-AMAD-2027_009 answer was dropped and replaced. No certification set was removed.
+This revision rewrote the seven NCA-OFW items that cited an exam page without the technical fact, removed remaining lookup stems, replaced unrelated distractors, and corrected the DRAFT-NCA-AMAD-2027_009 topic title. Every kept item remains pending.
+No question was dropped in this revision. No certification set was removed.
 
 | Question ID | Certification | Source URL | Result | Note |
 | --- | --- | --- | --- | --- |
@@ -158,15 +158,15 @@ The original unscoped DRAFT-NCA-AMAD-2027_009 answer was dropped and replaced. N
 | `DRAFT-NCP-OUSD-2027_008` | NCP-OUSD | https://www.nvidia.com/en-us/learn/certification/openusd-development-professional.md | pass | Answer checked against the cited page. |
 | `DRAFT-NCP-OUSD-2027_009` | NCP-OUSD | https://www.nvidia.com/en-us/learn/certification/openusd-development-professional.md | pass | Answer checked against the cited page. |
 | `DRAFT-NCP-OUSD-2027_010` | NCP-OUSD | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
-| `DRAFT-NCA-OFW-2027_001` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
-| `DRAFT-NCA-OFW-2027_002` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
-| `DRAFT-NCA-OFW-2027_003` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
-| `DRAFT-NCA-OFW-2027_004` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
-| `DRAFT-NCA-OFW-2027_005` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
+| `DRAFT-NCA-OFW-2027_001` | NCA-OFW | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
+| `DRAFT-NCA-OFW-2027_002` | NCA-OFW | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
+| `DRAFT-NCA-OFW-2027_003` | NCA-OFW | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
+| `DRAFT-NCA-OFW-2027_004` | NCA-OFW | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
+| `DRAFT-NCA-OFW-2027_005` | NCA-OFW | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
 | `DRAFT-NCA-OFW-2027_006` | NCA-OFW | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
-| `DRAFT-NCA-OFW-2027_007` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
-| `DRAFT-NCA-OFW-2027_008` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
-| `DRAFT-NCA-OFW-2027_009` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
+| `DRAFT-NCA-OFW-2027_007` | NCA-OFW | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
+| `DRAFT-NCA-OFW-2027_008` | NCA-OFW | https://openusd.org/release/intro.html | pass | Answer checked against the cited page. |
+| `DRAFT-NCA-OFW-2027_009` | NCA-OFW | https://openusd.org/release/glossary.html | pass | Answer checked against the cited page. |
 | `DRAFT-NCA-OFW-2027_010` | NCA-OFW | https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/ | pass | Answer checked against the cited page. |
 | `DRAFT-NCP-AAI-2027_001` | NCP-AAI | https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md | pass | Answer checked against the cited page. |
 | `DRAFT-NCP-AAI-2027_002` | NCP-AAI | https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md | pass | Answer checked against the cited page. |

@@ -46,8 +46,8 @@ def main():
         "Checked: 2027-01-01 (Australia/Sydney).",
         "Practice drafts only. Not official exam items. Not loaded by the website.",
         "Each kept item was checked against the cited public URL before it was written.",
-        "This revision rewrote exam-page lookup stems, replaced implausible distractors, fixed the Dynamo item, and added coverage questions. Every kept item remains pending.",
-        "The original unscoped DRAFT-NCA-AMAD-2027_009 answer was dropped and replaced. No certification set was removed.",
+        "This revision rewrote the seven NCA-OFW items that cited an exam page without the technical fact, removed remaining lookup stems, replaced unrelated distractors, and corrected the DRAFT-NCA-AMAD-2027_009 topic title. Every kept item remains pending.",
+        "No question was dropped in this revision. No certification set was removed.",
         "",
         "| Question ID | Certification | Source URL | Result | Note |",
         "| --- | --- | --- | --- | --- |",
@@ -76,11 +76,23 @@ def main():
                 if banned in blob:
                     raise SystemExit(f"{q['id']} contains banned storage term {banned}")
             stem = q["qEn"].lower()
-            for phrase in ("exam page", "listed on", "named on", "page say", "page list", "page describe", "page assign", "page define"):
+            for phrase in (
+                "exam page", "listed on", "named on", "page say", "page list", "page describe",
+                "page assign", "page define", "are named", "is named", "are listed", "is listed",
+                "according to the", "skill list", "specification list",
+                "specification table list", "key-features list",
+            ):
                 if phrase in stem:
-                    raise SystemExit(f"{q['id']} still asks for an exam-page or page-lookup sentence: {q['qEn']}")
+                    raise SystemExit(f"{q['id']} still asks for a lookup sentence: {q['qEn']}")
+            if " named " in f" {stem} " or stem.endswith(" named?") or " lists " in f" {stem} ":
+                raise SystemExit(f"{q['id']} still asks what is named or listed: {q['qEn']}")
             option_blob = " ".join(opt["en"] for opt in q["options"]).lower()
-            for banned in ("hdmi", "paint", "spreadsheet", "printer", "usb", "keyboard", "laptop"):
+            for banned in (
+                "hdmi", "paint", "spreadsheet", "printer", "usb", "keyboard", "laptop",
+                "fan firmware", "rack door", "notebook theme", "login banner", "rack elevation",
+                "cuda malloc", "power cable", "floor tile", "infiniband lid", "gpu fan",
+                "hostname", "cuda sample", "ngc cli", "/ssh", "/dns", "/smtp",
+            ):
                 if banned in option_blob:
                     raise SystemExit(f"{q['id']} has an implausible distractor containing {banned}")
             clean.append(q)

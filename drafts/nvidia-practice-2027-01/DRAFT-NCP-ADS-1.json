@@ -24,18 +24,18 @@
         },
         {
           "k": "B",
-          "en": "Only a network packet capture",
-          "zh": "只使用網路封包擷取"
+          "en": "Only a CPU CSV parser, with no DataFrame cleansing",
+          "zh": "只有 CPU CSV 解析器，不做 DataFrame 清理"
         },
         {
           "k": "C",
-          "en": "Only an InfiniBand subnet manager",
-          "zh": "只使用 InfiniBand 子網管理器"
+          "en": "Only a plotting library, with no missing-value handling",
+          "zh": "只有繪圖函式庫，不處理缺失值"
         },
         {
           "k": "D",
-          "en": "Only a rack PDU MIB browser",
-          "zh": "只使用機架 PDU MIB 瀏覽器"
+          "en": "Only a regular-expression script, with no typed DataFrame",
+          "zh": "只有正規表示式指令稿，沒有具型別的 DataFrame"
         }
       ],
       "answer": [
@@ -45,14 +45,14 @@
       "explanation": "【正確答案：A — cuDF 與 pandas】cuDF 與 pandas 是清理與前處理所用的組合。[EN] cuDF and pandas are the cleansing and preprocessing pair.",
       "rationales": {
         "A": "【正確 (A)：cuDF 與 pandas】cuDF 與 pandas 是清理與前處理所用的組合。[EN] cuDF and pandas are the cleansing and preprocessing pair.",
-        "B": "【錯誤 (B)：只使用網路封包擷取】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只使用 InfiniBand 子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只使用機架 PDU MIB 瀏覽器】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有 CPU CSV 解析器，不做 DataFrame 清理】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有繪圖函式庫，不處理缺失值】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有正規表示式指令稿，沒有具型別的 DataFrame】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Performing data cleansing and preprocessing using CuDF and pandas.\"【核心考點解析】cuDF 與 pandas 是清理與前處理所用的組合。",
       "source": "【官方文件名稱】NVIDIA Accelerated Data Science Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md【題目資訊】認證代號：NCP-ADS ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md",
-      "breakdown": "【題幹破題關鍵字】以 CuDF 與 pandas 清理資料 (Clean Data with CuDF and pandas)【正確對應操作】(A) cuDF 與 pandas【誘答選項排除解析】• (B) 只使用網路封包擷取：與引用來源不符。• (C) 只使用 InfiniBand 子網管理器：與引用來源不符。• (D) 只使用機架 PDU MIB 瀏覽器：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】以 CuDF 與 pandas 清理資料 (Clean Data with CuDF and pandas)【正確對應操作】(A) cuDF 與 pandas【誘答選項排除解析】• (B) 只有 CPU CSV 解析器，不做 DataFrame 清理：與引用來源不符。• (C) 只有繪圖函式庫，不處理缺失值：與引用來源不符。• (D) 只有正規表示式指令稿，沒有具型別的 DataFrame：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -140,8 +140,8 @@
         },
         {
           "k": "D",
-          "en": "nvidia-smi only",
-          "zh": "只使用 nvidia-smi"
+          "en": "cuDF table joins only, with no graph algorithms",
+          "zh": "只做 cuDF 資料表合併，不做圖演算法"
         }
       ],
       "answer": [
@@ -153,12 +153,12 @@
         "A": "【正確 (A)：cuGraph】cuGraph 是這項工作所用的 GPU 圖分析工具。[EN] cuGraph is the GPU graph-analysis tool named for this work.",
         "B": "【錯誤 (B)：只使用 pandas 繪圖】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "C": "【錯誤 (C)：只使用 CPU 正規表示式指令稿】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只使用 nvidia-smi】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "D": "【錯誤 (D)：只做 cuDF 資料表合併，不做圖演算法】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Analyzing graph data using GPU-accelerated tools like cuGraph.\"【核心考點解析】cuGraph 是這項工作所用的 GPU 圖分析工具。",
       "source": "【官方文件名稱】NVIDIA Accelerated Data Science Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md【題目資訊】認證代號：NCP-ADS ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md",
-      "breakdown": "【題幹破題關鍵字】以 cuGraph 分析圖資料 (Analyze Graph Data with cuGraph)【正確對應操作】(A) cuGraph【誘答選項排除解析】• (B) 只使用 pandas 繪圖：與引用來源不符。• (C) 只使用 CPU 正規表示式指令稿：與引用來源不符。• (D) 只使用 nvidia-smi：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】以 cuGraph 分析圖資料 (Analyze Graph Data with cuGraph)【正確對應操作】(A) cuGraph【誘答選項排除解析】• (B) 只使用 pandas 繪圖：與引用來源不符。• (C) 只使用 CPU 正規表示式指令稿：與引用來源不符。• (D) 只做 cuDF 資料表合併，不做圖演算法：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -173,45 +173,45 @@
       "domain": "1.0 資料分析 (Data Analysis)",
       "sub": "1.1 RAPIDS DataFrame (RAPIDS DataFrame)",
       "topic": "cuDF 提供類似 pandas 的 DataFrame API (cuDF Provides a pandas-like DataFrame API)",
-      "qEn": "How does the NVIDIA cuDF documentation describe the cudf Python library?",
-      "qZh": "NVIDIA cuDF 文件如何描述 cudf Python 函式庫？",
+      "qEn": "What does the cudf Python library provide?",
+      "qZh": "cudf Python 函式庫提供什麼？",
       "options": [
         {
           "k": "A",
-          "en": "A library that only draws rack diagrams",
-          "zh": "只繪製機架圖的函式庫"
+          "en": "A plotting API only, with no DataFrame operations",
+          "zh": "只有繪圖 API，沒有 DataFrame 操作"
         },
         {
           "k": "B",
           "en": "A Python library providing a pandas-like DataFrame API and cudf.pandas for existing pandas code",
-          "zh": "提供類似 pandas 的 DataFrame API，並為既有 pandas 程式提供 cudf.pandas 的 Python 函式庫"
+          "zh": "提供類似 pandas 的 DataFrame API，並以 cudf.pandas 加速既有 pandas 程式的 Python 函式庫"
         },
         {
           "k": "C",
-          "en": "A library that replaces the NVIDIA driver",
-          "zh": "取代 NVIDIA 驅動的函式庫"
+          "en": "A CPU-only DataFrame library with no GPU path",
+          "zh": "沒有 GPU 路徑的純 CPU DataFrame 函式庫"
         },
         {
           "k": "D",
-          "en": "A library that only configures InfiniBand PKeys",
-          "zh": "只設定 InfiniBand PKey 的函式庫"
+          "en": "A model-training library that replaces DataFrames with tensors only",
+          "zh": "只用張量取代 DataFrame 的模型訓練函式庫"
         }
       ],
       "answer": [
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — 提供類似 pandas 的 DataFrame API，並為既有 pandas 程式提供 cudf.pandas 的 Python 函式庫】cuDF 提供類似 pandas 的 DataFrame API 與 cudf.pandas。[EN] cuDF provides a pandas-like DataFrame API and cudf.pandas.",
+      "explanation": "【正確答案：B — 提供類似 pandas 的 DataFrame API，並以 cudf.pandas 加速既有 pandas 程式的 Python 函式庫】cuDF 提供類似 pandas 的 DataFrame API 與 cudf.pandas。[EN] cuDF provides a pandas-like DataFrame API and cudf.pandas.",
       "rationales": {
-        "A": "【錯誤 (A)：只繪製機架圖的函式庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：提供類似 pandas 的 DataFrame API，並為既有 pandas 程式提供 cudf.pandas 的 Python 函式庫】cuDF 提供類似 pandas 的 DataFrame API 與 cudf.pandas。[EN] cuDF provides a pandas-like DataFrame API and cudf.pandas.",
-        "C": "【錯誤 (C)：取代 NVIDIA 驅動的函式庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只設定 InfiniBand PKey 的函式庫】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【錯誤 (A)：只有繪圖 API，沒有 DataFrame 操作】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：提供類似 pandas 的 DataFrame API，並以 cudf.pandas 加速既有 pandas 程式的 Python 函式庫】cuDF 提供類似 pandas 的 DataFrame API 與 cudf.pandas。[EN] cuDF provides a pandas-like DataFrame API and cudf.pandas.",
+        "C": "【錯誤 (C)：沒有 GPU 路徑的純 CPU DataFrame 函式庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只用張量取代 DataFrame 的模型訓練函式庫】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"cudf: A Python library providing a pandas-like DataFrame API and a zero-code change accelerator, cudf.pandas, for existing pandas code.\"【核心考點解析】cuDF 提供類似 pandas 的 DataFrame API 與 cudf.pandas。",
       "source": "【官方文件名稱】NVIDIA cuDF Documentation【官方文件網址】https://docs.rapids.ai/api/cudf/stable/【題目資訊】認證代號：NCP-ADS ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.rapids.ai/api/cudf/stable/",
-      "breakdown": "【題幹破題關鍵字】cuDF 提供類似 pandas 的 DataFrame API (cuDF Provides a pandas-like DataFrame API)【正確對應操作】(B) 提供類似 pandas 的 DataFrame API，並為既有 pandas 程式提供 cudf.pandas 的 Python 函式庫【誘答選項排除解析】• (A) 只繪製機架圖的函式庫：與引用來源不符。• (C) 取代 NVIDIA 驅動的函式庫：與引用來源不符。• (D) 只設定 InfiniBand PKey 的函式庫：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】cuDF 提供類似 pandas 的 DataFrame API (cuDF Provides a pandas-like DataFrame API)【正確對應操作】(B) 提供類似 pandas 的 DataFrame API，並以 cudf.pandas 加速既有 pandas 程式的 Python 函式庫【誘答選項排除解析】• (A) 只有繪圖 API，沒有 DataFrame 操作：與引用來源不符。• (C) 沒有 GPU 路徑的純 CPU DataFrame 函式庫：與引用來源不符。• (D) 只用張量取代 DataFrame 的模型訓練函式庫：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -226,8 +226,8 @@
       "domain": "2.0 資料操作與軟體素養 (Data Manipulation and Software Literacy)",
       "sub": "2.2 dask-cudf (dask-cudf)",
       "topic": "dask-cudf 為 Dask DataFrame 提供 GPU backend (dask-cudf Provides a GPU Backend for Dask DataFrames)",
-      "qEn": "What does the cuDF documentation say dask-cudf provides?",
-      "qZh": "cuDF 文件指出 dask-cudf 提供什麼？",
+      "qEn": "What does dask-cudf provide?",
+      "qZh": "dask-cudf 提供什麼？",
       "options": [
         {
           "k": "A",
@@ -236,18 +236,18 @@
         },
         {
           "k": "B",
-          "en": "A CPU-only replacement for CUDA",
-          "zh": "CUDA 的純 CPU 替代品"
+          "en": "A CPU-only replacement for Dask",
+          "zh": "Dask 的純 CPU 替代品"
         },
         {
           "k": "C",
-          "en": "An OpenUSD render delegate",
-          "zh": "OpenUSD render delegate"
+          "en": "A pandas plotting backend with no distributed DataFrame",
+          "zh": "沒有分散式 DataFrame 的 pandas 繪圖 backend"
         },
         {
           "k": "D",
-          "en": "A BlueField firmware image",
-          "zh": "BlueField 韌體映像"
+          "en": "A Spark-only connector that does not run Dask DataFrames",
+          "zh": "只接 Spark、不執行 Dask DataFrame 的連接器"
         }
       ],
       "answer": [
@@ -257,14 +257,14 @@
       "explanation": "【正確答案：A — Dask DataFrame 的 GPU backend】dask-cudf 是 Dask DataFrame 的 GPU backend。[EN] dask-cudf is a GPU backend for Dask DataFrames.",
       "rationales": {
         "A": "【正確 (A)：Dask DataFrame 的 GPU backend】dask-cudf 是 Dask DataFrame 的 GPU backend。[EN] dask-cudf is a GPU backend for Dask DataFrames.",
-        "B": "【錯誤 (B)：CUDA 的純 CPU 替代品】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：OpenUSD render delegate】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：BlueField 韌體映像】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：Dask 的純 CPU 替代品】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：沒有分散式 DataFrame 的 pandas 繪圖 backend】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只接 Spark、不執行 Dask DataFrame 的連接器】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"dask-cudf: A Python library providing a GPU backend for Dask DataFrames.\"【核心考點解析】dask-cudf 是 Dask DataFrame 的 GPU backend。",
       "source": "【官方文件名稱】NVIDIA cuDF Documentation【官方文件網址】https://docs.rapids.ai/api/cudf/stable/【題目資訊】認證代號：NCP-ADS ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.rapids.ai/api/cudf/stable/",
-      "breakdown": "【題幹破題關鍵字】dask-cudf 為 Dask DataFrame 提供 GPU backend (dask-cudf Provides a GPU Backend for Dask DataFrames)【正確對應操作】(A) Dask DataFrame 的 GPU backend【誘答選項排除解析】• (B) CUDA 的純 CPU 替代品：與引用來源不符。• (C) OpenUSD render delegate：與引用來源不符。• (D) BlueField 韌體映像：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】dask-cudf 為 Dask DataFrame 提供 GPU backend (dask-cudf Provides a GPU Backend for Dask DataFrames)【正確對應操作】(A) Dask DataFrame 的 GPU backend【誘答選項排除解析】• (B) Dask 的純 CPU 替代品：與引用來源不符。• (C) 沒有分散式 DataFrame 的 pandas 繪圖 backend：與引用來源不符。• (D) 只接 Spark、不執行 Dask DataFrame 的連接器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -289,8 +289,8 @@
         },
         {
           "k": "B",
-          "en": "Raising the display resolution",
-          "zh": "提高顯示解析度"
+          "en": "Increasing the batch size and keeping full precision",
+          "zh": "加大批次並維持完整精度"
         },
         {
           "k": "C",
@@ -300,7 +300,7 @@
         {
           "k": "D",
           "en": "Writing checkpoints only as CSV",
-          "zh": "只把檢查點寫成 CSV"
+          "zh": "只把 checkpoint 寫成 CSV"
         }
       ],
       "answer": [
@@ -310,14 +310,14 @@
       "explanation": "【正確答案：A — 批次處理與混合精度】批次處理與混合精度是 GPU 記憶體最佳化技術。[EN] Batching and mixed precision are GPU memory-optimization techniques.",
       "rationales": {
         "A": "【正確 (A)：批次處理與混合精度】批次處理與混合精度是 GPU 記憶體最佳化技術。[EN] Batching and mixed precision are GPU memory-optimization techniques.",
-        "B": "【錯誤 (B)：提高顯示解析度】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：加大批次並維持完整精度】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "C": "【錯誤 (C)：停用 ECC 並維持相同批次】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只把檢查點寫成 CSV】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "D": "【錯誤 (D)：只把 checkpoint 寫成 CSV】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Using GPU memory-optimization techniques, such as batching and mixed precision, to train machine learning models.\"【核心考點解析】批次處理與混合精度是 GPU 記憶體最佳化技術。",
       "source": "【官方文件名稱】NVIDIA Accelerated Data Science Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md【題目資訊】認證代號：NCP-ADS ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md",
-      "breakdown": "【題幹破題關鍵字】以批次與混合精度訓練機器學習模型 (Train with Batching and Mixed Precision)【正確對應操作】(A) 批次處理與混合精度【誘答選項排除解析】• (B) 提高顯示解析度：與引用來源不符。• (C) 停用 ECC 並維持相同批次：與引用來源不符。• (D) 只把檢查點寫成 CSV：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】以批次與混合精度訓練機器學習模型 (Train with Batching and Mixed Precision)【正確對應操作】(A) 批次處理與混合精度【誘答選項排除解析】• (B) 加大批次並維持完整精度：與引用來源不符。• (C) 停用 ECC 並維持相同批次：與引用來源不符。• (D) 只把 checkpoint 寫成 CSV：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -342,13 +342,13 @@
         },
         {
           "k": "B",
-          "en": "Compare only the hostnames of the login nodes",
-          "zh": "只比較登入節點的主機名稱"
+          "en": "Compare only the dataset file name with the output file name",
+          "zh": "只比較資料集檔名與輸出檔名"
         },
         {
           "k": "C",
-          "en": "Compare only the CUDA sample names",
-          "zh": "只比較 CUDA 範例名稱"
+          "en": "Compare only the training script path, with no memory figures",
+          "zh": "只比較訓練指令稿路徑，不看記憶體數字"
         },
         {
           "k": "D",
@@ -363,14 +363,14 @@
       "explanation": "【正確答案：A — 比較資料集所需記憶體與裝置上的可用記憶體】MLOps 準備工作會比較所需記憶體與裝置可用記憶體。[EN] MLOps preparation compares required memory with available device memory.",
       "rationales": {
         "A": "【正確 (A)：比較資料集所需記憶體與裝置上的可用記憶體】MLOps 準備工作會比較所需記憶體與裝置可用記憶體。[EN] MLOps preparation compares required memory with available device memory.",
-        "B": "【錯誤 (B)：只比較登入節點的主機名稱】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只比較 CUDA 範例名稱】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：只比較資料集檔名與輸出檔名】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只比較訓練指令稿路徑，不看記憶體數字】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：略過檢查，在任意 GPU 上啟動工作】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Comparing the required memory with the available memory on a device.\"【核心考點解析】MLOps 準備工作會比較所需記憶體與裝置可用記憶體。",
       "source": "【官方文件名稱】NVIDIA Accelerated Data Science Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md【題目資訊】認證代號：NCP-ADS ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md",
-      "breakdown": "【題幹破題關鍵字】比較資料集所需記憶體與裝置可用記憶體 (Compare Required Dataset Memory with Available Device Memory)【正確對應操作】(A) 比較資料集所需記憶體與裝置上的可用記憶體【誘答選項排除解析】• (B) 只比較登入節點的主機名稱：與引用來源不符。• (C) 只比較 CUDA 範例名稱：與引用來源不符。• (D) 略過檢查，在任意 GPU 上啟動工作：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】比較資料集所需記憶體與裝置可用記憶體 (Compare Required Dataset Memory with Available Device Memory)【正確對應操作】(A) 比較資料集所需記憶體與裝置上的可用記憶體【誘答選項排除解析】• (B) 只比較資料集檔名與輸出檔名：與引用來源不符。• (C) 只比較訓練指令稿路徑，不看記憶體數字：與引用來源不符。• (D) 略過檢查，在任意 GPU 上啟動工作：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -444,39 +444,39 @@
         {
           "k": "A",
           "en": "Generate synthetic data with cuDF and NVIDIA RAPIDS",
-          "zh": "使用 cuDF 與 NVIDIA RAPIDS 產生合成資料"
+          "zh": "用 cuDF 與 NVIDIA RAPIDS 產生合成資料"
         },
         {
           "k": "B",
           "en": "Duplicate the validation labels into the training file unchanged",
-          "zh": "把驗證標籤原樣複製進訓練檔"
+          "zh": "把驗證標籤原樣複製到訓練檔"
         },
         {
           "k": "C",
           "en": "Drop every rare class and train on the remainder only",
-          "zh": "刪除所有稀有類別，只訓練剩餘資料"
+          "zh": "刪除每個稀有類別，只在其餘資料上訓練"
         },
         {
           "k": "D",
-          "en": "Replace the dataset with rack sensor names",
-          "zh": "用機架感測器名稱取代資料集"
+          "en": "Train on the small labeled set with no added rows",
+          "zh": "只在小型標註集上訓練，不新增資料列"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 使用 cuDF 與 NVIDIA RAPIDS 產生合成資料】可用 cuDF 與 RAPIDS 產生合成資料來擴增資料集。[EN] Synthetic data generation with cuDF and RAPIDS can augment a dataset.",
+      "explanation": "【正確答案：A — 用 cuDF 與 NVIDIA RAPIDS 產生合成資料】可用 cuDF 與 RAPIDS 產生合成資料來擴增資料集。[EN] Synthetic data generation with cuDF and RAPIDS can augment a dataset.",
       "rationales": {
-        "A": "【正確 (A)：使用 cuDF 與 NVIDIA RAPIDS 產生合成資料】可用 cuDF 與 RAPIDS 產生合成資料來擴增資料集。[EN] Synthetic data generation with cuDF and RAPIDS can augment a dataset.",
-        "B": "【錯誤 (B)：把驗證標籤原樣複製進訓練檔】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：刪除所有稀有類別，只訓練剩餘資料】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：用機架感測器名稱取代資料集】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：用 cuDF 與 NVIDIA RAPIDS 產生合成資料】可用 cuDF 與 RAPIDS 產生合成資料來擴增資料集。[EN] Synthetic data generation with cuDF and RAPIDS can augment a dataset.",
+        "B": "【錯誤 (B)：把驗證標籤原樣複製到訓練檔】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：刪除每個稀有類別，只在其餘資料上訓練】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只在小型標註集上訓練，不新增資料列】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Generating synthetic data to augment datasets using cuDF and NVIDIA RAPIDS.\"【核心考點解析】可用 cuDF 與 RAPIDS 產生合成資料來擴增資料集。",
       "source": "【官方文件名稱】NVIDIA Accelerated Data Science Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md【題目資訊】認證代號：NCP-ADS ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional.md",
-      "breakdown": "【題幹破題關鍵字】以 cuDF 與 RAPIDS 產生合成資料 (Generate Synthetic Data with cuDF and RAPIDS)【正確對應操作】(A) 使用 cuDF 與 NVIDIA RAPIDS 產生合成資料【誘答選項排除解析】• (B) 把驗證標籤原樣複製進訓練檔：與引用來源不符。• (C) 刪除所有稀有類別，只訓練剩餘資料：與引用來源不符。• (D) 用機架感測器名稱取代資料集：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】以 cuDF 與 RAPIDS 產生合成資料 (Generate Synthetic Data with cuDF and RAPIDS)【正確對應操作】(A) 用 cuDF 與 NVIDIA RAPIDS 產生合成資料【誘答選項排除解析】• (B) 把驗證標籤原樣複製到訓練檔：與引用來源不符。• (C) 刪除每個稀有類別，只在其餘資料上訓練：與引用來源不符。• (D) 只在小型標註集上訓練，不新增資料列：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -491,45 +491,45 @@
       "domain": "2.0 資料操作與軟體素養 (Data Manipulation and Software Literacy)",
       "sub": "2.3 libcudf (libcudf)",
       "topic": "libcudf 是表格資料的 CUDA C++ 函式庫 (libcudf Is a CUDA C++ Library for Tabular Data)",
-      "qEn": "How does the cuDF documentation describe libcudf?",
-      "qZh": "cuDF 文件如何描述 libcudf？",
+      "qEn": "What is libcudf?",
+      "qZh": "libcudf 是什麼？",
       "options": [
         {
           "k": "A",
           "en": "A CUDA C++ library with Apache Arrow compliant data structures and fundamental algorithms for tabular data",
-          "zh": "具備 Apache Arrow 相容資料結構與表格資料基礎演算法的 CUDA C++ 函式庫"
+          "zh": "具有 Apache Arrow 相容資料結構與表格資料基礎演算法的 CUDA C++ 函式庫"
         },
         {
           "k": "B",
-          "en": "A JavaScript UI kit for dashboards",
-          "zh": "儀表板用的 JavaScript UI 套件"
+          "en": "A Python plotting library for pandas charts",
+          "zh": "用於 pandas 圖表的 Python 繪圖函式庫"
         },
         {
           "k": "C",
-          "en": "A firmware image for BlueField BMCs",
-          "zh": "BlueField BMC 的韌體映像"
+          "en": "A JavaScript DataFrame library with no CUDA kernels",
+          "zh": "沒有 CUDA kernel 的 JavaScript DataFrame 函式庫"
         },
         {
           "k": "D",
-          "en": "An OpenUSD schema plugin only",
-          "zh": "僅 OpenUSD schema 外掛"
+          "en": "A CPU-only CSV reader with no Arrow data structures",
+          "zh": "沒有 Arrow 資料結構的純 CPU CSV 讀取器"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 具備 Apache Arrow 相容資料結構與表格資料基礎演算法的 CUDA C++ 函式庫】libcudf 是 cuDF 底下用於表格資料的 CUDA C++ 函式庫。[EN] libcudf is the CUDA C++ library under cuDF for tabular data.",
+      "explanation": "【正確答案：A — 具有 Apache Arrow 相容資料結構與表格資料基礎演算法的 CUDA C++ 函式庫】libcudf 是 cuDF 底下用於表格資料的 CUDA C++ 函式庫。[EN] libcudf is the CUDA C++ library under cuDF for tabular data.",
       "rationales": {
-        "A": "【正確 (A)：具備 Apache Arrow 相容資料結構與表格資料基礎演算法的 CUDA C++ 函式庫】libcudf 是 cuDF 底下用於表格資料的 CUDA C++ 函式庫。[EN] libcudf is the CUDA C++ library under cuDF for tabular data.",
-        "B": "【錯誤 (B)：儀表板用的 JavaScript UI 套件】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：BlueField BMC 的韌體映像】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅 OpenUSD schema 外掛】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：具有 Apache Arrow 相容資料結構與表格資料基礎演算法的 CUDA C++ 函式庫】libcudf 是 cuDF 底下用於表格資料的 CUDA C++ 函式庫。[EN] libcudf is the CUDA C++ library under cuDF for tabular data.",
+        "B": "【錯誤 (B)：用於 pandas 圖表的 Python 繪圖函式庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：沒有 CUDA kernel 的 JavaScript DataFrame 函式庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有 Arrow 資料結構的純 CPU CSV 讀取器】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"libcudf: A CUDA C++ library with Apache Arrow compliant data structures and fundamental algorithms for tabular data.\"【核心考點解析】libcudf 是 cuDF 底下用於表格資料的 CUDA C++ 函式庫。",
       "source": "【官方文件名稱】NVIDIA cuDF Documentation【官方文件網址】https://docs.rapids.ai/api/cudf/stable/【題目資訊】認證代號：NCP-ADS ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.rapids.ai/api/cudf/stable/",
-      "breakdown": "【題幹破題關鍵字】libcudf 是表格資料的 CUDA C++ 函式庫 (libcudf Is a CUDA C++ Library for Tabular Data)【正確對應操作】(A) 具備 Apache Arrow 相容資料結構與表格資料基礎演算法的 CUDA C++ 函式庫【誘答選項排除解析】• (B) 儀表板用的 JavaScript UI 套件：與引用來源不符。• (C) BlueField BMC 的韌體映像：與引用來源不符。• (D) 僅 OpenUSD schema 外掛：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】libcudf 是表格資料的 CUDA C++ 函式庫 (libcudf Is a CUDA C++ Library for Tabular Data)【正確對應操作】(A) 具有 Apache Arrow 相容資料結構與表格資料基礎演算法的 CUDA C++ 函式庫【誘答選項排除解析】• (B) 用於 pandas 圖表的 Python 繪圖函式庫：與引用來源不符。• (C) 沒有 CUDA kernel 的 JavaScript DataFrame 函式庫：與引用來源不符。• (D) 沒有 Arrow 資料結構的純 CPU CSV 讀取器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

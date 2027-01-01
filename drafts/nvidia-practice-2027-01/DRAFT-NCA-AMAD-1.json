@@ -20,39 +20,39 @@
         {
           "k": "A",
           "en": "APIs, tool use, and Model Context Protocol (MCP)",
-          "zh": "API、工具使用與 Model Context Protocol（MCP）"
+          "zh": "API、工具使用與 Model Context Protocol (MCP)"
         },
         {
           "k": "B",
           "en": "Only a static prompt with no tool call",
-          "zh": "只有靜態提示，沒有工具呼叫"
+          "zh": "只有靜態提示，不呼叫工具"
         },
         {
           "k": "C",
           "en": "Only a local CSV lookup with no external system",
-          "zh": "只有本機 CSV 查詢，沒有外部系統"
+          "zh": "只有本機 CSV 查詢，不接外部系統"
         },
         {
           "k": "D",
-          "en": "Only an InfiniBand PKey change",
-          "zh": "只變更 InfiniBand PKey"
+          "en": "Only a longer system prompt, with no API or tool interface",
+          "zh": "只加長 system prompt，沒有 API 或工具介面"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — API、工具使用與 Model Context Protocol（MCP）】代理整合包含 API、工具使用與 MCP。[EN] Agent integrations include APIs, tool use, and MCP.",
+      "explanation": "【正確答案：A — API、工具使用與 Model Context Protocol (MCP)】代理整合包含 API、工具使用與 MCP。[EN] Agent integrations include APIs, tool use, and MCP.",
       "rationales": {
-        "A": "【正確 (A)：API、工具使用與 Model Context Protocol（MCP）】代理整合包含 API、工具使用與 MCP。[EN] Agent integrations include APIs, tool use, and MCP.",
-        "B": "【錯誤 (B)：只有靜態提示，沒有工具呼叫】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有本機 CSV 查詢，沒有外部系統】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只變更 InfiniBand PKey】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：API、工具使用與 Model Context Protocol (MCP)】代理整合包含 API、工具使用與 MCP。[EN] Agent integrations include APIs, tool use, and MCP.",
+        "B": "【錯誤 (B)：只有靜態提示，不呼叫工具】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有本機 CSV 查詢，不接外部系統】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只加長 system prompt，沒有 API 或工具介面】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Integration with tools and external systems, including APIs, tool use, and Model Context Protocol (MCP).\"【核心考點解析】代理整合包含 API、工具使用與 MCP。",
       "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
-      "breakdown": "【題幹破題關鍵字】整合工具與外部系統，包含 MCP (Integrate Tools and External Systems, Including MCP)【正確對應操作】(A) API、工具使用與 Model Context Protocol（MCP）【誘答選項排除解析】• (B) 只有靜態提示，沒有工具呼叫：與引用來源不符。• (C) 只有本機 CSV 查詢，沒有外部系統：與引用來源不符。• (D) 只變更 InfiniBand PKey：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】整合工具與外部系統，包含 MCP (Integrate Tools and External Systems, Including MCP)【正確對應操作】(A) API、工具使用與 Model Context Protocol (MCP)【誘答選項排除解析】• (B) 只有靜態提示，不呼叫工具：與引用來源不符。• (C) 只有本機 CSV 查詢，不接外部系統：與引用來源不符。• (D) 只加長 system prompt，沒有 API 或工具介面：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -77,18 +77,18 @@
         },
         {
           "k": "B",
-          "en": "Only model download and container pull",
-          "zh": "只有模型下載與容器拉取"
+          "en": "Tokenization and embedding lookup only",
+          "zh": "只有斷詞與 embedding 查詢"
         },
         {
           "k": "C",
-          "en": "Only checkpoint save and checkpoint load",
-          "zh": "只有檢查點儲存與載入"
+          "en": "Checkpoint save and checkpoint load",
+          "zh": "檢查點儲存與載入"
         },
         {
           "k": "D",
-          "en": "Only tokenization of the training corpus",
-          "zh": "只有訓練語料的斷詞"
+          "en": "Batching and sampling only, with no prompt processing",
+          "zh": "只有批次與抽樣，不處理提示"
         }
       ],
       "answer": [
@@ -98,14 +98,14 @@
       "explanation": "【正確答案：A — Prefill 與 decode】推論流程包含 prefill 與 decode。[EN] The inference pipeline includes prefill and decode.",
       "rationales": {
         "A": "【正確 (A)：Prefill 與 decode】推論流程包含 prefill 與 decode。[EN] The inference pipeline includes prefill and decode.",
-        "B": "【錯誤 (B)：只有模型下載與容器拉取】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有檢查點儲存與載入】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有訓練語料的斷詞】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有斷詞與 embedding 查詢】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：檢查點儲存與載入】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有批次與抽樣，不處理提示】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Inference pipeline phases and modes, including prefill and decode and real-time versus batch inference.\"【核心考點解析】推論流程包含 prefill 與 decode。",
       "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
-      "breakdown": "【題幹破題關鍵字】推論流程階段包含 prefill 與 decode (Inference Phases Include Prefill and Decode)【正確對應操作】(A) Prefill 與 decode【誘答選項排除解析】• (B) 只有模型下載與容器拉取：與引用來源不符。• (C) 只有檢查點儲存與載入：與引用來源不符。• (D) 只有訓練語料的斷詞：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】推論流程階段包含 prefill 與 decode (Inference Phases Include Prefill and Decode)【正確對應操作】(A) Prefill 與 decode【誘答選項排除解析】• (B) 只有斷詞與 embedding 查詢：與引用來源不符。• (C) 檢查點儲存與載入：與引用來源不符。• (D) 只有批次與抽樣，不處理提示：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -135,13 +135,13 @@
         },
         {
           "k": "C",
-          "en": "Changing only the serving port",
-          "zh": "只更改服務連接埠"
+          "en": "Updating every base weight with full fine-tuning only",
+          "zh": "只用完整微調更新每一個基底權重"
         },
         {
           "k": "D",
-          "en": "Disabling the tokenizer",
-          "zh": "停用 tokenizer"
+          "en": "Leaving all weights frozen and changing only the prompt",
+          "zh": "凍結所有權重，只改提示"
         }
       ],
       "answer": [
@@ -152,13 +152,13 @@
       "rationales": {
         "A": "【正確 (A)：LoRA 與 QLoRA 等參數高效方法】LoRA 與 QLoRA 是參數高效微調方法。[EN] LoRA and QLoRA are parameter-efficient fine-tuning methods.",
         "B": "【錯誤 (B)：只從隨機權重完整重新訓練】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只更改服務連接埠】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：停用 tokenizer】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：只用完整微調更新每一個基底權重】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：凍結所有權重，只改提示】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Fine-tuning methods: SFT, PEFT, LoRA, QLoRA, RLHF, preference optimization (DPO, KTO, GRPO), distillation, and instruction tuning.\"【核心考點解析】LoRA 與 QLoRA 是參數高效微調方法。",
       "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
-      "breakdown": "【題幹破題關鍵字】微調方法包含 LoRA 與 QLoRA (Fine-Tuning Methods Include LoRA and QLoRA)【正確對應操作】(A) LoRA 與 QLoRA 等參數高效方法【誘答選項排除解析】• (B) 只從隨機權重完整重新訓練：與引用來源不符。• (C) 只更改服務連接埠：與引用來源不符。• (D) 停用 tokenizer：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】微調方法包含 LoRA 與 QLoRA (Fine-Tuning Methods Include LoRA and QLoRA)【正確對應操作】(A) LoRA 與 QLoRA 等參數高效方法【誘答選項排除解析】• (B) 只從隨機權重完整重新訓練：與引用來源不符。• (C) 只用完整微調更新每一個基底權重：與引用來源不符。• (D) 凍結所有權重，只改提示：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -179,39 +179,39 @@
         {
           "k": "A",
           "en": "Chunking, embeddings, vector indexing, retrieval, and reranking",
-          "zh": "切塊、嵌入、向量索引、檢索與重排序"
+          "zh": "切塊、嵌入、向量索引、檢索與重新排序"
         },
         {
           "k": "B",
-          "en": "Only the GPU fan curve",
-          "zh": "只檢查 GPU 風扇曲線"
+          "en": "Only the generator temperature, with the retrieved chunks left unchanged",
+          "zh": "只調生成器 temperature，檢索到的區塊不變"
         },
         {
           "k": "C",
-          "en": "Only the container image tag",
-          "zh": "只檢查容器映像標籤"
+          "en": "Only the serving batch size",
+          "zh": "只調服務批次大小"
         },
         {
           "k": "D",
-          "en": "Only the HTTP access log timestamp",
-          "zh": "只檢查 HTTP 存取日誌時間戳"
+          "en": "Only the context-window length of the generator",
+          "zh": "只調生成器的上下文窗口長度"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 切塊、嵌入、向量索引、檢索與重排序】RAG 實務包含切塊、嵌入、索引、檢索與重排序。[EN] RAG practice includes chunking, embeddings, indexing, retrieval, and reranking.",
+      "explanation": "【正確答案：A — 切塊、嵌入、向量索引、檢索與重新排序】RAG 實務包含切塊、嵌入、索引、檢索與重排序。[EN] RAG practice includes chunking, embeddings, indexing, retrieval, and reranking.",
       "rationales": {
-        "A": "【正確 (A)：切塊、嵌入、向量索引、檢索與重排序】RAG 實務包含切塊、嵌入、索引、檢索與重排序。[EN] RAG practice includes chunking, embeddings, indexing, retrieval, and reranking.",
-        "B": "【錯誤 (B)：只檢查 GPU 風扇曲線】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只檢查容器映像標籤】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只檢查 HTTP 存取日誌時間戳】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：切塊、嵌入、向量索引、檢索與重新排序】RAG 實務包含切塊、嵌入、索引、檢索與重排序。[EN] RAG practice includes chunking, embeddings, indexing, retrieval, and reranking.",
+        "B": "【錯誤 (B)：只調生成器 temperature，檢索到的區塊不變】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只調服務批次大小】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只調生成器的上下文窗口長度】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"RAG and retrieval best practices: document ingestion, chunking, embeddings, vector indexing, query and retrieval workflows, hybrid search, and reranking.\"【核心考點解析】RAG 實務包含切塊、嵌入、索引、檢索與重排序。",
       "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
-      "breakdown": "【題幹破題關鍵字】RAG 包含切塊、嵌入、向量索引與重排序 (RAG Includes Chunking, Embeddings, Vector Indexing, and Reranking)【正確對應操作】(A) 切塊、嵌入、向量索引、檢索與重排序【誘答選項排除解析】• (B) 只檢查 GPU 風扇曲線：與引用來源不符。• (C) 只檢查容器映像標籤：與引用來源不符。• (D) 只檢查 HTTP 存取日誌時間戳：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】RAG 包含切塊、嵌入、向量索引與重排序 (RAG Includes Chunking, Embeddings, Vector Indexing, and Reranking)【正確對應操作】(A) 切塊、嵌入、向量索引、檢索與重新排序【誘答選項排除解析】• (B) 只調生成器 temperature，檢索到的區塊不變：與引用來源不符。• (C) 只調服務批次大小：與引用來源不符。• (D) 只調生成器的上下文窗口長度：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -232,39 +232,39 @@
         {
           "k": "A",
           "en": "Model packaging, accelerated inference, and compute-aware engine selection",
-          "zh": "模型封裝、加速推論，以及依運算能力選擇引擎"
+          "zh": "模型封裝、加速推論與依運算資源選擇引擎"
         },
         {
           "k": "B",
-          "en": "Only the rack elevation",
-          "zh": "只看機架立面"
+          "en": "Only the checkpoint filename",
+          "zh": "只看 checkpoint 檔名"
         },
         {
           "k": "C",
-          "en": "Only the coolant chemistry",
-          "zh": "只看冷卻液化學性質"
+          "en": "Only whether the container was pulled from a public registry",
+          "zh": "只看容器是否從公開映像庫拉取"
         },
         {
           "k": "D",
-          "en": "Only the login banner text",
-          "zh": "只看登入橫幅文字"
+          "en": "Only whether the model can run without a packaged inference engine",
+          "zh": "只看模型能否在沒有封裝推論引擎的情況下執行"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 模型封裝、加速推論，以及依運算能力選擇引擎】NIM 主題包含封裝、加速推論與依運算能力選擇。[EN] NIM topics include packaging, accelerated inference, and compute-aware selection.",
+      "explanation": "【正確答案：A — 模型封裝、加速推論與依運算資源選擇引擎】NIM 主題包含封裝、加速推論與依運算能力選擇。[EN] NIM topics include packaging, accelerated inference, and compute-aware selection.",
       "rationales": {
-        "A": "【正確 (A)：模型封裝、加速推論，以及依運算能力選擇引擎】NIM 主題包含封裝、加速推論與依運算能力選擇。[EN] NIM topics include packaging, accelerated inference, and compute-aware selection.",
-        "B": "【錯誤 (B)：只看機架立面】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只看冷卻液化學性質】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只看登入橫幅文字】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：模型封裝、加速推論與依運算資源選擇引擎】NIM 主題包含封裝、加速推論與依運算能力選擇。[EN] NIM topics include packaging, accelerated inference, and compute-aware selection.",
+        "B": "【錯誤 (B)：只看 checkpoint 檔名】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只看容器是否從公開映像庫拉取】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只看模型能否在沒有封裝推論引擎的情況下執行】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA NIM microservices: model packaging, accelerated inference, compute-aware selection, and differences from traditional model serving.\"【核心考點解析】NIM 主題包含封裝、加速推論與依運算能力選擇。",
       "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
-      "breakdown": "【題幹破題關鍵字】NIM 包含模型封裝、加速推論與依運算能力選擇 (NIM Includes Packaging, Accelerated Inference, and Compute-Aware Selection)【正確對應操作】(A) 模型封裝、加速推論，以及依運算能力選擇引擎【誘答選項排除解析】• (B) 只看機架立面：與引用來源不符。• (C) 只看冷卻液化學性質：與引用來源不符。• (D) 只看登入橫幅文字：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NIM 包含模型封裝、加速推論與依運算能力選擇 (NIM Includes Packaging, Accelerated Inference, and Compute-Aware Selection)【正確對應操作】(A) 模型封裝、加速推論與依運算資源選擇引擎【誘答選項排除解析】• (B) 只看 checkpoint 檔名：與引用來源不符。• (C) 只看容器是否從公開映像庫拉取：與引用來源不符。• (D) 只看模型能否在沒有封裝推論引擎的情況下執行：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -279,8 +279,8 @@
       "domain": "3.0 推論概念 (Inference Concepts)",
       "sub": "6.1 目前 NIM 推論引擎 (Current NIM Inference Engines)",
       "topic": "NIM LLM 2.x 封裝 vLLM 與 SGLang (NIM LLM 2.x Packages vLLM and SGLang)",
-      "qEn": "Which inference engines does the current NIM for LLM and VLM overview say are packaged, and how many engines are in one container image?",
-      "qZh": "目前的 NIM for LLM and VLM 概述指出封裝了哪些推論引擎？一個容器映像包含幾個引擎？",
+      "qEn": "Which inference engines does the current NIM for LLM and VLM release package, and how many engines are in one container image?",
+      "qZh": "目前的 NIM for LLM and VLM 發行版封裝哪些推論引擎？一個容器映像裡有幾個引擎？",
       "options": [
         {
           "k": "A",
@@ -342,18 +342,18 @@
         },
         {
           "k": "B",
-          "en": "Only the model download time",
-          "zh": "只看模型下載時間"
+          "en": "Inter-token latency after the first word has already appeared",
+          "zh": "第一個字出現之後的 token 間延遲"
         },
         {
           "k": "C",
-          "en": "Only the container image pull time",
-          "zh": "只看容器映像拉取時間"
+          "en": "Tokens per second after generation has started",
+          "zh": "開始生成之後的每秒 token 數"
         },
         {
           "k": "D",
-          "en": "Only the time to rotate the service certificate",
-          "zh": "只看服務憑證輪替時間"
+          "en": "End-to-end throughput of a finished batch",
+          "zh": "已完成批次的端到端吞吐量"
         }
       ],
       "answer": [
@@ -363,14 +363,14 @@
       "explanation": "【正確答案：A — Time to first token】Time to first token 衡量第一個生成 token 之前的等待。[EN] Time to first token measures the wait before the first generated token.",
       "rationales": {
         "A": "【正確 (A)：Time to first token】Time to first token 衡量第一個生成 token 之前的等待。[EN] Time to first token measures the wait before the first generated token.",
-        "B": "【錯誤 (B)：只看模型下載時間】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只看容器映像拉取時間】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只看服務憑證輪替時間】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：第一個字出現之後的 token 間延遲】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：開始生成之後的每秒 token 數】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：已完成批次的端到端吞吐量】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Performance measures: latency, throughput, time to first token, and load testing.\"【核心考點解析】Time to first token 衡量第一個生成 token 之前的等待。",
       "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
-      "breakdown": "【題幹破題關鍵字】效能衡量包含 TTFT (Performance Measures Include Time to First Token)【正確對應操作】(A) Time to first token【誘答選項排除解析】• (B) 只看模型下載時間：與引用來源不符。• (C) 只看容器映像拉取時間：與引用來源不符。• (D) 只看服務憑證輪替時間：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】效能衡量包含 TTFT (Performance Measures Include Time to First Token)【正確對應操作】(A) Time to first token【誘答選項排除解析】• (B) 第一個字出現之後的 token 間延遲：與引用來源不符。• (C) 開始生成之後的每秒 token 數：與引用來源不符。• (D) 已完成批次的端到端吞吐量：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -437,7 +437,7 @@
       "test": 1,
       "domain": "3.0 推論概念 (Inference Concepts)",
       "sub": "9.1 Dynamo 相容性 (Dynamo Compatibility)",
-      "topic": "Dynamo v1.8.0 需要 CUDA 13.0 與驅動 580.xx+ (Dynamo v1.8.0 Needs CUDA 13.0 and Driver 580.xx+)",
+      "topic": "Dynamo v1.8.0 的 vLLM 0.35.0 需要 CUDA 13.2 與驅動 580.xx+ (Dynamo v1.8.0 vLLM 0.35.0 Needs CUDA 13.2 and Driver 580.xx+)",
       "qEn": "A Dynamo v1.8.0 GA deployment is using the vLLM 0.35.0 backend. Which CUDA toolkit and minimum driver does that backend require?",
       "qZh": "一個 Dynamo v1.8.0 GA 部署使用 vLLM 0.35.0 backend。該 backend 需要哪一組 CUDA toolkit 與最低驅動？",
       "options": [
@@ -476,7 +476,7 @@
       "evidence": "【官方解答核心依據 (Official Rationale)】\"CUDA 13.2 Driver 580.xx+\"【核心考點解析】v1.8.0 對照表為 vLLM 0.35.0 列出 CUDA 13.2 與驅動 580.xx+。SGLang 列為 CUDA 13.0，TensorRT-LLM 列為 CUDA 13.4，因此 Dynamo 並非所有 backend 共用同一個 CUDA toolkit。",
       "source": "【官方文件名稱】NVIDIA Dynamo Compatibility【官方文件網址】https://docs.nvidia.com/dynamo/reference/compatibility【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/dynamo/reference/compatibility",
-      "breakdown": "【題幹破題關鍵字】Dynamo v1.8.0 需要 CUDA 13.0 與驅動 580.xx+ (Dynamo v1.8.0 Needs CUDA 13.0 and Driver 580.xx+)【正確對應操作】(C) CUDA 13.2 與驅動 580.xx+【誘答選項排除解析】• (A) CUDA 13.0 與驅動 580.xx+：與引用來源不符。• (B) CUDA 13.4 與驅動 580.xx+：與引用來源不符。• (D) CUDA 12.4 與驅動 550.xx+：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Dynamo v1.8.0 的 vLLM 0.35.0 需要 CUDA 13.2 與驅動 580.xx+ (Dynamo v1.8.0 vLLM 0.35.0 Needs CUDA 13.2 and Driver 580.xx+)【正確對應操作】(C) CUDA 13.2 與驅動 580.xx+【誘答選項排除解析】• (A) CUDA 13.0 與驅動 580.xx+：與引用來源不符。• (B) CUDA 13.4 與驅動 580.xx+：與引用來源不符。• (D) CUDA 12.4 與驅動 550.xx+：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -501,35 +501,35 @@
         },
         {
           "k": "B",
-          "en": "Only a static CAD screenshot",
-          "zh": "只有靜態 CAD 截圖"
+          "en": "Only a static CAD screenshot, with no simulator",
+          "zh": "只有靜態 CAD 截圖，沒有模擬器"
         },
         {
           "k": "C",
-          "en": "Only a cluster job queue",
-          "zh": "只有叢集工作佇列"
+          "en": "Only an offline policy log, with no digital twin",
+          "zh": "只有離線策略日誌，沒有數位雙生"
         },
         {
           "k": "D",
-          "en": "Only an LLM tokenizer",
-          "zh": "只有 LLM tokenizer"
+          "en": "Only a rendered video of the real robot, with no simulated scene",
+          "zh": "只有真實機器人的渲染影片，沒有模擬場景"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — NVIDIA Omniverse 與 NVIDIA Isaac Sim】機器人模擬與數位雙生使用 Omniverse 與 Isaac Sim。[EN] Robotics simulation and digital twins use Omniverse and Isaac Sim.",
+      "explanation": "【正確答案：A — NVIDIA Omniverse 與 NVIDIA Isaac Sim】模擬與數位雙生工作使用 Omniverse 與 Isaac Sim。[EN] Simulation and digital-twin work uses Omniverse and Isaac Sim.",
       "rationales": {
-        "A": "【正確 (A)：NVIDIA Omniverse 與 NVIDIA Isaac Sim】機器人模擬與數位雙生使用 Omniverse 與 Isaac Sim。[EN] Robotics simulation and digital twins use Omniverse and Isaac Sim.",
-        "B": "【錯誤 (B)：只有靜態 CAD 截圖】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有叢集工作佇列】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有 LLM tokenizer】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：NVIDIA Omniverse 與 NVIDIA Isaac Sim】模擬與數位雙生工作使用 Omniverse 與 Isaac Sim。[EN] Simulation and digital-twin work uses Omniverse and Isaac Sim.",
+        "B": "【錯誤 (B)：只有靜態 CAD 截圖，沒有模擬器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有離線策略日誌，沒有數位雙生】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有真實機器人的渲染影片，沒有模擬場景】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Simulation and digital twins for robotics: NVIDIA Omniverse, NVIDIA Isaac Sim, synthetic data, domain randomization, the sim-to-real gap, and the sim-to-real flywheel.\"【核心考點解析】機器人模擬與數位雙生使用 Omniverse 與 Isaac Sim。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Simulation and digital twins, including NVIDIA Omniverse and NVIDIA Isaac Sim.\"【核心考點解析】模擬與數位雙生工作使用 Omniverse 與 Isaac Sim。",
       "source": "【官方文件名稱】NVIDIA AI Model and Application Development Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/【題目資訊】認證代號：NCA-AMAD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
-      "breakdown": "【題幹破題關鍵字】模擬與數位雙生包含 Omniverse 與 Isaac Sim (Simulation and Digital Twins Include Omniverse and Isaac Sim)【正確對應操作】(A) NVIDIA Omniverse 與 NVIDIA Isaac Sim【誘答選項排除解析】• (B) 只有靜態 CAD 截圖：與引用來源不符。• (C) 只有叢集工作佇列：與引用來源不符。• (D) 只有 LLM tokenizer：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】模擬與數位雙生包含 Omniverse 與 Isaac Sim (Simulation and Digital Twins Include Omniverse and Isaac Sim)【正確對應操作】(A) NVIDIA Omniverse 與 NVIDIA Isaac Sim【誘答選項排除解析】• (B) 只有靜態 CAD 截圖，沒有模擬器：與引用來源不符。• (C) 只有離線策略日誌，沒有數位雙生：與引用來源不符。• (D) 只有真實機器人的渲染影片，沒有模擬場景：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

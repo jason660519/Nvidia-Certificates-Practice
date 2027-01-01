@@ -14,8 +14,8 @@
       "domain": "8.0 模型部署 (Model Deployment)",
       "sub": "8.1 目前 Triton 與 TensorRT-LLM 服務方式 (Current Triton and TensorRT-LLM Serving)",
       "topic": "PyTorch backend 可直接服務 Hugging Face 模型 (PyTorch Backend Serves Hugging Face Models Directly)",
-      "qEn": "According to the current Triton LLM guide, what can the TensorRT-LLM PyTorch backend do?",
-      "qZh": "根據目前的 Triton LLM 指南，TensorRT-LLM PyTorch backend 能做什麼？",
+      "qEn": "What can the TensorRT-LLM PyTorch backend do for supported Hugging Face models?",
+      "qZh": "TensorRT-LLM PyTorch backend 對受支援的 Hugging Face 模型能做什麼？",
       "options": [
         {
           "k": "A",
@@ -67,13 +67,13 @@
       "domain": "8.0 模型部署 (Model Deployment)",
       "sub": "8.1 目前 Triton 與 TensorRT-LLM 服務方式 (Current Triton and TensorRT-LLM Serving)",
       "topic": "舊版 trtllm-build 流程已棄用 (Legacy trtllm-build Workflow Is Deprecated)",
-      "qEn": "What does the Triton LLM guide say about the legacy convert_checkpoint.py + trtllm-build workflow?",
-      "qZh": "Triton LLM 指南如何描述舊版 convert_checkpoint.py + trtllm-build 流程？",
+      "qEn": "What is the status of the legacy convert_checkpoint.py + trtllm-build workflow?",
+      "qZh": "舊版 convert_checkpoint.py + trtllm-build 工作流程目前是什麼狀態？",
       "options": [
         {
           "k": "A",
           "en": "It is the only supported path and is newly recommended",
-          "zh": "它是唯一支援路徑，而且是新的建議做法"
+          "zh": "它是唯一支援的路徑，而且是新推薦做法"
         },
         {
           "k": "B",
@@ -83,12 +83,12 @@
         {
           "k": "C",
           "en": "It is required to start Triton HTTP on port 8000",
-          "zh": "啟動 Triton HTTP 連接埠 8000 時必須使用它"
+          "zh": "啟動 Triton HTTP 連接埠 8000 需要它"
         },
         {
           "k": "D",
-          "en": "It is an OpenUSD composition arc",
-          "zh": "它是 OpenUSD 組合弧"
+          "en": "It is the required first step before the PyTorch backend can serve a model",
+          "zh": "PyTorch backend 服務模型之前必須先走這一步"
         }
       ],
       "answer": [
@@ -97,15 +97,15 @@
       "type": "single",
       "explanation": "【正確答案：B — 它已棄用，並正從 TensorRT-LLM 移除】指南指出 convert_checkpoint.py 與 trtllm-build 流程已棄用。[EN] The guide says the convert_checkpoint.py and trtllm-build workflow is deprecated.",
       "rationales": {
-        "A": "【錯誤 (A)：它是唯一支援路徑，而且是新的建議做法】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【錯誤 (A)：它是唯一支援的路徑，而且是新推薦做法】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "B": "【正確 (B)：它已棄用，並正從 TensorRT-LLM 移除】指南指出 convert_checkpoint.py 與 trtllm-build 流程已棄用。[EN] The guide says the convert_checkpoint.py and trtllm-build workflow is deprecated.",
-        "C": "【錯誤 (C)：啟動 Triton HTTP 連接埠 8000 時必須使用它】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：它是 OpenUSD 組合弧】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：啟動 Triton HTTP 連接埠 8000 需要它】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：PyTorch backend 服務模型之前必須先走這一步】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"The legacy TensorRT engine-build workflow (convert_checkpoint.py + trtllm-build and the inflight_batcher_llm ensemble model layout) is deprecated and is being removed from TensorRT-LLM.\"【核心考點解析】指南指出 convert_checkpoint.py 與 trtllm-build 流程已棄用。",
       "source": "【官方文件名稱】Deploying an LLM with Triton and TRT-LLM【官方文件網址】https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html",
-      "breakdown": "【題幹破題關鍵字】舊版 trtllm-build 流程已棄用 (Legacy trtllm-build Workflow Is Deprecated)【正確對應操作】(B) 它已棄用，並正從 TensorRT-LLM 移除【誘答選項排除解析】• (A) 它是唯一支援路徑，而且是新的建議做法：與引用來源不符。• (C) 啟動 Triton HTTP 連接埠 8000 時必須使用它：與引用來源不符。• (D) 它是 OpenUSD 組合弧：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】舊版 trtllm-build 流程已棄用 (Legacy trtllm-build Workflow Is Deprecated)【正確對應操作】(B) 它已棄用，並正從 TensorRT-LLM 移除【誘答選項排除解析】• (A) 它是唯一支援的路徑，而且是新推薦做法：與引用來源不符。• (C) 啟動 Triton HTTP 連接埠 8000 需要它：與引用來源不符。• (D) PyTorch backend 服務模型之前必須先走這一步：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -120,8 +120,8 @@
       "domain": "8.0 模型部署 (Model Deployment)",
       "sub": "8.2 Triton 服務連接埠 (Triton Service Ports)",
       "topic": "Triton HTTP 8000、gRPC 8001、metrics 8002 (Triton HTTP 8000, gRPC 8001, Metrics 8002)",
-      "qEn": "When the Triton LLM guide shows a ready server, which ports are used for HTTP, gRPC, and metrics?",
-      "qZh": "當 Triton LLM 指南顯示伺服器就緒時，HTTP、gRPC 與 metrics 分別使用哪些連接埠？",
+      "qEn": "When a Triton LLM server is ready, which ports serve HTTP, gRPC, and metrics?",
+      "qZh": "Triton LLM 伺服器就緒時，HTTP、gRPC 與 metrics 分別使用哪些連接埠？",
       "options": [
         {
           "k": "A",
@@ -183,18 +183,18 @@
         },
         {
           "k": "B",
-          "en": "Only a cluster scheduler",
-          "zh": "只有叢集排程器"
+          "en": "Only a tokenizer, with no engine build",
+          "zh": "只有 tokenizer，不建置 engine"
         },
         {
           "k": "C",
-          "en": "Only an InfiniBand subnet manager",
-          "zh": "只有 InfiniBand 子網管理器"
+          "en": "Only a checkpoint converter, with no inference optimizations",
+          "zh": "只有 checkpoint 轉換器，沒有推論最佳化"
         },
         {
           "k": "D",
-          "en": "Only a USD composition engine",
-          "zh": "只有 USD 組合引擎"
+          "en": "Only a serving port configuration, with no model definition API",
+          "zh": "只有服務連接埠設定，沒有模型定義 API"
         }
       ],
       "answer": [
@@ -204,14 +204,14 @@
       "explanation": "【正確答案：A — 用來定義 LLM，並建置具推論最佳化的 TensorRT engine 的 Python API】TensorRT-LLM 提供 Python API，用來定義 LLM 並建置最佳化的 TensorRT engine。[EN] TensorRT-LLM provides a Python API to define LLMs and build optimized TensorRT engines.",
       "rationales": {
         "A": "【正確 (A)：用來定義 LLM，並建置具推論最佳化的 TensorRT engine 的 Python API】TensorRT-LLM 提供 Python API，用來定義 LLM 並建置最佳化的 TensorRT engine。[EN] TensorRT-LLM provides a Python API to define LLMs and build optimized TensorRT engines.",
-        "B": "【錯誤 (B)：只有叢集排程器】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有 InfiniBand 子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有 USD 組合引擎】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有 tokenizer，不建置 engine】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 checkpoint 轉換器，沒有推論最佳化】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有服務連接埠設定，沒有模型定義 API】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA TensorRT-LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and build NVIDIA TensorRT engines that contain state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.\"【核心考點解析】TensorRT-LLM 提供 Python API，用來定義 LLM 並建置最佳化的 TensorRT engine。",
       "source": "【官方文件名稱】NVIDIA TensorRT-LLM【官方文件網址】https://docs.nvidia.com/tensorrt-llm/index.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/tensorrt-llm/index.html",
-      "breakdown": "【題幹破題關鍵字】TensorRT-LLM 提供 Python API 定義 LLM (TensorRT-LLM Provides a Python API to Define LLMs)【正確對應操作】(A) 用來定義 LLM，並建置具推論最佳化的 TensorRT engine 的 Python API【誘答選項排除解析】• (B) 只有叢集排程器：與引用來源不符。• (C) 只有 InfiniBand 子網管理器：與引用來源不符。• (D) 只有 USD 組合引擎：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】TensorRT-LLM 提供 Python API 定義 LLM (TensorRT-LLM Provides a Python API to Define LLMs)【正確對應操作】(A) 用來定義 LLM，並建置具推論最佳化的 TensorRT engine 的 Python API【誘答選項排除解析】• (B) 只有 tokenizer，不建置 engine：與引用來源不符。• (C) 只有 checkpoint 轉換器，沒有推論最佳化：與引用來源不符。• (D) 只有服務連接埠設定，沒有模型定義 API：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -278,7 +278,7 @@
       "test": 1,
       "domain": "2.0 提示工程 (Prompt Engineering)",
       "sub": "2.1 提示工程考試權重 (Prompt Engineering Exam Weight)",
-      "topic": "NCP-GENL 藍圖將 Prompt Engineering 列為 13% (NCP-GENL Blueprint Lists Prompt Engineering at 13%)",
+      "topic": "Chain-of-thought 把多步驟問題拆成推理步驟 (Chain-of-Thought Breaks a Multi-Step Problem into Reasoning Steps)",
       "qEn": "A multi-step math question is answered incorrectly when the model replies immediately. Which prompting method asks the model to break the problem into reasoning steps?",
       "qZh": "模型立刻作答時，多步驟數學題答錯。哪一種提示方法要求模型把問題拆成推理步驟？",
       "options": [
@@ -289,18 +289,18 @@
         },
         {
           "k": "B",
-          "en": "Raising the GPU power limit only",
-          "zh": "只提高 GPU 功率上限"
+          "en": "Answering immediately with no intermediate steps",
+          "zh": "不經過中間步驟，立刻作答"
         },
         {
           "k": "C",
-          "en": "Disabling the tokenizer",
-          "zh": "停用 tokenizer"
+          "en": "Raising the decoding temperature only",
+          "zh": "只提高解碼 temperature"
         },
         {
           "k": "D",
-          "en": "Serving the prompt with no model weights loaded",
-          "zh": "在未載入模型權重的情況下提供提示"
+          "en": "Shortening the prompt so the model skips the reasoning",
+          "zh": "縮短提示，讓模型略過推理"
         }
       ],
       "answer": [
@@ -310,14 +310,14 @@
       "explanation": "【正確答案：A — Chain-of-thought 推理】Chain-of-thought 提示把多步驟問題拆成推理步驟。[EN] Chain-of-thought prompting breaks a multi-step problem into reasoning steps.",
       "rationales": {
         "A": "【正確 (A)：Chain-of-thought 推理】Chain-of-thought 提示把多步驟問題拆成推理步驟。[EN] Chain-of-thought prompting breaks a multi-step problem into reasoning steps.",
-        "B": "【錯誤 (B)：只提高 GPU 功率上限】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：停用 tokenizer】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：在未載入模型權重的情況下提供提示】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：不經過中間步驟，立刻作答】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只提高解碼 temperature】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：縮短提示，讓模型略過推理】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"chain-of-thought reasoning is a prompt engineering technique that helps LLMs improve their performance on multi-step tasks. It involves breaking a problem down into simpler steps\"【核心考點解析】Chain-of-thought 提示把多步驟問題拆成推理步驟。",
       "source": "【官方文件名稱】NVIDIA Technical Blog: Mastering LLM Techniques, Customization【官方文件網址】https://developer.nvidia.com/blog/selecting-large-language-model-customization-techniques/【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://developer.nvidia.com/blog/selecting-large-language-model-customization-techniques/",
-      "breakdown": "【題幹破題關鍵字】NCP-GENL 藍圖將 Prompt Engineering 列為 13% (NCP-GENL Blueprint Lists Prompt Engineering at 13%)【正確對應操作】(A) Chain-of-thought 推理【誘答選項排除解析】• (B) 只提高 GPU 功率上限：與引用來源不符。• (C) 停用 tokenizer：與引用來源不符。• (D) 在未載入模型權重的情況下提供提示：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Chain-of-thought 把多步驟問題拆成推理步驟 (Chain-of-Thought Breaks a Multi-Step Problem into Reasoning Steps)【正確對應操作】(A) Chain-of-thought 推理【誘答選項排除解析】• (B) 不經過中間步驟，立刻作答：與引用來源不符。• (C) 只提高解碼 temperature：與引用來源不符。• (D) 縮短提示，讓模型略過推理：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -337,40 +337,40 @@
       "options": [
         {
           "k": "A",
-          "en": "To flash BlueField firmware",
-          "zh": "刷新 BlueField 韌體"
+          "en": "To store model weights in .co files",
+          "zh": "用 .co 檔儲存模型權重"
         },
         {
           "k": "B",
           "en": "To define guardrails flows in .co files",
-          "zh": "在 .co 檔中定義 guardrails flow"
+          "zh": "用 .co 檔定義護欄流程"
         },
         {
           "k": "C",
-          "en": "To partition GPUs with MIG",
-          "zh": "以 MIG 分割 GPU"
+          "en": "To configure the Triton model repository",
+          "zh": "設定 Triton model repository"
         },
         {
           "k": "D",
-          "en": "To configure InfiniBand PKeys",
-          "zh": "設定 InfiniBand PKey"
+          "en": "To write CUDA kernels for the guardrails runtime",
+          "zh": "為護欄 runtime 撰寫 CUDA kernel"
         }
       ],
       "answer": [
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — 在 .co 檔中定義 guardrails flow】Colang 用來在 .co 檔中定義 guardrails flow。[EN] Colang is used to define guardrails flows in .co files.",
+      "explanation": "【正確答案：B — 用 .co 檔定義護欄流程】Colang 用來在 .co 檔中定義 guardrails flow。[EN] Colang is used to define guardrails flows in .co files.",
       "rationales": {
-        "A": "【錯誤 (A)：刷新 BlueField 韌體】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：在 .co 檔中定義 guardrails flow】Colang 用來在 .co 檔中定義 guardrails flow。[EN] Colang is used to define guardrails flows in .co files.",
-        "C": "【錯誤 (C)：以 MIG 分割 GPU】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：設定 InfiniBand PKey】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【錯誤 (A)：用 .co 檔儲存模型權重】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：用 .co 檔定義護欄流程】Colang 用來在 .co 檔中定義 guardrails flow。[EN] Colang is used to define guardrails flows in .co files.",
+        "C": "【錯誤 (C)：設定 Triton model repository】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：為護欄 runtime 撰寫 CUDA kernel】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Colang is an event-driven interaction modeling language that is interpreted by a Python runtime. This section describes how to use Colang to define guardrails flows in .co files.\"【核心考點解析】Colang 用來在 .co 檔中定義 guardrails flow。",
       "source": "【官方文件名稱】NVIDIA NeMo Guardrails Colang Guide【官方文件網址】https://docs.nvidia.com/nemo/guardrails/configure-guardrails/colang【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/nemo/guardrails/configure-guardrails/colang",
-      "breakdown": "【題幹破題關鍵字】Colang 以 .co 檔定義 guardrails flow (Colang Defines Guardrail Flows in .co Files)【正確對應操作】(B) 在 .co 檔中定義 guardrails flow【誘答選項排除解析】• (A) 刷新 BlueField 韌體：與引用來源不符。• (C) 以 MIG 分割 GPU：與引用來源不符。• (D) 設定 InfiniBand PKey：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Colang 以 .co 檔定義 guardrails flow (Colang Defines Guardrail Flows in .co Files)【正確對應操作】(B) 用 .co 檔定義護欄流程【誘答選項排除解析】• (A) 用 .co 檔儲存模型權重：與引用來源不符。• (C) 設定 Triton model repository：與引用來源不符。• (D) 為護欄 runtime 撰寫 CUDA kernel：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -391,7 +391,7 @@
         {
           "k": "A",
           "en": "tensor_parallel_size only",
-          "zh": "僅 tensor_parallel_size"
+          "zh": "只有 tensor_parallel_size"
         },
         {
           "k": "B",
@@ -400,13 +400,13 @@
         },
         {
           "k": "C",
-          "en": "nvidia-smi -mig 1",
-          "zh": "nvidia-smi -mig 1"
+          "en": "max_batch_size only",
+          "zh": "只有 max_batch_size"
         },
         {
           "k": "D",
-          "en": "CUDA_VISIBLE_DEVICES",
-          "zh": "CUDA_VISIBLE_DEVICES"
+          "en": "tokenizer_dir only",
+          "zh": "只有 tokenizer_dir"
         }
       ],
       "answer": [
@@ -415,15 +415,15 @@
       "type": "single",
       "explanation": "【正確答案：B — kv_cache_config.free_gpu_memory_fraction】範例 model.yaml 將 kv_cache_config.free_gpu_memory_fraction 設為 0.7。[EN] The example model.yaml sets kv_cache_config.free_gpu_memory_fraction to 0.7.",
       "rationales": {
-        "A": "【錯誤 (A)：僅 tensor_parallel_size】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【錯誤 (A)：只有 tensor_parallel_size】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "B": "【正確 (B)：kv_cache_config.free_gpu_memory_fraction】範例 model.yaml 將 kv_cache_config.free_gpu_memory_fraction 設為 0.7。[EN] The example model.yaml sets kv_cache_config.free_gpu_memory_fraction to 0.7.",
-        "C": "【錯誤 (C)：nvidia-smi -mig 1】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：CUDA_VISIBLE_DEVICES】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：只有 max_batch_size】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有 tokenizer_dir】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"free_gpu_memory_fraction: 0.7\"【核心考點解析】範例 model.yaml 將 kv_cache_config.free_gpu_memory_fraction 設為 0.7。",
       "source": "【官方文件名稱】Deploying an LLM with Triton and TRT-LLM【官方文件網址】https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html",
-      "breakdown": "【題幹破題關鍵字】model.yaml 以 free_gpu_memory_fraction 設定 KV cache (model.yaml Sets KV Cache with free_gpu_memory_fraction)【正確對應操作】(B) kv_cache_config.free_gpu_memory_fraction【誘答選項排除解析】• (A) 僅 tensor_parallel_size：與引用來源不符。• (C) nvidia-smi -mig 1：與引用來源不符。• (D) CUDA_VISIBLE_DEVICES：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】model.yaml 以 free_gpu_memory_fraction 設定 KV cache (model.yaml Sets KV Cache with free_gpu_memory_fraction)【正確對應操作】(B) kv_cache_config.free_gpu_memory_fraction【誘答選項排除解析】• (A) 只有 tensor_parallel_size：與引用來源不符。• (C) 只有 max_batch_size：與引用來源不符。• (D) 只有 tokenizer_dir：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -438,45 +438,45 @@
       "domain": "8.0 模型部署 (Model Deployment)",
       "sub": "8.5 串流回應 (Streaming Responses)",
       "topic": "串流需要 decoupled 模式 (Streaming Requires Decoupled Mode)",
-      "qEn": "What does the Triton LLM guide require before streaming responses?",
-      "qZh": "Triton LLM 指南在串流回應之前要求什麼？",
+      "qEn": "What must be set before Triton can stream LLM responses?",
+      "qZh": "Triton 要串流 LLM 回應之前，必須設定什麼？",
       "options": [
         {
           "k": "A",
           "en": "Streaming requires decoupled mode",
-          "zh": "串流需要 decoupled 模式"
+          "zh": "串流需要 decoupled mode"
         },
         {
           "k": "B",
-          "en": "Streaming requires disabling the GPU",
-          "zh": "串流需要停用 GPU"
+          "en": "Streaming requires the coupled default mode",
+          "zh": "串流需要預設的 coupled 模式"
         },
         {
           "k": "C",
           "en": "Streaming requires compiling with trtllm-build",
-          "zh": "串流需要以 trtllm-build 編譯"
+          "zh": "串流需要用 trtllm-build 編譯"
         },
         {
           "k": "D",
-          "en": "Streaming requires an OpenUSD stage",
-          "zh": "串流需要 OpenUSD stage"
+          "en": "Streaming requires disabling the KV cache",
+          "zh": "串流需要停用 KV cache"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 串流需要 decoupled 模式】指南指出串流需要 decoupled 模式。[EN] The guide says streaming requires decoupled mode.",
+      "explanation": "【正確答案：A — 串流需要 decoupled mode】指南指出串流需要 decoupled 模式。[EN] The guide says streaming requires decoupled mode.",
       "rationales": {
-        "A": "【正確 (A)：串流需要 decoupled 模式】指南指出串流需要 decoupled 模式。[EN] The guide says streaming requires decoupled mode.",
-        "B": "【錯誤 (B)：串流需要停用 GPU】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：串流需要以 trtllm-build 編譯】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：串流需要 OpenUSD stage】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：串流需要 decoupled mode】指南指出串流需要 decoupled 模式。[EN] The guide says streaming requires decoupled mode.",
+        "B": "【錯誤 (B)：串流需要預設的 coupled 模式】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：串流需要用 trtllm-build 編譯】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：串流需要停用 KV cache】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Streaming requires decoupled mode. Set it in model.yaml.\"【核心考點解析】指南指出串流需要 decoupled 模式。",
       "source": "【官方文件名稱】Deploying an LLM with Triton and TRT-LLM【官方文件網址】https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html",
-      "breakdown": "【題幹破題關鍵字】串流需要 decoupled 模式 (Streaming Requires Decoupled Mode)【正確對應操作】(A) 串流需要 decoupled 模式【誘答選項排除解析】• (B) 串流需要停用 GPU：與引用來源不符。• (C) 串流需要以 trtllm-build 編譯：與引用來源不符。• (D) 串流需要 OpenUSD stage：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】串流需要 decoupled 模式 (Streaming Requires Decoupled Mode)【正確對應操作】(A) 串流需要 decoupled mode【誘答選項排除解析】• (B) 串流需要預設的 coupled 模式：與引用來源不符。• (C) 串流需要用 trtllm-build 編譯：與引用來源不符。• (D) 串流需要停用 KV cache：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -491,13 +491,13 @@
       "domain": "7.0 GPU 加速與最佳化 (GPU Acceleration and Optimization)",
       "sub": "7.1 CUDA 13 相容性 (CUDA 13 Compatibility)",
       "topic": "既有 CUDA 13.x 應用可在驅動 >=580 執行 (Existing CUDA 13.x Apps Run on Drivers >=580)",
-      "qEn": "According to the CUDA 13.5 Update 1 notes, on which drivers can existing CUDA 13.x applications run under minor version compatibility?",
-      "qZh": "根據 CUDA 13.5 Update 1 說明，既有 CUDA 13.x 應用在次版本相容性下可在哪些驅動上執行？",
+      "qEn": "On which drivers can existing CUDA 13.x applications run under minor version compatibility?",
+      "qZh": "在 minor version compatibility 下，既有的 CUDA 13.x 應用程式可以在哪些驅動上執行？",
       "options": [
         {
           "k": "A",
           "en": "Only drivers older than R450",
-          "zh": "僅早於 R450 的驅動"
+          "zh": "只有舊於 R450 的驅動"
         },
         {
           "k": "B",
@@ -506,13 +506,13 @@
         },
         {
           "k": "C",
-          "en": "Only Windows display drivers with no CUDA support",
-          "zh": "僅不支援 CUDA 的 Windows 顯示驅動"
+          "en": "Only the driver that exactly matches the CUDA toolkit minor version",
+          "zh": "只有與 CUDA toolkit 次版本完全相符的驅動"
         },
         {
           "k": "D",
-          "en": "No driver at all",
-          "zh": "完全不需要驅動"
+          "en": "Only drivers newer than R620, with R580 unsupported",
+          "zh": "只有新於 R620 的驅動，不支援 R580"
         }
       ],
       "answer": [
@@ -521,15 +521,15 @@
       "type": "single",
       "explanation": "【正確答案：B — 驅動 >=580】既有 CUDA 13.x 應用在次版本相容性下可在 580 或更新的驅動上執行。[EN] Existing CUDA 13.x applications run on drivers 580 or later under minor version compatibility.",
       "rationales": {
-        "A": "【錯誤 (A)：僅早於 R450 的驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【錯誤 (A)：只有舊於 R450 的驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "B": "【正確 (B)：驅動 >=580】既有 CUDA 13.x 應用在次版本相容性下可在 580 或更新的驅動上執行。[EN] Existing CUDA 13.x applications run on drivers 580 or later under minor version compatibility.",
-        "C": "【錯誤 (C)：僅不支援 CUDA 的 Windows 顯示驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：完全不需要驅動】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：只有與 CUDA toolkit 次版本完全相符的驅動】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有新於 R620 的驅動，不支援 R580】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Existing CUDA 13.x applications run on drivers >=580 under CUDA minor version compatibility.\"【核心考點解析】既有 CUDA 13.x 應用在次版本相容性下可在 580 或更新的驅動上執行。",
       "source": "【官方文件名稱】CUDA Toolkit 13.5 Update 1 Release Notes【官方文件網址】https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/",
-      "breakdown": "【題幹破題關鍵字】既有 CUDA 13.x 應用可在驅動 >=580 執行 (Existing CUDA 13.x Apps Run on Drivers >=580)【正確對應操作】(B) 驅動 >=580【誘答選項排除解析】• (A) 僅早於 R450 的驅動：與引用來源不符。• (C) 僅不支援 CUDA 的 Windows 顯示驅動：與引用來源不符。• (D) 完全不需要驅動：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】既有 CUDA 13.x 應用可在驅動 >=580 執行 (Existing CUDA 13.x Apps Run on Drivers >=580)【正確對應操作】(B) 驅動 >=580【誘答選項排除解析】• (A) 只有舊於 R450 的驅動：與引用來源不符。• (C) 只有與 CUDA toolkit 次版本完全相符的驅動：與引用來源不符。• (D) 只有新於 R620 的驅動，不支援 R580：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -559,13 +559,13 @@
         },
         {
           "k": "C",
-          "en": "Only the GPU boost clock",
-          "zh": "只有 GPU boost clock"
+          "en": "Only a recurrent hidden state, with no token-to-token weighting",
+          "zh": "只有遞迴隱藏狀態，沒有 token 對 token 的加權"
         },
         {
           "k": "D",
-          "en": "Only the InfiniBand LID",
-          "zh": "只有 InfiniBand LID"
+          "en": "Only positional encodings, with no attention weights",
+          "zh": "只有位置編碼，沒有注意力權重"
         }
       ],
       "answer": [
@@ -576,13 +576,13 @@
       "rationales": {
         "A": "【正確 (A)：注意力，用來捕捉 token 之間的相關性與依賴】Transformer 模型使用注意力來捕捉 token 關係。[EN] Transformer models use attention to capture token relationships.",
         "B": "【錯誤 (B)：只有固定的詞袋計數，token 之間沒有互動】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有 GPU boost clock】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有 InfiniBand LID】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：只有遞迴隱藏狀態，沒有 token 對 token 的加權】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有位置編碼，沒有注意力權重】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"The core idea behind Transformer models is the attention mechanism\"【核心考點解析】Transformer 模型使用注意力來捕捉 token 關係。",
       "source": "【官方文件名稱】NVIDIA Transformer Engine Attention【官方文件網址】https://docs.nvidia.com/deeplearning/transformer-engine/examples/attention/attention.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/deeplearning/transformer-engine/examples/attention/attention.html",
-      "breakdown": "【題幹破題關鍵字】Transformer 的核心是注意力機制 (The Core of a Transformer Is the Attention Mechanism)【正確對應操作】(A) 注意力，用來捕捉 token 之間的相關性與依賴【誘答選項排除解析】• (B) 只有固定的詞袋計數，token 之間沒有互動：與引用來源不符。• (C) 只有 GPU boost clock：與引用來源不符。• (D) 只有 InfiniBand LID：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Transformer 的核心是注意力機制 (The Core of a Transformer Is the Attention Mechanism)【正確對應操作】(A) 注意力，用來捕捉 token 之間的相關性與依賴【誘答選項排除解析】• (B) 只有固定的詞袋計數，token 之間沒有互動：與引用來源不符。• (C) 只有遞迴隱藏狀態，沒有 token 對 token 的加權：與引用來源不符。• (D) 只有位置編碼，沒有注意力權重：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -607,8 +607,8 @@
         },
         {
           "k": "B",
-          "en": "It assigns each sentence an InfiniBand PKey",
-          "zh": "它為每個句子指派 InfiniBand PKey"
+          "en": "It keeps each document as one unsplit string with no vocabulary",
+          "zh": "它把每份文件保留成未切分的字串，不建立詞彙表"
         },
         {
           "k": "C",
@@ -628,14 +628,14 @@
       "explanation": "【正確答案：A — 它把文字切成 token，並把這些 token 對應到數值 ID】斷詞把文字切成用來建立詞彙表的 token。[EN] Tokenization splits text into tokens used to build a vocabulary.",
       "rationales": {
         "A": "【正確 (A)：它把文字切成 token，並把這些 token 對應到數值 ID】斷詞把文字切成用來建立詞彙表的 token。[EN] Tokenization splits text into tokens used to build a vocabulary.",
-        "B": "【錯誤 (B)：它為每個句子指派 InfiniBand PKey】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：它把每份文件保留成未切分的字串，不建立詞彙表】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "C": "【錯誤 (C)：它只把語料存成校驗和】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：它略過詞彙表，只在原始位元組上訓練】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Tokenization is the first step to building a model, which involves splitting text into smaller units called tokens that become the basic building blocks for LLMs. These extracted tokens are used to build a vocabulary index mapping tokens to numeric IDs\"【核心考點解析】斷詞把文字切成用來建立詞彙表的 token。",
       "source": "【官方文件名稱】NVIDIA Technical Blog: Mastering LLM Techniques, Training【官方文件網址】https://developer.nvidia.com/blog/mastering-llm-techniques-training/【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://developer.nvidia.com/blog/mastering-llm-techniques-training/",
-      "breakdown": "【題幹破題關鍵字】斷詞把文字切成 token (Tokenization Splits Text into Tokens)【正確對應操作】(A) 它把文字切成 token，並把這些 token 對應到數值 ID【誘答選項排除解析】• (B) 它為每個句子指派 InfiniBand PKey：與引用來源不符。• (C) 它只把語料存成校驗和：與引用來源不符。• (D) 它略過詞彙表，只在原始位元組上訓練：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】斷詞把文字切成 token (Tokenization Splits Text into Tokens)【正確對應操作】(A) 它把文字切成 token，並把這些 token 對應到數值 ID【誘答選項排除解析】• (B) 它把每份文件保留成未切分的字串，不建立詞彙表：與引用來源不符。• (C) 它只把語料存成校驗和：與引用來源不符。• (D) 它略過詞彙表，只在原始位元組上訓練：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -665,13 +665,13 @@
         },
         {
           "k": "C",
-          "en": "Only the serving port and the container tag",
-          "zh": "只有服務連接埠與容器標籤"
+          "en": "Only the tokenizer vocabulary, with the base weights and adapters unchanged",
+          "zh": "只有 tokenizer 詞彙表，基礎權重與 adapter 都不變"
         },
         {
           "k": "D",
-          "en": "Only the cluster scheduler configuration",
-          "zh": "只有叢集排程器設定"
+          "en": "Only the prompt template, with no trained adapter parameters",
+          "zh": "只有提示範本，沒有訓練 adapter 參數"
         }
       ],
       "answer": [
@@ -682,13 +682,13 @@
       "rationales": {
         "A": "【正確 (A)：插入基礎模型的一小組 adapter 參數】PEFT 凍結基礎權重並訓練 adapter。不要使用內容錯置的 NCP-GENL Fine-Tuning 藍圖列。[EN] PEFT freezes base weights and trains adapter modules. Do not use the garbled NCP-GENL Fine-Tuning blueprint row.",
         "B": "【錯誤 (B)：每個基礎模型權重，與完整監督式微調相同】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有服務連接埠與容器標籤】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有叢集排程器設定】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：只有 tokenizer 詞彙表，基礎權重與 adapter 都不變】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有提示範本，沒有訓練 adapter 參數】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"When fine-tuning with PEFT, the base model weights remain frozen, and only the adapter modules are trained.\"【核心考點解析】PEFT 凍結基礎權重並訓練 adapter。不要使用內容錯置的 NCP-GENL Fine-Tuning 藍圖列。",
       "source": "【官方文件名稱】NVIDIA NeMo Framework PEFT【官方文件網址】https://docs.nvidia.com/nemo-framework/user-guide/25.11/sft_peft/peft_nemo2.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/25.11/sft_peft/peft_nemo2.html",
-      "breakdown": "【題幹破題關鍵字】PEFT 凍結基礎權重，只訓練 adapter (PEFT Freezes Base Weights and Trains Adapters)【正確對應操作】(A) 插入基礎模型的一小組 adapter 參數【誘答選項排除解析】• (B) 每個基礎模型權重，與完整監督式微調相同：與引用來源不符。• (C) 只有服務連接埠與容器標籤：與引用來源不符。• (D) 只有叢集排程器設定：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】PEFT 凍結基礎權重，只訓練 adapter (PEFT Freezes Base Weights and Trains Adapters)【正確對應操作】(A) 插入基礎模型的一小組 adapter 參數【誘答選項排除解析】• (B) 每個基礎模型權重，與完整監督式微調相同：與引用來源不符。• (C) 只有 tokenizer 詞彙表，基礎權重與 adapter 都不變：與引用來源不符。• (D) 只有提示範本，沒有訓練 adapter 參數：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -713,8 +713,8 @@
         },
         {
           "k": "B",
-          "en": "It scores only GPU utilization",
-          "zh": "它只評分 GPU 使用率"
+          "en": "It compares the raw strings and treats any case difference as wrong",
+          "zh": "它比較原始字串，任何大小寫差異都算錯"
         },
         {
           "k": "C",
@@ -734,14 +734,14 @@
       "explanation": "【正確答案：A — 它會正規化大小寫、空白、標點與冠詞，然後比較字串】exact_match 會先正規化兩個字串再比較。[EN] exact_match normalizes both strings before comparing them.",
       "rationales": {
         "A": "【正確 (A)：它會正規化大小寫、空白、標點與冠詞，然後比較字串】exact_match 會先正規化兩個字串再比較。[EN] exact_match normalizes both strings before comparing them.",
-        "B": "【錯誤 (B)：它只評分 GPU 使用率】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【錯誤 (B)：它比較原始字串，任何大小寫差異都算錯】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "C": "【錯誤 (C)：它忽略參考答案，只評分回應長度】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：它要求字串大小寫不同才算正確】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Normalized string comparison: lowercase, strip whitespace and punctuation, collapse articles.\"【核心考點解析】exact_match 會先正規化兩個字串再比較。",
       "source": "【官方文件名稱】NVIDIA NeMo Evaluator Scoring【官方文件網址】https://docs.nvidia.com/nemo/evaluator/evaluation/scoring【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/nemo/evaluator/evaluation/scoring",
-      "breakdown": "【題幹破題關鍵字】exact_match 會正規化後再比較字串 (exact_match Normalizes Strings Before Comparing)【正確對應操作】(A) 它會正規化大小寫、空白、標點與冠詞，然後比較字串【誘答選項排除解析】• (B) 它只評分 GPU 使用率：與引用來源不符。• (C) 它忽略參考答案，只評分回應長度：與引用來源不符。• (D) 它要求字串大小寫不同才算正確：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】exact_match 會正規化後再比較字串 (exact_match Normalizes Strings Before Comparing)【正確對應操作】(A) 它會正規化大小寫、空白、標點與冠詞，然後比較字串【誘答選項排除解析】• (B) 它比較原始字串，任何大小寫差異都算錯：與引用來源不符。• (C) 它忽略參考答案，只評分回應長度：與引用來源不符。• (D) 它要求字串大小寫不同才算正確：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -766,18 +766,18 @@
         },
         {
           "k": "B",
-          "en": "Only the Slurm accounting database",
-          "zh": "只有 Slurm 帳務資料庫"
+          "en": "Only the /v1/health/ready endpoint",
+          "zh": "只有 /v1/health/ready 端點"
         },
         {
           "k": "C",
-          "en": "Only the BlueField BMC Redfish log",
-          "zh": "只有 BlueField BMC Redfish 日誌"
+          "en": "Only the /v1/models endpoint",
+          "zh": "只有 /v1/models 端點"
         },
         {
           "k": "D",
-          "en": "Only a local USD stage",
-          "zh": "只有本機 USD stage"
+          "en": "Only container stdout, with no metrics endpoint",
+          "zh": "只有容器 stdout，沒有指標端點"
         }
       ],
       "answer": [
@@ -787,14 +787,14 @@
       "explanation": "【正確答案：A — /v1/metrics 端點】NIM 指標由 /v1/metrics 提供。[EN] NIM metrics are served at /v1/metrics.",
       "rationales": {
         "A": "【正確 (A)：/v1/metrics 端點】NIM 指標由 /v1/metrics 提供。[EN] NIM metrics are served at /v1/metrics.",
-        "B": "【錯誤 (B)：只有 Slurm 帳務資料庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有 BlueField BMC Redfish 日誌】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有本機 USD stage】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【錯誤 (B)：只有 /v1/health/ready 端點】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 /v1/models 端點】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有容器 stdout，沒有指標端點】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"NIM exposes Prometheus-compatible metrics at the `/v1/metrics` endpoint.\"【核心考點解析】NIM 指標由 /v1/metrics 提供。",
       "source": "【官方文件名稱】NVIDIA NIM Logging and Observability【官方文件網址】https://docs.nvidia.com/nim/large-language-models/reference/logging-and-observability【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/nim/large-language-models/reference/logging-and-observability",
-      "breakdown": "【題幹破題關鍵字】NIM 在 /v1/metrics 公開 Prometheus 指標 (NIM Exposes Prometheus Metrics at /v1/metrics)【正確對應操作】(A) /v1/metrics 端點【誘答選項排除解析】• (B) 只有 Slurm 帳務資料庫：與引用來源不符。• (C) 只有 BlueField BMC Redfish 日誌：與引用來源不符。• (D) 只有本機 USD stage：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NIM 在 /v1/metrics 公開 Prometheus 指標 (NIM Exposes Prometheus Metrics at /v1/metrics)【正確對應操作】(A) /v1/metrics 端點【誘答選項排除解析】• (B) 只有 /v1/health/ready 端點：與引用來源不符。• (C) 只有 /v1/models 端點：與引用來源不符。• (D) 只有容器 stdout，沒有指標端點：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -824,13 +824,13 @@
         },
         {
           "k": "C",
-          "en": "Only the GPU driver load path",
-          "zh": "只有 GPU 驅動載入路徑"
+          "en": "Only retrieval rails, after documents have already been returned to the user",
+          "zh": "只有檢索護欄，而且是在文件已經回給使用者之後"
         },
         {
           "k": "D",
-          "en": "Only the InfiniBand subnet manager",
-          "zh": "只有 InfiniBand 子網管理器"
+          "en": "Only dialog rails that run after the model has already answered",
+          "zh": "只有在模型已經回答之後才執行的對話護欄"
         }
       ],
       "answer": [
@@ -841,13 +841,13 @@
       "rationales": {
         "A": "【正確 (A)：輸入護欄，在呼叫 LLM 之前驗證並清理使用者輸入】輸入護欄在呼叫 LLM 之前檢查使用者訊息。[EN] Input rails inspect the user message before the LLM is called.",
         "B": "【錯誤 (B)：只有輸出護欄，而且是在不安全答案已經回傳之後】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：只有 GPU 驅動載入路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：只有 InfiniBand 子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：只有檢索護欄，而且是在文件已經回給使用者之後】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有在模型已經回答之後才執行的對話護欄】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"Input rails apply guardrails before the LLM is called by validating and sanitizing user inputs.\"【核心考點解析】輸入護欄在呼叫 LLM 之前檢查使用者訊息。",
       "source": "【官方文件名稱】NVIDIA NeMo Guardrails Rail Types【官方文件網址】https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/rail-types【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/rail-types",
-      "breakdown": "【題幹破題關鍵字】輸入護欄在呼叫 LLM 前檢查使用者輸入 (Input Rails Check User Input Before the LLM Is Called)【正確對應操作】(A) 輸入護欄，在呼叫 LLM 之前驗證並清理使用者輸入【誘答選項排除解析】• (B) 只有輸出護欄，而且是在不安全答案已經回傳之後：與引用來源不符。• (C) 只有 GPU 驅動載入路徑：與引用來源不符。• (D) 只有 InfiniBand 子網管理器：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】輸入護欄在呼叫 LLM 前檢查使用者輸入 (Input Rails Check User Input Before the LLM Is Called)【正確對應操作】(A) 輸入護欄，在呼叫 LLM 之前驗證並清理使用者輸入【誘答選項排除解析】• (B) 只有輸出護欄，而且是在不安全答案已經回傳之後：與引用來源不符。• (C) 只有檢索護欄，而且是在文件已經回給使用者之後：與引用來源不符。• (D) 只有在模型已經回答之後才執行的對話護欄：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
