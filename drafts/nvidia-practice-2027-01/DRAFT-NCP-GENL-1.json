@@ -173,45 +173,45 @@
       "domain": "4.0 模型最佳化 (Model Optimization)",
       "sub": "4.1 TensorRT-LLM Python API (TensorRT-LLM Python API)",
       "topic": "TensorRT-LLM 提供 Python API 定義 LLM (TensorRT-LLM Provides a Python API to Define LLMs)",
-      "qEn": "What does the TensorRT-LLM documentation home page say the toolkit provides?",
-      "qZh": "TensorRT-LLM 文件首頁指出這套工具提供什麼？",
+      "qEn": "A developer needs to define an LLM and produce an optimized inference engine on an NVIDIA GPU. What does TensorRT-LLM provide for that?",
+      "qZh": "開發人員需要定義 LLM，並在 NVIDIA GPU 上產生最佳化的推論引擎。TensorRT-LLM 為此提供什麼？",
       "options": [
         {
           "k": "A",
-          "en": "Only a spreadsheet for labeling images",
-          "zh": "僅用於標示影像的試算表"
+          "en": "A Python API to define LLMs and build TensorRT engines with inference optimizations",
+          "zh": "用來定義 LLM，並建置具推論最佳化的 TensorRT engine 的 Python API"
         },
         {
           "k": "B",
-          "en": "An easy-to-use Python API to define LLMs and build TensorRT engines with inference optimizations on NVIDIA GPUs",
-          "zh": "易用的 Python API，用來定義 LLM 並建置在 NVIDIA GPU 上進行推論最佳化的 TensorRT engine"
+          "en": "Only a cluster scheduler",
+          "zh": "只有叢集排程器"
         },
         {
           "k": "C",
-          "en": "A replacement for the InfiniBand subnet manager",
-          "zh": "InfiniBand 子網管理器的替代品"
+          "en": "Only an InfiniBand subnet manager",
+          "zh": "只有 InfiniBand 子網管理器"
         },
         {
           "k": "D",
-          "en": "An OpenUSD file format only",
-          "zh": "僅一種 OpenUSD 檔案格式"
+          "en": "Only a USD composition engine",
+          "zh": "只有 USD 組合引擎"
         }
       ],
       "answer": [
-        "B"
+        "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — 易用的 Python API，用來定義 LLM 並建置在 NVIDIA GPU 上進行推論最佳化的 TensorRT engine】TensorRT-LLM 提供 Python API，用來定義 LLM 並建置最佳化的 TensorRT engine。[EN] TensorRT-LLM provides a Python API to define LLMs and build optimized TensorRT engines.",
+      "explanation": "【正確答案：A — 用來定義 LLM，並建置具推論最佳化的 TensorRT engine 的 Python API】TensorRT-LLM 提供 Python API，用來定義 LLM 並建置最佳化的 TensorRT engine。[EN] TensorRT-LLM provides a Python API to define LLMs and build optimized TensorRT engines.",
       "rationales": {
-        "A": "【錯誤 (A)：僅用於標示影像的試算表】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：易用的 Python API，用來定義 LLM 並建置在 NVIDIA GPU 上進行推論最佳化的 TensorRT engine】TensorRT-LLM 提供 Python API，用來定義 LLM 並建置最佳化的 TensorRT engine。[EN] TensorRT-LLM provides a Python API to define LLMs and build optimized TensorRT engines.",
-        "C": "【錯誤 (C)：InfiniBand 子網管理器的替代品】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅一種 OpenUSD 檔案格式】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：用來定義 LLM，並建置具推論最佳化的 TensorRT engine 的 Python API】TensorRT-LLM 提供 Python API，用來定義 LLM 並建置最佳化的 TensorRT engine。[EN] TensorRT-LLM provides a Python API to define LLMs and build optimized TensorRT engines.",
+        "B": "【錯誤 (B)：只有叢集排程器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 InfiniBand 子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有 USD 組合引擎】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"NVIDIA TensorRT-LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and build NVIDIA TensorRT engines that contain state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.\"【核心考點解析】TensorRT-LLM 提供 Python API，用來定義 LLM 並建置最佳化的 TensorRT engine。",
       "source": "【官方文件名稱】NVIDIA TensorRT-LLM【官方文件網址】https://docs.nvidia.com/tensorrt-llm/index.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/tensorrt-llm/index.html",
-      "breakdown": "【題幹破題關鍵字】TensorRT-LLM 提供 Python API 定義 LLM (TensorRT-LLM Provides a Python API to Define LLMs)【正確對應操作】(B) 易用的 Python API，用來定義 LLM 並建置在 NVIDIA GPU 上進行推論最佳化的 TensorRT engine【誘答選項排除解析】• (A) 僅用於標示影像的試算表：與引用來源不符。• (C) InfiniBand 子網管理器的替代品：與引用來源不符。• (D) 僅一種 OpenUSD 檔案格式：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】TensorRT-LLM 提供 Python API 定義 LLM (TensorRT-LLM Provides a Python API to Define LLMs)【正確對應操作】(A) 用來定義 LLM，並建置具推論最佳化的 TensorRT engine 的 Python API【誘答選項排除解析】• (B) 只有叢集排程器：與引用來源不符。• (C) 只有 InfiniBand 子網管理器：與引用來源不符。• (D) 只有 USD 組合引擎：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -226,8 +226,8 @@
       "domain": "8.0 模型部署 (Model Deployment)",
       "sub": "8.3 NVIDIA NIM for LLM (NVIDIA NIM for LLM)",
       "topic": "NIM LLM 2.x 採用一個容器一個 backend (NIM LLM 2.x Uses One Container, One Backend)",
-      "qEn": "How does the current NIM for LLM and VLM overview describe the 2.0 container architecture compared with 1.x?",
-      "qZh": "目前的 NIM for LLM and VLM 概述，如何描述 2.0 容器架構與 1.x 的差異？",
+      "qEn": "How does NIM LLM and VLM 2.0 package backends compared with the 1.x containers?",
+      "qZh": "相較於 1.x 容器，NIM LLM and VLM 2.0 如何封裝 backend？",
       "options": [
         {
           "k": "A",
@@ -236,35 +236,35 @@
         },
         {
           "k": "B",
-          "en": "Version 2.0 uses a one container, one backend philosophy, unlike 1.x which bundled multiple backends",
-          "zh": "2.0 版採用一個容器一個 backend 的原則，不同於 1.x 把多個 backend 打包在一起"
+          "en": "2.0 uses one container and one backend, unlike 1.x which bundled multiple backends",
+          "zh": "2.0 使用一個容器一個 backend，不同於 1.x 把多個 backend 打包在一起"
         },
         {
           "k": "C",
-          "en": "2.0 removes all inference engines",
-          "zh": "2.0 移除所有推論引擎"
+          "en": "2.0 removes the inference engine and serves weights directly from disk",
+          "zh": "2.0 移除推論引擎，直接從磁碟提供權重"
         },
         {
           "k": "D",
-          "en": "2.0 serves models only from a USB stick",
-          "zh": "2.0 只能從 USB 隨身碟提供模型"
+          "en": "2.0 requires a separate container for every request",
+          "zh": "2.0 每個請求都需要一個獨立容器"
         }
       ],
       "answer": [
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — 2.0 版採用一個容器一個 backend 的原則，不同於 1.x 把多個 backend 打包在一起】NIM LLM 2.0 採用一個容器一個 backend，不同於 1.x。[EN] NIM LLM 2.0 uses one container and one backend, unlike 1.x.",
+      "explanation": "【正確答案：B — 2.0 使用一個容器一個 backend，不同於 1.x 把多個 backend 打包在一起】NIM 2.0 使用一個容器一個 backend。[EN] NIM 2.0 uses one container and one backend.",
       "rationales": {
         "A": "【錯誤 (A)：2.0 仍把所有 backend 打包進同一個容器】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：2.0 版採用一個容器一個 backend 的原則，不同於 1.x 把多個 backend 打包在一起】NIM LLM 2.0 採用一個容器一個 backend，不同於 1.x。[EN] NIM LLM 2.0 uses one container and one backend, unlike 1.x.",
-        "C": "【錯誤 (C)：2.0 移除所有推論引擎】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：2.0 只能從 USB 隨身碟提供模型】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "B": "【正確 (B)：2.0 使用一個容器一個 backend，不同於 1.x 把多個 backend 打包在一起】NIM 2.0 使用一個容器一個 backend。[EN] NIM 2.0 uses one container and one backend.",
+        "C": "【錯誤 (C)：2.0 移除推論引擎，直接從磁碟提供權重】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：2.0 每個請求都需要一個獨立容器】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Unlike the 1.x architecture that bundled multiple backends into a single container, NIM LLM and VLM version 2.0 embraces a one container, one backend philosophy.\"【核心考點解析】NIM LLM 2.0 採用一個容器一個 backend，不同於 1.x。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Unlike the 1.x architecture that bundled multiple backends into a single container, NIM LLM and VLM version 2.0 embraces a one container, one backend philosophy.\"【核心考點解析】NIM 2.0 使用一個容器一個 backend。",
       "source": "【官方文件名稱】NVIDIA NIM for LLM and VLM Overview【官方文件網址】https://docs.nvidia.com/nim/large-language-models/about-nim-llm/overview【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/nim/large-language-models/about-nim-llm/overview",
-      "breakdown": "【題幹破題關鍵字】NIM LLM 2.x 採用一個容器一個 backend (NIM LLM 2.x Uses One Container, One Backend)【正確對應操作】(B) 2.0 版採用一個容器一個 backend 的原則，不同於 1.x 把多個 backend 打包在一起【誘答選項排除解析】• (A) 2.0 仍把所有 backend 打包進同一個容器：與引用來源不符。• (C) 2.0 移除所有推論引擎：與引用來源不符。• (D) 2.0 只能從 USB 隨身碟提供模型：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NIM LLM 2.x 採用一個容器一個 backend (NIM LLM 2.x Uses One Container, One Backend)【正確對應操作】(B) 2.0 使用一個容器一個 backend，不同於 1.x 把多個 backend 打包在一起【誘答選項排除解析】• (A) 2.0 仍把所有 backend 打包進同一個容器：與引用來源不符。• (C) 2.0 移除推論引擎，直接從磁碟提供權重：與引用來源不符。• (D) 2.0 每個請求都需要一個獨立容器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -279,45 +279,45 @@
       "domain": "2.0 提示工程 (Prompt Engineering)",
       "sub": "2.1 提示工程考試權重 (Prompt Engineering Exam Weight)",
       "topic": "NCP-GENL 藍圖將 Prompt Engineering 列為 13% (NCP-GENL Blueprint Lists Prompt Engineering at 13%)",
-      "qEn": "What exam weight does the current NCP-GENL blueprint assign to Prompt Engineering?",
-      "qZh": "目前 NCP-GENL 藍圖為 Prompt Engineering 指定多少考試權重？",
+      "qEn": "A multi-step math question is answered incorrectly when the model replies immediately. Which prompting method asks the model to break the problem into reasoning steps?",
+      "qZh": "模型立刻作答時，多步驟數學題答錯。哪一種提示方法要求模型把問題拆成推理步驟？",
       "options": [
         {
           "k": "A",
-          "en": "1%",
-          "zh": "1%"
+          "en": "Chain-of-thought reasoning",
+          "zh": "Chain-of-thought 推理"
         },
         {
           "k": "B",
-          "en": "13%",
-          "zh": "13%"
+          "en": "Raising the GPU power limit only",
+          "zh": "只提高 GPU 功率上限"
         },
         {
           "k": "C",
-          "en": "50%",
-          "zh": "50%"
+          "en": "Disabling the tokenizer",
+          "zh": "停用 tokenizer"
         },
         {
           "k": "D",
-          "en": "0%, because prompting is not listed",
-          "zh": "0%，因為藍圖未列出提示"
+          "en": "Serving the prompt with no model weights loaded",
+          "zh": "在未載入模型權重的情況下提供提示"
         }
       ],
       "answer": [
-        "B"
+        "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — 13%】NCP-GENL 藍圖將 Prompt Engineering 列為 13%。[EN] The NCP-GENL blueprint lists Prompt Engineering at 13%.",
+      "explanation": "【正確答案：A — Chain-of-thought 推理】Chain-of-thought 提示把多步驟問題拆成推理步驟。[EN] Chain-of-thought prompting breaks a multi-step problem into reasoning steps.",
       "rationales": {
-        "A": "【錯誤 (A)：1%】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：13%】NCP-GENL 藍圖將 Prompt Engineering 列為 13%。[EN] The NCP-GENL blueprint lists Prompt Engineering at 13%.",
-        "C": "【錯誤 (C)：50%】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：0%，因為藍圖未列出提示】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：Chain-of-thought 推理】Chain-of-thought 提示把多步驟問題拆成推理步驟。[EN] Chain-of-thought prompting breaks a multi-step problem into reasoning steps.",
+        "B": "【錯誤 (B)：只提高 GPU 功率上限】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：停用 tokenizer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：在未載入模型權重的情況下提供提示】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Prompt Engineering | 13%\"【核心考點解析】NCP-GENL 藍圖將 Prompt Engineering 列為 13%。",
-      "source": "【官方文件名稱】NVIDIA Generative AI LLMs Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional.md【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
-      "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional.md",
-      "breakdown": "【題幹破題關鍵字】NCP-GENL 藍圖將 Prompt Engineering 列為 13% (NCP-GENL Blueprint Lists Prompt Engineering at 13%)【正確對應操作】(B) 13%【誘答選項排除解析】• (A) 1%：與引用來源不符。• (C) 50%：與引用來源不符。• (D) 0%，因為藍圖未列出提示：與引用來源不符。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"chain-of-thought reasoning is a prompt engineering technique that helps LLMs improve their performance on multi-step tasks. It involves breaking a problem down into simpler steps\"【核心考點解析】Chain-of-thought 提示把多步驟問題拆成推理步驟。",
+      "source": "【官方文件名稱】NVIDIA Technical Blog: Mastering LLM Techniques, Customization【官方文件網址】https://developer.nvidia.com/blog/selecting-large-language-model-customization-techniques/【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://developer.nvidia.com/blog/selecting-large-language-model-customization-techniques/",
+      "breakdown": "【題幹破題關鍵字】NCP-GENL 藍圖將 Prompt Engineering 列為 13% (NCP-GENL Blueprint Lists Prompt Engineering at 13%)【正確對應操作】(A) Chain-of-thought 推理【誘答選項排除解析】• (B) 只提高 GPU 功率上限：與引用來源不符。• (C) 停用 tokenizer：與引用來源不符。• (D) 在未載入模型權重的情況下提供提示：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -530,6 +530,324 @@
       "source": "【官方文件名稱】CUDA Toolkit 13.5 Update 1 Release Notes【官方文件網址】https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/",
       "breakdown": "【題幹破題關鍵字】既有 CUDA 13.x 應用可在驅動 >=580 執行 (Existing CUDA 13.x Apps Run on Drivers >=580)【正確對應操作】(B) 驅動 >=580【誘答選項排除解析】• (A) 僅早於 R450 的驅動：與引用來源不符。• (C) 僅不支援 CUDA 的 Windows 顯示驅動：與引用來源不符。• (D) 完全不需要驅動：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-GENL-2027_011",
+      "status": "pending",
+      "sheetId": "draft-ncp-genl-011",
+      "track": "GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "1.0 LLM 架構 (LLM Architecture)",
+      "sub": "1.1 注意力機制 (Attention Mechanism)",
+      "topic": "Transformer 的核心是注意力機制 (The Core of a Transformer Is the Attention Mechanism)",
+      "qEn": "What mechanism lets a Transformer model weigh relationships among tokens in a sequence?",
+      "qZh": "哪一種機制讓 Transformer 模型衡量序列中 token 之間的關係？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Attention, which captures correlations and dependencies among tokens",
+          "zh": "注意力，用來捕捉 token 之間的相關性與依賴"
+        },
+        {
+          "k": "B",
+          "en": "Only a fixed bag-of-words count with no token interaction",
+          "zh": "只有固定的詞袋計數，token 之間沒有互動"
+        },
+        {
+          "k": "C",
+          "en": "Only the GPU boost clock",
+          "zh": "只有 GPU boost clock"
+        },
+        {
+          "k": "D",
+          "en": "Only the InfiniBand LID",
+          "zh": "只有 InfiniBand LID"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 注意力，用來捕捉 token 之間的相關性與依賴】Transformer 模型使用注意力來捕捉 token 關係。[EN] Transformer models use attention to capture token relationships.",
+      "rationales": {
+        "A": "【正確 (A)：注意力，用來捕捉 token 之間的相關性與依賴】Transformer 模型使用注意力來捕捉 token 關係。[EN] Transformer models use attention to capture token relationships.",
+        "B": "【錯誤 (B)：只有固定的詞袋計數，token 之間沒有互動】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 GPU boost clock】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有 InfiniBand LID】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The core idea behind Transformer models is the attention mechanism\"【核心考點解析】Transformer 模型使用注意力來捕捉 token 關係。",
+      "source": "【官方文件名稱】NVIDIA Transformer Engine Attention【官方文件網址】https://docs.nvidia.com/deeplearning/transformer-engine/examples/attention/attention.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/deeplearning/transformer-engine/examples/attention/attention.html",
+      "breakdown": "【題幹破題關鍵字】Transformer 的核心是注意力機制 (The Core of a Transformer Is the Attention Mechanism)【正確對應操作】(A) 注意力，用來捕捉 token 之間的相關性與依賴【誘答選項排除解析】• (B) 只有固定的詞袋計數，token 之間沒有互動：與引用來源不符。• (C) 只有 GPU boost clock：與引用來源不符。• (D) 只有 InfiniBand LID：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-GENL-2027_012",
+      "status": "pending",
+      "sheetId": "draft-ncp-genl-012",
+      "track": "GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "3.0 資料準備 (Data Preparation)",
+      "sub": "3.1 斷詞 (Tokenization)",
+      "topic": "斷詞把文字切成 token (Tokenization Splits Text into Tokens)",
+      "qEn": "Before an LLM can train on raw text, what does tokenization do?",
+      "qZh": "LLM 在原始文字上訓練之前，斷詞做了什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "It splits text into tokens and maps those tokens to numeric IDs",
+          "zh": "它把文字切成 token，並把這些 token 對應到數值 ID"
+        },
+        {
+          "k": "B",
+          "en": "It assigns each sentence an InfiniBand PKey",
+          "zh": "它為每個句子指派 InfiniBand PKey"
+        },
+        {
+          "k": "C",
+          "en": "It stores the corpus only as checksums",
+          "zh": "它只把語料存成校驗和"
+        },
+        {
+          "k": "D",
+          "en": "It skips the vocabulary and trains on raw bytes only",
+          "zh": "它略過詞彙表，只在原始位元組上訓練"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 它把文字切成 token，並把這些 token 對應到數值 ID】斷詞把文字切成用來建立詞彙表的 token。[EN] Tokenization splits text into tokens used to build a vocabulary.",
+      "rationales": {
+        "A": "【正確 (A)：它把文字切成 token，並把這些 token 對應到數值 ID】斷詞把文字切成用來建立詞彙表的 token。[EN] Tokenization splits text into tokens used to build a vocabulary.",
+        "B": "【錯誤 (B)：它為每個句子指派 InfiniBand PKey】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：它只把語料存成校驗和】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：它略過詞彙表，只在原始位元組上訓練】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Tokenization is the first step to building a model, which involves splitting text into smaller units called tokens that become the basic building blocks for LLMs. These extracted tokens are used to build a vocabulary index mapping tokens to numeric IDs\"【核心考點解析】斷詞把文字切成用來建立詞彙表的 token。",
+      "source": "【官方文件名稱】NVIDIA Technical Blog: Mastering LLM Techniques, Training【官方文件網址】https://developer.nvidia.com/blog/mastering-llm-techniques-training/【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://developer.nvidia.com/blog/mastering-llm-techniques-training/",
+      "breakdown": "【題幹破題關鍵字】斷詞把文字切成 token (Tokenization Splits Text into Tokens)【正確對應操作】(A) 它把文字切成 token，並把這些 token 對應到數值 ID【誘答選項排除解析】• (B) 它為每個句子指派 InfiniBand PKey：與引用來源不符。• (C) 它只把語料存成校驗和：與引用來源不符。• (D) 它略過詞彙表，只在原始位元組上訓練：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-GENL-2027_013",
+      "status": "pending",
+      "sheetId": "draft-ncp-genl-013",
+      "track": "GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "4.0 微調 (Fine-Tuning)",
+      "sub": "4.1 PEFT 與 LoRA (PEFT and LoRA)",
+      "topic": "PEFT 凍結基礎權重，只訓練 adapter (PEFT Freezes Base Weights and Trains Adapters)",
+      "qEn": "A team wants to adapt an LLM while keeping the base weights frozen. What does PEFT train?",
+      "qZh": "團隊想在凍結基礎權重的情況下調整 LLM。PEFT 訓練什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "A much smaller set of adapter parameters inserted into the base model",
+          "zh": "插入基礎模型的一小組 adapter 參數"
+        },
+        {
+          "k": "B",
+          "en": "Every base-model weight, the same as full supervised fine-tuning",
+          "zh": "每個基礎模型權重，與完整監督式微調相同"
+        },
+        {
+          "k": "C",
+          "en": "Only the serving port and the container tag",
+          "zh": "只有服務連接埠與容器標籤"
+        },
+        {
+          "k": "D",
+          "en": "Only the cluster scheduler configuration",
+          "zh": "只有叢集排程器設定"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 插入基礎模型的一小組 adapter 參數】PEFT 凍結基礎權重並訓練 adapter。不要使用內容錯置的 NCP-GENL Fine-Tuning 藍圖列。[EN] PEFT freezes base weights and trains adapter modules. Do not use the garbled NCP-GENL Fine-Tuning blueprint row.",
+      "rationales": {
+        "A": "【正確 (A)：插入基礎模型的一小組 adapter 參數】PEFT 凍結基礎權重並訓練 adapter。不要使用內容錯置的 NCP-GENL Fine-Tuning 藍圖列。[EN] PEFT freezes base weights and trains adapter modules. Do not use the garbled NCP-GENL Fine-Tuning blueprint row.",
+        "B": "【錯誤 (B)：每個基礎模型權重，與完整監督式微調相同】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有服務連接埠與容器標籤】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有叢集排程器設定】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"When fine-tuning with PEFT, the base model weights remain frozen, and only the adapter modules are trained.\"【核心考點解析】PEFT 凍結基礎權重並訓練 adapter。不要使用內容錯置的 NCP-GENL Fine-Tuning 藍圖列。",
+      "source": "【官方文件名稱】NVIDIA NeMo Framework PEFT【官方文件網址】https://docs.nvidia.com/nemo-framework/user-guide/25.11/sft_peft/peft_nemo2.html【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/nemo-framework/user-guide/25.11/sft_peft/peft_nemo2.html",
+      "breakdown": "【題幹破題關鍵字】PEFT 凍結基礎權重，只訓練 adapter (PEFT Freezes Base Weights and Trains Adapters)【正確對應操作】(A) 插入基礎模型的一小組 adapter 參數【誘答選項排除解析】• (B) 每個基礎模型權重，與完整監督式微調相同：與引用來源不符。• (C) 只有服務連接埠與容器標籤：與引用來源不符。• (D) 只有叢集排程器設定：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-GENL-2027_014",
+      "status": "pending",
+      "sheetId": "draft-ncp-genl-014",
+      "track": "GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "6.0 評估 (Evaluation)",
+      "sub": "6.1 精確比對 (Exact Match)",
+      "topic": "exact_match 會正規化後再比較字串 (exact_match Normalizes Strings Before Comparing)",
+      "qEn": "An evaluation compares a model answer with a reference string. What does the NeMo Evaluator exact_match scorer do?",
+      "qZh": "評估會把模型答案與參考字串比較。NeMo Evaluator 的 exact_match 評分器做什麼？",
+      "options": [
+        {
+          "k": "A",
+          "en": "It normalizes case, whitespace, punctuation, and articles, then compares the strings",
+          "zh": "它會正規化大小寫、空白、標點與冠詞，然後比較字串"
+        },
+        {
+          "k": "B",
+          "en": "It scores only GPU utilization",
+          "zh": "它只評分 GPU 使用率"
+        },
+        {
+          "k": "C",
+          "en": "It ignores the reference and scores response length only",
+          "zh": "它忽略參考答案，只評分回應長度"
+        },
+        {
+          "k": "D",
+          "en": "It requires the strings to differ in capitalization to count as correct",
+          "zh": "它要求字串大小寫不同才算正確"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 它會正規化大小寫、空白、標點與冠詞，然後比較字串】exact_match 會先正規化兩個字串再比較。[EN] exact_match normalizes both strings before comparing them.",
+      "rationales": {
+        "A": "【正確 (A)：它會正規化大小寫、空白、標點與冠詞，然後比較字串】exact_match 會先正規化兩個字串再比較。[EN] exact_match normalizes both strings before comparing them.",
+        "B": "【錯誤 (B)：它只評分 GPU 使用率】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：它忽略參考答案，只評分回應長度】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：它要求字串大小寫不同才算正確】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Normalized string comparison: lowercase, strip whitespace and punctuation, collapse articles.\"【核心考點解析】exact_match 會先正規化兩個字串再比較。",
+      "source": "【官方文件名稱】NVIDIA NeMo Evaluator Scoring【官方文件網址】https://docs.nvidia.com/nemo/evaluator/evaluation/scoring【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/nemo/evaluator/evaluation/scoring",
+      "breakdown": "【題幹破題關鍵字】exact_match 會正規化後再比較字串 (exact_match Normalizes Strings Before Comparing)【正確對應操作】(A) 它會正規化大小寫、空白、標點與冠詞，然後比較字串【誘答選項排除解析】• (B) 它只評分 GPU 使用率：與引用來源不符。• (C) 它忽略參考答案，只評分回應長度：與引用來源不符。• (D) 它要求字串大小寫不同才算正確：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-GENL-2027_015",
+      "status": "pending",
+      "sheetId": "draft-ncp-genl-015",
+      "track": "GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "9.0 生產監控與可靠性 (Production Monitoring and Reliability)",
+      "sub": "9.1 NIM 指標 (NIM Metrics)",
+      "topic": "NIM 在 /v1/metrics 公開 Prometheus 指標 (NIM Exposes Prometheus Metrics at /v1/metrics)",
+      "qEn": "Where does a current NIM LLM service expose Prometheus-compatible metrics?",
+      "qZh": "目前的 NIM LLM 服務在哪裡公開相容 Prometheus 的指標？",
+      "options": [
+        {
+          "k": "A",
+          "en": "The /v1/metrics endpoint",
+          "zh": "/v1/metrics 端點"
+        },
+        {
+          "k": "B",
+          "en": "Only the Slurm accounting database",
+          "zh": "只有 Slurm 帳務資料庫"
+        },
+        {
+          "k": "C",
+          "en": "Only the BlueField BMC Redfish log",
+          "zh": "只有 BlueField BMC Redfish 日誌"
+        },
+        {
+          "k": "D",
+          "en": "Only a local USD stage",
+          "zh": "只有本機 USD stage"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — /v1/metrics 端點】NIM 指標由 /v1/metrics 提供。[EN] NIM metrics are served at /v1/metrics.",
+      "rationales": {
+        "A": "【正確 (A)：/v1/metrics 端點】NIM 指標由 /v1/metrics 提供。[EN] NIM metrics are served at /v1/metrics.",
+        "B": "【錯誤 (B)：只有 Slurm 帳務資料庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 BlueField BMC Redfish 日誌】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有本機 USD stage】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"NIM exposes Prometheus-compatible metrics at the `/v1/metrics` endpoint.\"【核心考點解析】NIM 指標由 /v1/metrics 提供。",
+      "source": "【官方文件名稱】NVIDIA NIM Logging and Observability【官方文件網址】https://docs.nvidia.com/nim/large-language-models/reference/logging-and-observability【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/nim/large-language-models/reference/logging-and-observability",
+      "breakdown": "【題幹破題關鍵字】NIM 在 /v1/metrics 公開 Prometheus 指標 (NIM Exposes Prometheus Metrics at /v1/metrics)【正確對應操作】(A) /v1/metrics 端點【誘答選項排除解析】• (B) 只有 Slurm 帳務資料庫：與引用來源不符。• (C) 只有 BlueField BMC Redfish 日誌：與引用來源不符。• (D) 只有本機 USD stage：與引用來源不符。",
+      "dupOf": null,
+      "createdAt": "2027-01-01T16:40:00+11:00",
+      "updatedAt": "2027-01-01T16:40:00+11:00"
+    },
+    {
+      "id": "DRAFT-NCP-GENL-2027_016",
+      "status": "pending",
+      "sheetId": "draft-ncp-genl-016",
+      "track": "GENL",
+      "group": "draft",
+      "test": 1,
+      "domain": "10.0 安全、倫理與合規 (Safety, Ethics, and Compliance)",
+      "sub": "10.2 輸入與輸出護欄 (Input and Output Rails)",
+      "topic": "輸入護欄在呼叫 LLM 前檢查使用者輸入 (Input Rails Check User Input Before the LLM Is Called)",
+      "qEn": "A jailbreak attempt arrives as a user message. Which NeMo Guardrails stage should inspect that message before the model is called?",
+      "qZh": "越獄嘗試以使用者訊息送達。在呼叫模型之前，哪一個 NeMo Guardrails 階段應檢查該訊息？",
+      "options": [
+        {
+          "k": "A",
+          "en": "Input rails, which validate and sanitize user input before the LLM is called",
+          "zh": "輸入護欄，在呼叫 LLM 之前驗證並清理使用者輸入"
+        },
+        {
+          "k": "B",
+          "en": "Only output rails, after the unsafe answer has already been returned",
+          "zh": "只有輸出護欄，而且是在不安全答案已經回傳之後"
+        },
+        {
+          "k": "C",
+          "en": "Only the GPU driver load path",
+          "zh": "只有 GPU 驅動載入路徑"
+        },
+        {
+          "k": "D",
+          "en": "Only the InfiniBand subnet manager",
+          "zh": "只有 InfiniBand 子網管理器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "single",
+      "explanation": "【正確答案：A — 輸入護欄，在呼叫 LLM 之前驗證並清理使用者輸入】輸入護欄在呼叫 LLM 之前檢查使用者訊息。[EN] Input rails inspect the user message before the LLM is called.",
+      "rationales": {
+        "A": "【正確 (A)：輸入護欄，在呼叫 LLM 之前驗證並清理使用者輸入】輸入護欄在呼叫 LLM 之前檢查使用者訊息。[EN] Input rails inspect the user message before the LLM is called.",
+        "B": "【錯誤 (B)：只有輸出護欄，而且是在不安全答案已經回傳之後】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 GPU 驅動載入路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有 InfiniBand 子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source."
+      },
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Input rails apply guardrails before the LLM is called by validating and sanitizing user inputs.\"【核心考點解析】輸入護欄在呼叫 LLM 之前檢查使用者訊息。",
+      "source": "【官方文件名稱】NVIDIA NeMo Guardrails Rail Types【官方文件網址】https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/rail-types【題目資訊】認證代號：NCP-GENL ｜ 草稿練習題，非正式考題",
+      "sourceUrl": "https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/rail-types",
+      "breakdown": "【題幹破題關鍵字】輸入護欄在呼叫 LLM 前檢查使用者輸入 (Input Rails Check User Input Before the LLM Is Called)【正確對應操作】(A) 輸入護欄，在呼叫 LLM 之前驗證並清理使用者輸入【誘答選項排除解析】• (B) 只有輸出護欄，而且是在不安全答案已經回傳之後：與引用來源不符。• (C) 只有 GPU 驅動載入路徑：與引用來源不符。• (D) 只有 InfiniBand 子網管理器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

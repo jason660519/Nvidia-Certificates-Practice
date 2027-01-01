@@ -6,7 +6,7 @@ The website loads only `website/data/questions/*.json` listed in `website/data/i
 
 ## Contents
 
-- One JSON set per certification, each with 10 `pending` practice questions
+- One JSON set per certification, each with at least 10 `pending` practice questions. Coverage questions were added for NCP-AII, NCP-ARI, NCP-GENL, NCP-AIN, and NCA-AIIO.
 - `self-check.md`: question id, source URL, and pass or drop
 - Generator scripts used to write the JSON
 

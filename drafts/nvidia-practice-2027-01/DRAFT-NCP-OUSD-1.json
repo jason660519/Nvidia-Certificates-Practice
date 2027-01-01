@@ -385,8 +385,8 @@
       "domain": "8.0 視覺化 (Visualization)",
       "sub": "8.1 UsdGeom、UsdShade 與 UsdLux (UsdGeom, UsdShade, and UsdLux)",
       "topic": "NCP-OUSD 視覺化涵蓋 UsdGeom、UsdShade 與 UsdLux (NCP-OUSD Visualization Covers UsdGeom, UsdShade, and UsdLux)",
-      "qEn": "Which USD domains does the NCP-OUSD visualization blueprint name?",
-      "qZh": "NCP-OUSD 視覺化藍圖點名哪些 USD 領域？",
+      "qEn": "A scene review must check geometry, materials, and lights. Which USD domains cover those three?",
+      "qZh": "場景審查必須檢查幾何、材質與燈光。哪三個 USD 領域涵蓋這三項？",
       "options": [
         {
           "k": "A",
@@ -395,35 +395,35 @@
         },
         {
           "k": "B",
-          "en": "Only InfiniBand verbs",
-          "zh": "僅 InfiniBand verbs"
+          "en": "Only the InfiniBand verbs API",
+          "zh": "只有 InfiniBand verbs API"
         },
         {
           "k": "C",
-          "en": "Only CUDA driver APIs",
-          "zh": "僅 CUDA 驅動 API"
+          "en": "Only the CUDA driver API",
+          "zh": "只有 CUDA 驅動 API"
         },
         {
           "k": "D",
-          "en": "Only rack PDU MIBs",
-          "zh": "僅機架 PDU MIB"
+          "en": "Only the rack PDU MIB",
+          "zh": "只有機架 PDU MIB"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — UsdGeom、UsdShade 與 UsdLux】視覺化藍圖點名 UsdGeom、UsdShade 與 UsdLux。[EN] The visualization blueprint names UsdGeom, UsdShade, and UsdLux.",
+      "explanation": "【正確答案：A — UsdGeom、UsdShade 與 UsdLux】視覺化工作涵蓋 UsdGeom、UsdShade 與 UsdLux。[EN] Visualization work covers UsdGeom, UsdShade, and UsdLux.",
       "rationales": {
-        "A": "【正確 (A)：UsdGeom、UsdShade 與 UsdLux】視覺化藍圖點名 UsdGeom、UsdShade 與 UsdLux。[EN] The visualization blueprint names UsdGeom, UsdShade, and UsdLux.",
-        "B": "【錯誤 (B)：僅 InfiniBand verbs】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 CUDA 驅動 API】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅機架 PDU MIB】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：UsdGeom、UsdShade 與 UsdLux】視覺化工作涵蓋 UsdGeom、UsdShade 與 UsdLux。[EN] Visualization work covers UsdGeom, UsdShade, and UsdLux.",
+        "B": "【錯誤 (B)：只有 InfiniBand verbs API】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 CUDA 驅動 API】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有機架 PDU MIB】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Execute tasks related to UsdGeom, UsdShade, and UsdLux USD domains.\"【核心考點解析】視覺化藍圖點名 UsdGeom、UsdShade 與 UsdLux。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Execute tasks related to UsdGeom, UsdShade, and UsdLux USD domains.\"【核心考點解析】視覺化工作涵蓋 UsdGeom、UsdShade 與 UsdLux。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Development Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-development-professional.md【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional.md",
-      "breakdown": "【題幹破題關鍵字】NCP-OUSD 視覺化涵蓋 UsdGeom、UsdShade 與 UsdLux (NCP-OUSD Visualization Covers UsdGeom, UsdShade, and UsdLux)【正確對應操作】(A) UsdGeom、UsdShade 與 UsdLux【誘答選項排除解析】• (B) 僅 InfiniBand verbs：與引用來源不符。• (C) 僅 CUDA 驅動 API：與引用來源不符。• (D) 僅機架 PDU MIB：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NCP-OUSD 視覺化涵蓋 UsdGeom、UsdShade 與 UsdLux (NCP-OUSD Visualization Covers UsdGeom, UsdShade, and UsdLux)【正確對應操作】(A) UsdGeom、UsdShade 與 UsdLux【誘答選項排除解析】• (B) 只有 InfiniBand verbs API：與引用來源不符。• (C) 只有 CUDA 驅動 API：與引用來源不符。• (D) 只有機架 PDU MIB：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -438,45 +438,45 @@
       "domain": "1.0 組合 (Composition)",
       "sub": "9.1 LIVERPS (LIVERPS)",
       "topic": "組合領域要求能除錯複雜的 LIVERPS 情境 (Composition Requires Debugging Complex LIVERPS Scenarios)",
-      "qEn": "Which composition skill is named on the NCP-OUSD blueprint?",
-      "qZh": "NCP-OUSD 藍圖點名哪一項組合技能？",
+      "qEn": "A composed attribute has an unexpected value after several layers contribute opinions. Which composition skill is required to find the winning opinion?",
+      "qZh": "多個 layer 提供意見之後，組合後的屬性值不如預期。要找出勝出的意見，需要哪一項組合技能？",
       "options": [
         {
           "k": "A",
-          "en": "Debug complex LIVERPS scenarios",
-          "zh": "除錯複雜的 LIVERPS 情境"
+          "en": "Debug a complex LIVERPS composition",
+          "zh": "除錯複雜的 LIVERPS 組合"
         },
         {
           "k": "B",
-          "en": "Debug only rack paint codes",
-          "zh": "僅除錯機架漆碼"
+          "en": "Ignore layer strength and read only the weakest layer",
+          "zh": "忽略 layer 強度，只讀最弱的 layer"
         },
         {
           "k": "C",
-          "en": "Debug only HDMI cables",
-          "zh": "僅除錯 HDMI 線"
+          "en": "Flatten the stage before checking any composition arc",
+          "zh": "檢查任何組合弧之前先扁平化 stage"
         },
         {
           "k": "D",
-          "en": "Avoid all composition debugging",
-          "zh": "避免所有組合除錯"
+          "en": "Treat every opinion as equally strong",
+          "zh": "把每個意見都當成同樣強"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 除錯複雜的 LIVERPS 情境】組合藍圖要求能除錯複雜的 LIVERPS 情境。[EN] The composition blueprint requires debugging complex LIVERPS scenarios.",
+      "explanation": "【正確答案：A — 除錯複雜的 LIVERPS 組合】組合除錯包含複雜的 LIVERPS 情境。[EN] Composition debugging includes complex LIVERPS scenarios.",
       "rationales": {
-        "A": "【正確 (A)：除錯複雜的 LIVERPS 情境】組合藍圖要求能除錯複雜的 LIVERPS 情境。[EN] The composition blueprint requires debugging complex LIVERPS scenarios.",
-        "B": "【錯誤 (B)：僅除錯機架漆碼】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅除錯 HDMI 線】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：避免所有組合除錯】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：除錯複雜的 LIVERPS 組合】組合除錯包含複雜的 LIVERPS 情境。[EN] Composition debugging includes complex LIVERPS scenarios.",
+        "B": "【錯誤 (B)：忽略 layer 強度，只讀最弱的 layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：檢查任何組合弧之前先扁平化 stage】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：把每個意見都當成同樣強】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"The developer needs to be able to debug complex LIVERPS scenarios.\"【核心考點解析】組合藍圖要求能除錯複雜的 LIVERPS 情境。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The developer needs to be able to debug complex LIVERPS scenarios.\"【核心考點解析】組合除錯包含複雜的 LIVERPS 情境。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Development Professional Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-development-professional.md【題目資訊】認證代號：NCP-OUSD ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional.md",
-      "breakdown": "【題幹破題關鍵字】組合領域要求能除錯複雜的 LIVERPS 情境 (Composition Requires Debugging Complex LIVERPS Scenarios)【正確對應操作】(A) 除錯複雜的 LIVERPS 情境【誘答選項排除解析】• (B) 僅除錯機架漆碼：與引用來源不符。• (C) 僅除錯 HDMI 線：與引用來源不符。• (D) 避免所有組合除錯：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】組合領域要求能除錯複雜的 LIVERPS 情境 (Composition Requires Debugging Complex LIVERPS Scenarios)【正確對應操作】(A) 除錯複雜的 LIVERPS 組合【誘答選項排除解析】• (B) 忽略 layer 強度，只讀最弱的 layer：與引用來源不符。• (C) 檢查任何組合弧之前先扁平化 stage：與引用來源不符。• (D) 把每個意見都當成同樣強：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

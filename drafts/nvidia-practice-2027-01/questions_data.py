@@ -111,6 +111,8 @@ def _load():
     from q_ai import QUESTIONS as ai
     QUESTIONS.extend(infra)
     QUESTIONS.extend(ai)
+    from q_revision_c import apply
+    QUESTIONS[:] = apply(QUESTIONS)
 
 
 _load()

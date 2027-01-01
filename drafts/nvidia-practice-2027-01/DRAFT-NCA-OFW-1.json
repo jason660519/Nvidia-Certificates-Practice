@@ -14,8 +14,8 @@
       "domain": "1.0 OpenUSD 基礎 (OpenUSD Fundamentals)",
       "sub": "1.1 Stage、Layer、Prim 與 Property (Stages, Layers, Prims, and Properties)",
       "topic": "NCA-OFW 基礎包含 Stage、Layer、Prim 與 Property (NCA-OFW Fundamentals Include Stages, Layers, Prims, and Properties)",
-      "qEn": "Which foundational objects are named on the NCA-OFW fundamentals topics?",
-      "qZh": "NCA-OFW 基礎主題點名哪些基礎物件？",
+      "qEn": "A developer opens a USD file and inspects the composed scene. Which objects are the basic units of that workflow?",
+      "qZh": "開發人員開啟 USD 檔並檢查組合後的場景。這個工作流程的基本物件是什麼？",
       "options": [
         {
           "k": "A",
@@ -24,35 +24,35 @@
         },
         {
           "k": "B",
-          "en": "Only InfiniBand LIDs",
-          "zh": "僅 InfiniBand LID"
+          "en": "Only CUDA thread blocks",
+          "zh": "只有 CUDA thread block"
         },
         {
           "k": "C",
-          "en": "Only CUDA thread blocks",
-          "zh": "僅 CUDA thread block"
+          "en": "Only InfiniBand LIDs",
+          "zh": "只有 InfiniBand LID"
         },
         {
           "k": "D",
-          "en": "Only rack PDU phases",
-          "zh": "僅機架 PDU 相位"
+          "en": "Only rack power phases",
+          "zh": "只有機架電力相位"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — Stage、layer、prim 與 property】NCA-OFW 基礎主題點名 stage、layer、prim 與 property。[EN] The NCA-OFW fundamentals topics name stages, layers, prims, and properties.",
+      "explanation": "【正確答案：A — Stage、layer、prim 與 property】OpenUSD 基礎包含 stage、layer、prim 與 property。[EN] OpenUSD fundamentals include stages, layers, prims, and properties.",
       "rationales": {
-        "A": "【正確 (A)：Stage、layer、prim 與 property】NCA-OFW 基礎主題點名 stage、layer、prim 與 property。[EN] The NCA-OFW fundamentals topics name stages, layers, prims, and properties.",
-        "B": "【錯誤 (B)：僅 InfiniBand LID】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 CUDA thread block】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅機架 PDU 相位】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：Stage、layer、prim 與 property】OpenUSD 基礎包含 stage、layer、prim 與 property。[EN] OpenUSD fundamentals include stages, layers, prims, and properties.",
+        "B": "【錯誤 (B)：只有 CUDA thread block】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 InfiniBand LID】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有機架電力相位】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Stages, layers, prims, and properties.\"【核心考點解析】NCA-OFW 基礎主題點名 stage、layer、prim 與 property。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Stages, layers, prims, and properties.\"【核心考點解析】OpenUSD 基礎包含 stage、layer、prim 與 property。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】NCA-OFW 基礎包含 Stage、Layer、Prim 與 Property (NCA-OFW Fundamentals Include Stages, Layers, Prims, and Properties)【正確對應操作】(A) Stage、layer、prim 與 property【誘答選項排除解析】• (B) 僅 InfiniBand LID：與引用來源不符。• (C) 僅 CUDA thread block：與引用來源不符。• (D) 僅機架 PDU 相位：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】NCA-OFW 基礎包含 Stage、Layer、Prim 與 Property (NCA-OFW Fundamentals Include Stages, Layers, Prims, and Properties)【正確對應操作】(A) Stage、layer、prim 與 property【誘答選項排除解析】• (B) 只有 CUDA thread block：與引用來源不符。• (C) 只有 InfiniBand LID：與引用來源不符。• (D) 只有機架電力相位：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -67,8 +67,8 @@
       "domain": "1.0 OpenUSD 基礎 (OpenUSD Fundamentals)",
       "sub": "1.2 屬性與關係 (Attributes and Relationships)",
       "topic": "基礎主題包含 Attributes 與 Relationships (Fundamentals Include Attributes and Relationships)",
-      "qEn": "Which property types are named on the NCA-OFW fundamentals topics?",
-      "qZh": "NCA-OFW 基礎主題點名哪些 property 類型？",
+      "qEn": "Besides child prims, what can a prim store?",
+      "qZh": "除了子 prim 之外，prim 還能儲存什麼？",
       "options": [
         {
           "k": "A",
@@ -78,34 +78,34 @@
         {
           "k": "B",
           "en": "Only GPU clock domains",
-          "zh": "僅 GPU 時脈域"
+          "zh": "只有 GPU 時脈域"
         },
         {
           "k": "C",
-          "en": "Only InfiniBand SL",
-          "zh": "僅 InfiniBand SL"
+          "en": "Only InfiniBand service levels",
+          "zh": "只有 InfiniBand service level"
         },
         {
           "k": "D",
-          "en": "Only rack serial stickers",
-          "zh": "僅機架序號貼紙"
+          "en": "Only hostnames",
+          "zh": "只有主機名稱"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — Attributes 與 relationships】基礎主題點名 attributes 與 relationships。[EN] The fundamentals topics name attributes and relationships.",
+      "explanation": "【正確答案：A — Attributes 與 relationships】Prim 的 property 是 attribute 與 relationship。[EN] Prim properties are attributes and relationships.",
       "rationales": {
-        "A": "【正確 (A)：Attributes 與 relationships】基礎主題點名 attributes 與 relationships。[EN] The fundamentals topics name attributes and relationships.",
-        "B": "【錯誤 (B)：僅 GPU 時脈域】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 InfiniBand SL】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅機架序號貼紙】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：Attributes 與 relationships】Prim 的 property 是 attribute 與 relationship。[EN] Prim properties are attributes and relationships.",
+        "B": "【錯誤 (B)：只有 GPU 時脈域】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 InfiniBand service level】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有主機名稱】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Attributes and relationships.\"【核心考點解析】基礎主題點名 attributes 與 relationships。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Attributes and relationships.\"【核心考點解析】Prim 的 property 是 attribute 與 relationship。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】基礎主題包含 Attributes 與 Relationships (Fundamentals Include Attributes and Relationships)【正確對應操作】(A) Attributes 與 relationships【誘答選項排除解析】• (B) 僅 GPU 時脈域：與引用來源不符。• (C) 僅 InfiniBand SL：與引用來源不符。• (D) 僅機架序號貼紙：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】基礎主題包含 Attributes 與 Relationships (Fundamentals Include Attributes and Relationships)【正確對應操作】(A) Attributes 與 relationships【誘答選項排除解析】• (B) 只有 GPU 時脈域：與引用來源不符。• (C) 只有 InfiniBand service level：與引用來源不符。• (D) 只有主機名稱：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -120,45 +120,45 @@
       "domain": "2.0 組合與場景組裝 (Composition and Scene Assembly)",
       "sub": "2.1 Reference 與 Payload (References versus Payloads)",
       "topic": "組合主題包含 Reference 與 Payload 的比較 (Composition Topics Include References versus Payloads)",
-      "qEn": "Which composition comparison is named on the NCA-OFW page?",
-      "qZh": "NCA-OFW 頁面點名哪一項組合比較？",
+      "qEn": "A large asset should stay unloaded until a shot needs it. Which composition choice should the artist compare with a normal reference?",
+      "qZh": "大型資產應保持未載入，直到鏡頭需要它。美術人員應把哪一種組合選擇拿來與一般 reference 比較？",
       "options": [
         {
           "k": "A",
-          "en": "References versus payloads",
-          "zh": "References 與 payloads 的比較"
+          "en": "A payload, which can be loaded later",
+          "zh": "可稍後載入的 payload"
         },
         {
           "k": "B",
-          "en": "Only CUDA versus OpenCL",
-          "zh": "僅 CUDA 與 OpenCL"
+          "en": "A CUDA stream",
+          "zh": "CUDA stream"
         },
         {
           "k": "C",
-          "en": "Only NDR versus HDR",
-          "zh": "僅 NDR 與 HDR"
+          "en": "An InfiniBand PKey",
+          "zh": "InfiniBand PKey"
         },
         {
           "k": "D",
-          "en": "Only AC versus DC racks",
-          "zh": "僅 AC 與 DC 機架"
+          "en": "A rack power phase",
+          "zh": "機架電力相位"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — References 與 payloads 的比較】組合主題包含 references 與 payloads 的比較。[EN] The composition topics include references versus payloads.",
+      "explanation": "【正確答案：A — 可稍後載入的 payload】Payload 是相對於 reference 的延後載入方式。[EN] Payloads are the deferred alternative to references.",
       "rationales": {
-        "A": "【正確 (A)：References 與 payloads 的比較】組合主題包含 references 與 payloads 的比較。[EN] The composition topics include references versus payloads.",
-        "B": "【錯誤 (B)：僅 CUDA 與 OpenCL】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 NDR 與 HDR】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅 AC 與 DC 機架】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：可稍後載入的 payload】Payload 是相對於 reference 的延後載入方式。[EN] Payloads are the deferred alternative to references.",
+        "B": "【錯誤 (B)：CUDA stream】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：InfiniBand PKey】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：機架電力相位】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"References versus payloads.\"【核心考點解析】組合主題包含 references 與 payloads 的比較。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"References versus payloads.\"【核心考點解析】Payload 是相對於 reference 的延後載入方式。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】組合主題包含 Reference 與 Payload 的比較 (Composition Topics Include References versus Payloads)【正確對應操作】(A) References 與 payloads 的比較【誘答選項排除解析】• (B) 僅 CUDA 與 OpenCL：與引用來源不符。• (C) 僅 NDR 與 HDR：與引用來源不符。• (D) 僅 AC 與 DC 機架：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】組合主題包含 Reference 與 Payload 的比較 (Composition Topics Include References versus Payloads)【正確對應操作】(A) 可稍後載入的 payload【誘答選項排除解析】• (B) CUDA stream：與引用來源不符。• (C) InfiniBand PKey：與引用來源不符。• (D) 機架電力相位：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -173,45 +173,45 @@
       "domain": "2.0 組合與場景組裝 (Composition and Scene Assembly)",
       "sub": "2.2 Sublayer 工作流 (Workstreams with Sublayers)",
       "topic": "工作流架構包含以 sublayer 建立工作流 (Workflow Architecture Includes Workstreams with Sublayers)",
-      "qEn": "Which workflow topic is named on the NCA-OFW page?",
-      "qZh": "NCA-OFW 頁面點名哪一項工作流主題？",
+      "qEn": "Layout, animation, and lighting must edit the same asset without overwriting one another. Which layer structure supports those workstreams?",
+      "qZh": "Layout、動畫與燈光必須編輯同一個資產，且不能互相覆寫。哪一種 layer 結構支援這些工作流？",
       "options": [
         {
           "k": "A",
-          "en": "Workstreams with sublayers",
+          "en": "Workstreams built from sublayers",
           "zh": "以 sublayer 建立的工作流"
         },
         {
           "k": "B",
-          "en": "Workstreams with only HDMI splitters",
-          "zh": "僅以 HDMI 分配器建立的工作流"
+          "en": "One flattened file that every department overwrites",
+          "zh": "每個部門都覆寫的單一扁平檔"
         },
         {
           "k": "C",
-          "en": "Workstreams with only rack paint",
-          "zh": "僅以機架油漆建立的工作流"
+          "en": "A single strongest layer that discards the others",
+          "zh": "丟棄其他 layer 的單一個最強 layer"
         },
         {
           "k": "D",
-          "en": "No workflow topics are listed",
-          "zh": "沒有列出工作流主題"
+          "en": "No layers, only a rendered image sequence",
+          "zh": "沒有 layer，只有渲染影像序列"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 以 sublayer 建立的工作流】工作流主題點名以 sublayer 建立的工作流。[EN] The workflow topics name workstreams with sublayers.",
+      "explanation": "【正確答案：A — 以 sublayer 建立的工作流】部門工作流以 sublayer 組織。[EN] Department workstreams are organized with sublayers.",
       "rationales": {
-        "A": "【正確 (A)：以 sublayer 建立的工作流】工作流主題點名以 sublayer 建立的工作流。[EN] The workflow topics name workstreams with sublayers.",
-        "B": "【錯誤 (B)：僅以 HDMI 分配器建立的工作流】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅以機架油漆建立的工作流】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：沒有列出工作流主題】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：以 sublayer 建立的工作流】部門工作流以 sublayer 組織。[EN] Department workstreams are organized with sublayers.",
+        "B": "【錯誤 (B)：每個部門都覆寫的單一扁平檔】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：丟棄其他 layer 的單一個最強 layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有 layer，只有渲染影像序列】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Workstreams with sublayers.\"【核心考點解析】工作流主題點名以 sublayer 建立的工作流。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Workstreams with sublayers.\"【核心考點解析】部門工作流以 sublayer 組織。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】工作流架構包含以 sublayer 建立工作流 (Workflow Architecture Includes Workstreams with Sublayers)【正確對應操作】(A) 以 sublayer 建立的工作流【誘答選項排除解析】• (B) 僅以 HDMI 分配器建立的工作流：與引用來源不符。• (C) 僅以機架油漆建立的工作流：與引用來源不符。• (D) 沒有列出工作流主題：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】工作流架構包含以 sublayer 建立工作流 (Workflow Architecture Includes Workstreams with Sublayers)【正確對應操作】(A) 以 sublayer 建立的工作流【誘答選項排除解析】• (B) 每個部門都覆寫的單一扁平檔：與引用來源不符。• (C) 丟棄其他 layer 的單一個最強 layer：與引用來源不符。• (D) 沒有 layer，只有渲染影像序列：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -226,8 +226,8 @@
       "domain": "4.0 OpenUSD 價值與生態系 (OpenUSD Value and Ecosystem)",
       "sub": "4.1 Hydra 與渲染器整合 (Hydra and Renderer Integration)",
       "topic": "生態系主題包含 Hydra 與渲染器整合 (Ecosystem Topics Include Hydra and Renderer Integration)",
-      "qEn": "Which visualization topic is named on the NCA-OFW ecosystem section?",
-      "qZh": "NCA-OFW 生態系章節點名哪一項視覺化主題？",
+      "qEn": "A viewport must draw a USD stage with a chosen renderer. Which integration makes that possible?",
+      "qZh": "視埠必須用選定的渲染器繪製 USD stage。哪一種整合能做到這件事？",
       "options": [
         {
           "k": "A",
@@ -237,34 +237,34 @@
         {
           "k": "B",
           "en": "Only InfiniBand adaptive routing",
-          "zh": "僅 InfiniBand 自適應路由"
+          "zh": "只有 InfiniBand 自適應路由"
         },
         {
           "k": "C",
-          "en": "Only MIG partition sizes",
-          "zh": "僅 MIG 分割大小"
+          "en": "Only MIG partition sizing",
+          "zh": "只有 MIG 分割大小"
         },
         {
           "k": "D",
-          "en": "Only CDU flow rates",
-          "zh": "僅 CDU 流量"
+          "en": "Only CDU flow control",
+          "zh": "只有 CDU 流量控制"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — Hydra 與渲染器整合】生態系主題點名 Hydra 與渲染器整合。[EN] The ecosystem topics name Hydra and renderer integration.",
+      "explanation": "【正確答案：A — Hydra 與渲染器整合】Hydra 把 USD 場景接到渲染器。[EN] Hydra connects USD scenes to renderers.",
       "rationales": {
-        "A": "【正確 (A)：Hydra 與渲染器整合】生態系主題點名 Hydra 與渲染器整合。[EN] The ecosystem topics name Hydra and renderer integration.",
-        "B": "【錯誤 (B)：僅 InfiniBand 自適應路由】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 MIG 分割大小】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅 CDU 流量】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：Hydra 與渲染器整合】Hydra 把 USD 場景接到渲染器。[EN] Hydra connects USD scenes to renderers.",
+        "B": "【錯誤 (B)：只有 InfiniBand 自適應路由】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有 MIG 分割大小】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有 CDU 流量控制】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Hydra and renderer integration.\"【核心考點解析】生態系主題點名 Hydra 與渲染器整合。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Hydra and renderer integration.\"【核心考點解析】Hydra 把 USD 場景接到渲染器。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】生態系主題包含 Hydra 與渲染器整合 (Ecosystem Topics Include Hydra and Renderer Integration)【正確對應操作】(A) Hydra 與渲染器整合【誘答選項排除解析】• (B) 僅 InfiniBand 自適應路由：與引用來源不符。• (C) 僅 MIG 分割大小：與引用來源不符。• (D) 僅 CDU 流量：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】生態系主題包含 Hydra 與渲染器整合 (Ecosystem Topics Include Hydra and Renderer Integration)【正確對應操作】(A) Hydra 與渲染器整合【誘答選項排除解析】• (B) 只有 InfiniBand 自適應路由：與引用來源不符。• (C) 只有 MIG 分割大小：與引用來源不符。• (D) 只有 CDU 流量控制：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -332,45 +332,45 @@
       "domain": "2.0 組合與場景組裝 (Composition and Scene Assembly)",
       "sub": "2.3 非破壞性協作 (Non-Destructive Collaboration)",
       "topic": "組合主題包含非破壞性協作 (Composition Topics Include Non-Destructive Collaboration)",
-      "qEn": "Which collaboration topic is named on the NCA-OFW composition section?",
-      "qZh": "NCA-OFW 組合章節點名哪一項協作主題？",
+      "qEn": "Two departments edit the same shot. How should their USD changes be combined?",
+      "qZh": "兩個部門編輯同一個鏡頭。他們的 USD 變更應如何合併？",
       "options": [
         {
           "k": "A",
-          "en": "Non-destructive collaboration",
-          "zh": "非破壞性協作"
+          "en": "Non-destructive collaboration through stronger and weaker layers",
+          "zh": "透過較強與較弱的 layer 做非破壞性協作"
         },
         {
           "k": "B",
-          "en": "Destructive overwrite of every weaker layer",
-          "zh": "破壞性覆寫每一個較弱的 layer"
+          "en": "By overwriting every weaker layer on disk",
+          "zh": "在磁碟上覆寫每個較弱的 layer"
         },
         {
           "k": "C",
-          "en": "Collaboration only through rack labels",
-          "zh": "僅透過機架標籤協作"
+          "en": "By deleting the stage and rebuilding it from screenshots",
+          "zh": "刪除 stage，再從截圖重建"
         },
         {
           "k": "D",
-          "en": "No collaboration topic is listed",
-          "zh": "沒有列出協作主題"
+          "en": "By giving both departments the same flattened file to replace",
+          "zh": "讓兩個部門替換同一份扁平檔"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 非破壞性協作】組合主題包含非破壞性協作。[EN] The composition topics include non-destructive collaboration.",
+      "explanation": "【正確答案：A — 透過較強與較弱的 layer 做非破壞性協作】USD 協作是非破壞性的。[EN] USD collaboration is non-destructive.",
       "rationales": {
-        "A": "【正確 (A)：非破壞性協作】組合主題包含非破壞性協作。[EN] The composition topics include non-destructive collaboration.",
-        "B": "【錯誤 (B)：破壞性覆寫每一個較弱的 layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅透過機架標籤協作】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：沒有列出協作主題】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：透過較強與較弱的 layer 做非破壞性協作】USD 協作是非破壞性的。[EN] USD collaboration is non-destructive.",
+        "B": "【錯誤 (B)：在磁碟上覆寫每個較弱的 layer】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：刪除 stage，再從截圖重建】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：讓兩個部門替換同一份扁平檔】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Non-destructive collaboration.\"【核心考點解析】組合主題包含非破壞性協作。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Non-destructive collaboration.\"【核心考點解析】USD 協作是非破壞性的。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】組合主題包含非破壞性協作 (Composition Topics Include Non-Destructive Collaboration)【正確對應操作】(A) 非破壞性協作【誘答選項排除解析】• (B) 破壞性覆寫每一個較弱的 layer：與引用來源不符。• (C) 僅透過機架標籤協作：與引用來源不符。• (D) 沒有列出協作主題：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】組合主題包含非破壞性協作 (Composition Topics Include Non-Destructive Collaboration)【正確對應操作】(A) 透過較強與較弱的 layer 做非破壞性協作【誘答選項排除解析】• (B) 在磁碟上覆寫每個較弱的 layer：與引用來源不符。• (C) 刪除 stage，再從截圖重建：與引用來源不符。• (D) 讓兩個部門替換同一份扁平檔：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -385,8 +385,8 @@
       "domain": "2.0 組合與場景組裝 (Composition and Scene Assembly)",
       "sub": "2.4 Variant Set (Variant Sets)",
       "topic": "組合主題包含 Variant Set (Composition Topics Include Variant Sets)",
-      "qEn": "Which variation mechanism is named on the NCA-OFW composition topics?",
-      "qZh": "NCA-OFW 組合主題點名哪一種變化機制？",
+      "qEn": "An asset has a red variant and a blue variant. Which USD mechanism lets a shot switch between them without rewriting the asset?",
+      "qZh": "一個資產有紅色與藍色變體。哪一種 USD 機制能讓鏡頭在兩者之間切換，而不重寫資產？",
       "options": [
         {
           "k": "A",
@@ -395,35 +395,35 @@
         },
         {
           "k": "B",
-          "en": "Only GPU boost clocks",
-          "zh": "僅 GPU boost clock"
+          "en": "Changing the GPU boost clock",
+          "zh": "更改 GPU boost clock"
         },
         {
           "k": "C",
-          "en": "Only InfiniBand MTU",
-          "zh": "僅 InfiniBand MTU"
+          "en": "Changing the InfiniBand MTU",
+          "zh": "更改 InfiniBand MTU"
         },
         {
           "k": "D",
-          "en": "Only rack caster locks",
-          "zh": "僅機架腳輪鎖"
+          "en": "Changing the rack unit number",
+          "zh": "更改機架單元編號"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — Variant set】組合主題點名 variant set。[EN] The composition topics name variant sets.",
+      "explanation": "【正確答案：A — Variant set】Variant set 用來切換資產變體。[EN] Variant sets switch asset variations.",
       "rationales": {
-        "A": "【正確 (A)：Variant set】組合主題點名 variant set。[EN] The composition topics name variant sets.",
-        "B": "【錯誤 (B)：僅 GPU boost clock】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 InfiniBand MTU】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅機架腳輪鎖】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：Variant set】Variant set 用來切換資產變體。[EN] Variant sets switch asset variations.",
+        "B": "【錯誤 (B)：更改 GPU boost clock】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：更改 InfiniBand MTU】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：更改機架單元編號】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Variant sets.\"【核心考點解析】組合主題點名 variant set。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Variant sets.\"【核心考點解析】Variant set 用來切換資產變體。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】組合主題包含 Variant Set (Composition Topics Include Variant Sets)【正確對應操作】(A) Variant set【誘答選項排除解析】• (B) 僅 GPU boost clock：與引用來源不符。• (C) 僅 InfiniBand MTU：與引用來源不符。• (D) 僅機架腳輪鎖：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】組合主題包含 Variant Set (Composition Topics Include Variant Sets)【正確對應操作】(A) Variant set【誘答選項排除解析】• (B) 更改 GPU boost clock：與引用來源不符。• (C) 更改 InfiniBand MTU：與引用來源不符。• (D) 更改機架單元編號：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -438,45 +438,45 @@
       "domain": "1.0 OpenUSD 基礎 (OpenUSD Fundamentals)",
       "sub": "1.4 Schema (Schemas)",
       "topic": "基礎主題包含 Schema (Fundamentals Include Schemas)",
-      "qEn": "Which data-model topic is named on the NCA-OFW fundamentals list?",
-      "qZh": "NCA-OFW 基礎清單點名哪一項資料模型主題？",
+      "qEn": "A pipeline needs a typed prim with a known set of properties. Which USD concept defines that type?",
+      "qZh": "流程需要具有已知 property 集合的具型別 prim。哪一個 USD 概念定義該型別？",
       "options": [
         {
           "k": "A",
-          "en": "Schemas",
+          "en": "A schema",
           "zh": "Schema"
         },
         {
           "k": "B",
-          "en": "Only InfiniBand SMA",
-          "zh": "僅 InfiniBand SMA"
+          "en": "An InfiniBand subnet manager",
+          "zh": "InfiniBand 子網管理器"
         },
         {
           "k": "C",
-          "en": "Only CUDA occupancy",
-          "zh": "僅 CUDA occupancy"
+          "en": "A CUDA occupancy report",
+          "zh": "CUDA occupancy 報告"
         },
         {
           "k": "D",
-          "en": "Only rack leveling shims",
-          "zh": "僅機架找平墊片"
+          "en": "A rack power budget",
+          "zh": "機架電力預算"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — Schema】基礎主題點名 schema。[EN] The fundamentals topics name schemas.",
+      "explanation": "【正確答案：A — Schema】Schema 定義具型別的 USD 資料。[EN] Schemas define typed USD data.",
       "rationales": {
-        "A": "【正確 (A)：Schema】基礎主題點名 schema。[EN] The fundamentals topics name schemas.",
-        "B": "【錯誤 (B)：僅 InfiniBand SMA】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 CUDA occupancy】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅機架找平墊片】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：Schema】Schema 定義具型別的 USD 資料。[EN] Schemas define typed USD data.",
+        "B": "【錯誤 (B)：InfiniBand 子網管理器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：CUDA occupancy 報告】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：機架電力預算】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Schemas.\"【核心考點解析】基礎主題點名 schema。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Schemas.\"【核心考點解析】Schema 定義具型別的 USD 資料。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】基礎主題包含 Schema (Fundamentals Include Schemas)【正確對應操作】(A) Schema【誘答選項排除解析】• (B) 僅 InfiniBand SMA：與引用來源不符。• (C) 僅 CUDA occupancy：與引用來源不符。• (D) 僅機架找平墊片：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】基礎主題包含 Schema (Fundamentals Include Schemas)【正確對應操作】(A) Schema【誘答選項排除解析】• (B) InfiniBand 子網管理器：與引用來源不符。• (C) CUDA occupancy 報告：與引用來源不符。• (D) 機架電力預算：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -491,8 +491,8 @@
       "domain": "4.0 OpenUSD 價值與生態系 (OpenUSD Value and Ecosystem)",
       "sub": "4.2 大型場景擴展性 (Large-Scene Scalability)",
       "topic": "生態系主題包含大型場景擴展性 (Ecosystem Topics Include Large-Scene Scalability)",
-      "qEn": "Which scalability topic is named on the NCA-OFW ecosystem section?",
-      "qZh": "NCA-OFW 生態系章節點名哪一項擴展性主題？",
+      "qEn": "A studio scene contains millions of prims and must still open interactively. Which OpenUSD concern is that?",
+      "qZh": "工作室場景包含數百萬個 prim，但仍須能互動開啟。這是哪一項 OpenUSD 考量？",
       "options": [
         {
           "k": "A",
@@ -501,35 +501,35 @@
         },
         {
           "k": "B",
-          "en": "Only single-triangle scenes",
-          "zh": "僅單一三角形場景"
+          "en": "Only single-prim scenes",
+          "zh": "只有單一 prim 的場景"
         },
         {
           "k": "C",
-          "en": "Only rack elevation drawings",
-          "zh": "僅機架立面圖"
+          "en": "Only the rack elevation",
+          "zh": "只有機架立面"
         },
         {
           "k": "D",
-          "en": "Only cable color charts",
-          "zh": "僅纜線色表"
+          "en": "Only the cable schedule",
+          "zh": "只有纜線時程表"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 大型場景擴展性】生態系主題點名大型場景擴展性。[EN] The ecosystem topics name large-scene scalability.",
+      "explanation": "【正確答案：A — 大型場景擴展性】大型場景需要可擴展的組合與載入。[EN] Large scenes need scalable composition and loading.",
       "rationales": {
-        "A": "【正確 (A)：大型場景擴展性】生態系主題點名大型場景擴展性。[EN] The ecosystem topics name large-scene scalability.",
-        "B": "【錯誤 (B)：僅單一三角形場景】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅機架立面圖】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅纜線色表】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：大型場景擴展性】大型場景需要可擴展的組合與載入。[EN] Large scenes need scalable composition and loading.",
+        "B": "【錯誤 (B)：只有單一 prim 的場景】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只有機架立面】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：只有纜線時程表】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Large-scene scalability.\"【核心考點解析】生態系主題點名大型場景擴展性。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Large-scene scalability.\"【核心考點解析】大型場景需要可擴展的組合與載入。",
       "source": "【官方文件名稱】NVIDIA OpenUSD Foundations and Workflows Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/【題目資訊】認證代號：NCA-OFW ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "breakdown": "【題幹破題關鍵字】生態系主題包含大型場景擴展性 (Ecosystem Topics Include Large-Scene Scalability)【正確對應操作】(A) 大型場景擴展性【誘答選項排除解析】• (B) 僅單一三角形場景：與引用來源不符。• (C) 僅機架立面圖：與引用來源不符。• (D) 僅纜線色表：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】生態系主題包含大型場景擴展性 (Ecosystem Topics Include Large-Scene Scalability)【正確對應操作】(A) 大型場景擴展性【誘答選項排除解析】• (B) 只有單一 prim 的場景：與引用來源不符。• (C) 只有機架立面：與引用來源不符。• (D) 只有纜線時程表：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

@@ -14,45 +14,45 @@
       "domain": "1.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
       "sub": "1.1 RAG 使用案例 (RAG Use Cases)",
       "topic": "建立 RAG、聊天機器人與摘要器 (Build RAG, Chatbots, and Summarizers)",
-      "qEn": "Which LLM use cases are named on the NCA-GENL exam page?",
-      "qZh": "NCA-GENL 考試頁面點名哪些 LLM 使用案例？",
+      "qEn": "An application must answer questions from a private document collection, hold a conversation, and shorten long reports. Which LLM use-case set matches that work?",
+      "qZh": "一個應用必須根據私人文件集回答問題、進行對話，並縮短長篇報告。哪一組 LLM 使用案例符合這項工作？",
       "options": [
         {
           "k": "A",
-          "en": "Only printer spooling",
-          "zh": "僅印表機佇列"
+          "en": "Batch training of a vision classifier only",
+          "zh": "只做視覺分類器的批次訓練"
         },
         {
           "k": "B",
-          "en": "Retrieval-augmented generation (RAG), chatbots, and summarizers",
-          "zh": "檢索增強生成（RAG）、聊天機器人與摘要器"
+          "en": "Retrieval-augmented generation, chatbots, and summarizers",
+          "zh": "檢索增強生成、聊天機器人與摘要器"
         },
         {
           "k": "C",
-          "en": "Only InfiniBand subnet management",
-          "zh": "僅 InfiniBand 子網管理"
+          "en": "InfiniBand subnet management only",
+          "zh": "只做 InfiniBand 子網管理"
         },
         {
           "k": "D",
-          "en": "Only rack busbar installation",
-          "zh": "僅機架匯流排安裝"
+          "en": "Image classification with no language generation",
+          "zh": "沒有語言生成的影像分類"
         }
       ],
       "answer": [
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — 檢索增強生成（RAG）、聊天機器人與摘要器】NCA-GENL 主題點名 RAG、聊天機器人與摘要器。[EN] The NCA-GENL topics name RAG, chatbots, and summarizers.",
+      "explanation": "【正確答案：B — 檢索增強生成、聊天機器人與摘要器】NCA-GENL 技能包含 RAG、聊天機器人與摘要器。[EN] The NCA-GENL skills include RAG, chatbots, and summarizers.",
       "rationales": {
-        "A": "【錯誤 (A)：僅印表機佇列】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：檢索增強生成（RAG）、聊天機器人與摘要器】NCA-GENL 主題點名 RAG、聊天機器人與摘要器。[EN] The NCA-GENL topics name RAG, chatbots, and summarizers.",
-        "C": "【錯誤 (C)：僅 InfiniBand 子網管理】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅機架匯流排安裝】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【錯誤 (A)：只做視覺分類器的批次訓練】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：檢索增強生成、聊天機器人與摘要器】NCA-GENL 技能包含 RAG、聊天機器人與摘要器。[EN] The NCA-GENL skills include RAG, chatbots, and summarizers.",
+        "C": "【錯誤 (C)：只做 InfiniBand 子網管理】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：沒有語言生成的影像分類】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Build LLM use cases such as retrieval-augmented generation (RAG), chatbots, and summarizers.\"【核心考點解析】NCA-GENL 主題點名 RAG、聊天機器人與摘要器。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Build LLM use cases such as retrieval-augmented generation (RAG), chatbots, and summarizers.\"【核心考點解析】NCA-GENL 技能包含 RAG、聊天機器人與摘要器。",
       "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "breakdown": "【題幹破題關鍵字】建立 RAG、聊天機器人與摘要器 (Build RAG, Chatbots, and Summarizers)【正確對應操作】(B) 檢索增強生成（RAG）、聊天機器人與摘要器【誘答選項排除解析】• (A) 僅印表機佇列：與引用來源不符。• (C) 僅 InfiniBand 子網管理：與引用來源不符。• (D) 僅機架匯流排安裝：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】建立 RAG、聊天機器人與摘要器 (Build RAG, Chatbots, and Summarizers)【正確對應操作】(B) 檢索增強生成、聊天機器人與摘要器【誘答選項排除解析】• (A) 只做視覺分類器的批次訓練：與引用來源不符。• (C) 只做 InfiniBand 子網管理：與引用來源不符。• (D) 沒有語言生成的影像分類：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -67,8 +67,8 @@
       "domain": "1.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
       "sub": "1.2 文字嵌入 (Text Embeddings)",
       "topic": "選擇並使用模型建立文字嵌入 (Select and Use Models to Create Text Embeddings)",
-      "qEn": "Which embedding task is listed on the NCA-GENL page?",
-      "qZh": "NCA-GENL 頁面列出哪一項嵌入工作？",
+      "qEn": "A RAG index needs numeric vectors for each document chunk. Which modeling step creates those vectors?",
+      "qZh": "RAG 索引需要為每個文件區塊建立數值向量。哪一個建模步驟會產生這些向量？",
       "options": [
         {
           "k": "A",
@@ -77,35 +77,35 @@
         },
         {
           "k": "B",
-          "en": "Create embeddings only from rack temperatures",
-          "zh": "僅從機架溫度建立嵌入"
+          "en": "Assign each chunk an InfiniBand LID instead of a vector",
+          "zh": "為每個區塊指派 InfiniBand LID，而不是向量"
         },
         {
           "k": "C",
-          "en": "Avoid embeddings in every RAG pipeline",
-          "zh": "在每個 RAG 流程中避免使用嵌入"
+          "en": "Store each chunk only as a document checksum",
+          "zh": "每個區塊只存成文件校驗和"
         },
         {
           "k": "D",
-          "en": "Store embeddings only as HDMI signals",
-          "zh": "僅以 HDMI 訊號儲存嵌入"
+          "en": "Skip vectors and retrieve documents by filename only",
+          "zh": "略過向量，只依檔名檢索文件"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 選擇並使用模型建立文字嵌入】考試主題包含選擇模型以建立文字嵌入。[EN] The exam topics include selecting models to create text embeddings.",
+      "explanation": "【正確答案：A — 選擇並使用模型建立文字嵌入】文字嵌入是透過選擇並使用嵌入模型建立的。[EN] Text embeddings are created by selecting and using an embedding model.",
       "rationales": {
-        "A": "【正確 (A)：選擇並使用模型建立文字嵌入】考試主題包含選擇模型以建立文字嵌入。[EN] The exam topics include selecting models to create text embeddings.",
-        "B": "【錯誤 (B)：僅從機架溫度建立嵌入】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：在每個 RAG 流程中避免使用嵌入】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅以 HDMI 訊號儲存嵌入】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：選擇並使用模型建立文字嵌入】文字嵌入是透過選擇並使用嵌入模型建立的。[EN] Text embeddings are created by selecting and using an embedding model.",
+        "B": "【錯誤 (B)：為每個區塊指派 InfiniBand LID，而不是向量】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：每個區塊只存成文件校驗和】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：略過向量，只依檔名檢索文件】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Select and use models to create text embeddings.\"【核心考點解析】考試主題包含選擇模型以建立文字嵌入。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Select and use models to create text embeddings.\"【核心考點解析】文字嵌入是透過選擇並使用嵌入模型建立的。",
       "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "breakdown": "【題幹破題關鍵字】選擇並使用模型建立文字嵌入 (Select and Use Models to Create Text Embeddings)【正確對應操作】(A) 選擇並使用模型建立文字嵌入【誘答選項排除解析】• (B) 僅從機架溫度建立嵌入：與引用來源不符。• (C) 在每個 RAG 流程中避免使用嵌入：與引用來源不符。• (D) 僅以 HDMI 訊號儲存嵌入：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】選擇並使用模型建立文字嵌入 (Select and Use Models to Create Text Embeddings)【正確對應操作】(A) 選擇並使用模型建立文字嵌入【誘答選項排除解析】• (B) 為每個區塊指派 InfiniBand LID，而不是向量：與引用來源不符。• (C) 每個區塊只存成文件校驗和：與引用來源不符。• (D) 略過向量，只依檔名檢索文件：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -120,45 +120,45 @@
       "domain": "1.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
       "sub": "1.3 提示工程 (Prompt Engineering)",
       "topic": "使用提示工程原則撰寫提示 (Use Prompt Engineering Principles)",
-      "qEn": "Which prompting task is listed on the NCA-GENL page?",
-      "qZh": "NCA-GENL 頁面列出哪一項提示工作？",
+      "qEn": "A first prompt returns the wrong format. What should the developer do next?",
+      "qZh": "第一個提示傳回錯誤格式。開發人員下一步應做什麼？",
       "options": [
         {
           "k": "A",
-          "en": "Use prompt engineering principles to create prompts to achieve desired results",
-          "zh": "使用提示工程原則撰寫提示，以達成預期結果"
+          "en": "Revise the prompt with prompt-engineering principles until the result matches the task",
+          "zh": "依提示工程原則修改提示，直到結果符合任務"
         },
         {
           "k": "B",
-          "en": "Never change a prompt after the first attempt",
-          "zh": "第一次嘗試後絕不修改提示"
+          "en": "Leave the prompt unchanged and disable evaluation",
+          "zh": "不改提示並停用評估"
         },
         {
           "k": "C",
-          "en": "Use prompts only to configure rPDUs",
-          "zh": "僅用提示設定 rPDU"
+          "en": "Replace the prompt with an unrelated system log line",
+          "zh": "用無關的系統日誌列取代提示"
         },
         {
           "k": "D",
-          "en": "Replace all prompts with cable labels",
-          "zh": "以纜線標籤取代所有提示"
+          "en": "Send an empty prompt and accept any output",
+          "zh": "送出空提示並接受任何輸出"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 使用提示工程原則撰寫提示，以達成預期結果】NCA-GENL 包含使用提示工程原則撰寫提示。[EN] NCA-GENL includes using prompt engineering principles to create prompts.",
+      "explanation": "【正確答案：A — 依提示工程原則修改提示，直到結果符合任務】提示工程用來撰寫能達成預期結果的提示。[EN] Prompt engineering is used to create prompts that achieve the desired result.",
       "rationales": {
-        "A": "【正確 (A)：使用提示工程原則撰寫提示，以達成預期結果】NCA-GENL 包含使用提示工程原則撰寫提示。[EN] NCA-GENL includes using prompt engineering principles to create prompts.",
-        "B": "【錯誤 (B)：第一次嘗試後絕不修改提示】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅用提示設定 rPDU】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：以纜線標籤取代所有提示】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：依提示工程原則修改提示，直到結果符合任務】提示工程用來撰寫能達成預期結果的提示。[EN] Prompt engineering is used to create prompts that achieve the desired result.",
+        "B": "【錯誤 (B)：不改提示並停用評估】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：用無關的系統日誌列取代提示】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：送出空提示並接受任何輸出】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Use prompt engineering principles to create prompts to achieve desired results.\"【核心考點解析】NCA-GENL 包含使用提示工程原則撰寫提示。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Use prompt engineering principles to create prompts to achieve desired results.\"【核心考點解析】提示工程用來撰寫能達成預期結果的提示。",
       "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "breakdown": "【題幹破題關鍵字】使用提示工程原則撰寫提示 (Use Prompt Engineering Principles)【正確對應操作】(A) 使用提示工程原則撰寫提示，以達成預期結果【誘答選項排除解析】• (B) 第一次嘗試後絕不修改提示：與引用來源不符。• (C) 僅用提示設定 rPDU：與引用來源不符。• (D) 以纜線標籤取代所有提示：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】使用提示工程原則撰寫提示 (Use Prompt Engineering Principles)【正確對應操作】(A) 依提示工程原則修改提示，直到結果符合任務【誘答選項排除解析】• (B) 不改提示並停用評估：與引用來源不符。• (C) 用無關的系統日誌列取代提示：與引用來源不符。• (D) 送出空提示並接受任何輸出：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -173,45 +173,45 @@
       "domain": "3.0 實驗 (Experimentation)",
       "sub": "3.1 資料準備 (Data Preparation)",
       "topic": "為預訓練、微調與 RLHF 準備資料集 (Prepare Datasets for Pretraining, Fine-Tuning, and RLHF)",
-      "qEn": "Which dataset-preparation task is listed under NCA-GENL Experimentation?",
-      "qZh": "NCA-GENL 的 Experimentation 列出哪一項資料準備工作？",
+      "qEn": "Before pretraining or fine-tuning, a large text corpus still contains scrape noise. Which preparation work belongs in that stage?",
+      "qZh": "預訓練或微調之前，大型文字語料仍有爬取雜訊。這個階段應做哪一項準備工作？",
       "options": [
         {
           "k": "A",
-          "en": "Assist in preparing large datasets for pretraining, fine-tuning, and RLHF",
-          "zh": "協助為預訓練、微調與 RLHF 準備大型資料集"
+          "en": "Clean and prepare the dataset, including scraping cleanup and tokenization, for pretraining, fine-tuning, or RLHF",
+          "zh": "清理並準備資料集，包含爬取清理與斷詞，以供預訓練、微調或 RLHF 使用"
         },
         {
           "k": "B",
-          "en": "Prepare only cooling-loop water samples",
-          "zh": "僅準備冷卻迴路水樣"
+          "en": "Prepare only GPU firmware images",
+          "zh": "只準備 GPU 韌體映像"
         },
         {
           "k": "C",
-          "en": "Prepare only fiber end-face photos",
-          "zh": "僅準備光纖端面照片"
+          "en": "Prepare only cluster inventory hostnames",
+          "zh": "只準備叢集盤點主機名稱"
         },
         {
           "k": "D",
-          "en": "Skip all dataset preparation",
-          "zh": "略過所有資料集準備"
+          "en": "Skip dataset preparation and train on raw scrape dumps",
+          "zh": "略過資料準備，直接用原始爬取傾印訓練"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 協助為預訓練、微調與 RLHF 準備大型資料集】實驗主題包含為預訓練、微調與 RLHF 準備資料集。[EN] The experimentation topics include preparing datasets for pretraining, fine-tuning, and RLHF.",
+      "explanation": "【正確答案：A — 清理並準備資料集，包含爬取清理與斷詞，以供預訓練、微調或 RLHF 使用】資料準備包含為預訓練、微調與 RLHF 進行爬取清理與斷詞。[EN] Dataset preparation includes scraping cleanup and tokenization for pretraining, fine-tuning, and RLHF.",
       "rationales": {
-        "A": "【正確 (A)：協助為預訓練、微調與 RLHF 準備大型資料集】實驗主題包含為預訓練、微調與 RLHF 準備資料集。[EN] The experimentation topics include preparing datasets for pretraining, fine-tuning, and RLHF.",
-        "B": "【錯誤 (B)：僅準備冷卻迴路水樣】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅準備光纖端面照片】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：略過所有資料集準備】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：清理並準備資料集，包含爬取清理與斷詞，以供預訓練、微調或 RLHF 使用】資料準備包含為預訓練、微調與 RLHF 進行爬取清理與斷詞。[EN] Dataset preparation includes scraping cleanup and tokenization for pretraining, fine-tuning, and RLHF.",
+        "B": "【錯誤 (B)：只準備 GPU 韌體映像】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只準備叢集盤點主機名稱】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：略過資料準備，直接用原始爬取傾印訓練】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Assist in preparing (e.g., scraping, tokenization) large datasets for pretraining, fine-tuning, and RLHF.\"【核心考點解析】實驗主題包含為預訓練、微調與 RLHF 準備資料集。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Assist in preparing (e.g., scraping, tokenization) large datasets for pretraining, fine-tuning, and RLHF.\"【核心考點解析】資料準備包含為預訓練、微調與 RLHF 進行爬取清理與斷詞。",
       "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "breakdown": "【題幹破題關鍵字】為預訓練、微調與 RLHF 準備資料集 (Prepare Datasets for Pretraining, Fine-Tuning, and RLHF)【正確對應操作】(A) 協助為預訓練、微調與 RLHF 準備大型資料集【誘答選項排除解析】• (B) 僅準備冷卻迴路水樣：與引用來源不符。• (C) 僅準備光纖端面照片：與引用來源不符。• (D) 略過所有資料集準備：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】為預訓練、微調與 RLHF 準備資料集 (Prepare Datasets for Pretraining, Fine-Tuning, and RLHF)【正確對應操作】(A) 清理並準備資料集，包含爬取清理與斷詞，以供預訓練、微調或 RLHF 使用【誘答選項排除解析】• (B) 只準備 GPU 韌體映像：與引用來源不符。• (C) 只準備叢集盤點主機名稱：與引用來源不符。• (D) 略過資料準備，直接用原始爬取傾印訓練：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -226,45 +226,45 @@
       "domain": "5.0 可信賴 AI (Trustworthy AI)",
       "sub": "5.1 倫理原則 (Ethical Principles)",
       "topic": "描述可信賴 AI 的倫理原則 (Describe the Ethical Principles of Trustworthy AI)",
-      "qEn": "Which trustworthy-AI task is listed on the NCA-GENL page?",
-      "qZh": "NCA-GENL 頁面列出哪一項可信賴 AI 工作？",
+      "qEn": "A review board asks how the LLM product will handle fairness, privacy, and harmful outputs. Which practice should the team be able to describe?",
+      "qZh": "審查委員會詢問 LLM 產品如何處理公平性、隱私與有害輸出。團隊應能描述哪一項實務？",
       "options": [
         {
           "k": "A",
-          "en": "Describe the ethical principles of trustworthy AI",
-          "zh": "描述可信賴 AI 的倫理原則"
+          "en": "The ethical principles of trustworthy AI",
+          "zh": "可信賴 AI 的倫理原則"
         },
         {
           "k": "B",
-          "en": "Ignore bias in every evaluation",
-          "zh": "在每次評估中忽略偏誤"
+          "en": "How to ignore bias whenever the benchmark score is high",
+          "zh": "基準分數高時如何忽略偏誤"
         },
         {
           "k": "C",
-          "en": "Publish private user data without consent",
-          "zh": "未經同意公開私人使用者資料"
+          "en": "How to publish private user prompts without consent",
+          "zh": "如何在未經同意下公開私人使用者提示"
         },
         {
           "k": "D",
-          "en": "Disable all evaluation",
-          "zh": "停用所有評估"
+          "en": "How to disable every evaluation",
+          "zh": "如何停用所有評估"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 描述可信賴 AI 的倫理原則】NCA-GENL 可信賴 AI 主題包含描述倫理原則。[EN] NCA-GENL trustworthy AI topics include describing ethical principles.",
+      "explanation": "【正確答案：A — 可信賴 AI 的倫理原則】可信賴 AI 實務包含描述其倫理原則。[EN] Trustworthy AI practice includes describing its ethical principles.",
       "rationales": {
-        "A": "【正確 (A)：描述可信賴 AI 的倫理原則】NCA-GENL 可信賴 AI 主題包含描述倫理原則。[EN] NCA-GENL trustworthy AI topics include describing ethical principles.",
-        "B": "【錯誤 (B)：在每次評估中忽略偏誤】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：未經同意公開私人使用者資料】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：停用所有評估】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：可信賴 AI 的倫理原則】可信賴 AI 實務包含描述其倫理原則。[EN] Trustworthy AI practice includes describing its ethical principles.",
+        "B": "【錯誤 (B)：基準分數高時如何忽略偏誤】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：如何在未經同意下公開私人使用者提示】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：如何停用所有評估】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Describe the ethical principles of trustworthy AI.\"【核心考點解析】NCA-GENL 可信賴 AI 主題包含描述倫理原則。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Describe the ethical principles of trustworthy AI.\"【核心考點解析】可信賴 AI 實務包含描述其倫理原則。",
       "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "breakdown": "【題幹破題關鍵字】描述可信賴 AI 的倫理原則 (Describe the Ethical Principles of Trustworthy AI)【正確對應操作】(A) 描述可信賴 AI 的倫理原則【誘答選項排除解析】• (B) 在每次評估中忽略偏誤：與引用來源不符。• (C) 未經同意公開私人使用者資料：與引用來源不符。• (D) 停用所有評估：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】描述可信賴 AI 的倫理原則 (Describe the Ethical Principles of Trustworthy AI)【正確對應操作】(A) 可信賴 AI 的倫理原則【誘答選項排除解析】• (B) 基準分數高時如何忽略偏誤：與引用來源不符。• (C) 如何在未經同意下公開私人使用者提示：與引用來源不符。• (D) 如何停用所有評估：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -332,45 +332,45 @@
       "domain": "5.0 可信賴 AI (Trustworthy AI)",
       "sub": "5.2 NVIDIA 技術提升可信度 (NVIDIA Technologies for Trustworthiness)",
       "topic": "說明如何用 NVIDIA 技術提升 AI 可信度 (Describe How NVIDIA Technologies Improve Trustworthiness)",
-      "qEn": "Which NVIDIA-related trustworthy-AI topic is listed on the NCA-GENL page?",
-      "qZh": "NCA-GENL 頁面列出哪一項與 NVIDIA 相關的可信賴 AI 主題？",
+      "qEn": "A team wants guardrails, evaluation, and access controls around an LLM service. What should they be able to explain?",
+      "qZh": "團隊想在 LLM 服務周圍加上護欄、評估與存取控制。他們應能說明什麼？",
       "options": [
         {
           "k": "A",
-          "en": "Describe how to use NVIDIA and other technologies to improve AI trustworthiness",
-          "zh": "說明如何使用 NVIDIA 與其他技術提升 AI 可信度"
+          "en": "How NVIDIA and other technologies can improve AI trustworthiness",
+          "zh": "NVIDIA 與其他技術如何提升 AI 可信度"
         },
         {
           "k": "B",
-          "en": "Describe how to hide all model errors",
-          "zh": "說明如何隱藏所有模型錯誤"
+          "en": "How to hide model errors from every monitor",
+          "zh": "如何對所有監控隱藏模型錯誤"
         },
         {
           "k": "C",
-          "en": "Describe how to disable logging",
-          "zh": "說明如何停用日誌"
+          "en": "How to disable logging in production",
+          "zh": "如何在正式環境停用日誌"
         },
         {
           "k": "D",
-          "en": "Describe how to skip human review in every case",
-          "zh": "說明如何在所有情況下略過人工審查"
+          "en": "How to skip human review for every high-risk answer",
+          "zh": "如何對每個高風險回答略過人工審查"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 說明如何使用 NVIDIA 與其他技術提升 AI 可信度】該頁面包含使用 NVIDIA 技術提升可信度。[EN] The page includes using NVIDIA technologies to improve trustworthiness.",
+      "explanation": "【正確答案：A — NVIDIA 與其他技術如何提升 AI 可信度】團隊應能說明 NVIDIA 技術如何提升可信度。[EN] Teams should be able to describe how NVIDIA technologies improve trustworthiness.",
       "rationales": {
-        "A": "【正確 (A)：說明如何使用 NVIDIA 與其他技術提升 AI 可信度】該頁面包含使用 NVIDIA 技術提升可信度。[EN] The page includes using NVIDIA technologies to improve trustworthiness.",
-        "B": "【錯誤 (B)：說明如何隱藏所有模型錯誤】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：說明如何停用日誌】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：說明如何在所有情況下略過人工審查】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：NVIDIA 與其他技術如何提升 AI 可信度】團隊應能說明 NVIDIA 技術如何提升可信度。[EN] Teams should be able to describe how NVIDIA technologies improve trustworthiness.",
+        "B": "【錯誤 (B)：如何對所有監控隱藏模型錯誤】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：如何在正式環境停用日誌】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：如何對每個高風險回答略過人工審查】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Describe how to use NVIDIA and other technologies to improve AI trustworthiness.\"【核心考點解析】該頁面包含使用 NVIDIA 技術提升可信度。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Describe how to use NVIDIA and other technologies to improve AI trustworthiness.\"【核心考點解析】團隊應能說明 NVIDIA 技術如何提升可信度。",
       "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "breakdown": "【題幹破題關鍵字】說明如何用 NVIDIA 技術提升 AI 可信度 (Describe How NVIDIA Technologies Improve Trustworthiness)【正確對應操作】(A) 說明如何使用 NVIDIA 與其他技術提升 AI 可信度【誘答選項排除解析】• (B) 說明如何隱藏所有模型錯誤：與引用來源不符。• (C) 說明如何停用日誌：與引用來源不符。• (D) 說明如何在所有情況下略過人工審查：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】說明如何用 NVIDIA 技術提升 AI 可信度 (Describe How NVIDIA Technologies Improve Trustworthiness)【正確對應操作】(A) NVIDIA 與其他技術如何提升 AI 可信度【誘答選項排除解析】• (B) 如何對所有監控隱藏模型錯誤：與引用來源不符。• (C) 如何在正式環境停用日誌：與引用來源不符。• (D) 如何對每個高風險回答略過人工審查：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -385,23 +385,23 @@
       "domain": "4.0 軟體開發 (Software Development)",
       "sub": "4.2 目前 LLM 服務 (Current LLM Serving)",
       "topic": "目前 Triton 指南使用 LLM API / PyTorch backend (Current Triton Guide Uses the LLM API / PyTorch Backend)",
-      "qEn": "Which serving path does the current Triton LLM guide use instead of the deprecated engine-build workflow?",
-      "qZh": "目前的 Triton LLM 指南改用哪一種服務路徑，而不使用已棄用的 engine 建置流程？",
+      "qEn": "A serving team is choosing how to deploy a Hugging Face LLM with the current Triton guide. Which path should they use?",
+      "qZh": "服務團隊正依目前的 Triton 指南選擇 Hugging Face LLM 的部署方式。他們應使用哪一條路徑？",
       "options": [
         {
           "k": "A",
-          "en": "The modern LLM API / PyTorch backend",
-          "zh": "現代的 LLM API / PyTorch backend"
+          "en": "The LLM API / PyTorch backend",
+          "zh": "LLM API / PyTorch backend"
         },
         {
           "k": "B",
-          "en": "Only the deprecated trtllm-build path",
-          "zh": "僅已棄用的 trtllm-build 路徑"
+          "en": "Only the deprecated convert_checkpoint.py and trtllm-build path",
+          "zh": "只使用已棄用的 convert_checkpoint.py 與 trtllm-build 路徑"
         },
         {
           "k": "C",
-          "en": "A spreadsheet import",
-          "zh": "試算表匯入"
+          "en": "A CSV import into the Triton model repository",
+          "zh": "把 CSV 匯入 Triton 模型儲存庫"
         },
         {
           "k": "D",
@@ -413,17 +413,17 @@
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 現代的 LLM API / PyTorch backend】目前指南使用 LLM API / PyTorch backend。[EN] The current guide uses the LLM API / PyTorch backend.",
+      "explanation": "【正確答案：A — LLM API / PyTorch backend】目前的 Triton LLM 指南使用 LLM API / PyTorch backend。[EN] The current Triton LLM guide uses the LLM API / PyTorch backend.",
       "rationales": {
-        "A": "【正確 (A)：現代的 LLM API / PyTorch backend】目前指南使用 LLM API / PyTorch backend。[EN] The current guide uses the LLM API / PyTorch backend.",
-        "B": "【錯誤 (B)：僅已棄用的 trtllm-build 路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：試算表匯入】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【正確 (A)：LLM API / PyTorch backend】目前的 Triton LLM 指南使用 LLM API / PyTorch backend。[EN] The current Triton LLM guide uses the LLM API / PyTorch backend.",
+        "B": "【錯誤 (B)：只使用已棄用的 convert_checkpoint.py 與 trtllm-build 路徑】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：把 CSV 匯入 Triton 模型儲存庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：OpenUSD payload 卸載】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"This guide uses the modern LLM API / PyTorch backend instead.\"【核心考點解析】目前指南使用 LLM API / PyTorch backend。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"This guide uses the modern LLM API / PyTorch backend instead.\"【核心考點解析】目前的 Triton LLM 指南使用 LLM API / PyTorch backend。",
       "source": "【官方文件名稱】Deploying an LLM with Triton and TRT-LLM【官方文件網址】https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/llm.html",
-      "breakdown": "【題幹破題關鍵字】目前 Triton 指南使用 LLM API / PyTorch backend (Current Triton Guide Uses the LLM API / PyTorch Backend)【正確對應操作】(A) 現代的 LLM API / PyTorch backend【誘答選項排除解析】• (B) 僅已棄用的 trtllm-build 路徑：與引用來源不符。• (C) 試算表匯入：與引用來源不符。• (D) OpenUSD payload 卸載：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】目前 Triton 指南使用 LLM API / PyTorch backend (Current Triton Guide Uses the LLM API / PyTorch Backend)【正確對應操作】(A) LLM API / PyTorch backend【誘答選項排除解析】• (B) 只使用已棄用的 convert_checkpoint.py 與 trtllm-build 路徑：與引用來源不符。• (C) 把 CSV 匯入 Triton 模型儲存庫：與引用來源不符。• (D) OpenUSD payload 卸載：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -438,45 +438,45 @@
       "domain": "3.0 實驗 (Experimentation)",
       "sub": "3.2 RLHF 資料蒐集 (RLHF Data Collection)",
       "topic": "可能參與人類受試者的 RLHF 資料蒐集 (May Participate in RLHF Data Collection from Human Subjects)",
-      "qEn": "Which human-subject topic is listed under NCA-GENL Experimentation?",
-      "qZh": "NCA-GENL 的 Experimentation 列出哪一項人類受試者主題？",
+      "qEn": "Human raters will compare model answers so the team can run preference alignment. Which data activity is that?",
+      "qZh": "人類評分者將比較模型回答，讓團隊進行偏好對齊。這是哪一項資料活動？",
       "options": [
         {
           "k": "A",
-          "en": "Awareness of, and/or participation in, data collection from human subjects (e.g., RLHF)",
-          "zh": "知悉並/或參與來自人類受試者的資料蒐集（例如 RLHF）"
+          "en": "Data collection from human subjects, such as RLHF",
+          "zh": "來自人類受試者的資料蒐集，例如 RLHF"
         },
         {
           "k": "B",
-          "en": "Collect only GPU fan speeds from human subjects",
-          "zh": "僅向人類受試者蒐集 GPU 風扇轉速"
+          "en": "Collecting only model file sizes from the raters",
+          "zh": "只向評分者蒐集模型檔案大小"
         },
         {
           "k": "C",
-          "en": "Avoid all evaluation with people",
-          "zh": "避免所有與人相關的評估"
+          "en": "Avoiding any evaluation that involves people",
+          "zh": "避免任何涉及人員的評估"
         },
         {
           "k": "D",
-          "en": "Replace RLHF with rack labeling",
-          "zh": "以機架標示取代 RLHF"
+          "en": "Replacing preference data with unlabeled container tags",
+          "zh": "用未標註的容器標籤取代偏好資料"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 知悉並/或參與來自人類受試者的資料蒐集（例如 RLHF）】實驗主題包含來自人類受試者的 RLHF 資料蒐集。[EN] The experimentation topics include RLHF data collection from human subjects.",
+      "explanation": "【正確答案：A — 來自人類受試者的資料蒐集，例如 RLHF】RLHF 使用來自人類受試者的資料。[EN] RLHF uses data collected from human subjects.",
       "rationales": {
-        "A": "【正確 (A)：知悉並/或參與來自人類受試者的資料蒐集（例如 RLHF）】實驗主題包含來自人類受試者的 RLHF 資料蒐集。[EN] The experimentation topics include RLHF data collection from human subjects.",
-        "B": "【錯誤 (B)：僅向人類受試者蒐集 GPU 風扇轉速】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：避免所有與人相關的評估】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：以機架標示取代 RLHF】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：來自人類受試者的資料蒐集，例如 RLHF】RLHF 使用來自人類受試者的資料。[EN] RLHF uses data collected from human subjects.",
+        "B": "【錯誤 (B)：只向評分者蒐集模型檔案大小】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：避免任何涉及人員的評估】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：用未標註的容器標籤取代偏好資料】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Awareness of, and/or participation in, data collection from human subjects (e.g., RLHF).\"【核心考點解析】實驗主題包含來自人類受試者的 RLHF 資料蒐集。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Awareness of, and/or participation in, data collection from human subjects (e.g., RLHF).\"【核心考點解析】RLHF 使用來自人類受試者的資料。",
       "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "breakdown": "【題幹破題關鍵字】可能參與人類受試者的 RLHF 資料蒐集 (May Participate in RLHF Data Collection from Human Subjects)【正確對應操作】(A) 知悉並/或參與來自人類受試者的資料蒐集（例如 RLHF）【誘答選項排除解析】• (B) 僅向人類受試者蒐集 GPU 風扇轉速：與引用來源不符。• (C) 避免所有與人相關的評估：與引用來源不符。• (D) 以機架標示取代 RLHF：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】可能參與人類受試者的 RLHF 資料蒐集 (May Participate in RLHF Data Collection from Human Subjects)【正確對應操作】(A) 來自人類受試者的資料蒐集，例如 RLHF【誘答選項排除解析】• (B) 只向評分者蒐集模型檔案大小：與引用來源不符。• (C) 避免任何涉及人員的評估：與引用來源不符。• (D) 用未標註的容器標籤取代偏好資料：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -491,45 +491,45 @@
       "domain": "1.0 核心機器學習與 AI 知識 (Core Machine Learning and AI Knowledge)",
       "sub": "1.4 RAG 內容資料集 (RAG Content Datasets)",
       "topic": "為 RAG 策劃並嵌入內容資料集 (Curate and Embed Content Datasets for RAG)",
-      "qEn": "Which RAG data task is listed on the NCA-GENL page?",
-      "qZh": "NCA-GENL 頁面列出哪一項 RAG 資料工作？",
+      "qEn": "A RAG system returns irrelevant passages. Which data task should be redone before changing the generator model?",
+      "qZh": "RAG 系統傳回不相關段落。在更換生成模型之前，應重做哪一項資料工作？",
       "options": [
         {
           "k": "A",
-          "en": "Curate and embed content datasets for RAGs",
-          "zh": "為 RAG 策劃並嵌入內容資料集"
+          "en": "Curate the content dataset and embed it for retrieval",
+          "zh": "策劃內容資料集並為檢索建立嵌入"
         },
         {
           "k": "B",
-          "en": "Delete all source documents before retrieval",
-          "zh": "檢索前刪除所有來源文件"
+          "en": "Delete the source documents so retrieval has nothing to rank",
+          "zh": "刪除來源文件，讓檢索沒有可排序的內容"
         },
         {
           "k": "C",
-          "en": "Use RAG only for cooling-loop control",
-          "zh": "僅將 RAG 用於冷卻迴路控制"
+          "en": "Use the RAG index only to store service hostnames",
+          "zh": "只用 RAG 索引儲存服務主機名稱"
         },
         {
           "k": "D",
-          "en": "Store RAG documents only as rack photos",
-          "zh": "僅以機架照片儲存 RAG 文件"
+          "en": "Keep documents unembedded and retrieve by filename only",
+          "zh": "文件不做嵌入，只依檔名檢索"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — 為 RAG 策劃並嵌入內容資料集】該頁面包含為 RAG 策劃並嵌入內容資料集。[EN] The page includes curating and embedding content datasets for RAG.",
+      "explanation": "【正確答案：A — 策劃內容資料集並為檢索建立嵌入】RAG 品質取決於內容資料集的策劃與嵌入。[EN] RAG quality depends on curating and embedding the content dataset.",
       "rationales": {
-        "A": "【正確 (A)：為 RAG 策劃並嵌入內容資料集】該頁面包含為 RAG 策劃並嵌入內容資料集。[EN] The page includes curating and embedding content datasets for RAG.",
-        "B": "【錯誤 (B)：檢索前刪除所有來源文件】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅將 RAG 用於冷卻迴路控制】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅以機架照片儲存 RAG 文件】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【正確 (A)：策劃內容資料集並為檢索建立嵌入】RAG 品質取決於內容資料集的策劃與嵌入。[EN] RAG quality depends on curating and embedding the content dataset.",
+        "B": "【錯誤 (B)：刪除來源文件，讓檢索沒有可排序的內容】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：只用 RAG 索引儲存服務主機名稱】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：文件不做嵌入，只依檔名檢索】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Curate and embed content datasets for RAGs.\"【核心考點解析】該頁面包含為 RAG 策劃並嵌入內容資料集。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Curate and embed content datasets for RAGs.\"【核心考點解析】RAG 品質取決於內容資料集的策劃與嵌入。",
       "source": "【官方文件名稱】NVIDIA Generative AI LLM Associate Certification【官方文件網址】https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/【題目資訊】認證代號：NCA-GENL ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "breakdown": "【題幹破題關鍵字】為 RAG 策劃並嵌入內容資料集 (Curate and Embed Content Datasets for RAG)【正確對應操作】(A) 為 RAG 策劃並嵌入內容資料集【誘答選項排除解析】• (B) 檢索前刪除所有來源文件：與引用來源不符。• (C) 僅將 RAG 用於冷卻迴路控制：與引用來源不符。• (D) 僅以機架照片儲存 RAG 文件：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】為 RAG 策劃並嵌入內容資料集 (Curate and Embed Content Datasets for RAG)【正確對應操作】(A) 策劃內容資料集並為檢索建立嵌入【誘答選項排除解析】• (B) 刪除來源文件，讓檢索沒有可排序的內容：與引用來源不符。• (C) 只用 RAG 索引儲存服務主機名稱：與引用來源不符。• (D) 文件不做嵌入，只依檔名檢索：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

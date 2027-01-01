@@ -14,45 +14,45 @@
       "domain": "1.0 安裝與部署 (Installation and Deployment)",
       "sub": "1.1 Mission Control 支援平台 (Mission Control Supported Platforms)",
       "topic": "Mission Control 安裝於 DGX B200/B300 與 GB200/GB300 (Mission Control on DGX B200/B300 and GB200/GB300)",
-      "qEn": "On which systems does the Mission Control installation guide say the software is deployed, and what is the status of Vera Rubin NVL72 in that guide?",
-      "qZh": "Mission Control 安裝指南指出軟體部署在哪些系統上？該指南對 Vera Rubin NVL72 的狀態如何描述？",
+      "qEn": "Where is NVIDIA Mission Control deployed, and what does the installation guide say about Vera Rubin NVL72?",
+      "qZh": "NVIDIA Mission Control 部署在哪些系統上？安裝指南如何描述 Vera Rubin NVL72？",
       "options": [
         {
           "k": "A",
-          "en": "Only DGX A100 systems",
-          "zh": "僅 DGX A100 系統"
+          "en": "Only DGX A100 systems, with no Rubin support",
+          "zh": "僅 DGX A100 系統，不支援 Rubin"
         },
         {
           "k": "B",
-          "en": "NVIDIA DGX B200/B300 and GB200/GB300 NVL72 systems, with early access support for Vera Rubin NVL72",
-          "zh": "NVIDIA DGX B200/B300 與 GB200/GB300 NVL72 系統，並對 Vera Rubin NVL72 提供早期存取支援"
+          "en": "DGX B200/B300 and GB200/GB300 NVL72, with early access support for Vera Rubin NVL72",
+          "zh": "DGX B200/B300 與 GB200/GB300 NVL72，並對 Vera Rubin NVL72 提供早期存取支援"
         },
         {
           "k": "C",
-          "en": "Only laptop GPUs",
-          "zh": "僅筆記型電腦 GPU"
+          "en": "Only single-GPU workstations",
+          "zh": "僅單 GPU 工作站"
         },
         {
           "k": "D",
-          "en": "Only Ethernet switches with no GPU systems",
-          "zh": "僅乙太網路交換器，不含 GPU 系統"
+          "en": "Only unmanaged Ethernet access switches",
+          "zh": "僅未受管的乙太網路存取交換器"
         }
       ],
       "answer": [
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — NVIDIA DGX B200/B300 與 GB200/GB300 NVL72 系統，並對 Vera Rubin NVL72 提供早期存取支援】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300，Vera Rubin NVL72 為早期存取。[EN] Mission Control 2.5 installs on DGX B200/B300 and GB200/GB300, with Vera Rubin NVL72 in early access.",
+      "explanation": "【正確答案：B — DGX B200/B300 與 GB200/GB300 NVL72，並對 Vera Rubin NVL72 提供早期存取支援】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300，Vera Rubin NVL72 為早期存取。[EN] Mission Control installs on DGX B200/B300 and GB200/GB300, with Vera Rubin NVL72 in early access.",
       "rationales": {
-        "A": "【錯誤 (A)：僅 DGX A100 系統】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：NVIDIA DGX B200/B300 與 GB200/GB300 NVL72 系統，並對 Vera Rubin NVL72 提供早期存取支援】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300，Vera Rubin NVL72 為早期存取。[EN] Mission Control 2.5 installs on DGX B200/B300 and GB200/GB300, with Vera Rubin NVL72 in early access.",
-        "C": "【錯誤 (C)：僅筆記型電腦 GPU】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅乙太網路交換器，不含 GPU 系統】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【錯誤 (A)：僅 DGX A100 系統，不支援 Rubin】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：DGX B200/B300 與 GB200/GB300 NVL72，並對 Vera Rubin NVL72 提供早期存取支援】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300，Vera Rubin NVL72 為早期存取。[EN] Mission Control installs on DGX B200/B300 and GB200/GB300, with Vera Rubin NVL72 in early access.",
+        "C": "【錯誤 (C)：僅單 GPU 工作站】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅未受管的乙太網路存取交換器】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
       "evidence": "【官方解答核心依據 (Official Rationale)】\"This installation guide provides step-by-step instructions for deploying and configuring NVIDIA Mission Control software on NVIDIA DGX B200/B300 and GB200/GB300 NVL72 systems, with early access support for Vera Rubin NVL72.\"【核心考點解析】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300，Vera Rubin NVL72 為早期存取。",
       "source": "【官方文件名稱】NVIDIA Mission Control Introduction【官方文件網址】https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction",
-      "breakdown": "【題幹破題關鍵字】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300 (Mission Control on DGX B200/B300 and GB200/GB300)【正確對應操作】(B) NVIDIA DGX B200/B300 與 GB200/GB300 NVL72 系統，並對 Vera Rubin NVL72 提供早期存取支援【誘答選項排除解析】• (A) 僅 DGX A100 系統：與引用來源不符。• (C) 僅筆記型電腦 GPU：與引用來源不符。• (D) 僅乙太網路交換器，不含 GPU 系統：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Mission Control 安裝於 DGX B200/B300 與 GB200/GB300 (Mission Control on DGX B200/B300 and GB200/GB300)【正確對應操作】(B) DGX B200/B300 與 GB200/GB300 NVL72，並對 Vera Rubin NVL72 提供早期存取支援【誘答選項排除解析】• (A) 僅 DGX A100 系統，不支援 Rubin：與引用來源不符。• (C) 僅單 GPU 工作站：與引用來源不符。• (D) 僅未受管的乙太網路存取交換器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -67,8 +67,8 @@
       "domain": "2.0 管理 (Administration)",
       "sub": "2.1 BCM 在 Mission Control 中的角色 (BCM Role in Mission Control)",
       "topic": "BCM 提供 GUI、CLI 與 API (BCM Provides GUI, CLI, and API)",
-      "qEn": "According to the Mission Control introduction, which interfaces does Base Command Manager provide on the BCM head nodes?",
-      "qZh": "根據 Mission Control 簡介，BCM head node 上的 Base Command Manager 提供哪些介面？",
+      "qEn": "An operator needs a browser UI, a command shell, and a programmatic interface on a BCM head node. Which Base Command Manager interfaces provide those?",
+      "qZh": "操作人員需要在 BCM head node 上使用瀏覽器介面、命令 shell 與程式介面。Base Command Manager 提供哪些介面？",
       "options": [
         {
           "k": "A",
@@ -82,8 +82,8 @@
         },
         {
           "k": "C",
-          "en": "Only a mobile game UI",
-          "zh": "僅行動遊戲介面"
+          "en": "Only a local image viewer",
+          "zh": "僅本機影像檢視器"
         },
         {
           "k": "D",
@@ -95,17 +95,17 @@
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — GUI（Base Command View）、CLI（CMSH）與 API 介面】BCM head node 執行 Base Command Manager，提供 Base Command View、CMSH 與 API。[EN] BCM head nodes run Base Command Manager with Base Command View, CMSH, and API interfaces.",
+      "explanation": "【正確答案：B — GUI（Base Command View）、CLI（CMSH）與 API 介面】BCM head node 提供 Base Command View、CMSH 與 API。[EN] BCM head nodes expose Base Command View, CMSH, and API interfaces.",
       "rationales": {
         "A": "【錯誤 (A)：僅序列主控台，沒有 API】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：GUI（Base Command View）、CLI（CMSH）與 API 介面】BCM head node 執行 Base Command Manager，提供 Base Command View、CMSH 與 API。[EN] BCM head nodes run Base Command Manager with Base Command View, CMSH, and API interfaces.",
-        "C": "【錯誤 (C)：僅行動遊戲介面】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：GUI（Base Command View）、CLI（CMSH）與 API 介面】BCM head node 提供 Base Command View、CMSH 與 API。[EN] BCM head nodes expose Base Command View, CMSH, and API interfaces.",
+        "C": "【錯誤 (C)：僅本機影像檢視器】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：僅 OpenUSD usdview】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"GUI (Base Command View), CLI (CMSH), and API interfaces\"【核心考點解析】BCM head node 執行 Base Command Manager，提供 Base Command View、CMSH 與 API。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"GUI (Base Command View), CLI (CMSH), and API interfaces\"【核心考點解析】BCM head node 提供 Base Command View、CMSH 與 API。",
       "source": "【官方文件名稱】NVIDIA Mission Control Introduction【官方文件網址】https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction",
-      "breakdown": "【題幹破題關鍵字】BCM 提供 GUI、CLI 與 API (BCM Provides GUI, CLI, and API)【正確對應操作】(B) GUI（Base Command View）、CLI（CMSH）與 API 介面【誘答選項排除解析】• (A) 僅序列主控台，沒有 API：與引用來源不符。• (C) 僅行動遊戲介面：與引用來源不符。• (D) 僅 OpenUSD usdview：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】BCM 提供 GUI、CLI 與 API (BCM Provides GUI, CLI, and API)【正確對應操作】(B) GUI（Base Command View）、CLI（CMSH）與 API 介面【誘答選項排除解析】• (A) 僅序列主控台，沒有 API：與引用來源不符。• (C) 僅本機影像檢視器：與引用來源不符。• (D) 僅 OpenUSD usdview：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -173,8 +173,8 @@
       "domain": "2.0 管理 (Administration)",
       "sub": "2.2 MIG 設定 (MIG Configuration)",
       "topic": "以 nvidia-smi 啟用 MIG (Enable MIG with nvidia-smi)",
-      "qEn": "Which command form does the MIG getting-started guide show for enabling MIG mode on a GPU?",
-      "qZh": "MIG 入門指南顯示用哪一種指令形式在 GPU 上啟用 MIG 模式？",
+      "qEn": "A GPU must be placed into MIG mode before creating instances. Which command form does the MIG getting-started guide show?",
+      "qZh": "在建立執行個體之前，必須先讓 GPU 進入 MIG 模式。MIG 入門指南顯示哪一種指令形式？",
       "options": [
         {
           "k": "A",
@@ -188,8 +188,8 @@
         },
         {
           "k": "C",
-          "en": "usdview --mig",
-          "zh": "usdview --mig"
+          "en": "ibstat - mig",
+          "zh": "ibstat - mig"
         },
         {
           "k": "D",
@@ -201,17 +201,17 @@
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — nvidia-smi -i <GPU IDs> -mig 1】MIG 指南顯示以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。[EN] The MIG guide shows nvidia-smi -i <GPU IDs> -mig 1 to enable MIG mode.",
+      "explanation": "【正確答案：A — nvidia-smi -i <GPU IDs> -mig 1】MIG 指南以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。[EN] The MIG guide enables MIG mode with nvidia-smi -i <GPU IDs> -mig 1.",
       "rationales": {
-        "A": "【正確 (A)：nvidia-smi -i <GPU IDs> -mig 1】MIG 指南顯示以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。[EN] The MIG guide shows nvidia-smi -i <GPU IDs> -mig 1 to enable MIG mode.",
+        "A": "【正確 (A)：nvidia-smi -i <GPU IDs> -mig 1】MIG 指南以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。[EN] The MIG guide enables MIG mode with nvidia-smi -i <GPU IDs> -mig 1.",
         "B": "【錯誤 (B)：kubectl drain --all】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：usdview --mig】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "C": "【錯誤 (C)：ibstat - mig】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：curl localhost:8000/v2/health/ready】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"nvidia-smi -i <GPU IDs> -mig 1\"【核心考點解析】MIG 指南顯示以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"nvidia-smi -i <GPU IDs> -mig 1\"【核心考點解析】MIG 指南以 nvidia-smi -i <GPU IDs> -mig 1 啟用 MIG 模式。",
       "source": "【官方文件名稱】Getting Started with MIG【官方文件網址】https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/getting-started-with-mig.html",
-      "breakdown": "【題幹破題關鍵字】以 nvidia-smi 啟用 MIG (Enable MIG with nvidia-smi)【正確對應操作】(A) nvidia-smi -i <GPU IDs> -mig 1【誘答選項排除解析】• (B) kubectl drain --all：與引用來源不符。• (C) usdview --mig：與引用來源不符。• (D) curl localhost:8000/v2/health/ready：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】以 nvidia-smi 啟用 MIG (Enable MIG with nvidia-smi)【正確對應操作】(A) nvidia-smi -i <GPU IDs> -mig 1【誘答選項排除解析】• (B) kubectl drain --all：與引用來源不符。• (C) ibstat - mig：與引用來源不符。• (D) curl localhost:8000/v2/health/ready：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -226,13 +226,13 @@
       "domain": "4.0 疑難排解與最佳化 (Troubleshooting and Optimization)",
       "sub": "4.1 Fabric Manager 服務 (Fabric Manager Service)",
       "topic": "Fabric Manager 以 nvidia-fabricmanager 服務執行 (Fabric Manager Runs as nvidia-fabricmanager)",
-      "qEn": "How is the Fabric Manager core component run on Linux, according to the Fabric Manager guide?",
-      "qZh": "根據 Fabric Manager 指南，Linux 上 Fabric Manager 核心元件如何執行？",
+      "qEn": "On a Linux NVSwitch node, how is the Fabric Manager daemon registered?",
+      "qZh": "在 Linux NVSwitch 節點上，Fabric Manager 守護行程如何註冊？",
       "options": [
         {
           "k": "A",
-          "en": "As a browser extension",
-          "zh": "作為瀏覽器擴充功能"
+          "en": "As a user-space cron job with no service name",
+          "zh": "作為沒有服務名稱的使用者 cron 工作"
         },
         {
           "k": "B",
@@ -241,8 +241,8 @@
         },
         {
           "k": "C",
-          "en": "Only inside a TensorRT engine",
-          "zh": "僅在 TensorRT engine 內"
+          "en": "Only as a TensorRT plugin library",
+          "zh": "僅作為 TensorRT 外掛函式庫"
         },
         {
           "k": "D",
@@ -254,17 +254,17 @@
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — 作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務】Fabric Manager 以守護行程執行，並註冊為 nvidia-fabricmanager 服務。[EN] Fabric Manager runs as a daemon registered as the nvidia-fabricmanager service.",
+      "explanation": "【正確答案：B — 作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務】Fabric Manager 以 nvidia-fabricmanager 服務執行。[EN] Fabric Manager runs as the nvidia-fabricmanager service.",
       "rationales": {
-        "A": "【錯誤 (A)：作為瀏覽器擴充功能】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務】Fabric Manager 以守護行程執行，並註冊為 nvidia-fabricmanager 服務。[EN] Fabric Manager runs as a daemon registered as the nvidia-fabricmanager service.",
-        "C": "【錯誤 (C)：僅在 TensorRT engine 內】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "A": "【錯誤 (A)：作為沒有服務名稱的使用者 cron 工作】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務】Fabric Manager 以 nvidia-fabricmanager 服務執行。[EN] Fabric Manager runs as the nvidia-fabricmanager service.",
+        "C": "【錯誤 (C)：僅作為 TensorRT 外掛函式庫】此選項與引用來源不符。[EN] This option does not match the cited source.",
         "D": "【錯誤 (D)：作為 OpenUSD 外掛】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"The FM installation package installs the required core components and registers the daemon as the nvidia-fabricmanager system service.\"【核心考點解析】Fabric Manager 以守護行程執行，並註冊為 nvidia-fabricmanager 服務。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"The FM installation package installs the required core components and registers the daemon as the nvidia-fabricmanager system service.\"【核心考點解析】Fabric Manager 以 nvidia-fabricmanager 服務執行。",
       "source": "【官方文件名稱】NVIDIA Fabric Manager User Guide【官方文件網址】https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/datacenter/tesla/fabric-manager-user-guide/index.html",
-      "breakdown": "【題幹破題關鍵字】Fabric Manager 以 nvidia-fabricmanager 服務執行 (Fabric Manager Runs as nvidia-fabricmanager)【正確對應操作】(B) 作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務【誘答選項排除解析】• (A) 作為瀏覽器擴充功能：與引用來源不符。• (C) 僅在 TensorRT engine 內：與引用來源不符。• (D) 作為 OpenUSD 外掛：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Fabric Manager 以 nvidia-fabricmanager 服務執行 (Fabric Manager Runs as nvidia-fabricmanager)【正確對應操作】(B) 作為獨立執行檔，並註冊為 nvidia-fabricmanager 系統服務【誘答選項排除解析】• (A) 作為沒有服務名稱的使用者 cron 工作：與引用來源不符。• (C) 僅作為 TensorRT 外掛函式庫：與引用來源不符。• (D) 作為 OpenUSD 外掛：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -279,13 +279,13 @@
       "domain": "3.0 工作負載管理 (Workload Management)",
       "sub": "3.2 NCP-AIO 實作環境 (NCP-AIO Hands-on Environment)",
       "topic": "實作需熟悉 Slurm、Kubernetes 與 BCM (Hands-on Requires Slurm, Kubernetes, and BCM)",
-      "qEn": "Which tools does the NCP-AIO exam page say a candidate should be comfortable using during the hands-on lab?",
-      "qZh": "NCP-AIO 考試頁面指出，考生在實作實驗中應能熟練使用哪些工具？",
+      "qEn": "During an NCP-AIO hands-on cluster lab, which operational tools should the administrator be able to use from a Linux shell?",
+      "qZh": "在 NCP-AIO 實作叢集實驗中，管理員應能從 Linux shell 使用哪些維運工具？",
       "options": [
         {
           "k": "A",
-          "en": "Only spreadsheet macros",
-          "zh": "僅試算表巨集"
+          "en": "Only the login node host firewall",
+          "zh": "僅登入節點的主機防火牆"
         },
         {
           "k": "B",
@@ -294,30 +294,30 @@
         },
         {
           "k": "C",
-          "en": "Only Photoshop",
-          "zh": "僅 Photoshop"
+          "en": "Only a desktop image editor",
+          "zh": "僅桌面影像編輯器"
         },
         {
           "k": "D",
-          "en": "Only a packet sniffer on a laptop",
-          "zh": "僅筆記型電腦上的封包擷取工具"
+          "en": "Only an unmanaged consumer switch console",
+          "zh": "僅未受管的消費級交換器主控台"
         }
       ],
       "answer": [
         "B"
       ],
       "type": "single",
-      "explanation": "【正確答案：B — Slurm、Kubernetes 與 Base Command Manager】NCP-AIO 實作要求熟悉 Slurm、Kubernetes 與 Base Command Manager。[EN] The NCP-AIO lab expects Slurm, Kubernetes, and Base Command Manager skills.",
+      "explanation": "【正確答案：B — Slurm、Kubernetes 與 Base Command Manager】NCP-AIO 實驗要求在實際叢集上使用 Slurm、Kubernetes 與 Base Command Manager。[EN] The NCP-AIO lab expects Slurm, Kubernetes, and Base Command Manager on live clusters.",
       "rationales": {
-        "A": "【錯誤 (A)：僅試算表巨集】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "B": "【正確 (B)：Slurm、Kubernetes 與 Base Command Manager】NCP-AIO 實作要求熟悉 Slurm、Kubernetes 與 Base Command Manager。[EN] The NCP-AIO lab expects Slurm, Kubernetes, and Base Command Manager skills.",
-        "C": "【錯誤 (C)：僅 Photoshop】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：僅筆記型電腦上的封包擷取工具】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "A": "【錯誤 (A)：僅登入節點的主機防火牆】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "B": "【正確 (B)：Slurm、Kubernetes 與 Base Command Manager】NCP-AIO 實驗要求在實際叢集上使用 Slurm、Kubernetes 與 Base Command Manager。[EN] The NCP-AIO lab expects Slurm, Kubernetes, and Base Command Manager on live clusters.",
+        "C": "【錯誤 (C)：僅桌面影像編輯器】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：僅未受管的消費級交換器主控台】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"you should be comfortable using a Linux command-line interface operating on live clusters using Slurm, Kubernetes, and Base Command Manager.\"【核心考點解析】NCP-AIO 實作要求熟悉 Slurm、Kubernetes 與 Base Command Manager。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"you should be comfortable using a Linux command-line interface operating on live clusters using Slurm, Kubernetes, and Base Command Manager.\"【核心考點解析】NCP-AIO 實驗要求在實際叢集上使用 Slurm、Kubernetes 與 Base Command Manager。",
       "source": "【官方文件名稱】NVIDIA AI Operations Certification Exam【官方文件網址】https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
-      "breakdown": "【題幹破題關鍵字】實作需熟悉 Slurm、Kubernetes 與 BCM (Hands-on Requires Slurm, Kubernetes, and BCM)【正確對應操作】(B) Slurm、Kubernetes 與 Base Command Manager【誘答選項排除解析】• (A) 僅試算表巨集：與引用來源不符。• (C) 僅 Photoshop：與引用來源不符。• (D) 僅筆記型電腦上的封包擷取工具：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】實作需熟悉 Slurm、Kubernetes 與 BCM (Hands-on Requires Slurm, Kubernetes, and BCM)【正確對應操作】(B) Slurm、Kubernetes 與 Base Command Manager【誘答選項排除解析】• (A) 僅登入節點的主機防火牆：與引用來源不符。• (C) 僅桌面影像編輯器：與引用來源不符。• (D) 僅未受管的消費級交換器主控台：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"
@@ -332,8 +332,8 @@
       "domain": "1.0 安裝與部署 (Installation and Deployment)",
       "sub": "1.2 Kubernetes 上的 GPU Operator (GPU Operator on Kubernetes)",
       "topic": "Mission Control 使用者 Kubernetes 節點包含 GPU Operator (User Kubernetes Nodes Include GPU Operator)",
-      "qEn": "On the Mission Control B200/B300 architecture, which common Kubernetes service is listed on the user Kubernetes nodes together with DRA and Network Operator?",
-      "qZh": "在 Mission Control 的 B200/B300 架構中，使用者 Kubernetes 節點與 DRA、Network Operator 一起列出的常見 Kubernetes 服務是哪一項？",
+      "qEn": "On Mission Control user Kubernetes nodes for B200/B300, which GPU software service is listed with DRA and Network Operator?",
+      "qZh": "在 B200/B300 的 Mission Control 使用者 Kubernetes 節點上，與 DRA 及 Network Operator 一起列出的 GPU 軟體服務是哪一項？",
       "options": [
         {
           "k": "A",
@@ -347,30 +347,30 @@
         },
         {
           "k": "C",
-          "en": "Riva TTS only",
-          "zh": "僅 Riva TTS"
+          "en": "Riva speech synthesis only",
+          "zh": "僅 Riva 語音合成"
         },
         {
           "k": "D",
-          "en": "A desktop display server",
-          "zh": "桌面顯示伺服器"
+          "en": "A desktop display compositor",
+          "zh": "桌面顯示合成器"
         }
       ],
       "answer": [
         "A"
       ],
       "type": "single",
-      "explanation": "【正確答案：A — GPU Operator】使用者 Kubernetes 節點列出 GPU Operator、DRA 與 Network Operator。[EN] User Kubernetes nodes list GPU Operator, DRA, and Network Operator.",
+      "explanation": "【正確答案：A — GPU Operator】使用者 Kubernetes 節點列出 GPU Operator，以及 DRA 與 Network Operator。[EN] User Kubernetes nodes list GPU Operator with DRA and Network Operator.",
       "rationales": {
-        "A": "【正確 (A)：GPU Operator】使用者 Kubernetes 節點列出 GPU Operator、DRA 與 Network Operator。[EN] User Kubernetes nodes list GPU Operator, DRA, and Network Operator.",
+        "A": "【正確 (A)：GPU Operator】使用者 Kubernetes 節點列出 GPU Operator，以及 DRA 與 Network Operator。[EN] User Kubernetes nodes list GPU Operator with DRA and Network Operator.",
         "B": "【錯誤 (B)：OpenUSD Hydra】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "C": "【錯誤 (C)：僅 Riva TTS】此選項與引用來源不符。[EN] This option does not match the cited source.",
-        "D": "【錯誤 (D)：桌面顯示伺服器】此選項與引用來源不符。[EN] This option does not match the cited source."
+        "C": "【錯誤 (C)：僅 Riva 語音合成】此選項與引用來源不符。[EN] This option does not match the cited source.",
+        "D": "【錯誤 (D)：桌面顯示合成器】此選項與引用來源不符。[EN] This option does not match the cited source."
       },
-      "evidence": "【官方解答核心依據 (Official Rationale)】\"Common Kubernetes services, including GPU Operator, DRA, and Network Operator\"【核心考點解析】使用者 Kubernetes 節點列出 GPU Operator、DRA 與 Network Operator。",
+      "evidence": "【官方解答核心依據 (Official Rationale)】\"Common Kubernetes services, including GPU Operator, DRA, and Network Operator\"【核心考點解析】使用者 Kubernetes 節點列出 GPU Operator，以及 DRA 與 Network Operator。",
       "source": "【官方文件名稱】NVIDIA Mission Control Introduction【官方文件網址】https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction【題目資訊】認證代號：NCP-AIO ｜ 草稿練習題，非正式考題",
       "sourceUrl": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/nmc-introduction",
-      "breakdown": "【題幹破題關鍵字】Mission Control 使用者 Kubernetes 節點包含 GPU Operator (User Kubernetes Nodes Include GPU Operator)【正確對應操作】(A) GPU Operator【誘答選項排除解析】• (B) OpenUSD Hydra：與引用來源不符。• (C) 僅 Riva TTS：與引用來源不符。• (D) 桌面顯示伺服器：與引用來源不符。",
+      "breakdown": "【題幹破題關鍵字】Mission Control 使用者 Kubernetes 節點包含 GPU Operator (User Kubernetes Nodes Include GPU Operator)【正確對應操作】(A) GPU Operator【誘答選項排除解析】• (B) OpenUSD Hydra：與引用來源不符。• (C) 僅 Riva 語音合成：與引用來源不符。• (D) 桌面顯示合成器：與引用來源不符。",
       "dupOf": null,
       "createdAt": "2027-01-01T16:40:00+11:00",
       "updatedAt": "2027-01-01T16:40:00+11:00"

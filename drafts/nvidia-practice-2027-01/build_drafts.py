@@ -46,6 +46,8 @@ def main():
         "Checked: 2027-01-01 (Australia/Sydney).",
         "Practice drafts only. Not official exam items. Not loaded by the website.",
         "Each kept item was checked against the cited public URL before it was written.",
+        "This revision rewrote exam-page lookup stems, replaced implausible distractors, fixed the Dynamo item, and added coverage questions. Every kept item remains pending.",
+        "The original unscoped DRAFT-NCA-AMAD-2027_009 answer was dropped and replaced. No certification set was removed.",
         "",
         "| Question ID | Certification | Source URL | Result | Note |",
         "| --- | --- | --- | --- | --- |",
@@ -53,8 +55,9 @@ def main():
     counts = {}
     for cert, track, filename in CERTS:
         items = by_cert[cert]
-        if len(items) != 10:
-            raise SystemExit(f"{cert} has {len(items)} items, expected 10")
+        if len(items) < 10:
+            raise SystemExit(f"{cert} has {len(items)} items, expected at least 10")
+        items = sorted(items, key=lambda q: q["id"])
         clean = []
         for q in items:
             q = dict(q)
@@ -72,6 +75,14 @@ def main():
             for banned in ("dell", "powermax", "unisphere", "timefinder", "symcli"):
                 if banned in blob:
                     raise SystemExit(f"{q['id']} contains banned storage term {banned}")
+            stem = q["qEn"].lower()
+            for phrase in ("exam page", "listed on", "named on", "page say", "page list", "page describe", "page assign", "page define"):
+                if phrase in stem:
+                    raise SystemExit(f"{q['id']} still asks for an exam-page or page-lookup sentence: {q['qEn']}")
+            option_blob = " ".join(opt["en"] for opt in q["options"]).lower()
+            for banned in ("hdmi", "paint", "spreadsheet", "printer", "usb", "keyboard", "laptop"):
+                if banned in option_blob:
+                    raise SystemExit(f"{q['id']} has an implausible distractor containing {banned}")
             clean.append(q)
             log_lines.append(
                 f"| `{q['id']}` | {cert} | {q['sourceUrl']} | pass | Answer checked against the cited page. |"
@@ -96,6 +107,8 @@ def main():
         ("DROP-QUANTUM-X800-PRODUCT-PAGE", "https://www.nvidia.com/en-us/networking/products/infiniband/quantum-x800/", "drop", "The dedicated Quantum-X800 product page timed out. XDR 800 Gb/s facts were taken from the Quantum InfiniBand switching page and the DGX GB300 SuperPOD reference architecture instead."),
         ("DROP-GB300-OSFP-CALLOUT", "https://docs.nvidia.com/pdf/dgx-spod-gb300-ra.pdf", "drop", "A figure callout reading Compute XDR OSFP was not present in the fetched SuperPOD PDF text, so that wording was not used. The kept ARI item uses the PDF sentence that each compute tray integrates four ConnectX-8 NICs for Quantum-X800 800 Gb/s."),
         ("DROP-DELL-STORAGE", "n/a", "drop", "No Dell, PowerMax, Unisphere, TimeFinder, or SYMCLI facts were used."),
+        ("DROP-AMAD-DYNAMO-SINGLE-CUDA", "https://docs.nvidia.com/dynamo/reference/compatibility", "drop", "The original DRAFT-NCA-AMAD-2027_009 answer treated CUDA 13.0 as the Dynamo v1.8.0 requirement. The page lists CUDA 13.0 for SGLang, CUDA 13.4 for TensorRT-LLM, and CUDA 13.2 for vLLM. That unscoped item was replaced with a vLLM-scoped question."),
+        ("DROP-GENL-FINETUNE-SKILL-FROM-BLUEPRINT", "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional.md", "drop", "NCP-GENL fine-tuning practice was not written from the Fine-Tuning blueprint row, because that row still describes OpenUSD interchange. The added fine-tuning item cites the NeMo PEFT guide instead."),
         ("SKIP-AAI-COMING-SOON-WITHOUT-GUIDE", "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional.md", "not skipped", "NCP-AAI still says Coming soon, but the page publishes an exam blueprint. The skip rule required both coming soon and no public guide, so a 10-question draft set was written."),
     ]
     for qid, url, result, note in dropped:
